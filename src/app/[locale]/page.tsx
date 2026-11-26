@@ -10,6 +10,7 @@ import DrFaceSection from '@/components/DrFaceSection';
 import Footer from '@/components/Footer';
 import { useTranslations } from 'next-intl';
 import FloatingContactButton from '@/components/FloatingContactButton';
+import SignatureIntro from '@/components/SignatureIntro';
 
 // Componente reutilizable para los estados de carga
 const LoadingFallback = ({
@@ -96,6 +97,7 @@ const FourCardsSection = dynamic(() => import('@/components/FourCardsSection'), 
 export default function Home() {
   return (
     <main className="min-h-screen">
+      <SignatureIntro />
       <Header />
       <HeroSlider />
       <AccreditationsSection />
