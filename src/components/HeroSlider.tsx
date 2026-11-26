@@ -39,7 +39,7 @@ export default function HeroSlider() {
       subtitle: t_home('slide3_subtitle'),
       description: t_home('slide3_description'),
       ctaText: t_home('slide3_cta'),
-      videoEmbedUrl: 'https://www.instagram.com/reel/DZyJAjhhwXh/embed/',
+      videoEmbedUrl: 'https://www.youtube.com/embed/PWxK395aj4k',
       type: 'video'
     },
     {
