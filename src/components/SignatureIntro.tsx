@@ -2,32 +2,21 @@
 
 import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
+import { usePathname } from '@/navigation';
 
-const STORAGE_KEY = 'dr-andres-signature-intro-seen';
 const INTRO_DURATION = 2600;
 
 export default function SignatureIntro() {
   const locale = useLocale();
+  const pathname = usePathname();
   const [isVisible, setIsVisible] = useState(false);
   const isSpanish = locale === 'es';
 
   useEffect(() => {
-    try {
-      if (window.localStorage.getItem(STORAGE_KEY) === 'true') return;
-      window.localStorage.setItem(STORAGE_KEY, 'true');
-    } catch (error) {
-      console.error('Could not persist the signature intro preference.', error);
-    }
-
     setIsVisible(true);
-  }, []);
-
-  useEffect(() => {
-    if (!isVisible) return;
-
     const timeout = window.setTimeout(() => setIsVisible(false), INTRO_DURATION);
     return () => window.clearTimeout(timeout);
-  }, [isVisible]);
+  }, [pathname]);
 
   if (!isVisible) return null;
 
@@ -45,7 +34,11 @@ export default function SignatureIntro() {
       <div className="signature-intro__progress" aria-hidden="true">
         <span />
       </div>
-      <button className="signature-intro__skip" onClick={() => setIsVisible(false)}>
+      <button
+        className="signature-intro__skip"
+        style={{ left: '50%', right: 'auto', transform: 'translateX(-50%)' }}
+        onClick={() => setIsVisible(false)}
+      >
         {isSpanish ? 'Omitir' : 'Skip'}
       </button>
     </div>

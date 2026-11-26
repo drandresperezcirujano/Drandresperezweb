@@ -7,6 +7,7 @@ import localFont from 'next/font/local'
 import Script from 'next/script'
 import StructuredData from '@/components/StructuredData'
 import FloatingContactButton from '@/components/FloatingContactButton'
+import SignatureIntro from '@/components/SignatureIntro'
 import '../globals.css'
 
 const GA_MEASUREMENT_ID = 'G-C6CGECM6ED';
@@ -149,6 +150,7 @@ export default async function LocaleLayout({
             >
                 <NextIntlClientProvider locale={locale} messages={messages}>
                     <StructuredData locale={locale} />
+                    <SignatureIntro />
                     {children}
                     <FloatingContactButton iconImage="/images/rostros.png" />
                     <FloatingChat />

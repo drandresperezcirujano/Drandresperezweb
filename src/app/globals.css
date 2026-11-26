@@ -82,8 +82,9 @@ body {
 
 .signature-intro__skip {
   position: absolute;
-  right: max(1.5rem, env(safe-area-inset-right));
+  left: 50%;
   bottom: max(1.5rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
   border: 0;
   background: transparent;
   color: rgb(255 255 255 / 75%);
