@@ -39,7 +39,7 @@ export default function HeroSlider() {
       subtitle: t_home('slide3_subtitle'),
       description: t_home('slide3_description'),
       ctaText: t_home('slide3_cta'),
-      videoEmbedUrl: 'https://www.youtube.com/embed/PWxK395aj4k',
+      videoEmbedUrl: 'https://www.youtube.com/embed/PWxK395aj4k?autoplay=1&mute=1&playsinline=1',
       type: 'video'
     },
     {
@@ -356,7 +356,7 @@ export default function HeroSlider() {
                   </div>
                 </div>
 
-                {/* Right side: Device Mockup rendering Instagram embed */}
+                {/* Right side: Video embed */}
                 <div className="md:col-span-5 flex justify-center items-center">
                   <div className="relative w-[210px] sm:w-[240px] md:w-[260px] aspect-[9/16] rounded-[36px] p-2 bg-black/40 border border-white/20 shadow-2xl backdrop-blur-md overflow-hidden">
                     {/* Inner Device Screen */}
@@ -365,7 +365,7 @@ export default function HeroSlider() {
                         src={currentSlideData.videoEmbedUrl}
                         className="w-full h-full border-none"
                         allowTransparency={true}
-                        allow="encrypted-media"
+                        allow="autoplay; encrypted-media"
                         scrolling="no"
                         frameBorder="0"
                       />
