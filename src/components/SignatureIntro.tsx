@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
 import { usePathname } from '@/navigation';
 
-const INTRO_DURATION = 2600;
+const INTRO_DURATION = 3400;
 
 export default function SignatureIntro() {
   const locale = useLocale();
@@ -22,6 +22,11 @@ export default function SignatureIntro() {
 
   return (
     <div className="signature-intro" role="status" aria-label={isSpanish ? 'Bienvenido' : 'Welcome'}>
+      <picture className="signature-intro__cover-frame">
+        <source media="(max-width: 767px)" srcSet="/images/slider1movil.webp" />
+        <img className="signature-intro__cover" src="/images/foto1.webp" alt="" fetchPriority="high" />
+      </picture>
+      <div className="signature-intro__scrim" aria-hidden="true" />
       <img
         className="signature-intro__image"
         src="/images/firma-andres.png"
