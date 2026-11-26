@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import { localizeGalleryText } from '@/lib/localize-gallery-text';
+import { useLocale } from 'next-intl';
 import { ArrowLeft } from 'lucide-react';
 import { useRouter } from '@/navigation';
 
@@ -16,6 +18,7 @@ interface ProcedureImage {
 
 export default function ClientContent() {
     const router = useRouter();
+    const locale = useLocale();
     const [selectedImage, setSelectedImage] = useState<number>(0);
     const [selectedPatient, setSelectedPatient] = useState<string | null>(null);
     const [currentPatientImages, setCurrentPatientImages] = useState<ProcedureImage[]>([]);
@@ -31,7 +34,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Mamoplastia de aumento</li>
                     </ul>
                 </div>
@@ -47,7 +50,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Mamoplastia de aumento</li>
                     </ul>
                 </div>
@@ -63,7 +66,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Pexia</li>
                         <li>Elevación de Senos</li>
                     </ul>
@@ -80,7 +83,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Pexia</li>
                         <li>Elevación de Senos</li>
                     </ul>
@@ -97,7 +100,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                     </ul>
                 </div>
             )
@@ -112,7 +115,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                     </ul>
                 </div>
             )
@@ -127,7 +130,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                     </ul>
                 </div>
             )
@@ -142,8 +145,8 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
-                        <li>Lipoescultura corporal</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)} corporal</li>
                     </ul>
                 </div>
             )
@@ -158,8 +161,8 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
-                        <li>Lipoescultura corporal</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)} corporal</li>
                     </ul>
                 </div>
             )
@@ -174,7 +177,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Pexia</li>
                         <li>Elevacion de los senos</li>
                     </ul>
@@ -191,7 +194,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Pexia</li>
                         <li>Elevacion de los senos</li>
                     </ul>
@@ -208,7 +211,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Mamoplastia de aumento</li>
                     </ul>
                 </div>
@@ -224,7 +227,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Mamoplastia de aumento</li>
                     </ul>
                 </div>
@@ -240,7 +243,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)}</li>
                         <li>Mamoplastia de aumento</li>
                     </ul>
                 </div>
@@ -256,7 +259,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura corpora</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)} corpora</li>
                     </ul>
                 </div>
             )
@@ -271,7 +274,7 @@ export default function ClientContent() {
                     <p className="font-semibold mb-2">Vista detallada del resultado quirúrgico:</p>
                     <ul className="list-disc list-inside space-y-1 ml-2">
                         <li>Abdominoplastia</li>
-                        <li>Lipoescultura corporal</li>
+                        <li>{localizeGalleryText('Lipoescultura', locale)} corporal</li>
                     </ul>
                 </div>
             )
@@ -331,10 +334,10 @@ export default function ClientContent() {
                         className="flex items-center text-gray-600 hover:text-gray-800 text-sm"
                     >
                         <ArrowLeft size={16} className="mr-2" />
-                        Volver a Procedimientos Corporales
+                        {localizeGalleryText('Volver a Procedimientos Corporales', locale)}
                     </button>
                     <div className="bg-gray-800 text-white px-4 py-2 rounded text-sm">
-                        Abdominoplastia HD
+                        {localizeGalleryText('Abdominoplastia HD', locale)}
                     </div>
                 </div>
             </div>
@@ -347,12 +350,12 @@ export default function ClientContent() {
                                 <div className="relative">
                                     <img
                                         src={currentImagePair.before}
-                                        alt={`${currentImagePair.patient} - Antes`}
+                                        alt={localizeGalleryText(`${currentImagePair.patient} - Antes`, locale)}
                                         className="w-full h-[500px] object-cover"
                                     />
                                     <div className="absolute top-4 left-4">
                                         <div className="bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold">
-                                            ANTES
+                                            {localizeGalleryText('ANTES', locale)}
                                         </div>
                                     </div>
                                     <div className="absolute bottom-0 left-0 right-0">
@@ -360,20 +363,20 @@ export default function ClientContent() {
                                             className="text-white p-4 rounded-b-lg"
                                             style={{ background: 'linear-gradient(to top, rgba(37, 99, 235, 0.85) 0%, rgba(59, 130, 246, 0.6) 40%, rgba(96, 165, 250, 0.3) 70%, rgba(0, 0, 0, 0) 100%)' }}
                                         >
-                                            <p className="font-medium text-lg">{currentImagePair.view}</p>
-                                            <p className="text-sm opacity-90">{currentImagePair.patient}</p>
+                                            <p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p>
+                                            <p className="text-sm opacity-90">{localizeGalleryText(currentImagePair.patient, locale)}</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="relative">
                                     <img
                                         src={currentImagePair.after}
-                                        alt={`${currentImagePair.patient} - Después`}
+                                        alt={localizeGalleryText(`${currentImagePair.patient} - Después`, locale)}
                                         className="w-full h-[500px] object-cover"
                                     />
                                     <div className="absolute top-4 left-4">
                                         <div className="bg-cyan-600 text-white px-3 py-1 rounded-full text-sm font-bold">
-                                            DESPUÉS
+                                            {localizeGalleryText('DESPUÉS', locale)}
                                         </div>
                                     </div>
                                     <div className="absolute bottom-0 left-0 right-0">
@@ -381,27 +384,27 @@ export default function ClientContent() {
                                             className="text-white p-4 rounded-b-lg"
                                             style={{ background: 'linear-gradient(to top, rgba(8, 145, 178, 0.85) 0%, rgba(6, 182, 212, 0.6) 40%, rgba(34, 211, 238, 0.3) 70%, rgba(0, 0, 0, 0) 100%)' }}
                                         >
-                                            <p className="font-medium text-lg">{currentImagePair.view}</p>
-                                            <p className="text-sm opacity-90">Resultado</p>
+                                            <p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p>
+                                            <p className="text-sm opacity-90">{localizeGalleryText('Resultado', locale)}</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         <div className="mt-6">
-                            <h1 className="text-3xl font-bold text-gray-800 mb-3">Abdominoplastia HD</h1>
-                            <p className="text-xl text-gray-600 mb-3">{currentImagePair.patient}</p>
+                            <h1 className="text-3xl font-bold text-gray-800 mb-3">{localizeGalleryText('Abdominoplastia HD', locale)}</h1>
+                            <p className="text-xl text-gray-600 mb-3">{localizeGalleryText(currentImagePair.patient, locale)}</p>
                             <div className="text-gray-700 text-lg mb-3">
                                 {currentImagePair.description}
                             </div>
-                            <p className="text-sm text-gray-500 italic">Los resultados individuales pueden variar.</p>
+                            <p className="text-sm text-gray-500 italic">{localizeGalleryText('Los resultados individuales pueden variar.', locale)}</p>
                         </div>
                     </div>
                     <div className="lg:col-span-1">
-                        <h3 className="text-xl font-bold text-gray-800 mb-6">Otras Vistas</h3>
+                        <h3 className="text-xl font-bold text-gray-800 mb-6">{localizeGalleryText('Otras Vistas', locale)}</h3>
                         {selectedPatient && currentPatientImages.length > 0 && (
                             <div className="bg-gray-50 rounded-lg p-4">
-                                <h4 className="text-sm font-semibold text-gray-700 mb-3">Vistas de {selectedPatient}:</h4>
+                                <h4 className="text-sm font-semibold text-gray-700 mb-3">{localizeGalleryText(`Vistas de ${selectedPatient ?? ''}:`, locale)}</h4>
                                 <div className="space-y-3">
                                     {currentPatientImages.map((image, index) => (
                                         <button
@@ -411,11 +414,11 @@ export default function ClientContent() {
                                         >
                                             <div className="grid grid-cols-2 gap-0.5">
                                                 <div className="w-full h-24 relative">
-                                                    <img src={image.before} alt={`${image.view} - Antes`} className="w-full h-full object-cover rounded-tl-lg" />
+                                                    <img src={image.before} alt={localizeGalleryText(`${image.view} - Antes`, locale)} className="w-full h-full object-cover rounded-tl-lg" />
                                                     <div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-blue-600 bg-opacity-90 px-1 py-0.5 rounded">A</span></div>
                                                 </div>
                                                 <div className="w-full h-24 relative">
-                                                    <img src={image.after} alt={`${image.view} - Después`} className="w-full h-full object-cover rounded-tr-lg" />
+                                                    <img src={image.after} alt={localizeGalleryText(`${image.view} - Después`, locale)} className="w-full h-full object-cover rounded-tr-lg" />
                                                     <div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-cyan-600 bg-opacity-90 px-1 py-0.5 rounded">D</span></div>
                                                 </div>
                                             </div>
@@ -426,28 +429,24 @@ export default function ClientContent() {
                         )}
                         {!selectedPatient && (
                             <div className="bg-gray-50 rounded-lg p-6 text-center">
-                                <p className="text-gray-500 text-sm">Selecciona un paciente del slider inferior para ver sus vistas</p>
+                                <p className="text-gray-500 text-sm">{localizeGalleryText('Selecciona un paciente del slider inferior para ver sus vistas', locale)}</p>
                             </div>
                         )}
                     </div>
                 </div>
                 <div className="flex justify-between items-center mb-8">
-                    <button onClick={() => scrollSlider('prev')} className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors">
-                        ← Anterior
-                    </button>
+                    <button onClick={() => scrollSlider('prev')} className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors">{localizeGalleryText('← Anterior', locale)}</button>
                     <div className="text-sm text-gray-600">
-                        {selectedPatient && currentPatientImages.length > 0
+                        {localizeGalleryText(selectedPatient && currentPatientImages.length > 0
                             ? `Vista ${selectedImage + 1} de ${currentPatientImages.length} - ${selectedPatient}`
                             : `Imagen ${selectedImage + 1} de ${procedureImages.length}`
-                        }
+                        , locale)}
                     </div>
-                    <button onClick={() => scrollSlider('next')} className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors">
-                        Siguiente →
-                    </button>
+                    <button onClick={() => scrollSlider('next')} className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors">{localizeGalleryText('Siguiente →', locale)}</button>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6">
                     <div className="flex items-center justify-between mb-6">
-                        <h2 className="text-2xl font-bold text-gray-800">Todos los Pacientes de Abdominoplastia HD</h2>
+                        <h2 className="text-2xl font-bold text-gray-800">{localizeGalleryText('Todos los Pacientes de Abdominoplastia HD', locale)}</h2>
                     </div>
                     <div className="overflow-x-auto patient-slider">
                         <div className="flex space-x-2 pb-4">
@@ -462,11 +461,11 @@ export default function ClientContent() {
                                         >
                                             <div className={`bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all border-2 w-32 ${selectedPatient === patientName ? 'border-blue-500 ring-2 ring-blue-200' : 'border-gray-200'}`}>
                                                 <div className="grid grid-cols-2">
-                                                    <div className="w-full h-40 relative"><img src={firstImage.before} alt="Antes" className="w-full h-full object-cover" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-blue-600 px-2 py-1 rounded">A</span></div></div>
-                                                    <div className="w-full h-40 relative"><img src={firstImage.after} alt="Después" className="w-full h-full object-cover" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-cyan-600 px-2 py-1 rounded">D</span></div></div>
+                                                    <div className="w-full h-40 relative"><img src={firstImage.before} alt={localizeGalleryText('Antes', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-blue-600 px-2 py-1 rounded">A</span></div></div>
+                                                    <div className="w-full h-40 relative"><img src={firstImage.after} alt={localizeGalleryText('Después', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-cyan-600 px-2 py-1 rounded">D</span></div></div>
                                                 </div>
                                                 <div className="p-3 text-center">
-                                                    <div className="text-sm font-medium text-gray-700 mb-1 truncate">{patientName}</div>
+                                                    <div className="text-sm font-medium text-gray-700 mb-1 truncate">{localizeGalleryText(patientName, locale)}</div>
                                                 </div>
                                             </div>
                                         </div>

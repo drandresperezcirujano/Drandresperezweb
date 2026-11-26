@@ -24,11 +24,11 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
 
   const CATEGORIES = [
     { id: "todos", label: t('categories.all'), href: "" },
-    { id: "lifting", label: t('categories.lifting'), href: "/es/procedimientos/lifting-facial-hamaca/" },
-    { id: "explantacion", label: t('categories.explantacion'), href: "/es/procedimientos/explantacion-mamaria/" },
-    { id: "parpados", label: t('categories.parpados'), href: "/es/procedimientos/blefaroplastia/" },
-    { id: "rinoplastia", label: t('categories.rinoplastia'), href: "/es/procedimientos/rinoplastia/" },
-    { id: "celulas", label: t('categories.celulas'), href: "/es/procedimientos/lipofilling-celulas-madre/" },
+    { id: "lifting", label: t('categories.lifting'), href: `/${locale}/procedimientos/lifting-facial-hamaca/` },
+    { id: "explantacion", label: t('categories.explantacion'), href: `/${locale}/procedimientos/explantacion-mamaria/` },
+    { id: "parpados", label: t('categories.parpados'), href: `/${locale}/procedimientos/blefaroplastia/` },
+    { id: "rinoplastia", label: t('categories.rinoplastia'), href: `/${locale}/procedimientos/rinoplastia/` },
+    { id: "celulas", label: t('categories.celulas'), href: `/${locale}/procedimientos/lipofilling-celulas-madre/` },
     { id: "consejos", label: t('categories.consejos'), href: "" },
   ];
 

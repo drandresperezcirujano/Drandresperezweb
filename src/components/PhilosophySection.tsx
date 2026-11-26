@@ -1,6 +1,6 @@
 import React from 'react';
-import Link from 'next/link';
-import { useTranslations, useLocale } from 'next-intl';
+import { useTranslations } from 'next-intl';
+import { Link } from '../navigation';
 
 interface PhilosophySectionProps {
   buttonUrl?: string;
@@ -14,14 +14,13 @@ const PhilosophySection: React.FC<PhilosophySectionProps> = ({
   isExternalLink = false
 }) => {
   const t = useTranslations('home');
-  const locale = useLocale();
-  const finalButtonUrl = buttonUrl ?? `/${locale}/dr-face`;
+  const finalButtonUrl = buttonUrl ?? '/dr-face';
   const finalButtonText = buttonText || t('more_information_btn');
 
   const ButtonComponent = () => (
-    <button className="border-2 border-white text-white px-6 md:px-8 py-2 md:py-3 rounded-full text-base md:text-lg font-sansation font-bold hover:bg-white hover:text-gray-900 transition-all duration-300 transform hover:scale-105 cursor-pointer">
+    <span className="inline-block border-2 border-white text-white px-6 md:px-8 py-2 md:py-3 rounded-full text-base md:text-lg font-sansation font-bold hover:bg-white hover:text-gray-900 transition-all duration-300 transform hover:scale-105 cursor-pointer">
       {finalButtonText}
-    </button>
+    </span>
   );
 
   return (

@@ -18,17 +18,17 @@ const Footer = () => {
     },
     {
       label: t_header('dr_perez'),
-      href: '/dr-perez',
+      href: '/conoce-doctor',
       hasSubmenu: true,
       subItems: [
         { label: t_header('meet_the_doctor'), href: '/conoce-doctor' },
-        { label: t_header('my_techniques'), href: '/dr-perez/tecnicas' },
+        { label: t_header('my_techniques'), href: '/dr-face' },
         { label: t_header('facilities_and_staff'), href: '/instalaciones' }
       ]
     },
     {
       label: t_header('procedures'),
-      href: '/procedimientos',
+      href: '/',
       hasSubmenu: true,
       subItems: [
         {
@@ -38,8 +38,8 @@ const Footer = () => {
             { label: t_header('eyebrow_lift'), href: '/procedimientos/elevacion-cola-cejas' },
             { label: t_header('blepharoplasty'), href: '/procedimientos/blefaroplastia' },
             { label: t_header('cheek_and_neck_hammock_lift'), href: '/procedimientos/lifting-en-hamaca-de-mejilla-y-cuello' },
-            { label: t_header('facial_hammock_lift'), href: '/procedimientos/lifting-hamaca' },
-            { label: t_header('lipofilling_stem_cells'), href: '/procedimientos/lipofilling' },
+            { label: t_header('facial_hammock_lift'), href: '/procedimientos/lifting-facial-hamaca' },
+            { label: t_header('lipofilling_stem_cells'), href: '/procedimientos/lipofilling-celulas-madre' },
             { label: t_header('lip_lift'), href: '/procedimientos/lip-lift' },
             { label: t_header('rhinoplasty'), href: '/procedimientos/rinoplastia' },
             { label: t_header('mentoplasty'), href: '/procedimientos/mentoplastia' },
@@ -85,17 +85,17 @@ const Footer = () => {
       href: '/galeria',
       hasSubmenu: true,
       subItems: [
-        { label: t_header('before_after_photos'), href: '/galeria/antes-despues' },
-        { label: t_header('testimonials'), href: '/galeria/testimonios' }
+        { label: t_header('before_after_photos'), href: '/galeria' },
+        { label: t_header('testimonials'), href: '/testimonios' }
       ]
     },
     {
       label: t_header('foreign_patients'),
-      href: '/pacientes-extranjeros',
+      href: '/paciente-extranjero',
       hasSubmenu: true,
       subItems: [
         { label: t_header('foreigners'), href: '/paciente-extranjero' },
-        { label: t_header('virtual_consultation'), href: '/pacientes-extranjeros/cita-virtual' }
+        { label: t_header('virtual_consultation'), href: 'https://api.whatsapp.com/send/?phone=573164953755&text=Hola%21+Me+gustar%C3%ADa+solicitar+informaci%C3%B3n+sobre+los+procedimientos.&type=phone_number&app_absent=0' }
       ]
     },
     {
@@ -104,10 +104,10 @@ const Footer = () => {
     },
     {
       label: t_header('resources'),
-      href: '/recursos',
+      href: '/recursos/guias',
       hasSubmenu: true,
       subItems: [
-        { label: t_header('your_step_by_step'), href: '/recursos/paso-a-paso' },
+        { label: t_header('your_step_by_step'), href: '/paso-a-paso' },
         { label: t_header('guides'), href: '/recursos/guias' }
       ]
     }

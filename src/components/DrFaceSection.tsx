@@ -153,9 +153,9 @@ export default function HeroBanner() {
                       </div>
                     </button>
 
-                    <button
+                    <Link
+                      href="/paciente-extranjero"
                       onClick={() => {
-                        window.location.href = '/paciente-extranjero'
                         setShowConsultaMenu(false)
                       }}
                       className="w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-colors text-left mt-1"
@@ -167,7 +167,7 @@ export default function HeroBanner() {
                         <div className="font-sansation font-bold text-gray-800 text-sm">{t('website_page_title')}</div>
                         <div className="font-sansation text-xs text-gray-500">{t('more_information_description')}</div>
                       </div>
-                    </button>
+                    </Link>
 
                     {/* Flecha del menú */}
                     <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-4 h-4 bg-white border-r border-b border-gray-200 rotate-45"></div>

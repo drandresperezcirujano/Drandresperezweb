@@ -1,13 +1,11 @@
 "use client";
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import { ArrowLeft, Eye } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { useParams } from 'next/navigation';
 
 export default function ProcedimientosFacialesClientContent() {
-  const { locale } = useParams();
     const t = useTranslations('galeria_faciales');
 
     const procedimientos = [
@@ -16,56 +14,56 @@ export default function ProcedimientosFacialesClientContent() {
             description: t('blefaroplastia_desc'),
             casos: 25,
             image: "https://media.drandrespereznieto.com/images/blefaroplastia/galeria/fotonicialgaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/blefaroplastia`
+            href: '/galeria/procedimientos-faciales/blefaroplastia'
         },
         {
             title: t('rinoplastia_title'),
             description: t('rinoplastia_desc'),
             casos: 24,
             image: "/images/rinoplastia/galeria/fotoinicialgaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/rinoplastia`
+            href: '/galeria/procedimientos-faciales/rinoplastia'
         },
         {
             title: t('lifting_hamaca_title'),
             description: t('lifting_hamaca_desc'),
             casos: 34,
             image: "https://media.drandrespereznieto.com/images/lifting-hamaca/galeria/fotoiniciogaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/lifting-hamaca`
+            href: '/galeria/procedimientos-faciales/lifting-hamaca'
         },
         {
             title: t('lipofilling_title'),
             description: t('lipofilling_desc'),
             casos: 44,
             image: "/images/lipofilling/galeria/fotoiniciogaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/lipofilling`
+            href: '/galeria/procedimientos-faciales/lipofilling'
         },
         {
             title: t('lip_lift_title'),
             description: t('lip_lift_desc'),
             casos: 10,
             image: "/images/lip lift/galeria/fotoiniciogaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/lip-lift`
+            href: '/galeria/procedimientos-faciales/lip-lift'
         },
         {
             title: t('elevacion_cejas_title'),
             description: t('elevacion_cejas_desc'),
             casos: 16,
             image: "/images/cejas/galeria/iniciofotogaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/elevacion-cejas`
+            href: '/galeria/procedimientos-faciales/elevacion-cejas'
         },
         {
             title: t('mentoplastia_title'),
             description: t('mentoplastia_desc'),
             casos: 16,
             image: "/images/mentoplastia/galeria/fotoinicialgleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/mentoplastia`
+            href: '/galeria/procedimientos-faciales/mentoplastia'
         },
         {
             title: t('otoplastia_title'),
             description: t('otoplastia_desc'),
             casos: 20,
             image: "/images/otoplastia/galeria/fotonicialgaleria.webp",
-            href: `/${locale}/galeria/procedimientos-faciales/otoplastia`
+            href: '/galeria/procedimientos-faciales/otoplastia'
         }
     ];
 
@@ -74,7 +72,7 @@ export default function ProcedimientosFacialesClientContent() {
             {/* Navegación */}
             <div className="bg-gray-100 py-4 px-6">
                 <div className="max-w-7xl mx-auto flex items-center">
-                    <Link href={`/${locale}/galeria`} className="flex items-center text-gray-600 hover:text-gray-800 text-sm">
+                    <Link href="/galeria" className="flex items-center text-gray-600 hover:text-gray-800 text-sm">
                         <ArrowLeft size={16} className="mr-2" />
                         {t('back_to_gallery')}
                     </Link>

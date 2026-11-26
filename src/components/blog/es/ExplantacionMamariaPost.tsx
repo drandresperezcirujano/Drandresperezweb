@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function ExplantacionMamariaPost() {
   return (
@@ -110,7 +110,7 @@ export default function ExplantacionMamariaPost() {
             <strong className="block text-blue-950 text-lg">Lipofilling o Lipotransferencia:</strong>
             <span className="text-gray-600 text-base">
               Para devolver un volumen moderado y natural, me gusta mucho utilizar grasa de la misma paciente. Puedes leer más sobre cómo utilizamos técnicas avanzadas en nuestra sección de{' '}
-              <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline">
+              <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline">
                 lipofilling con células madre en Bogotá
               </Link>
               . Esto nos ayuda a moldear el seno sin usar materiales extraños.</span>

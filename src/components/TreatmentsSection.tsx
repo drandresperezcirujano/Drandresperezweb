@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslations } from 'next-intl';
+import { Link } from '../navigation';
 
 const TreatmentsSection = () => {
   const t = useTranslations('home');
@@ -52,13 +53,13 @@ const TreatmentsSection = () => {
               </p>
 
               <div className="pt-8 text-center">
-                <button
+                <Link
+                  href="/procedimientos/lipofilling-celulas-madre"
                   className="border-2 px-6 py-2 rounded-full font-sansation font-bold hover:text-white transition-all duration-300 shadow-sm hover:shadow-md text-sm cursor-pointer"
                   style={{
                     borderColor: '#1d3c5d',
                     color: '#1d3c5d'
                   }}
-                  onClick={() => window.location.href = '/procedimientos/lipofilling-celulas-madre'}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.backgroundColor = '#1d3c5d';
                     e.currentTarget.style.color = 'white';
@@ -69,7 +70,7 @@ const TreatmentsSection = () => {
                   }}
                 >
                   {t('more_info_btn')}
-                </button>
+                </Link>
               </div>
             </div>
           </div>
@@ -115,13 +116,13 @@ const TreatmentsSection = () => {
               </p>
 
               <div className="pt-8 text-center">
-                <button
+                <Link
+                  href="/procedimientos/lifting-facial-hamaca"
                   className="border-2 px-6 py-2 rounded-full font-sansation font-bold hover:text-white transition-all duration-300 shadow-sm hover:shadow-md text-sm cursor-pointer"
                   style={{
                     borderColor: '#1d3c5d',
                     color: '#1d3c5d'
                   }}
-                  onClick={() => window.location.href = '/procedimientos/lifting-facial-hamaca'}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.backgroundColor = '#1d3c5d';
                     e.currentTarget.style.color = 'white';
@@ -132,7 +133,7 @@ const TreatmentsSection = () => {
                   }}
                 >
                   {t('more_info_btn')}
-                </button>
+                </Link>
               </div>
             </div>
           </div>

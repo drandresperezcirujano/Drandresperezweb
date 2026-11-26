@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function EnvejecimientoTempranoPost() {
   return (
@@ -69,7 +69,7 @@ export default function EnvejecimientoTempranoPost() {
       </p>
       <p className="mb-6">
         Si notas algunos de estos signos tempranos y deseas realizar un análisis personalizado de tu rostro, te invito a conocer más sobre nuestra técnica especializada de{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           Lifting Facial en Bogotá
         </Link>
         .

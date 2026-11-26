@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function BreastExplantColEnPost() {
   return (
@@ -35,7 +35,7 @@ export default function BreastExplantColEnPost() {
       </h2>
       <p className="mb-6">
         International patients need to plan a stay of 12 to 14 days in Bogotá. This allows us to perform the pre-op checkup, the surgery, remove the surgical drains between days 3 and 5, and run the final post-op clearance before you fly back. Learn more on our{' '}
-        <Link href="/es/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
           breast explant page
         </Link>
         .

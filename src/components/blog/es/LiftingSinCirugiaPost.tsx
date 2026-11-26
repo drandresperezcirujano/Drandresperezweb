@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function LiftingSinCirugiaPost() {
   return (
@@ -34,7 +34,7 @@ export default function LiftingSinCirugiaPost() {
       </p>
       <p className="mb-6">
         Te invito a explorar los detalles científicos de nuestra técnica firma en la sección de{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           lifting facial en Bogotá
         </Link>
         .

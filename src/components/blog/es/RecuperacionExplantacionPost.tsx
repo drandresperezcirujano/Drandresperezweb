@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RecuperacionExplantacionPost() {
   return (
@@ -40,7 +40,7 @@ export default function RecuperacionExplantacionPost() {
       </h2>
       <p className="mb-6">
         Generalmente, a partir de la sexta semana autorizamos el retorno gradual al ejercicio de impacto y gimnasio. Los tejidos continuarán acomodándose y ablandándose hasta cumplir el sexto mes. Para leer en profundidad sobre esta cirugía, visita nuestra sección de{' '}
-        <Link href="/es/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
           explantación mamaria en Bogotá
         </Link>
         .

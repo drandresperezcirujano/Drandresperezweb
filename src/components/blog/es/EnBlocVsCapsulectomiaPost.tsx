@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function EnBlocVsCapsulectomiaPost() {
   return (
@@ -41,7 +41,7 @@ export default function EnBlocVsCapsulectomiaPost() {
       </h2>
       <p className="mb-6">
         Cada técnica tiene indicaciones específicas de bioseguridad. Lo importante es retirar todo el tejido capsular enfermo para frenar el estímulo inmunológico. Si deseas conocer nuestro protocolo completo, lee la página de{' '}
-        <Link href="/es/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
           explantación mamaria en Bogotá
         </Link>
         .

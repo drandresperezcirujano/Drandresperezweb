@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RecuperacionRinoplastiaPost() {
   return (
@@ -35,7 +35,7 @@ export default function RecuperacionRinoplastiaPost() {
       </h2>
       <p className="mb-6">
         El proceso de cicatrización y remodelación de los cartílagos nasales toma un año completo. En ese momento es cuando evaluamos el resultado definitivo y refinado. Si quieres conocer más detalles sobre el procedimiento, visita la sección de{' '}
-        <Link href="/es/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
           rinoplastia en Bogotá
         </Link>
         .

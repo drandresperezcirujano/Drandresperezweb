@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RecuperacionLiftingPost() {
   return (
@@ -42,7 +42,7 @@ export default function RecuperacionLiftingPost() {
       </p>
       <p className="mb-6">
         Recuerda evitar esfuerzos físicos y el gimnasio por al menos 3 semanas. Para conocer detalles completos sobre la técnica profunda, lee sobre el{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           lifting facial en Bogotá
         </Link>
         .

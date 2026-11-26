@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function PerfiloplastiaPost() {
   return (
@@ -39,7 +39,7 @@ export default function PerfiloplastiaPost() {
       </ul>
       <p className="mb-6">
         Te invito a informarte en nuestra página de{' '}
-        <Link href="/es/procedimientos/mentoplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/mentoplastia" className="text-blue-500 hover:underline font-semibold">
           mentoplastia en Bogotá
         </Link>{' '}
         y ver casos clínicos relacionados.

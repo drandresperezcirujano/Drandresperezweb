@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function EdadIdealLiftingPost() {
   return (
@@ -40,7 +40,7 @@ export default function EdadIdealLiftingPost() {
       </h2>
       <p className="mb-6">
         A partir de los 50 años, la flacidez es más avanzada. Aquí realizamos reposicionamientos estructurales completos (como la técnica Deep Plane) que devuelven la frescura sin alterar tu identidad. Si deseas conocer en detalle el procedimiento, lee sobre el{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           lifting facial en Bogotá
         </Link>
         .

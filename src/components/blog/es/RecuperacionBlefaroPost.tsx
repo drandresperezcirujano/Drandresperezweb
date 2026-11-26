@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RecuperacionBlefaroPost() {
   return (
@@ -39,7 +39,7 @@ export default function RecuperacionBlefaroPost() {
       </h2>
       <p className="mb-6">
         Evita el uso de lentes de contacto y maquillaje durante las primeras dos semanas. Es fundamental el uso de gafas de sol y protector solar estricto. Conoce más sobre el procedimiento en la sección de{' '}
-        <Link href="/es/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
           blefaroplastia en Bogotá
         </Link>
         .

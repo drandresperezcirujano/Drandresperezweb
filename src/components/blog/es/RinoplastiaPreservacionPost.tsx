@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RinoplastiaPreservacionPost() {
   return (
@@ -40,7 +40,7 @@ export default function RinoplastiaPreservacionPost() {
       </h2>
       <p className="mb-6">
         Es ideal para pacientes con gibas moderadas que nunca han tenido cirugías nasales previas. Si deseas conocer en detalle este procedimiento, visita nuestra sección de{' '}
-        <Link href="/es/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
           rinoplastia en Bogotá
         </Link>
         .

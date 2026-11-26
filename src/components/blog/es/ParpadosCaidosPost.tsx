@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function ParpadosCaidosPost() {
   return (
@@ -42,7 +42,7 @@ export default function ParpadosCaidosPost() {
       </h2>
       <p className="mb-6">
         La blefaroplastia superior permite resolver ambos problemas retirando la piel sobrante y ajustando el músculo elevador si es necesario. Te invito a explorar nuestra página de{' '}
-        <Link href="/es/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
           cirugía de párpados en Bogotá
         </Link>{' '}
         para ver cómo realizamos este procedimiento con anestesia local y mínima inflamación.

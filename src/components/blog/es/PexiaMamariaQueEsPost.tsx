@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function PexiaMamariaQueEsPost() {
   return (
@@ -36,7 +36,7 @@ export default function PexiaMamariaQueEsPost() {
       </ul>
       <p className="mb-6">
         Te invito a informarte a fondo sobre este procedimiento en la sección de{' '}
-        <Link href="/es/procedimientos/pexia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/pexia" className="text-blue-500 hover:underline font-semibold">
           mastopexia en Bogotá
         </Link>{' '}
         o explorar sobre el retiro de prótesis y pexia.

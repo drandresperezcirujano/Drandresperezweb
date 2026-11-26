@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function QueEsRealmenteDeepPlanePost() {
   return (
@@ -301,7 +301,7 @@ export default function QueEsRealmenteDeepPlanePost() {
       <div className="bg-blue-900 text-white rounded-2xl p-6 mb-8 text-center">
         <p className="font-prototype text-xl mb-3">¿Es usted candidato para un Deep Plane Facelift?</p>
         <p className="text-blue-200 text-sm mb-4">Agenda una valoración personalizada en el Santa Ana Medical Center, Bogotá.</p>
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="inline-block bg-white text-blue-900 font-bold px-6 py-3 rounded-full hover:bg-blue-50 transition-colors">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="inline-block bg-white text-blue-900 font-bold px-6 py-3 rounded-full hover:bg-blue-50 transition-colors">
           Ver el Procedimiento Lifting Hamaca
         </Link>
       </div>
@@ -373,10 +373,10 @@ export default function QueEsRealmenteDeepPlanePost() {
       <div className="bg-gray-50 rounded-2xl p-6 mb-8">
         <p className="font-prototype text-blue-900 mb-3">Artículos relacionados en la Academia Dr. Face</p>
         <ul className="space-y-2 text-sm">
-          <li>→ <Link href="/es/blog/deep-plane-vs-smas-vs-mini-lifting" className="text-blue-600 hover:underline">Deep Plane vs. SMAS vs. Minilifting: ¿cuál es mejor para ti?</Link></li>
-          <li>→ <Link href="/es/blog/ligamentos-faciales-grandes-olvidados-envejecimiento" className="text-blue-600 hover:underline">Los ligamentos faciales: grandes olvidados del envejecimiento</Link></li>
-          <li>→ <Link href="/es/blog/sistema-soporte-facial-metodo-hamaca" className="text-blue-600 hover:underline">El sistema de soporte facial y el Método Hamaca®</Link></li>
-          <li>→ <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-600 hover:underline">Ver el procedimiento completo: Lifting Hamaca Deep Plane®</Link></li>
+          <li>→ <Link href="/blog/deep-plane-vs-smas-vs-mini-lifting" className="text-blue-600 hover:underline">Deep Plane vs. SMAS vs. Minilifting: ¿cuál es mejor para ti?</Link></li>
+          <li>→ <Link href="/blog/ligamentos-faciales-grandes-olvidados-envejecimiento" className="text-blue-600 hover:underline">Los ligamentos faciales: grandes olvidados del envejecimiento</Link></li>
+          <li>→ <Link href="/blog/sistema-soporte-facial-metodo-hamaca" className="text-blue-600 hover:underline">El sistema de soporte facial y el Método Hamaca®</Link></li>
+          <li>→ <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-600 hover:underline">Ver el procedimiento completo: Lifting Hamaca Deep Plane®</Link></li>
         </ul>
       </div>
 

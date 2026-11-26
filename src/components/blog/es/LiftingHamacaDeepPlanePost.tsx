@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function LiftingHamacaDeepPlanePost() {
   return (
@@ -81,7 +81,7 @@ export default function LiftingHamacaDeepPlanePost() {
       
       <p className="mb-6">
         Si deseas profundizar más en el proceso y agendar una valoración personalizada en Bogotá, te invito a explorar nuestra página informativa del{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           Lifting Facial en Hamaca en Bogotá
         </Link>
         .

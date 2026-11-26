@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function ComoQuedanSenosPost() {
   return (
@@ -35,7 +35,7 @@ export default function ComoQuedanSenosPost() {
       </h2>
       <p className="mb-6">
         Para evitar el aspecto &quot;vacío&quot; en la parte superior del pecho, una de las técnicas estrella es inyectar grasa purificada de tu propio cuerpo. Te invito a conocer más detalles en la sección de{' '}
-        <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
           lipofilling con células madre en Bogotá
         </Link>
         . De esta manera, esculpimos un escote natural sin usar prótesis.

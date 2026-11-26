@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function LiftingHamacaPost() {
   return (
@@ -73,7 +73,7 @@ export default function LiftingHamacaPost() {
       </p>
       <p className="mb-6">
         No realizamos masajes agresivos. Nos apoyamos en reposo postural (dormir semisentada) y crioterapia controlada. Hacia el día 12, la mayor parte del edema habrá cedido y podrás lucir un cuello estilizado y joven. Si quieres leer los detalles anatómicos de esta técnica y ver testimonios de pacientes, visita nuestra money page de{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           Lifting Facial en Hamaca en Bogotá
         </Link>
         .

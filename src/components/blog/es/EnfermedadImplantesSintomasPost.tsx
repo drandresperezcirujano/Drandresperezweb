@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function EnfermedadImplantesSintomasPost() {
   return (
@@ -76,7 +76,7 @@ export default function EnfermedadImplantesSintomasPost() {
       </p>
       <p className="mb-6">
         Es vital que acudas con un cirujano plástico experimentado que entienda la técnica. Retirar el implante sin sacar la cápsula donde se depositan los microresiduos de silicona puede hacer que los síntomas persistan. Si deseas conocer cómo realizamos este procedimiento quirúrgico con estándares de excelencia, te invito a leer nuestra guía sobre{' '}
-        <Link href="/es/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
           explantación mamaria en Bogotá
         </Link>
         .

@@ -70,7 +70,7 @@ const Header = () => {
     },
     {
       label: t('dr_perez'),
-      href: '/',
+      href: '/conoce-doctor',
       hasDropdown: true,
       subItems: [
         { label: t('meet_the_doctor'), href: '/conoce-doctor' },
@@ -157,7 +157,7 @@ const Header = () => {
     },
     {
       label: t('resources'),
-      href: '/recursos',
+      href: '/recursos/guias',
       hasDropdown: true,
       subItems: [
         { label: t('your_step_by_step'), href: '/paso-a-paso' },
@@ -601,4 +601,3 @@ const Header = () => {
 };
 
 export default Header;
-

@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function LiftingFacialPost() {
   return (
@@ -116,14 +116,14 @@ export default function LiftingFacialPost() {
       <ul className="space-y-4 mb-6">
         <li>
           <strong className="text-blue-950">Lipofilling para el volumen:</strong> Usamos injertos de tu propia grasa rica en células madre para devolver el volumen perdido y producir colágeno de adentro hacia afuera. Te invito a leer sobre nuestro{' '}
-          <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline">
+          <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline">
             lipofilling con células madre
           </Link>
           .
         </li>
         <li>
           <strong className="text-blue-950">Blefaroplastia para la mirada:</strong> Refrescamos los párpados cansados. Te invito a explorar los detalles de la{' '}
-          <Link href="/es/procedimientos/blefaroplastia" className="text-blue-500 hover:underline">
+          <Link href="/procedimientos/blefaroplastia" className="text-blue-500 hover:underline">
             cirugía de elevación de párpados
           </Link>
           .

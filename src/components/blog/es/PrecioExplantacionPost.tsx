@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function PrecioExplantacionPost() {
   return (
@@ -77,7 +77,7 @@ export default function PrecioExplantacionPost() {
       </p>
       <p className="mb-6">
         Te invitamos a agendar una cita virtual o presencial. Si deseas conocer en profundidad el paso a paso del procedimiento, te recomiendo leer nuestra sección principal de{' '}
-        <Link href="/es/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/explantacion-mamaria" className="text-blue-500 hover:underline font-semibold">
           explantación mamaria en Bogotá
         </Link>
         .

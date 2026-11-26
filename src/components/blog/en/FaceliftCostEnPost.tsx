@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function FaceliftCostEnPost() {
   return (
@@ -102,7 +102,7 @@ export default function FaceliftCostEnPost() {
       </p>
       <p className="mb-6">
         To learn more about the deep plane suspension technique, please read our dedicated guide on{' '}
-        <Link href="/en/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           Facelift in Bogotá
         </Link>
         .

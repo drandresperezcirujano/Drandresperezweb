@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function DeepPlaneFaceliftColEnPost() {
   return (
@@ -39,7 +39,7 @@ export default function DeepPlaneFaceliftColEnPost() {
       </h2>
       <p className="mb-6">
         We offer a complete concierge service for international patients: virtual consultations, translation services, private recovery houses, and medical checkups before you fly back. Learn more on our{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           facelift procedure in Bogota
         </Link>{' '}
         page.

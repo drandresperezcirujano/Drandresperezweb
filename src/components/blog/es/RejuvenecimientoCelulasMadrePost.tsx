@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RejuvenecimientoCelulasMadrePost() {
   return (
@@ -31,7 +31,7 @@ export default function RejuvenecimientoCelulasMadrePost() {
       </p>
       <p className="mb-6">
         Actualmente, hay mucha confusión competitiva, porque a menudo se mezcla en el mismo paquete a las células madre, el PRP (Plasma Rico en Plaquetas), los exosomas y la bioestimulación, lo cual puede desorientar al usuario. En muchos entornos confiables, el uso suele ser <strong>autólogo</strong>, es decir, extraído del propio paciente (de esa grasita valiosa). Nosotros realizamos esto mediante técnicas avanzadas como el{' '}
-        <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
           lipofilling con células madre
         </Link>
         .
@@ -51,7 +51,7 @@ export default function RejuvenecimientoCelulasMadrePost() {
         </li>
         <li>
           <strong className="text-blue-950">Como terapia combinada:</strong> Pacientes que buscan potenciar otras cirugías. Yo recomiendo frecuentemente combinarlo con un{' '}
-          <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline">
+          <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline">
             lifting facial
           </Link>{' '}
           o una blefaroplastia superior e inferior para lograr un rejuvenecimiento armónico e integral, y no necesariamente como una solución única.

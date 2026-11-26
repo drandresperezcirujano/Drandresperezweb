@@ -1,7 +1,8 @@
 "use client"
 
 import { useState } from 'react'
-import Link from 'next/link'
+import { useParams } from 'next/navigation'
+import { Link } from '@/navigation'
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 
@@ -111,6 +112,7 @@ export default function BlefaroplastiaClientContent() {
               </div>
             ))}
           </div>
+        </div>
       </section>
 
       {/* Rejuvenecimiento Section - Imagen 3 */}

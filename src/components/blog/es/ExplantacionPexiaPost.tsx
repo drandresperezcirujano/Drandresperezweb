@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function ExplantacionPexiaPost() {
   return (
@@ -45,7 +45,7 @@ export default function ExplantacionPexiaPost() {
       </h2>
       <p className="mb-6">
         Tanto si requieres pexia como si no, podemos complementar tu explantación utilizando grasa de tu propio cuerpo para rellenar las zonas desinfladas. Te invito a conocer más sobre nuestra técnica de{' '}
-        <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
           lipofilling con células madre
         </Link>
         .

@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function RinoUltrasonicaVsTradicionalPost() {
   return (
@@ -34,7 +34,7 @@ export default function RinoUltrasonicaVsTradicionalPost() {
       </p>
       <p className="mb-6">
         Si deseas profundizar en cómo planificamos tu cirugía, te invito a visitar la sección de{' '}
-        <Link href="/es/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/rinoplastia" className="text-blue-500 hover:underline font-semibold">
           rinoplastia en Bogotá
         </Link>
         .

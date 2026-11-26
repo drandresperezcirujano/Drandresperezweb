@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function DeepPlaneVsSmasPost() {
   return (
@@ -117,7 +117,7 @@ export default function DeepPlaneVsSmasPost() {
       </p>
       <p className="mb-6">
         Te invito a conocer más sobre nuestra técnica quirúrgica signature en la sección de{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           Lifting Facial en Hamaca en Bogotá
         </Link>
         , donde combinamos el plano profundo con vectores de elevación en hamaca para dar un soporte extraordinario al cuello.

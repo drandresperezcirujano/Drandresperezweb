@@ -1,0 +1,47 @@
+export function localizeGalleryText(text: string, locale: string): string {
+  if (locale !== 'en') {
+    return text;
+  }
+
+  return text
+    .replace(/Volver a Procedimientos Corporales/g, 'Back to Body Procedures')
+    .replace(/Volver a Galería/g, 'Back to Gallery')
+    .replace(/Todos los Pacientes de |Todas las Pacientes de /g, 'All patients for ')
+    .replace(/Otras Vistas/g, 'Other Views')
+    .replace(/Selecciona un paciente del slider inferior para ver sus vistas/g, 'Select a patient from the slider below to view their photos')
+    .replace(/Anterior/g, 'Previous')
+    .replace(/Siguiente/g, 'Next')
+    .replace(/Imagen/g, 'Image')
+    .replace(/Paciente a quien se le realizaron los siguientes procedimientos:/g, 'Patient who underwent the following procedures:')
+    .replace(/Los resultados individuales pueden variar\./g, 'Individual results may vary.')
+    .replace(/Pacientes/g, 'Patients')
+    .replace(/Paciente/g, 'Patient')
+    .replace(/Antes/g, 'Before')
+    .replace(/Después/g, 'After')
+    .replace(/ANTES/g, 'BEFORE')
+    .replace(/DESPUÉS/g, 'AFTER')
+    .replace(/Resultado/g, 'Result')
+    .replace(/Frontal/g, 'Front')
+    .replace(/Perfil/g, 'Profile')
+    .replace(/Lateral|Lado/g, 'Side')
+    .replace(/Vistas/g, 'Views')
+    .replace(/Vista/g, 'View')
+    .replace(/Abdominoplastia HD/g, 'HD Abdominoplasty')
+    .replace(/Abdominoplastia/g, 'Abdominoplasty')
+    .replace(/Pexia - Elevación de Senos/g, 'Breast Lift')
+    .replace(/Elevación de Senos/g, 'Breast Lift')
+    .replace(/Explantación Mamaria/g, 'Breast Explant')
+    .replace(/Lipoescultura/g, 'Liposculpture')
+    .replace(/Mamoplastia de Aumento/g, 'Breast Augmentation')
+    .replace(/Mamoplastia de Reducción/g, 'Breast Reduction')
+    .replace(/Otoplastia/g, 'Otoplasty')
+    .replace(/Mentoplastia/g, 'Mentoplasty')
+    .replace(/Rinoplastia/g, 'Rhinoplasty')
+    .replace(/Blefaroplastia/g, 'Blepharoplasty')
+    .replace(/Elevación de Cejas/g, 'Brow Lift')
+    .replace(/Elevación de Cola de Cejas/g, 'Brow Tail Lift')
+    .replace(/Lifting Hamaca/g, 'Hammock Lift')
+    .replace(/Lifting Facial en Hamaca/g, 'Hammock Facelift')
+    .replace(/Lipofilling/g, 'Lipofilling')
+    .replace(/Pexia/g, 'Breast Lift');
+}

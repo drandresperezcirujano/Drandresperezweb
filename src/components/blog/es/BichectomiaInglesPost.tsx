@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function BichectomiaInglesPost() {
   return (
@@ -57,7 +57,7 @@ export default function BichectomiaInglesPost() {
       </h2>
       <p className="mb-6">
         En nuestro consultorio en Bogotá, preferimos evaluar la armonía completa del rostro. En ocasiones, para perfilar la cara de forma elegante y natural, es mejor realizar un leve aumento de mentón (mentoplastia) o definir los pómulos utilizando injertos de grasa del propio paciente. Te invito a explorar nuestra página de{' '}
-        <Link href="/es/procedimientos/bichectomia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/bichectomia" className="text-blue-500 hover:underline font-semibold">
           bichectomía en Bogotá
         </Link>{' '}
         para entender cómo logramos resultados balanceados y seguros.

@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function PrecioLiftingPost() {
   return (
@@ -68,7 +68,7 @@ export default function PrecioLiftingPost() {
       </h2>
       <p className="mb-6">
         La única manera responsable de entregarte una cotización es realizando una valoración médica. Analizaremos tu rostro, la calidad de tu piel y tus expectativas. Te invitamos a agendar una cita. Si quieres conocer más sobre nuestra técnica firma, lee la sección de{' '}
-        <Link href="/es/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lifting-facial-hamaca" className="text-blue-500 hover:underline font-semibold">
           lifting facial en hamaca en Bogotá
         </Link>
         .

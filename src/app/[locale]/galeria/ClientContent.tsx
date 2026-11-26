@@ -1,13 +1,11 @@
 "use client";
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import { Eye, Heart, Users } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { useParams } from 'next/navigation';
 
 export default function GaleriaClientContent() {
-  const { locale } = useParams();
   const t = useTranslations('galeria');
 
   return (
@@ -18,7 +16,7 @@ export default function GaleriaClientContent() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-          <Link href={`/${locale}/galeria/procedimientos-faciales`} className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
+          <Link href="/galeria/procedimientos-faciales" className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
             <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style={{ backgroundImage: "url('/images/p-faciales.webp')" }}></div>
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent group-hover:from-blue-900/90 group-hover:via-blue-900/60 transition-all duration-500"></div>
             <div className="absolute top-6 right-6 bg-white/20 backdrop-blur-sm rounded-full p-3 group-hover:bg-white/30 transition-all duration-300">
@@ -29,7 +27,7 @@ export default function GaleriaClientContent() {
             </div>
           </Link>
 
-          <Link href={`/${locale}/galeria/procedimientos-corporales`} className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
+          <Link href="/galeria/procedimientos-corporales" className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
             <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style={{ backgroundImage: "url('/images/p-corporales.webp')" }}></div>
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent group-hover:from-blue-900/90 group-hover:via-blue-900/60 transition-all duration-500"></div>
             <div className="absolute top-6 right-6 bg-white/20 backdrop-blur-sm rounded-full p-3 group-hover:bg-white/30 transition-all duration-300">
@@ -41,7 +39,7 @@ export default function GaleriaClientContent() {
             </div>
           </Link>
 
-          <Link href={`/${locale}/testimonios`} className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
+          <Link href="/testimonios" className="relative h-[500px] rounded-xl overflow-hidden group cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-500 block">
             <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style={{ backgroundImage: "url('/images/testimonios .webp')" }}></div>
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent group-hover:from-blue-900/90 group-hover:via-blue-900/60 transition-all duration-500"></div>
             <div className="absolute top-6 right-6 bg-white/20 backdrop-blur-sm rounded-full p-3 group-hover:bg-white/30 transition-all duration-300">

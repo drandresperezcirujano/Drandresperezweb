@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function CombinacionProcedimientosPost() {
   return (
@@ -36,7 +36,7 @@ export default function CombinacionProcedimientosPost() {
       </p>
       <p className="mb-6">
         Te invito a informarte en nuestra página de{' '}
-        <Link href="/es/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lipofilling-celulas-madre" className="text-blue-500 hover:underline font-semibold">
           lipofilling con células madre en Bogotá
         </Link>{' '}
         y ver opciones faciales.

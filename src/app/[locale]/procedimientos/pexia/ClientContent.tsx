@@ -128,7 +128,7 @@ export default function ClientContent() {
           <h2 className="font-prototype font-normal text-4xl mb-12" style={{ color: '#1d3c5d' }}>{t('results_title')}</h2>
           <div className="text-center">
             <Link
-              href={`/${locale}/galeria/procedimientos-corporales/pexia-mamaria`}
+              href={`/${locale}/galeria/procedimientos-corporales/bbl-elevacion-senos`}
               className="font-sansation font-bold inline-flex items-center gap-2 border-2 px-8 py-3 rounded-lg hover:bg-opacity-10 hover:scale-105 transition-all duration-300 shadow-md"
               style={{
                 borderColor: '#1d3c5d',

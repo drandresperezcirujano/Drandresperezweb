@@ -1,11 +1,14 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import { localizeGalleryText } from '@/lib/localize-gallery-text';
+import { useLocale } from 'next-intl';
 import { ArrowLeft } from 'lucide-react';
 import { useRouter } from '@/navigation';
 
 export default function ClientContent({ procedureImages }) {
     const router = useRouter();
+    const locale = useLocale();
     const [selectedImage, setSelectedImage] = useState(0);
     const [selectedPatient, setSelectedPatient] = useState(null);
     const [currentPatientImages, setCurrentPatientImages] = useState([]);
@@ -83,11 +86,11 @@ export default function ClientContent({ procedureImages }) {
                         className="flex items-center text-gray-600 hover:text-gray-800 text-sm"
                     >
                         <ArrowLeft size={16} className="mr-2" />
-                        Volver a Galería
+                        {localizeGalleryText('Volver a Galería', locale)}
                     </button>
 
                     <div className="bg-gray-800 text-white px-4 py-2 rounded text-sm">
-                        Otoplastia
+                        {localizeGalleryText('Otoplastia', locale)}
                     </div>
                 </div>
             </div>
@@ -101,19 +104,19 @@ export default function ClientContent({ procedureImages }) {
                     <div className="lg:col-span-3">
                         <div className="rounded-lg overflow-hidden border">
                             <div className="grid grid-cols-2">
-                                {/* ANTES - Con imagen real */}
+                                {/* {localizeGalleryText('ANTES', locale)} - Con imagen real */}
                                 <div className="relative">
                                     <img
                                         src={currentImagePair.before}
-                                        alt={`${currentImagePair.patient} - Antes`}
+                                        alt={localizeGalleryText(`${currentImagePair.patient} - Antes`, locale)}
                                         className="w-full h-[500px] object-cover"
                                         onError={(e) => {
-                                            e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%23ddd6fe'/%3E%3Ctext x='200' y='250' text-anchor='middle' font-family='Arial' font-size='18' fill='%236d28d9'%3EANTES%3C/text%3E%3C/svg%3E`
+                                            e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%23ddd6fe'/%3E%3Ctext x='200' y='250' text-anchor='middle' font-family='Arial' font-size='18' fill='%236d28d9'%3E{localizeGalleryText('ANTES', locale)}%3C/text%3E%3C/svg%3E`
                                         }}
                                     />
                                     <div className="absolute top-4 left-4">
                                         <div className="bg-violet-600 text-white px-3 py-1 rounded-full text-sm font-bold">
-                                            ANTES
+                                            {localizeGalleryText('ANTES', locale)}
                                         </div>
                                     </div>
                                     <div className="absolute bottom-0 left-0 right-0">
@@ -123,25 +126,25 @@ export default function ClientContent({ procedureImages }) {
                                                 background: 'linear-gradient(to top, rgba(109, 40, 217, 0.85) 0%, rgba(139, 92, 246, 0.6) 40%, rgba(167, 139, 250, 0.3) 70%, rgba(0, 0, 0, 0) 100%)'
                                             }}
                                         >
-                                            <p className="font-medium text-lg">{currentImagePair.view}</p>
-                                            <p className="text-sm opacity-90">{currentImagePair.patient}</p>
+                                            <p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p>
+                                            <p className="text-sm opacity-90">{localizeGalleryText(currentImagePair.patient, locale)}</p>
                                         </div>
                                     </div>
                                 </div>
 
-                                {/* DESPUÉS - Con imagen real */}
+                                {/* {localizeGalleryText('DESPUÉS', locale)} - Con imagen real */}
                                 <div className="relative">
                                     <img
                                         src={currentImagePair.after}
-                                        alt={`${currentImagePair.patient} - Después`}
+                                        alt={localizeGalleryText(`${currentImagePair.patient} - Después`, locale)}
                                         className="w-full h-[500px] object-cover"
                                         onError={(e) => {
-                                            e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%23dcfce7'/%3E%3Ctext x='200' y='250' text-anchor='middle' font-family='Arial' font-size='18' fill='%2315803d'%3EDESPUÉS%3C/text%3E%3C/svg%3E`
+                                            e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%23dcfce7'/%3E%3Ctext x='200' y='250' text-anchor='middle' font-family='Arial' font-size='18' fill='%2315803d'%3E{localizeGalleryText('DESPUÉS', locale)}%3C/text%3E%3C/svg%3E`
                                         }}
                                     />
                                     <div className="absolute top-4 left-4">
                                         <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">
-                                            DESPUÉS
+                                            {localizeGalleryText('DESPUÉS', locale)}
                                         </div>
                                     </div>
                                     <div className="absolute bottom-0 left-0 right-0">
@@ -151,8 +154,8 @@ export default function ClientContent({ procedureImages }) {
                                                 background: 'linear-gradient(to top, rgba(21, 128, 61, 0.85) 0%, rgba(34, 197, 94, 0.6) 40%, rgba(74, 222, 128, 0.3) 70%, rgba(0, 0, 0, 0) 100%)'
                                             }}
                                         >
-                                            <p className="font-medium text-lg">{currentImagePair.view}</p>
-                                            <p className="text-sm opacity-90">Resultado</p>
+                                            <p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p>
+                                            <p className="text-sm opacity-90">{localizeGalleryText('Resultado', locale)}</p>
                                         </div>
                                     </div>
                                 </div>
@@ -161,23 +164,23 @@ export default function ClientContent({ procedureImages }) {
 
                         {/* Información del procedimiento */}
                         <div className="mt-6">
-                            <h1 className="text-3xl font-bold text-gray-800 mb-3">Otoplastia</h1>
-                            <p className="text-xl text-gray-600 mb-3">{currentImagePair.patient}</p>
+                            <h1 className="text-3xl font-bold text-gray-800 mb-3">{localizeGalleryText('Otoplastia', locale)}</h1>
+                            <p className="text-xl text-gray-600 mb-3">{localizeGalleryText(currentImagePair.patient, locale)}</p>
                             <div className="text-gray-700 text-lg mb-3">
                                 {currentImagePair.description}
                             </div>
-                            <p className="text-sm text-gray-500 italic">Los resultados individuales pueden variar.</p>
+                            <p className="text-sm text-gray-500 italic">{localizeGalleryText('Los resultados individuales pueden variar.', locale)}</p>
                         </div>
                     </div>
 
-                    {/* Panel "Otras Vistas" - 1 columna */}
+                    {/* Panel "{localizeGalleryText('Otras Vistas', locale)}" - 1 columna */}
                     <div className="lg:col-span-1">
-                        <h3 className="text-xl font-bold text-gray-800 mb-6">Otras Vistas</h3>
+                        <h3 className="text-xl font-bold text-gray-800 mb-6">{localizeGalleryText('Otras Vistas', locale)}</h3>
 
                         {/* Vistas del paciente seleccionado */}
                         {selectedPatient && currentPatientImages.length > 0 && (
                             <div className="bg-gray-50 rounded-lg p-4">
-                                <h4 className="text-sm font-semibold text-gray-700 mb-3">Vistas de {selectedPatient}:</h4>
+                                <h4 className="text-sm font-semibold text-gray-700 mb-3">{localizeGalleryText(`Vistas de ${selectedPatient ?? ''}:`, locale)}</h4>
                                 <div className="space-y-3">
                                     {currentPatientImages.map((image, index) => (
                                         <button
@@ -190,7 +193,7 @@ export default function ClientContent({ procedureImages }) {
                                                 <div className="w-full h-24 relative">
                                                     <img
                                                         src={image.before}
-                                                        alt={`${image.view} - Antes`}
+                                                        alt={localizeGalleryText(`${image.view} - Antes`, locale)}
                                                         className="w-full h-full object-cover rounded-tl-lg"
                                                         onError={(e) => {
                                                             e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='96' viewBox='0 0 60 96'%3E%3Crect width='60' height='96' fill='%23f3f4f6'/%3E%3Ctext x='30' y='48' text-anchor='middle' font-family='Arial' font-size='8' fill='%23666'%3EA%3C/text%3E%3C/svg%3E`
@@ -203,7 +206,7 @@ export default function ClientContent({ procedureImages }) {
                                                 <div className="w-full h-24 relative">
                                                     <img
                                                         src={image.after}
-                                                        alt={`${image.view} - Después`}
+                                                        alt={localizeGalleryText(`${image.view} - Después`, locale)}
                                                         className="w-full h-full object-cover rounded-tr-lg"
                                                         onError={(e) => {
                                                             e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='96' viewBox='0 0 60 96'%3E%3Crect width='60' height='96' fill='%23f3f4f6'/%3E%3Ctext x='30' y='48' text-anchor='middle' font-family='Arial' font-size='8' fill='%23666'%3ED%3C/text%3E%3C/svg%3E`
@@ -223,7 +226,7 @@ export default function ClientContent({ procedureImages }) {
                         {/* Mensaje cuando no hay paciente seleccionado */}
                         {!selectedPatient && (
                             <div className="bg-gray-50 rounded-lg p-6 text-center">
-                                <p className="text-gray-500 text-sm">Selecciona un paciente del slider inferior para ver sus vistas</p>
+                                <p className="text-gray-500 text-sm">{localizeGalleryText('Selecciona un paciente del slider inferior para ver sus vistas', locale)}</p>
                             </div>
                         )}
                     </div>
@@ -234,27 +237,23 @@ export default function ClientContent({ procedureImages }) {
                     <button
                         onClick={() => scrollSlider('prev')}
                         className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors"
-                    >
-                        ← Anterior
-                    </button>
+                    >{localizeGalleryText('← Anterior', locale)}</button>
                     <div className="text-sm text-gray-600">
-                        {selectedPatient && currentPatientImages.length > 0
+                        {localizeGalleryText(selectedPatient && currentPatientImages.length > 0
                             ? `Vista ${selectedImage + 1} de ${currentPatientImages.length} - ${selectedPatient}`
                             : `Imagen ${selectedImage + 1} de ${procedureImages.length}`
-                        }
+                        , locale)}
                     </div>
                     <button
                         onClick={() => scrollSlider('next')}
                         className="bg-gray-200 text-gray-600 px-6 py-2 rounded text-sm hover:bg-gray-300 transition-colors"
-                    >
-                        Siguiente →
-                    </button>
+                    >{localizeGalleryText('Siguiente →', locale)}</button>
                 </div>
 
                 {/* Slider horizontal de pacientes - SCROLL SIMPLE */}
                 <div className="bg-gray-50 rounded-lg p-6">
                     <div className="flex items-center justify-between mb-6">
-                        <h2 className="text-2xl font-bold text-gray-800">Todos los Pacientes de Otoplastia</h2>
+                        <h2 className="text-2xl font-bold text-gray-800">{localizeGalleryText('Todos los Pacientes de Otoplastia', locale)}</h2>
                     </div>
 
                     <div className="overflow-x-auto patient-slider">
@@ -273,7 +272,7 @@ export default function ClientContent({ procedureImages }) {
                                                     <div className="w-full h-40 relative">
                                                         <img
                                                             src={firstImage.before}
-                                                            alt="Antes"
+                                                            alt={localizeGalleryText('Antes', locale)}
                                                             className="w-full h-full object-cover"
                                                             onError={(e) => {
                                                                 e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='160' viewBox='0 0 80 160'%3E%3Crect width='80' height='160' fill='%23a78bfa'/%3E%3Ctext x='40' y='80' text-anchor='middle' font-family='Arial' font-size='16' fill='white' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E`
@@ -286,7 +285,7 @@ export default function ClientContent({ procedureImages }) {
                                                     <div className="w-full h-40 relative">
                                                         <img
                                                             src={firstImage.after}
-                                                            alt="Después"
+                                                            alt={localizeGalleryText('Después', locale)}
                                                             className="w-full h-full object-cover"
                                                             onError={(e) => {
                                                                 e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='160' viewBox='0 0 80 160'%3E%3Crect width='80' height='160' fill='%2348cc5c'/%3E%3Ctext x='40' y='80' text-anchor='middle' font-family='Arial' font-size='16' fill='white' font-weight='bold'%3ED%3C/text%3E%3C/svg%3E`
@@ -298,7 +297,7 @@ export default function ClientContent({ procedureImages }) {
                                                     </div>
                                                 </div>
                                                 <div className="p-3 text-center">
-                                                    <div className="text-sm font-medium text-gray-700 mb-1 truncate">{patientName}</div>
+                                                    <div className="text-sm font-medium text-gray-700 mb-1 truncate">{localizeGalleryText(patientName, locale)}</div>
                                                 </div>
                                             </div>
                                         </div>

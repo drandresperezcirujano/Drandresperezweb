@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function IsSurgerySafeColEnPost() {
   return (
@@ -39,7 +39,7 @@ export default function IsSurgerySafeColEnPost() {
       </h2>
       <p className="mb-6">
         An honest surgeon will explain the limitations and potential risks of your surgery based on your medical history, rather than promising 100% perfect, risk-free results. If you want to check my board credentials or read about my 30-year trajectory, please visit the{' '}
-        <Link href="/es/conoce-doctor" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/conoce-doctor" className="text-blue-500 hover:underline font-semibold">
           meet the doctor page
         </Link>
         .

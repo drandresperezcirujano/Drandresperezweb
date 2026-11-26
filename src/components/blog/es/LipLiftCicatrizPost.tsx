@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function LipLiftCicatrizPost() {
   return (
@@ -41,7 +41,7 @@ export default function LipLiftCicatrizPost() {
       </h2>
       <p className="mb-6">
         Los rellenos inyectables dan volumen, pero no pueden acortar un labio largo. Poner ácido hialurónico en un labio muy largo suele producir el temido &quot;labio de pato&quot;. El Lip Lift es una solución estructural y definitiva. Te invito a explorar nuestra página de{' '}
-        <Link href="/es/procedimientos/lip-lift" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/lip-lift" className="text-blue-500 hover:underline font-semibold">
           procedimiento de Lip Lift en Bogotá
         </Link>
         .

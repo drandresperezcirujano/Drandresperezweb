@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function BlefaroSuperiorInferiorPost() {
   return (
@@ -41,7 +41,7 @@ export default function BlefaroSuperiorInferiorPost() {
       </h2>
       <p className="mb-6">
         Es la opción recomendada cuando el envejecimiento afecta tanto a la parte superior como inferior de los ojos. Brinda un rejuvenecimiento global y armónico a toda la mirada. Te invito a explorar los detalles de la{' '}
-        <Link href="/es/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
           cirugía de párpados en Bogotá
         </Link>
         .

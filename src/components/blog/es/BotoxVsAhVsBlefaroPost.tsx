@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 
 export default function BotoxVsAhVsBlefaroPost() {
   return (
@@ -41,7 +41,7 @@ export default function BotoxVsAhVsBlefaroPost() {
       </h2>
       <p className="mb-6">
         Es un procedimiento quirúrgico definitivo. Elimina físicamente la piel encapotada superior y retira o reposiciona las bolsas de grasa inferiores. Te invito a explorar nuestra página sobre la{' '}
-        <Link href="/es/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
+        <Link href="/procedimientos/blefaroplastia" className="text-blue-500 hover:underline font-semibold">
           cirugía de párpados en Bogotá
         </Link>{' '}
         para entender los detalles de la recuperación.

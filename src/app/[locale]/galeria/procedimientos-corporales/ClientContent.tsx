@@ -1,14 +1,12 @@
 "use client";
 
 import React from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import Image from 'next/image';
 import { ArrowLeft, Eye } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { useParams } from 'next/navigation';
 
 export default function ProcedimientosCorporalesClientContent() {
-    const { locale } = useParams();
     const t = useTranslations('galeria_corporales');
 
     const procedimientos = [
@@ -17,42 +15,42 @@ export default function ProcedimientosCorporalesClientContent() {
             description: t('abdominoplastia_desc'),
             casos: 18,
             image: "https://media.drandrespereznieto.com/images/todos/Abdominoplastia/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/abdominoplatia`
+            href: '/galeria/procedimientos-corporales/abdominoplatia'
         },
         {
             title: t('lipoescultura_title'),
             description: t('lipoescultura_desc'),
             casos: 20,
             image: "https://media.drandrespereznieto.com/images/todos/Lipoescultura/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/lipoescultura`
+            href: '/galeria/procedimientos-corporales/lipoescultura'
         },
         {
             title: t('mamoplastia_aumento_title'),
             description: t('mamoplastia_aumento_desc'),
             casos: 25,
             image: "https://media.drandrespereznieto.com/images/todos/Mamoplastiaaumento/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/mamoplastia-aumento`
+            href: '/galeria/procedimientos-corporales/mamoplastia-aumento'
         },
         {
             title: t('mamoplastia_reduccion_title'),
             description: t('mamoplastia_reduccion_desc'),
             casos: 15,
             image: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/mamoplastia-reduccion`
+            href: '/galeria/procedimientos-corporales/mamoplastia-reduccion'
         },
         {
             title: t('explantacion_mamaria_title'),
             description: t('explantacion_mamaria_desc'),
             casos: 15,
             image: "https://media.drandrespereznieto.com/images/todos/Pexia/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/explantacion-mamaria`
+            href: '/galeria/procedimientos-corporales/explantacion-mamaria'
         },
         {
             title: t('pexia_title'),
             description: t('pexia_desc'),
             casos: 10,
             image: "https://media.drandrespereznieto.com/images/todos/Pexia/fotoinicial.webp",
-            href: `/${locale}/galeria/procedimientos-corporales/bbl-elevacion-senos`
+            href: '/galeria/procedimientos-corporales/bbl-elevacion-senos'
         }
     ];
 
@@ -61,7 +59,7 @@ export default function ProcedimientosCorporalesClientContent() {
             {/* Breadcrumb */}
             <div className="bg-gray-100 py-4 px-6">
                 <div className="max-w-7xl mx-auto flex items-center">
-                    <Link href={`/${locale}/galeria`} className="flex items-center text-gray-600 hover:text-gray-800 text-sm transition-colors">
+                    <Link href="/galeria" className="flex items-center text-gray-600 hover:text-gray-800 text-sm transition-colors">
                         <ArrowLeft size={16} className="mr-2" />
                         {t('back_to_gallery')}
                     </Link>
