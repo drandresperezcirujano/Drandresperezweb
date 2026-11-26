@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/navigation';
 
 export default function LiftingHamacaPage() {
   const router = useRouter();
