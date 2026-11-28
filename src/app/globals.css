@@ -52,8 +52,8 @@ body {
 .signature-intro__illustration {
   position: relative;
   z-index: 1;
-  width: min(62vw, 260px);
-  height: min(48vh, 300px);
+  width: min(82vw, 430px);
+  height: min(64vh, 460px);
   object-fit: contain;
 }
 
@@ -68,8 +68,8 @@ body {
 }
 
 .loading-fallback__illustration {
-  width: 5.5rem;
-  height: 5.5rem;
+  width: 6.5rem;
+  height: 6.5rem;
 }
 
 .loading-silhouette__reference {
@@ -162,8 +162,8 @@ body {
 
 @media (max-width: 767px) {
   .signature-intro__illustration {
-    width: min(68vw, 230px);
-    height: min(42vh, 250px);
+    width: min(88vw, 360px);
+    height: min(52vh, 390px);
   }
 }
 
