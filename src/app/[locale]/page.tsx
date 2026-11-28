@@ -10,6 +10,7 @@ import DrFaceSection from '@/components/DrFaceSection';
 import Footer from '@/components/Footer';
 import { useTranslations } from 'next-intl';
 import FloatingContactButton from '@/components/FloatingContactButton';
+import LoadingSilhouette from '@/components/LoadingSilhouette';
 
 // Componente reutilizable para los estados de carga
 const LoadingFallback = ({
@@ -23,7 +24,10 @@ const LoadingFallback = ({
 }) => {
   const t = useTranslations('ui');
   return (
-    <div className={className}>
+    <div className={`${className} flex-col gap-3`}>
+      <div className="loading-fallback__icon">
+        <LoadingSilhouette className="loading-fallback__illustration" />
+      </div>
       <div className={`${textColor} text-xl`}>{t(textKey)}</div>
     </div>
   );

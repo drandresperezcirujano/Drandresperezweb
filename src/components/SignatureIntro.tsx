@@ -3,83 +3,65 @@
 import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
 import { usePathname } from '@/navigation';
-
-type GalleryIntroImages = {
-  before: string;
-  after: string;
-};
-
-const galleryIntroImages: Record<string, GalleryIntroImages> = {
-  '/galeria/procedimientos-faciales/blefaroplastia': {
-    before: 'https://media.drandrespereznieto.com/images/blefaroplastia/galeria/Sonia-Santos-Frente-Antes.webp',
-    after: 'https://media.drandrespereznieto.com/images/blefaroplastia/galeria/Sonia-Santos-Frente-Despues.webp',
-  },
-  '/galeria/procedimientos-faciales/rinoplastia': {
-    before: '/images/rinoplastia/galeria/Paciente1FrenteAntes.webp',
-    after: '/images/rinoplastia/galeria/Paciente1FrenteDespues.webp',
-  },
-  '/galeria/procedimientos-faciales/lifting-hamaca': {
-    before: 'https://media.drandrespereznieto.com/images/lifting-hamaca/galeria/SandraIbanezFrenteAntes.webp',
-    after: 'https://media.drandrespereznieto.com/images/lifting-hamaca/galeria/SandraIbanezFrenteDespues.webp',
-  },
-  '/galeria/procedimientos-faciales/lipofilling': {
-    before: '/images/lipofilling/galeria/JanethFrenteAntes.webp',
-    after: '/images/lipofilling/galeria/JanethFrenteDespues.webp',
-  },
-  '/galeria/procedimientos-faciales/lip-lift': {
-    before: '/images/lip lift/galeria/ClaudiaFrenteAntes.webp',
-    after: '/images/lip lift/galeria/ClaudiaFrenteDespues.webp',
-  },
-  '/galeria/procedimientos-faciales/elevacion-cejas': {
-    before: '/images/cejas/galeria/AponteFrenteAntes.webp',
-    after: '/images/cejas/galeria/AponteFrenteDespues.webp',
-  },
-  '/galeria/procedimientos-faciales/mentoplastia': {
-    before: '/images/mentoplastia/galeria/Paciente1Antes.webp',
-    after: '/images/mentoplastia/galeria/Paciente1Despues.webp',
-  },
-  '/galeria/procedimientos-faciales/otoplastia': {
-    before: '/images/otoplastia/galeria/ANTES.webp',
-    after: '/images/otoplastia/galeria/DESPUES.webp',
-  },
-  '/galeria/procedimientos-corporales/abdominoplatia': {
-    before: '/images/todos/Abdominoplastia/Paciente3Antes.webp',
-    after: '/images/todos/Abdominoplastia/Paciente3Despues.webp',
-  },
-  '/galeria/procedimientos-corporales/lipoescultura': {
-    before: '/images/todos/Lipoescultura/Paciente1FrenteAntes.webp',
-    after: '/images/todos/Lipoescultura/Paciente1FrenteDespues.webp',
-  },
-  '/galeria/procedimientos-corporales/mamoplastia-aumento': {
-    before: '/images/todos/Mamoplastiaaumento/Paciente1Antes.webp',
-    after: '/images/todos/Mamoplastiaaumento/Paciente1Despues.webp',
-  },
-  '/galeria/procedimientos-corporales/explantacion-mamaria': {
-    before: 'https://media.drandrespereznieto.com/images/todos/mamaria/Paciente1fenteAntes.webp',
-    after: 'https://media.drandrespereznieto.com/images/todos/mamaria/Paciente1frenteDespues.webp',
-  },
-  '/galeria/procedimientos-corporales/bbl-elevacion-senos': {
-    before: '/images/todos/Pexia/Paciente3Antes.webp',
-    after: '/images/todos/Pexia/Paciente3Despues.webp',
-  },
-};
+import LoadingSilhouette, { type LoadingSilhouetteProcedure } from '@/components/LoadingSilhouette';
 
 const INTRO_DURATION = 1700;
+
+const PROCEDURE_BY_ROUTE: Record<string, LoadingSilhouetteProcedure> = {
+  abdominoplastia: 'abdominoplastia',
+  abdominoplatia: 'abdominoplastia',
+  'bbl-elevacion-senos': 'bbl-elevacion-senos',
+  blefaroplastia: 'blefaroplastia',
+  'elevacion-cejas': 'elevacion-cejas',
+  'elevacion-cola-cejas': 'elevacion-cejas',
+  'explantacion-mamaria': 'explantacion-mamaria',
+  'lifting-en-hamaca-de-mejilla-y-cuello': 'lifting-hamaca',
+  'lifting-facial-hamaca': 'lifting-hamaca',
+  'lifting-hamaca': 'lifting-hamaca',
+  'lip-lift': 'lip-lift',
+  lipofilling: 'lipofilling',
+  'lipofilling-celulas-madre': 'lipofilling',
+  lipoescultura: 'lipoescultura',
+  liposuccion: 'lipoescultura',
+  mentoplastia: 'mentoplastia',
+  'mamoplastia-aumento': 'mamoplastia-aumento',
+  'mamoplastia-reduccion': 'mamoplastia-reduccion',
+  otoplastia: 'otoplastia',
+  pexia: 'bbl-elevacion-senos',
+  rinoplastia: 'rinoplastia',
+};
+
+const PROCEDURE_NAMES: Record<LoadingSilhouetteProcedure, { es: string; en: string }> = {
+  abdominoplastia: { es: 'Abdominoplastia', en: 'Abdominoplasty' },
+  'bbl-elevacion-senos': { es: 'Pexia - Elevación de senos', en: 'Breast lift' },
+  blefaroplastia: { es: 'Blefaroplastia', en: 'Blepharoplasty' },
+  'elevacion-cejas': { es: 'Elevación de cejas', en: 'Brow lift' },
+  'explantacion-mamaria': { es: 'Explantación mamaria', en: 'Breast implant removal' },
+  'lifting-hamaca': { es: 'Lifting hamaca', en: 'Hammock facelift' },
+  'lip-lift': { es: 'Lip lift', en: 'Lip lift' },
+  lipofilling: { es: 'Lipofilling', en: 'Lipofilling' },
+  lipoescultura: { es: 'Lipoescultura', en: 'Liposculpture' },
+  mentoplastia: { es: 'Mentoplastia', en: 'Mentoplasty' },
+  'mamoplastia-aumento': { es: 'Mamoplastia de aumento', en: 'Breast augmentation' },
+  'mamoplastia-reduccion': { es: 'Mamoplastia de reducción', en: 'Breast reduction' },
+  otoplastia: { es: 'Otoplastia', en: 'Otoplasty' },
+  rinoplastia: { es: 'Rinoplastia', en: 'Rhinoplasty' },
+};
 
 export default function SignatureIntro() {
   const locale = useLocale();
   const pathname = usePathname();
   const [isVisible, setIsVisible] = useState(false);
-  const [unavailableGalleryPath, setUnavailableGalleryPath] = useState<string | null>(null);
   const isSpanish = locale === 'es';
-  const normalizedPathname = pathname.replace(/\/+$/, '') || '/';
-  const galleryImages = Object.entries(galleryIntroImages).find(([route]) =>
-    normalizedPathname.endsWith(route)
-  )?.[1];
-  const showGalleryIntro = Boolean(galleryImages) && unavailableGalleryPath !== pathname;
+  const routeSlug = pathname.split('/').filter(Boolean).pop() ?? '';
+  const procedure = PROCEDURE_BY_ROUTE[routeSlug];
+  const message = procedure
+    ? PROCEDURE_NAMES[procedure][isSpanish ? 'es' : 'en']
+    : isSpanish
+      ? 'Preparando tu experiencia'
+      : 'Preparing your experience';
 
   useEffect(() => {
-    setUnavailableGalleryPath(null);
     setIsVisible(true);
     const timeout = window.setTimeout(() => setIsVisible(false), INTRO_DURATION);
     return () => window.clearTimeout(timeout);
@@ -89,55 +71,17 @@ export default function SignatureIntro() {
 
   return (
     <div
-      className={`signature-intro${showGalleryIntro ? ' signature-intro--gallery' : ''}`}
+      className="signature-intro"
       role="status"
-      aria-label={isSpanish ? 'Bienvenido' : 'Welcome'}
+      aria-label={message}
     >
-      {showGalleryIntro && galleryImages ? (
-        <div className="signature-intro__gallery" aria-label={isSpanish ? 'Resultados antes y después' : 'Before and after results'}>
-          <figure className="signature-intro__panel">
-            <img
-              src={galleryImages.before}
-              alt={isSpanish ? 'Antes del procedimiento' : 'Before the procedure'}
-              fetchPriority="high"
-              onError={() => setUnavailableGalleryPath(pathname)}
-            />
-            <figcaption>{isSpanish ? 'Antes' : 'Before'}</figcaption>
-          </figure>
-          <figure className="signature-intro__panel">
-            <img
-              src={galleryImages.after}
-              alt={isSpanish ? 'Después del procedimiento' : 'After the procedure'}
-              fetchPriority="high"
-              onError={() => setUnavailableGalleryPath(pathname)}
-            />
-            <figcaption>{isSpanish ? 'Después' : 'After'}</figcaption>
-          </figure>
-        </div>
-      ) : (
-        <>
-          <picture className="signature-intro__cover-frame">
-            <source media="(max-width: 767px)" srcSet="/images/slider1movil.webp" />
-            <img className="signature-intro__cover" src="/images/foto1.webp" alt="" fetchPriority="high" />
-          </picture>
-          <div className="signature-intro__scrim" aria-hidden="true" />
-        </>
-      )}
-      <img
-        className="signature-intro__image"
-        src="/images/firma-andres.png"
-        alt="Dr. Andrés Pérez Nieto"
-        fetchPriority="high"
-      />
-      <p className="signature-intro__message">
-        {isSpanish ? 'Preparando tu experiencia' : 'Preparing your experience'}
-      </p>
+      <LoadingSilhouette className="signature-intro__illustration" procedure={procedure} />
+      <p className="signature-intro__message">{message}</p>
       <div className="signature-intro__progress" aria-hidden="true">
         <span />
       </div>
       <button
         className="signature-intro__skip"
-        style={{ left: '50%', right: 'auto', transform: 'translateX(-50%)' }}
         onClick={() => setIsVisible(false)}
       >
         {isSpanish ? 'Omitir' : 'Skip'}
