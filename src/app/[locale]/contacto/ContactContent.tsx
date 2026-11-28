@@ -353,7 +353,7 @@ ${formData.message}`;
                                         <Instagram size={24} />
                                     </a>
                                     <a
-                                        href="https://www.youtube.com/@dr.andresperez"
+                                        href="https://www.youtube.com/@DrAndresPerezNieto/shorts"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="w-12 h-12 rounded-lg flex items-center justify-center text-white transition-all duration-300 hover:scale-110"

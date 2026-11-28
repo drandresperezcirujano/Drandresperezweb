@@ -330,7 +330,7 @@ const Footer = () => {
                   <a href="mailto:info@drandrespereznieto.com" target='_blank' className="text-white hover:text-blue-200 transition-colors duration-300" title={t_footer('email_title')}>
                     <Mail size={34} />
                   </a>
-                  <a href="https://www.youtube.com/@dr.andresperez" target='_blank' className="text-white hover:text-blue-200 transition-colors duration-300" title={t_footer('youtube_title')}>
+                  <a href="https://www.youtube.com/@DrAndresPerezNieto/shorts" target='_blank' className="text-white hover:text-blue-200 transition-colors duration-300" title={t_footer('youtube_title')}>
                     <Youtube size={34} />
                   </a>
                   <a href="https://maps.app.goo.gl/XXpWdNdKfnBQ6Ysv6" target='_blank' className="text-white hover:text-blue-200 transition-colors duration-300" title={t_footer('location_title')}>
