@@ -236,7 +236,7 @@ const Header = () => {
   return (
     <>
       <header className="text-white sticky top-0 z-50" style={{ backgroundColor: '#1d3c5d' }}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-0">
           <div className="relative flex items-center justify-between">
 
             {/* Logo */}
@@ -247,7 +247,7 @@ const Header = () => {
                   alt={t_ui('logo_alt')}
                   width={200}
                   height={128}
-                  className="h-24 sm:h-32 w-auto [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-20"
+                  className="h-11 w-auto xl:h-12 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-12"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
                     const nextSibling = (e.target as HTMLImageElement).nextElementSibling as HTMLElement | null;
@@ -265,7 +265,7 @@ const Header = () => {
             </div>
 
             {/* Menú Desktop */}
-            <nav className="hidden xl:flex [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:flex items-center space-x-2 xl:space-x-8">
+            <nav className="hidden xl:flex [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:flex items-center space-x-0 xl:space-x-2">
               {menuItems.map((item, index) => (
                 <div
                   key={index}
@@ -275,12 +275,9 @@ const Header = () => {
                 >
                   <Link
                     href={item.href}
-                    className="flex items-center text-white hover:text-blue-200 transition-colors duration-300 font-medium text-xs xl:text-sm tracking-wide py-2"
+                    className="flex h-9 items-center whitespace-nowrap rounded-md bg-white/5 px-1 text-white transition-all duration-300 font-medium text-xs tracking-wide hover:bg-white/10 hover:text-[#00f5ff] hover:shadow-[0_0_12px_rgba(0,245,255,0.65)] hover:[text-shadow:0_0_8px_#00f5ff]"
                   >
                     {item.label}
-                    {item.hasDropdown && (
-                      <span className="ml-2 text-blue-200">+</span>
-                    )}
                   </Link>
 
                   {/* Dropdown Desktop */}
@@ -400,24 +397,22 @@ const Header = () => {
               <LanguageSwitcher variant="desktop" />
             </div>
 
-            {/* Selector de idioma visible en la parte superior central en móvil */}
-            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden">
+            <div className="flex items-center gap-1 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden">
               <LanguageSwitcher variant="header" />
+              {/* Botón Hamburguesa */}
+              <button
+                className="xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
+                onClick={toggleMobileMenu}
+                type="button"
+                aria-label={mobileMenuToggleLabel}
+              >
+                <div className="w-6 h-6 relative">
+                  <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 top-3' : 'top-1'}`}></span>
+                  <span className={`absolute left-0 top-3 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'opacity-0' : 'opacity-100'}`}></span>
+                  <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? '-rotate-45 top-3' : 'top-5'}`}></span>
+                </div>
+              </button>
             </div>
-
-            {/* Botón Hamburguesa */}
-            <button
-              className="xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
-              onClick={toggleMobileMenu}
-              type="button"
-              aria-label={mobileMenuToggleLabel}
-            >
-              <div className="w-6 h-6 relative">
-                <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 top-3' : 'top-1'}`}></span>
-                <span className={`absolute left-0 top-3 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'opacity-0' : 'opacity-100'}`}></span>
-                <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? '-rotate-45 top-3' : 'top-5'}`}></span>
-              </div>
-            </button>
           </div>
         </div>
       </header>
@@ -455,15 +450,15 @@ const Header = () => {
           <div className="flex-1 overflow-y-auto">
             <nav className="py-4">
               {menuItems.map((item, index) => (
-                <div key={index} className="border-b border-gray-100 last:border-b-0">
+                <div key={index} className="px-3 py-1">
                   <button
-                    className="w-full flex items-center justify-between px-6 py-4 text-left text-gray-800 font-medium text-sm hover:bg-gray-50 transition-colors duration-200"
+                    className="group w-full flex items-center justify-between rounded-lg px-3 py-3 text-left text-gray-800 font-medium text-sm hover:bg-[#1d3c5d] hover:text-[#00e5ff] transition-colors duration-200"
                     onClick={() => handleMobileItemClick(item)}
                   >
                     <span>{item.label}</span>
                     {item.hasDropdown && (
                       <svg
-                        className={`w-5 h-5 text-gray-400 transition-transform duration-200 ${openMobileDropdown === item.label ? 'rotate-180' : ''
+                        className={`w-5 h-5 text-gray-400 group-hover:text-[#00e5ff] transition-transform duration-200 ${openMobileDropdown === item.label ? 'rotate-180' : ''
                           }`}
                         fill="none"
                         stroke="currentColor"

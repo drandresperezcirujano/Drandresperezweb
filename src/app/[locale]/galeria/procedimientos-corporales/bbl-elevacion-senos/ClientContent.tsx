@@ -133,7 +133,7 @@ export default function ClientContent() {
                 <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
                     <div className="lg:col-span-3">
                         <div className="rounded-lg overflow-hidden border">
-                            <div className="grid grid-cols-2">
+                            <div className="grid grid-cols-1 sm:grid-cols-2">
                                 <div className="relative">
                                     <img
                                         src={currentImagePair.before}

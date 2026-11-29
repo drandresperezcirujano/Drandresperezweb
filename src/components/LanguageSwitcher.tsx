@@ -12,15 +12,15 @@ type Language = {
 };
 
 const languageLabels: Record<Locale, string> = {
-    es: 'Selecciona tu idioma',
-    en: 'Select your language',
-    'pt-BR': 'Selecione seu idioma',
-    fr: 'Choisissez votre langue',
-    de: 'Wählen Sie Ihre Sprache',
-    it: 'Seleziona la tua lingua',
-    'zh-CN': '选择您的语言',
-    ja: '言語を選択',
-    ar: 'اختر لغتك',
+    es: 'Idioma',
+    en: 'Language',
+    'pt-BR': 'Idioma',
+    fr: 'Langue',
+    de: 'Sprache',
+    it: 'Lingua',
+    'zh-CN': '语言',
+    ja: '言語',
+    ar: 'اللغة',
 };
 
 const SpainFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
@@ -174,7 +174,7 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
                 aria-label={label}
             >
                 <LanguageFlag locale={locale} />
-                {variant !== 'header' && <span>{label}</span>}
+                <span>{label}</span>
                 <svg
                     className="h-4 w-4 transition-transform group-open:rotate-180"
                     viewBox="0 0 20 20"

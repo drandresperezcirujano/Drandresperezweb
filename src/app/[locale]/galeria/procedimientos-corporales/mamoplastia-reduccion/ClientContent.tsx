@@ -110,7 +110,7 @@ export default function ClientContent() {
                 <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
                     <div className="lg:col-span-3">
                         <div className="rounded-lg overflow-hidden border">
-                            <div className="grid grid-cols-2">
+                            <div className="grid grid-cols-1 sm:grid-cols-2">
                                 <div className="relative">
                                     <img src={currentImagePair.before} onError={(event) => handleImageError(event, currentImagePair.fallbackBefore)} alt={localizeGalleryText(`${currentImagePair.patient} - Antes`, locale)} className="w-full h-[500px] object-cover" />
                                     <div className="absolute top-4 left-4"><div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">{localizeGalleryText('ANTES', locale)}</div></div>
