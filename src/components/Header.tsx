@@ -247,7 +247,7 @@ const Header = () => {
                   alt={t_ui('logo_alt')}
                   width={200}
                   height={128}
-                  className="h-24 sm:h-32 w-auto"
+                  className="h-24 sm:h-32 w-auto [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-20"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
                     const nextSibling = (e.target as HTMLImageElement).nextElementSibling as HTMLElement | null;
@@ -265,7 +265,7 @@ const Header = () => {
             </div>
 
             {/* Menú Desktop */}
-            <nav className="hidden xl:flex items-center space-x-8">
+            <nav className="hidden xl:flex [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:flex items-center space-x-2 xl:space-x-8">
               {menuItems.map((item, index) => (
                 <div
                   key={index}
@@ -275,7 +275,7 @@ const Header = () => {
                 >
                   <Link
                     href={item.href}
-                    className="flex items-center text-white hover:text-blue-200 transition-colors duration-300 font-medium text-sm tracking-wide py-2"
+                    className="flex items-center text-white hover:text-blue-200 transition-colors duration-300 font-medium text-xs xl:text-sm tracking-wide py-2"
                   >
                     {item.label}
                     {item.hasDropdown && (
@@ -396,18 +396,18 @@ const Header = () => {
               ))}
             </nav>
 
-            <div className="hidden xl:flex items-center ml-4">
+            <div className="hidden xl:flex [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:flex items-center ml-4">
               <LanguageSwitcher variant="desktop" />
             </div>
 
             {/* Selector de idioma visible en la parte superior central en móvil */}
-            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 xl:hidden">
+            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden">
               <LanguageSwitcher variant="header" />
             </div>
 
             {/* Botón Hamburguesa */}
             <button
-              className="xl:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
+              className="xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
               onClick={toggleMobileMenu}
               type="button"
               aria-label={mobileMenuToggleLabel}
@@ -425,7 +425,7 @@ const Header = () => {
       {/* Overlay para móvil */}
       {isMobileMenuOpen && (
         <div
-          className="fixed inset-0 bg-black bg-opacity-50 z-40 xl:hidden"
+          className="fixed inset-0 bg-black bg-opacity-50 z-40 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden"
           onClick={closeMobileMenu}
         />
       )}
@@ -433,7 +433,7 @@ const Header = () => {
       {/* Menú Móvil */}
       <div
         ref={mobileMenuRef}
-        className={`fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-xl z-50 xl:hidden transform transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-xl z-50 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden transform transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
       >
         <div className="flex flex-col h-full">
