@@ -1,0 +1,2079 @@
+{
+  "home": {
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "国际整形外科医生",
+    "description": "经验，成就卓越",
+    "knowDoctor": "认识医生",
+    "virtualConsult": "线上咨询",
+    "schedule": "预约就诊",
+    "gallery": "案例展示",
+    "drFaceTitle": "Dr Face",
+    "drFaceSubtitle": "患者眼中的面部整形艺术家",
+    "drFaceButton": "了解 Dr Face",
+    "welcome_title": "欢迎光临",
+    "welcome_p1": "感谢您访问我的网站。作为整形外科专科医生，我始终致力于提供最高标准的医疗服务和出色的术后效果。",
+    "welcome_p2": "诚邀您进一步了解我的服务项目与行医理念。",
+    "schedule_appointment": "预约就诊",
+    "virtual_consultation_btn": "线上咨询",
+    "video_unsupported": "您的浏览器不支持视频播放。",
+    "video_description": "了解我的行医理念与对卓越的追求",
+    "whatsapp_message_welcome": "您好！我想预约就诊。",
+    "philosophy_title": "人人都看得出变美，却无人知晓原因",
+    "philosophy_p1_part1": "这是 Dr. Andrés Pérez 凭借丰富的经验，融入其整形艺术理念与实践的核心。他对每一位患者的承诺，是在保留独特气质的前提下，凸显自然之美。精湛的手术技术与深厚的艺术审美相融合，成就超越卓越的效果。凭借独创的手术技术和尖端科技，您将",
+    "philosophy_p1_part2": "安心托付于最佳之手",
+    "philosophy_p1_part3": "。",
+    "more_information_btn": "了解更多",
+    "philosophy_bg_desktop_alt": "理念背景图（桌面版）",
+    "philosophy_bg_mobile_alt": "理念背景图（手机版）",
+    "philosophy_bg_desktop_fallback": "桌面版背景图",
+    "philosophy_bg_mobile_fallback": "手机版背景图",
+    "treatments_main_title": "看起来，和您的心态一样年轻",
+    "cellular_regeneration_title": "细胞再生",
+    "cellular_regeneration_alt": "细胞再生——金发女士",
+    "cellular_regeneration_fallback": "金发女士图片",
+    "lipofilling_subtitle": "干细胞脂肪填充",
+    "lipofilling_description": "注射取自自身脂肪的干细胞，是恢复面部容积、焕活肌肤的绝佳且可靠的选择。该术式的应用范围不断扩大，也可用于手背年轻化，以及改善面部特定区域的皱纹。",
+    "more_info_btn": "了解更多",
+    "facial_rejuvenation_title": "面部年轻化",
+    "facial_rejuvenation_alt": "面部年轻化——深发色女士",
+    "facial_rejuvenation_fallback": "深发色女士图片",
+    "hammock_facelift_subtitle": "吊床式面部提升术",
+    "hammock_facelift_description_p1": "让您以完全自然、持久的方式实现面部年轻化。",
+    "hammock_facelift_description_p2": "它本质上是多种手术的组合，能够逆转面部衰老的迹象，重现青春活力，让您看起来年轻而美丽。",
+    "dr_perez_nieto": "Dr. Andrés Pérez Nieto",
+    "international_plastic_surgeon": "国际整形外科医生",
+    "experience_makes_difference": "经验，成就卓越。",
+    "meet_the_doctor_btn": "认识医生",
+    "doctor_icon_alt": "医生图标",
+    "virtual_consultation_btn_drface": "线上咨询",
+    "virtual_consultation_icon_alt": "线上咨询图标",
+    "whatsapp_chat_title": "WhatsApp",
+    "whatsapp_chat_description": "即时聊天",
+    "website_page_title": "官方网站",
+    "more_information_description": "了解更多",
+    "schedule_appointment_btn_drface": "预约就诊",
+    "schedule_appointment_icon_alt": "预约就诊图标",
+    "gallery_btn": "案例展示",
+    "gallery_icon_alt": "案例展示图标",
+    "whatsapp_virtual_consultation_message": "您好，我想进行线上咨询",
+    "whatsapp_schedule_appointment_message": "您好，我想预约就诊。",
+    "dr_face_title": "Dr Face",
+    "dr_face_subtitle": "患者眼中的面部整形艺术家。",
+    "meet_dr_face_btn": "了解 Dr Face",
+    "slide3_title": "重拾自信，保留本色",
+    "slide3_subtitle": "吊床式面部提升术：1个月即见自然效果",
+    "slide3_description": "观看 Angela 术后4周的真实分享。没有紧绷感，五官不变形。人人都看得出变美，却无人知晓您的秘密。",
+    "slide3_cta": "预约评估咨询",
+    "slide4_title": "清新和谐的面部年轻化",
+    "slide4_subtitle": "颈部线条清晰，下颌轮廓年轻",
+    "slide4_description": "Angela 分享她接受深层平面面部年轻化后的蜕变。重现颈部紧致，令双眼更加明亮。",
+    "slide4_cta": "预约评估咨询",
+    "slide5_title": "国际标准的安全与安心",
+    "slide5_subtitle": "Lucy 与女儿：从最初的担忧到满心欢喜",
+    "slide5_description": "Dr. Andres Perez Nieto 的专业经验与国际认证，让患者及其家人完全安心。您的面容，托付给专家之手。",
+    "slide5_cta": "预约评估咨询"
+  },
+  "instalaciones": {
+    "title": "诊所设施与医疗团队",
+    "subtitle": "了解我们的现代化设施与专业团队",
+    "consultorio_title": "诊室",
+    "consultorio_p1": "佩雷斯医生的诊室位于波哥大的<strong>Santa Ana Medical Center</strong>大楼。该区域是城中医疗行业最具发展潜力的地段之一，周边设有 Fundación Santa Fe de Bogotá 等重要医疗机构。",
+    "consultorio_p2": "此外，该区域也是重要的旅游区，酒店选择丰富，餐厅种类繁多，购物中心一应俱全。",
+    "surgery_rooms_title": "手术室",
+    "surgery_rooms_p1": "佩雷斯医生进行手术的医疗中心专注于整形外科领域，配备先进技术，以及由麻醉医生和护士组成的多学科团队，为患者提供所需的全面安全保障与信任。",
+    "surgery_rooms_p2": "值得一提的是，这些医疗中心只进行整形手术，因此院内感染的风险极低。此外，中心设备齐全、资质完备，并遵循国际规范。",
+    "surgery_rooms_p3": "我们致力于为患者营造舒适的环境，提供个性化的服务，成就与众不同的体验。"
+  },
+  "guias": {
+    "title": "术前与术后指南",
+    "description": "为您的手术过程提供实用指引",
+    "intro_p1": "对佩雷斯医生而言，帮助您呈现与内心一样年轻美丽的样子，不只是一个目标，更是我们最大的承诺。您即将开启一段蜕变之旅，我们深感荣幸能陪伴您迈向更好的自己。",
+    "intro_p2": "作为整形外科医生，能被您选中完成这项您期待已久的手术，是我的荣幸。我和整个团队都全力以赴：以专业、精准和用心，打造和谐自然的效果。请相信，我们始终在您身边……而除了您，没有人会知道。在治疗的每个阶段，您都能获得我们的陪伴与个性化建议。我们一直都在。",
+    "general_considerations_title": "总体注意事项",
+    "general_considerations_p1": "充分的准备是获得理想效果、确保良好恢复的关键。因此，了解术前该做什么、术后会发生什么至关重要。这能让您安心、自信地面对每个阶段。",
+    "general_considerations_p2": "请理解，每个人的身体反应各不相同。肿胀、疤痕以及恢复的速度因人而异，因此建议您不要与他人比较。耐心和遵从医嘱，是您最好的帮手。",
+    "general_considerations_p3": "凭借30多年的经验和数以千计的手术，我可以向您保证，绝大多数患者都能平稳恢复，没有并发症。这得益于我们采用微创手术技术，可预期性高，并有尖端科技作为支持。",
+    "recovery_phases_title": "恢复阶段",
+    "phase_early_title": "1. 早期（0至14天）：",
+    "phase_early_desc": "这一阶段涵盖术后最初几天。术后48至72小时内，肿胀较明显属正常现象。不过从第三天起，通常会快速好转。到第二周，许多患者已能恢复日常生活和工作，但恢复过程仍在继续。其中最常见的表现包括：",
+    "phase_late_title": "2. 后期（最长6个月或更久）：",
+    "phase_late_desc_1": "在这一阶段，身体仍在内部持续愈合。疤痕逐渐变软，最终效果开始稳定。正是在这段时期，外观会呈现最自然的状态。",
+    "phase_late_desc_2": "为了帮助您直观了解这一过程，我们制作了一段名为“恢复的过山车”的视频，清楚、真实地讲解术后身体每天的变化。",
+    "with_you_title": "每一步，我们都与您同行",
+    "with_you_p1": "请记住：只要抱有合理的期望、做好适当的护理，并有一支关心您健康的医疗团队，整形手术就是一段积极的蜕变体验。",
+    "with_you_p2": "我们很荣幸能陪伴您走过这一重要过程。感谢您的信任。",
+    "preop_instructions_title": "术前须知",
+    "preop_instructions_p1": "进行任何手术之前，都需要注意一系列须知，这对手术成功和预防可能的并发症至关重要。因此，建议您仔细遵循下方视频中的每一项说明：",
+    "timeline_title": "术前与术后时间表",
+    "what_to_expect_title": "术后会有哪些表现？",
+    "what_to_expect_p1": "请务必了解，手术后可能出现一些副反应。大多数属于正常、短暂的现象，且因人而异。虽然严重并发症十分罕见，但请与我们保持密切沟通，以便解答您对恢复情况的任何疑问。",
+    "what_to_expect_p2": "以下为术后最常见、可预期的反应：",
+    "reminder_text": "<strong>请记住：</strong>如出现任何令您担心的症状，或发现意外变化，请随时联系我们的团队。恢复的每个阶段，我们都会陪伴您。",
+    "postop_care_title": "成功的关键：良好的术后护理",
+    "postop_care_p1": "手术的成功不仅取决于手术本身，也取决于患者对恢复过程的投入。严格遵从医嘱，并认真配合团队的指导，是获得最佳效果、拥有满意体验的关键。",
+    "postop_care_p2": "为此，我们针对最常进行的手术，制作了一系列术后护理教学视频。这些资料经过精心设计，您可以随时观看，轻松照着每项说明操作，以最好的方式康复。",
+    "postop_care_rec_1": "建议您在手术前观看这些视频。",
+    "postop_care_rec_2": "它们能帮助您更好地了解恢复的每个阶段，让您更安心、更自信地面对整个过程。",
+    "video_lifting_title": "面部提升术术后护理",
+    "video_blefaro_title": "眼睑整形术术后护理",
+    "video_rino_title": "鼻整形术术后护理",
+    "maintenance_title": "术后效果的维护",
+    "maintenance_p1": "就像生活中许多重要的事物一样，整形手术的效果也需要维护。长期保护已获得的美学改善至关重要。",
+    "maintenance_p2": "手术可以帮助您焕发年轻，或改善面部、身体的某些部位。但请理解，岁月仍会继续流逝，某些习惯和非手术治疗有助于大幅延续这些效果。我们能做的，是呵护并强化这些成果，使其长久保持最佳状态。",
+    "maintenance_p3": "以下是一些维持手术效果的建议，适用于面部和身体手术：",
+    "facial_procedures_title": "面部手术",
+    "corporal_procedures_title": "身体手术",
+    "symptoms": {
+      "inflammation": {
+        "title": "肿胀与“瘀青”",
+        "description": "术后几天内常会出现。严重程度因手术类型而异。瘀青在消退过程中会变色，先呈绿色、黄色，之后完全消失。"
+      },
+      "pain": {
+        "title": "轻度至中度疼痛",
+        "description": "视手术类型和个人敏感度而定，可能会有不适或轻微疼痛。通常可通过指定药物控制。如果疼痛逐渐加重或变得剧烈，请立即联系医疗团队。"
+      },
+      "bleeding": {
+        "title": "轻微出血",
+        "description": "术后最初几天，切口或手术引流管有少量出血属正常。但如果出血量大或持续不止，须立即告知医疗团队。"
+      },
+      "numbness": {
+        "title": "麻木或感觉减退",
+        "description": "切口附近出现麻木感很常见。这种感觉可能是暂时的，并会逐渐改善，身体需要数周或数月的恢复时间，请耐心等待。"
+      },
+      "nausea": {
+        "title": "恶心或呕吐",
+        "description": "可能是麻醉或术中使用的某些药物的副作用。如果您曾对这类药物敏感，请在手术前告知，以便采取必要的预防措施。"
+      },
+      "redness": {
+        "title": "伤口发红或发痒",
+        "description": "愈合过程中，伤口颜色可能改变（由粉红变为偏红），并伴有轻微瘙痒。经适当护理后，通常很快好转。如果发红过度、有异味分泌物或出现发热，应立即告知医疗团队。"
+      }
+    },
+    "maintenance": {
+      "facial": {
+        "skincare": {
+          "title": "日常护肤",
+          "items": [
+            "建立医学级护肤流程，如抗坏血酸、维生素C，尤其是广谱防晒霜。其功效有助于让肌肤更长久地保持健康、紧致和透亮。",
+            "辅助美容治疗：采用有助于保护皮肤天然胶原蛋白的项目，如超声刀（Hifu）、富血小板血浆、生物刺激剂、含血小板血浆的微针，以及其他维护性治疗。"
+          ]
+        },
+        "lipofilling": {
+          "title": "干细胞面部脂肪填充",
+          "items": [
+            "根据佩雷斯医生的经验，每2至3年进行一次该项目，有助于保持皮肤质量和面部容积。这是预防过早衰老、自然保持效果的绝佳方案。"
+          ]
+        },
+        "botox": {
+          "title": "注射肉毒素（Botox）",
+          "items": [
+            "大约每年补打一次，有助于预防细小表情纹的出现，保持年轻、气色好的外观。"
+          ]
+        }
+      },
+      "corporal": {
+        "nutrition": {
+          "title": "均衡的个性化营养",
+          "items": [
+            "制定包含营养食物的饮食计划，不仅有助于维持美学效果，也有益于整体健康。"
+          ]
+        },
+        "exercise": {
+          "title": "规律运动",
+          "items": [
+            "每周运动3至4次，有助于增强肌肉线条、改善血液循环、提升整体健康，帮助您成功维持吸脂术或腹部整形术等手术的效果。"
+          ]
+        }
+      }
+    }
+  },
+  "paso_a_paso": {
+    "title": "开启难忘体验的每一步",
+    "steps": {
+      "1": "联系我们",
+      "2": "首次就诊",
+      "3": "专属助理",
+      "4": "手术护照",
+      "5": "手术当天",
+      "6": "术后随访",
+      "7": "回归日常"
+    },
+    "content": {
+      "1": {
+        "title": "您的体验，成就不同",
+        "subtitle": "联系我们",
+        "p1": "无论您已经做出决定，还是正在考虑通过手术改善并焕亮您的外貌，欢迎随时联系我们。",
+        "p2": "我们的团队随时为您服务，您可以通过以下方式联系：",
+        "list": [
+          "<span class=\"font-sansation font-bold\">拨打我们的电话：</span><br/>3164953755 – 6299551",
+          "<span class=\"font-sansation font-bold\">通过 WhatsApp 联系我们：</span> +573164953755",
+          "<span class=\"font-sansation font-bold\">填写本网站上的表单：</span><br/>https://drandrespereznieto.com/contactenos/",
+          "<span class=\"font-sansation font-bold\">发送电子邮件至：</span> info@drandrespereznieto.com",
+          "<span class=\"font-sansation font-bold\">通过社交平台给我们留言：</span><br/>Facebook 或 Instagram"
+        ]
+      },
+      "2": {
+        "title": "我们很荣幸为您服务",
+        "subtitle": "首次就诊",
+        "sub1_title": "现场就诊",
+        "sub1_text": "适合能够亲自前往佩雷斯医生诊室就诊的患者。",
+        "sub2_title": "线上就诊",
+        "sub2_text1": "适合居住在波哥大以外的患者，无论是在哥伦比亚国内还是海外。我们拥有先进的线上平台，可通过网络进行线上就诊，并确保必要的安全与隐私。",
+        "sub2_text2": "进行线上就诊前，佩雷斯医生会请您提前发送您希望改善部位的照片，某些情况下还需提供视频，以便对每位患者的情况做出准确评估。"
+      },
+      "3": {
+        "title": "我们陪伴您走过每一步",
+        "subtitle": "专属助理",
+        "p1": "为了在您手术前后全程提供指导和建议，我们的一位助理将随时为您提供以下信息：",
+        "list": [
+          "术前需要满足哪些要求",
+          "安排手术及麻醉前评估的日期和时间。",
+          "各种付款方式"
+        ],
+        "p2": "对于来自海外的患者，我们有双语协调员直接与您联系，就出行日期、住宿选择和交通等诸多细节提供建议。"
+      },
+      "4": {
+        "title": "您的安全，是我们的首要任务",
+        "subtitle": "您的手术护照",
+        "p1": "对佩雷斯医生及整个团队而言，您的安全与健康是重中之重。为此我们设计了这本护照，完成后可让您做好万全准备，安心地迎接手术。您无需担心，准备过程中的每个细节都有专人监督，如有疑问或顾虑，我们随时为您解答。",
+        "p2": "这本手术护照包含以下各项要求的确认：",
+        "list": [
+          "<span class=\"font-sansation font-bold\">佩雷斯医生开具的化验及其他辅助检查。</span>",
+          "<span class=\"font-sansation font-bold\">麻醉前评估，</span>在诊所由麻醉医生当面进行，时间为手术前一至两天。",
+          "<span class=\"font-sansation font-bold\">患者对每项手术的知情同意书予以确认并签字。</span>"
+        ]
+      },
+      "5": {
+        "title": "期待已久的这一天终于到来，我们会让它格外特别",
+        "subtitle": "手术当天",
+        "p1": "这个期待已久的日子到来时，佩雷斯医生的团队会准备好一切，为您带来最好的体验。",
+        "p2": "手术开始前，佩雷斯医生会完成几个重要步骤：",
+        "list1": [
+          "根据所做手术拍摄术前照片。",
+          "佩雷斯医生会标记所需的切口及其他与手术顺利完成相关的细节，以便记录并明确每项手术的术前规划。"
+        ],
+        "p3": "<span class=\"font-sansation font-bold\">手术结束后：</span>",
+        "list2": [
+          "患者将留在恢复区，直至情况稳定，期间由负责的医护人员全程监护。",
+          "确认患者状况良好后，方可离开诊所，并会获得居家护理的必要建议。"
+        ]
+      },
+      "6": {
+        "title": "恢复的每一步，我们都会密切关注",
+        "subtitle": "恢复与术后复查",
+        "p1": "对佩雷斯医生而言，完成一台出色的手术，与监督妥善的术后恢复同样重要。",
+        "p2": "因此，手术次日早晨，团队成员会与您联系，通常会请您发送视频或照片，以评估您的状况和恢复进展。团队中有专业护士，经您同意，可上门探访或提供必要的居家陪护。",
+        "p3": "根据所做手术的类型，您的术后复查将与佩雷斯医生协调安排，届时会进行必要的拆线和拆除敷料，并向您说明确保顺利恢复的各项注意事项。",
+        "p4": "我们深知，患者在手术前最常见的担忧之一是术后疼痛和肿胀。多年来，佩雷斯医生不断探索各种方法，使恢复更为平稳、炎症反应极轻微。为此，他在术前准备中采用多种自然医学的辅助疗法，并运用微创、低创伤的手术技术。"
+      },
+      "7": {
+        "title": "享受量身定制的自然蜕变",
+        "subtitle": "回归日常",
+        "p1": "佩雷斯医生的患者最满意的一点，是能够更早、更安全地回归日常活动。这得益于他在术前准备和手术过程中采取的各项措施，旨在尽量减轻术后炎症反应。",
+        "p2": "在恢复期间，我们会根据您的恢复情况，告知您可以恢复哪些活动而不会影响康复。请理解，手术效果会随着炎症消退而逐渐显现，不同手术所需的时间各不相同。"
+      }
+    },
+    "nav": {
+      "prev": "← 上一步",
+      "next": "下一步 →"
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "procedures": "手术项目",
+    "gallery": "案例图库",
+    "testimonials": "患者评价",
+    "contact": "联系我们"
+  },
+  "procedures": {
+    "facial": "面部项目",
+    "body": "身体项目",
+    "rhinoplasty": "鼻整形术",
+    "blepharoplasty": "眼睑整形术",
+    "facelift": "面部提升术",
+    "lipofilling": "干细胞面部脂肪填充"
+  },
+  "header_nav": {
+    "home": "首页",
+    "dr_perez": "佩雷斯医生",
+    "meet_the_doctor": "认识医生",
+    "facilities_and_staff": "诊所设施与团队",
+    "procedures": "手术项目",
+    "facials": "面部",
+    "eyebrow_lift": "眉毛提升术",
+    "blepharoplasty": "眼睑整形术",
+    "cheek_and_neck_hammock_lift": "面颊与颈部吊床式提升",
+    "facial_hammock_lift": "吊床式面部提升",
+    "lipofilling_stem_cells": "干细胞脂肪填充",
+    "lip_lift": "上唇提升术",
+    "rhinoplasty": "鼻整形术",
+    "mentoplasty": "下巴整形术",
+    "otoplasty": "耳整形术",
+    "bichectomy": "颊脂垫切除术",
+    "body_procedures": "身体",
+    "breasts": "乳房",
+    "breast_augmentation": "隆胸术",
+    "breast_reduction": "乳房缩小术",
+    "breast_explantation": "假体取出术",
+    "mastopexy": "乳房上提术（乳房提升）",
+    "body_subcategory": "身体",
+    "abdominoplasty_hd": "高清腹部整形术",
+    "liposuction": "吸脂术",
+    "non_surgical": "非手术项目",
+    "botox": "肉毒素",
+    "hyaluronic_acid": "玻尿酸",
+    "gallery": "案例图库",
+    "before_after_photos": "术前术后对比照",
+    "testimonials": "患者评价",
+    "foreign_patients": "海外患者",
+    "foreigners": "外国患者",
+    "virtual_consultation": "线上咨询",
+    "blog": "DR. FACE 学院",
+    "resources": "实用资源",
+    "your_step_by_step": "就诊流程指南",
+    "guides": "术前术后指南",
+    "videoteca": "视频库",
+    "need_help": "需要帮助吗？",
+    "contact_us": "联系我们",
+    "explore_details": "了解更多详情",
+    "menu": "菜单",
+    "doctor_name": "Dr. Andrés Pérez Nieto",
+    "specialty_description": "整形外科专科医生",
+    "whatsapp_message": "您好！我想了解有关手术项目的信息。",
+    "my_techniques": "我的手术技术"
+  },
+  "footer": {
+    "contact_us_title": "联系我们：",
+    "whatsapp_title": "WhatsApp",
+    "facebook_title": "Facebook",
+    "instagram_title": "Instagram",
+    "email_title": "电子邮件",
+    "call_title": "电话",
+    "location_title": "地址",
+    "youtube_title": "YouTube",
+    "address": "Calle 119 # 7 – 14，波哥大，哥伦比亚",
+    "copyright": "版权所有 2027 Andrés Pérez Nieto | 保留所有权利。",
+    "floating_button_tooltip": "通过 WhatsApp 致电或发消息",
+    "floating_button_tooltip_short": "联系我们"
+  },
+  "accreditations": {
+    "main_title": "专业认证",
+    "isaps_name": "ISAPS",
+    "isaps_full_name": "国际美容整形外科协会",
+    "asps_name": "ASPS",
+    "asps_full_name": "美国整形外科医师协会",
+    "sccp_name": "SCCP",
+    "sccp_full_name": "哥伦比亚整形外科协会",
+    "filacp_name": "FILACP",
+    "filacp_full_name": "伊比利亚—拉丁美洲整形外科联合会"
+  },
+  "four_cards_section": {
+    "card1_title": "Dr. Face",
+    "card1_description": "凭借在面部手术方面的专业与才华，深受患者和同行认可，被誉为“Dr. Face”。",
+    "card2_title": "创新",
+    "card2_description": "吊床式面部提升术的创始人，用于面部年轻化。",
+    "card3_title": "经验",
+    "card3_description": "30年整形外科从业经验，完成数以千计的手术，尤其是面部手术领域的标杆人物。",
+    "card4_title": "国际声誉",
+    "card4_description": "世界各国的患者络绎不绝，慕名前来求诊。"
+  },
+  "results_gallery": {
+    "main_title_p1": "5000多例",
+    "main_title_p2": "自然效果",
+    "sandra_name": "Sandra",
+    "sandra_procedure": "鼻整形术",
+    "sandra_description": "精致的鼻部塑形与她的天然五官完美契合，保留了独特的个人气质。",
+    "nubia_name": "Nubia",
+    "nubia_procedure": "面部提升术",
+    "nubia_description": "全面的面部年轻化，重现肌肤的紧致与自然光泽。",
+    "angelica_name": "Angelica",
+    "angelica_procedure": "肉毒素与填充剂",
+    "angelica_description": "联合治疗抚平表情纹，自然恢复面部容积。",
+    "liliana_name": "Liliana",
+    "liliana_procedure": "眼睑整形术",
+    "liliana_description": "眼睑年轻化去除多余皮肤，让目光更年轻、更有精神。",
+    "result_of_patient": "{patientName}的效果",
+    "photo_of_patient": "{patientName}的照片",
+    "view_result_btn": "查看效果",
+    "view_gallery_btn": "查看效果图库",
+    "modal_title": "{patientName}的效果",
+    "before_label": "术前",
+    "after_label": "术后",
+    "before_alt": "术前 - {patientName}",
+    "after_alt": "术后 - {patientName}",
+    "before_photo_fallback": "术前照片",
+    "after_photo_fallback": "术后照片",
+    "go_to_procedure_gallery_btn": "前往项目图库"
+  },
+  "surgical_procedures": {
+    "title_part1": "手术",
+    "title_part2": "项目",
+    "description_p1": "佩雷斯医生将精准与艺术融为一体，让效果不仅看起来出众，感觉更自然。",
+    "description_p2": "亲身了解他研发的先进技术与医疗方案，获得卓越的效果。",
+    "main_title_p1": "手术",
+    "main_title_p2": "项目",
+    "subtitle": "探索和谐自然效果背后的艺术。",
+    "p1_part1": "佩雷斯医生将精准与艺术融为一体，",
+    "p1_part2": "让效果不仅看起来出众，",
+    "p1_part3": "感觉更自然。",
+    "p2_part1": "亲身了解他研发的先进技术",
+    "p2_part2": "与医疗方案，",
+    "p2_part3": "获得卓越的效果。",
+    "mobile_hint": "*点击图片上的圆点了解更多详情。",
+    "desktop_hint": "*将鼠标悬停在图片圆点上了解更多。",
+    "image_alt": "手术项目",
+    "more_information_btn": "了解更多",
+    "blepharoplasty_title": "眼睑整形术",
+    "blepharoplasty_description": "眼睑整形术采用激光或射频技术，术后肿胀轻微，恢复更快。",
+    "eyebrow_lift_title": "眉部提升术",
+    "eyebrow_lift_description": "与面部其他部位一样，眉毛会随自然衰老逐渐下垂，外观和位置也随之改变。",
+    "otoplasty_title": "耳整形术",
+    "otoplasty_description": "耳整形术可矫正耳朵在形态和大小上的某些问题。",
+    "rhinoplasty_title": "鼻整形术",
+    "rhinoplasty_description": "出色的鼻部手术不会带来戏剧性的改变，而是与面部整体保持美学平衡。",
+    "bichectomy_title": "颊脂垫切除术",
+    "bichectomy_description": "颊脂垫切除术通过摘除颊脂垫（比沙脂肪垫），使面部线条更清瘦。",
+    "lip_lift_title": "上唇提升术",
+    "lip_lift_description": "将提纯的干细胞脂肪注入唇部组织。",
+    "facelift_title": "面颊与颈部吊床式面部提升术",
+    "facelift_description": "面颊和颈部软组织的结构分布，形似一张吊床。",
+    "lipofilling_title": "干细胞脂肪填充",
+    "lipofilling_description": "如今，已能从自身脂肪中获取干细胞。",
+    "mentoplasty_title": "下巴整形术",
+    "mentoplasty_description": "佩雷斯医生经常为下巴短小、后缩的患者进行治疗。"
+  },
+  "blog": {
+    "title": "Dr. Face 学院",
+    "subtitle": "面部衰老，并非因为皮肤出现皱纹，而是因为失去了深层结构的支撑。",
+    "read_more": "阅读更多",
+    "meta_title": "Dr. Face 学院 | 面部年轻化知识库",
+    "meta_description": "跟随Dr. Andrés Pérez Nieto，了解自然面部年轻化、吊床式提升术与深层平面手术的科学原理。",
+    "search_placeholder": "搜索文章……",
+    "category_label": "分类",
+    "sort_label": "排序方式",
+    "sort_recent": "最新优先",
+    "sort_oldest": "最早优先",
+    "no_results": "未找到符合搜索条件的文章。",
+    "clear_filters": "清除筛选",
+    "posts": {
+      "p1_title": "如何选择您的整形外科医生？",
+      "p1_content": "选择整形外科医生是一项重要的决定，应建立在信任、经验和效果之上。",
+      "p2_title": "2024面部趋势",
+      "p2_content": "了解今年引领潮流的面部年轻化最新趋势。",
+      "p3_title": "鼻整形术须知",
+      "p3_content": "鼻整形术是改善面部协调感最受欢迎的手术之一。",
+      "p4_title": "面部提升术：现代技术",
+      "p4_content": "了解深层平面和吊床式提升等先进的面部提升技术。",
+      "p5_title": "焕新目光：眼睑整形术",
+      "p5_content": "眼睑手术可去除多余皮肤和眼袋，让您焕然一新。",
+      "p6_title": "自然填充：玻尿酸等",
+      "p6_content": "面部填充是恢复容积、重现年轻的优质非手术选择。"
+    }
+  },
+  "structured_data": {
+    "physician_name": "Dr. Andrés Pérez Nieto",
+    "physician_image": "https://drandrespereznieto.com/images/dr-perez.webp",
+    "physician_telephone": "+573164953755",
+    "street_address": "Santa Ana Medical Center大楼，Cl. 119 #7-14，814室",
+    "address_locality": "波哥大",
+    "address_region": "昆迪纳马卡",
+    "address_country": "CO",
+    "postal_code": "110121",
+    "neighborhood": "Usaquén",
+    "geo_latitude": "4.6946",
+    "geo_longitude": "-74.0324",
+    "medical_specialty_plastic": "整形外科",
+    "medical_specialty_cosmetic": "美容外科",
+    "organization_name": "Dr. Andrés Pérez Nieto - 波哥大整形外科",
+    "organization_description": "位于哥伦比亚波哥大的整形美容外科诊所，专注深层平面面部提升术、鼻整形术、眼睑整形术及身体塑形项目，拥有30余年经验。",
+    "facebook_url": "https://www.facebook.com/drandresperezcirujano",
+    "instagram_url": "https://www.instagram.com/drandresperezcirujano/",
+    "youtube_url": "https://www.youtube.com/@DrAndresPerezNieto/shorts"
+  },
+  "botox": {
+    "meta_title": "波哥大肉毒素注射｜非手术面部年轻化",
+    "meta_description": "肉毒素注射，淡化皱纹与表情纹，效果自然安全。立即预约 Dr. Andrés Pérez 医生。",
+    "title": "肉毒素",
+    "main_description_1": "自2002年获得美国FDA批准以来，Botox®已成为全球最受欢迎的医美项目之一。它能够",
+    "main_description_highlight": "快速、安全、无需手术地淡化表情纹",
+    "main_description_2": "为医学美容领域带来了革命性的改变。",
+    "main_description_3": "佩雷斯医生拥有丰富的Botox®注射经验，注重根据每位患者的面部特点，打造自然和谐的效果。",
+    "what_is_it_title": "什么是肉毒素？它如何起效？",
+    "what_is_it_p1": "Botox®是一种从A型肉毒杆菌毒素中提纯的蛋白质。将极小剂量直接注射于特定面部肌肉，可使肌肉暂时、可控地放松，减少引起皱纹和表情纹的过度收缩。",
+    "application_areas_title": "主要注射部位：",
+    "application_zones": {
+      "forehead": "额头",
+      "forehead_desc": "（横向抬头纹）",
+      "glabellar": "眉间",
+      "glabellar_desc": "（眉间纹或“川字纹”）",
+      "crows_feet": "鱼尾纹",
+      "crows_feet_desc": "（眼周细纹）",
+      "perioral": "口周纹",
+      "perioral_desc": "（“条形码”纹）",
+      "neck": "颈部",
+      "neck_desc": "（颈阔肌条索）",
+      "brow_lift": "微调提眉或提嘴角",
+      "brow_lift_desc": "（眼神更明亮）"
+    },
+    "result_description": "让面容看起来更放松、清新、年轻，同时保留自然的表情。",
+    "medical_uses_title": "肉毒素的其他医疗用途",
+    "medical_uses_p1": "除美容用途外，肉毒素也用于临床治疗，改善多种病症：",
+    "medical_uses": {
+      "migraine": "慢性偏头痛：",
+      "migraine_desc": "减少发作频率，减轻发作强度。",
+      "hyperhidrosis": "多汗症（过度出汗）：",
+      "hyperhidrosis_desc": "减少腋下、手掌和脚底的出汗量。",
+      "bruxism": "磨牙症与下颌疼痛：",
+      "bruxism_desc": "通过放松咬肌缓解。",
+      "blepharospasm": "眼睑痉挛：",
+      "blepharospasm_desc": "缓解不自主的眼睑抽动。",
+      "facial_asymmetry": "面瘫后的面部不对称：",
+      "facial_asymmetry_desc": "改善肌肉的美学平衡。"
+    },
+    "technique_title": "佩雷斯医生的注射技术",
+    "technique_p1": "每次注射前，佩雷斯医生都会进行细致的面部评估，找出导致表情纹的肌肉，并确定精准的注射点。",
+    "technique_features_title": "技术特点：",
+    "technique_features": {
+      "needles": "使用超细针头，减少不适并避免淤青。",
+      "anesthesia": "采用冷敷局部麻醉，让您更加舒适",
+      "natural_effect": "在关键位置精准注射，效果自然生动，不会出现“僵硬脸”。",
+      "custom_dose": "根据每位患者的面部结构和需求，调整剂量与技术。"
+    },
+    "duration_title": "肉毒素效果能维持多久？",
+    "duration_p1": "肉毒素的效果不是立竿见影的。注射后第3至5天开始显现，约7至10天达到最佳效果。",
+    "duration_result": "效果持续时间：",
+    "duration_result_time": "平均为4至6个月。",
+    "duration_varies_p1": "持续时间可能因以下因素而异：",
+    "duration_factors": {
+      "metabolism": "患者的新陈代谢",
+      "technique": "所用技术与剂量",
+      "quality": "产品质量",
+      "frequency": "既往治疗的频率"
+    },
+    "duration_recommendation": "为维持效果，建议每年重复治疗两次。",
+    "side_effects_title": "会有副作用吗？",
+    "side_effects_p1": "由经验丰富、精通面部解剖的专业医生操作，肉毒素是一种安全的治疗。",
+    "side_effects": {
+      "discomfort": "注射时仅有轻微不适",
+      "discomfort_desc": "感觉类似轻微针刺",
+      "redness": "可能出现短暂泛红",
+      "redness_desc": "数小时内消退",
+      "swelling": "轻微肿胀",
+      "swelling_desc": "短暂且仅限局部",
+      "downtime": "无需恢复期",
+      "downtime_desc": "可立即恢复日常活动"
+    },
+    "side_effects_recommendation": "因此，佩雷斯医生始终强调，此项治疗必须由经认证且训练有素的医生亲自操作。",
+    "faq_title": "常见问题",
+    "faqs": {
+      "q1": {
+        "question": "肉毒素会改变我的面部表情吗？",
+        "answer": "只要注射得当，就不会。目标是淡化皱纹，同时不影响您的自然状态和表情能力。佩雷斯医生追求细腻优雅的效果。"
+      },
+      "q2": {
+        "question": "多大年龄可以注射？",
+        "answer": "没有固定年龄。通常从25至35岁开始，用于预防，或改善已经出现的动态皱纹。"
+      },
+      "q3": {
+        "question": "一次治疗需要多长时间？",
+        "answer": "整个过程约15至30分钟，无需恢复期，治疗后即可恢复日常活动。"
+      },
+      "q4": {
+        "question": "可以与其他项目联合治疗吗？",
+        "answer": "可以。肉毒素可与面部填充（玻尿酸）、化学焕肤、面部激光或胶原蛋白刺激剂等项目联合，进一步提升年轻化效果。"
+      }
+    }
+  },
+  "dr_face": {
+    "title": "Dr Face",
+    "subtitle": "被患者誉为面部整形的艺术家。",
+    "section1_title": "绽放并展现您的自然之美",
+    "section1_p1": "<strong>佩雷斯</strong>医生精于打造完全自然的效果，让患者实现心中所愿，看起来与感觉一样年轻、清新。",
+    "section1_p2": "我们坚决对紧绷僵硬、毫无表情的面孔、上翘的鼻子说“不”，也拒绝一切不能保留并彰显个人本质与美感、反而使其变形的结果。",
+    "section1_p3": "<strong>佩雷斯</strong>医生坚信，凭借足够精准而细腻的手术技术，细微的改变也能带来巨大的不同。他同样明白，最佳效果源于以每位患者的期望与需求为先，并同时运用先进技术。",
+    "mission_title": "我们的使命",
+    "mission_p1": "佩雷斯医生的首要目标之一，是帮助每位患者实现美学目标，重拾自信、美丽与清新。因此，他总会投入必要的时间倾听患者的所有愿望与期待，并提出切实可行的方案。",
+    "commitment_title": "我们的承诺",
+    "commitment_subtitle": "为您，也为您的效果",
+    "commitment_intro": "为实现这些目标，佩雷斯医生向患者作出了以下承诺：",
+    "commitments": {
+      "c1": "在保持自然与个人特质的前提下，达到最佳美学效果。",
+      "c2": "提供多种选择，让每位患者挑选最适合自己需求的方案。",
+      "c3": "采用安全先进的手术技术，并以尖端科技为支撑。",
+      "c4": "就每项计划中的手术提供清晰、准确的信息。",
+      "c5": "在术前与术后各个阶段，给予全方位的照护与持续的跟进。"
+    },
+    "planning_title": "为您量身定制的方案",
+    "planning_p1": "佩雷斯医生掌握多种手术项目与技术，并全力运用于患者，以取得尽可能好的效果，完全满足每位患者的期望与愿望。他的手术实践建立在四大支柱之上：",
+    "pillars": {
+      "security_title": "安全",
+      "security_alt": "安全图标",
+      "security_desc": "这是我们的重中之重，因此佩雷斯医生拥有一支经验丰富的多学科团队，由麻醉医师和护士组成，在手术前后全程守护您的每个阶段。",
+      "natural_results_title": "自然效果",
+      "natural_results_alt": "自然效果图标",
+      "natural_results_desc": "这是佩雷斯医生成为面部整形领域重要标杆的原因之一，来自世界各国的患者都慕名前来求诊。",
+      "lasting_changes_title": "持久改变",
+      "lasting_changes_alt": "持久改变图标",
+      "lasting_changes_desc": "我们的目标是让效果长久维持，因此佩雷斯医生采用的手术技术，会将下垂的组织移位并固定于稳固的支点。",
+      "support_title": "陪伴",
+      "support_alt": "陪伴图标",
+      "support_desc": "您无需担心，因为在术前与术后的整个过程中，佩雷斯医生及其团队都会悉心照看，让您拥有安心而愉悦的体验。"
+    }
+  },
+  "blefaroplastia": {
+    "meta_title": "波哥大眼睑整形术｜眼部手术｜Dr. Andrés Pérez",
+    "meta_description": "通过眼睑整形术焕新眼神，去除眼袋与眼睑多余皮肤。Dr. Andrés Pérez 为您打造自然效果。",
+    "title": "眼睑整形术",
+    "subtitle": "眼睑年轻化",
+    "p1": "眼神传递着我们的情感、个性与活力。因此，佩雷斯医生将自己全部的经验、技术与审美敏感度投入到每一位患者身上，帮助眼睑重现清新、年轻与自然的神态。",
+    "p2": "通过个性化方案和对眼周区域的全面评估，佩雷斯医生所达到的效果不仅让眼神更年轻，还保留了面容的个人特质与神韵。",
+    "gallery_before": "术前",
+    "gallery_after": "术后",
+    "gallery_procedure": "眼睑整形术",
+    "rejuvenation_title": "焕新眼神",
+    "rejuvenation_p1": "吊床式面部提升术是一项安全有效的手术技术，其效果美观、自然，且能长久维持。",
+    "rejuvenation_p2": "这项手术技术的成功，源于 Dr. Andrés Pérez 全面而个性化的理念。在评估咨询中，佩雷斯医生会为每位患者设计独一无二的手术方案，精准针对面部衰老的三大成因：组织松弛下垂、容量流失以及皮肤质量改变。",
+    "video_unsupported": "您的浏览器不支持视频播放。",
+    "superior_bleph_title": "上眼睑整形术",
+    "superior_bleph_subtitle": "告别“窗帘效应”，重现清新眼神",
+    "superior_bleph_p1": "矫正上眼睑皮肤松弛下垂造成的疲态。",
+    "inferior_bleph_title": "下眼睑整形术",
+    "inferior_bleph_subtitle": "黑眼圈解决方案：先进技术，自然效果",
+    "inferior_bleph_p1": "改善眼袋与黑眼圈，让眼神更显精神。",
+    "fat_sliding_title": "脂肪滑移技术：",
+    "fat_sliding_subtitle": "重新定义黑眼圈的治疗",
+    "fat_sliding_p1": "通过重新定位脂肪，使眼睑与面颊之间的过渡更加平滑。",
+    "why_different_title": "为什么与众不同？",
+    "why_different_c1": "个性化方案，尊重您的自然特征。",
+    "why_different_c2": "先进技术，疤痕细微，恢复更快。",
+    "why_different_c3": "术前、术中、术后全程悉心照护。",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多眼睑整形术案例",
+    "testimonials_title": "患者评价",
+    "view_more_button": "查看更多",
+    "faq_title": "常见问题",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式",
+        "answer": "手术通常在局部麻醉联合静脉镇静下进行，手术时间约一个半小时。"
+      },
+      "q2": {
+        "question": "术后会是什么样？",
+        "answer": "术后前两天眼睑出现中度肿胀属正常现象，之后会逐渐消退，多数情况下从第四天起已不太明显。术后第5至6天拆线。伤口完全愈合后，佩雷斯医生会建议使用专业修复霜，以优化恢复并提升美学效果。"
+      },
+      "q3": {
+        "question": "视力模糊正常吗？",
+        "answer": "正常。部分患者在最初几天可能出现轻微视力模糊，原因可能是使用眼用润滑滴眼液，或结膜轻微肿胀。这是暂时现象，会自行消退，无需额外治疗。"
+      },
+      "q4": {
+        "question": "什么时候可以化妆？",
+        "answer": "拆线后即可进行眼部化妆，也就是术后第五天起，前提是皮肤状态良好。"
+      },
+      "q5": {
+        "question": "术后可以看屏幕吗？",
+        "answer": "术后前两天建议避免长时间使用屏幕（电脑、手机或电视），因为肿胀可能引起眼睛干涩、灼热或疲劳。从第三天起可以恢复使用，建议每次时间不宜过长，并经常休息，避免眼睛过度疲劳。"
+      }
+    }
+  },
+  "lifting_facial_hamaca": {
+    "title": "吊床式面部提升术",
+    "p1": "面部衰老不可避免，却常在最日常的时刻显现：照镜子、拍照，或与人交往时。这些变化虽属自然，却可能因与内心的真实感受不符，而影响我们的自信与自尊。",
+    "p2": "幸运的是，佩雷斯医生施行的吊床式面部提升术，正是您所寻找的理想解决方案。",
+    "gallery_before": "术前",
+    "gallery_after": "术后",
+    "gallery_procedure": "吊床式面部提升术",
+    "section2_title": "以吊床式面部提升术，重拾最美的自己",
+    "section2_p1": "面部衰老是不可避免的过程，却常在最日常的时刻显现：照镜子、拍照，或与人交往时。这些变化虽属自然，却可能因与内心的真实感受不符，而影响我们的自信与自尊。",
+    "section2_p2": "深知这一点，Dr. Andrés Pérez 多年来潜心钻研、不断精进，创立了专属于他的吊床式面部提升技术。",
+    "section2_p3": "这项手术经过精心设计，可适应每位患者的个体特点，所达到的效果不仅让面容年轻，而且细腻、和谐、持久。",
+    "video1_title": "吊床效应",
+    "video1_subtitle": "吊床效应",
+    "section3_title": "优异效果的保障",
+    "section3_p1": "吊床式面部提升术是一项安全有效的手术技术，其效果美观、自然，且能长久维持。",
+    "section3_p2": "这项手术技术的成功，源于 Dr. Andrés Pérez 全面而个性化的理念。在评估咨询中，佩雷斯医生会为每位患者设计独一无二的手术方案，精准针对面部衰老的三大成因：组织松弛下垂、容量流失以及皮肤质量改变。",
+    "causes": {
+      "c1": "软组织下垂",
+      "c2": "皮肤松弛",
+      "c3": "面部容量流失"
+    },
+    "section4_title": "软组织提升",
+    "section4_p1": "面部衰老最明显、影响最大的变化之一，是软组织的逐渐下移。这种移位呈垂直方向，从面部上方开始向下发展，导致面部紧致度和轮廓清晰度下降。",
+    "section4_p2": "年轻时，面部轮廓往往呈三角形或“倒三角形”，面部上方（颧骨）最宽，顶点指向下巴。",
+    "section4_p3": "然而随着时间推移和自然衰老，面部组织开始流失胶原蛋白、弹性蛋白和容量。皮肤变得松弛，脂肪间隔下移，使颧骨轮廓不再清晰，面部下方（如下颌和颈部）则堆积容量。这种逐渐发生的变化，使面型从倒三角形变成更方或更长的形状。",
+    "section5_title": "吊床式面部提升术",
+    "section5_subtitle": "“深层平面”",
+    "section5_p1": "吊床式面部提升术是 Dr. Andrés Pérez 研发的先进年轻化技术，为面部松弛提供了创新而有效的解决方案。与仅作用于浅层的传统方法不同，该技术在“深层平面”（Deep Plane）进行操作，通过“吊床”形式的悬吊，有策略地重新定位面部深层组织，使面中部和下部的结构自然上提，实现面部轮廓的和谐重塑。",
+    "section5_p2": "最终呈现的是全面的年轻化效果，没有过度紧绷，也不失表情，保留面容的自然感。吊床式面部提升术尤其适合追求持久效果和焕新容貌、同时希望保留自身特点的求美者。",
+    "video2_title": "深层平面视频",
+    "section6_title": "面部全面年轻化的相关术式",
+    "section6_p1": "为有效逆转软组织松弛，实现和谐的面部年轻化，Dr. Andrés Pérez 会根据每位患者的独特需求，审慎组合不同的手术方式。",
+    "section6_p2": "其中最常用的包括：",
+    "procedures": {
+      "p1": "眼睑整形术",
+      "p2": "提眉术",
+      "p3": "面颊与颈部吊床式提升",
+      "p4": "上唇提升术"
+    },
+    "section7_title": "恢复面部容量",
+    "section7_p1": "随着时间推移，面部脂肪组织减少，容量与紧致度随之流失，使面容显得消瘦凹陷。",
+    "section7_p2": "为逆转这些衰老迹象，Dr. Andrés Pérez 采用干细胞脂肪填充：这是一项先进技术，可提取、纯化自体脂肪，并移植到需要的部位。",
+    "section7_p3": "这项治疗不仅能自然持久地恢复容量，还借助干细胞的再生特性改善皮肤质量。",
+    "section8_title": "重现肌肤的清新与活力",
+    "section8_p1": "随着年龄增长，面部皮肤会发生明显的结构变化：变薄、弹性和紧致度下降，并开始出现松弛和皱纹等可见迹象。",
+    "section8_p2": "为对抗这些变化，Dr. Andrés Pérez 采用纳米脂肪技术，这是一种先进疗法，将超纯化的脂肪注射到皮肤最浅层。这种脂肪富含再生因子和干细胞，可促进细胞更新，明显改善皮肤的质地、光泽和整体状态。",
+    "section9_vs_title1": "吊床式面部提升术",
+    "section9_vs_title2": "传统拉皮",
+    "section9_title": "自然与精准：吊床式面部提升术的关键",
+    "section9_p1": "许多传统的面部年轻化技术，俗称“拉皮”，只是将皮肤向耳朵方向横向拉紧。这种浅层的做法容易造成不自然的效果，面部过于紧绷、不够协调。",
+    "section9_p2": "相比之下，Dr. Andrés Pérez 研发的吊床式面部提升术，凭借更深层、解剖学上更精准的手术方式，完全避免了这些弊端。该技术着重于深层软组织的松解与垂直复位，特别是浅表肌腱膜系统（SMAS），它才是面部真正的结构支撑。",
+    "section9_result_title": "效果：",
+    "section9_result_p1": "为您量身定制的手术",
+    "section10_title": "我们的优秀成果",
+    "view_more_cases_btn": "查看更多吊床式提升案例",
+    "view_more_cases_btn_mobile": "查看更多案例",
+    "testimonials_title": "患者评价",
+    "video3_title": "患者评价 1",
+    "video1_unsupported": "您的浏览器不支持视频标签。",
+    "video2_unsupported": "您的浏览器不支持视频标签。",
+    "video3_unsupported": "您的浏览器不支持视频标签。",
+    "video4_unsupported": "您的浏览器不支持视频标签。",
+    "view_more_btn": "查看更多",
+    "recovery_title": "您的恢复过程",
+    "recovery_p1": "在 Dr. Andrés Pérez 处进行面部年轻化后的恢复，就像坐过山车：初期略有起伏，但始终朝着理想的效果前进。",
+    "recovery_p2": "得益于他精准、创伤小的技术，淤青并不常见，肿胀虽在最初24小时较为明显，但会持续消退。到第四或第五天，许多患者已可恢复日常活动。",
+    "recovery_p3": "在接下来的几周里，残余肿胀逐步消退，面容呈现出更清新、更和谐、更年轻的状态。",
+    "recovery_p4": "旅程或许有起有伏，但终点是自然焕发活力的面容。",
+    "video4_title": "视频",
+    "video4_subtitle": "恢复过程",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大吊床式面部提升术｜深层平面面部提升｜Dr. Andrés Pérez Nieto",
+    "meta_description": "哥伦比亚波哥大独创吊床式面部提升术（深层平面），自然持久的面部年轻化。Dr. Andrés Pérez Nieto，拥有30余年面部手术经验。",
+    "faqs": {
+      "q1": {
+        "question": "什么是吊床式面部提升术？",
+        "answer": "这是一项先进的面部年轻化技术，采用深层平面方法全面提升组织，达到自然持久的效果。"
+      },
+      "q2": {
+        "question": "恢复需要多长时间？",
+        "answer": "初期恢复为7至10天，效果立即可见。完全恢复约需3至4周。"
+      },
+      "q3": {
+        "question": "效果是永久的吗？",
+        "answer": "效果可持续8至12年，具体取决于年龄、皮肤护理和生活方式等个人因素。"
+      },
+      "q4": {
+        "question": "手术会疼吗？",
+        "answer": "手术在全身麻醉下进行，因此术中没有疼痛。术后通过有效的镇痛药物控制不适。"
+      },
+      "q5": {
+        "question": "佩雷斯医生在这项技术上有何不同？",
+        "answer": "佩雷斯医生是深层平面技术专家，拥有超过15年的经验，确保效果自然而安全。"
+      }
+    }
+  },
+  "testimonials_section": {
+    "main_title": "患者评价",
+    "rating_label": "非常好",
+    "based_on_reviews": "基于 {count} 条评价",
+    "read_more": "查看更多",
+    "verified": "已验证",
+    "patient_videos_title": "患者分享视频",
+    "view_more_testimonials": "查看更多评价",
+    "pagination_of": "/",
+    "testimonials": [
+      {
+        "name": "Martha Lozano",
+        "date": "2024-03-17",
+        "text": "与佩雷斯医生及其团队合作的体验难以言喻，我无法用言语表达对最终效果的满意与感激。"
+      },
+      {
+        "name": "Svetlana Lajan",
+        "date": "2024-03-15",
+        "text": "我做眼睑整形术和面部提升术还不到4周，仍在恢复中，但效果已经令人惊艳。Andres Perez 医生是一位非常出色的专业医生。"
+      },
+      {
+        "name": "Carmen Rodriguez",
+        "date": "2024-03-14",
+        "text": "专业出色，认真负责，效果非凡。佩雷斯医生超出了我所有的期望。百分之百推荐。"
+      },
+      {
+        "name": "Ana María Silva",
+        "date": "2024-03-12",
+        "text": "我与佩雷斯医生的合作体验非常棒。从第一次咨询到最终效果，一切都很完美。非常专业。"
+      },
+      {
+        "name": "Isabella Torres",
+        "date": "2024-03-10",
+        "text": "我的鼻整形术效果超出预期。佩雷斯医生是一位艺术家，完全做到了我想要的样子。"
+      },
+      {
+        "name": "Lucía Mendoza",
+        "date": "2024-03-08",
+        "text": "从一开始就受到无微不至的照顾。佩雷斯医生详细讲解了每一个环节，效果非常棒。"
+      },
+      {
+        "name": "Patricia Gómez",
+        "date": "2024-03-05",
+        "text": "这是我做过的最好的决定。佩雷斯医生和整个团队都非常优秀。任何手术都强烈推荐。"
+      },
+      {
+        "name": "Victoria Herrera",
+        "date": "2024-03-03",
+        "text": "一流的专业水准。佩雷斯医生有一双神奇的手。我对自己的蜕变非常满意。"
+      },
+      {
+        "name": "Alejandra Ruiz",
+        "date": "2024-03-01",
+        "text": "出色的整形外科医生。我的腹部整形术效果令人难以置信。完全推荐。"
+      },
+      {
+        "name": "Daniela Castro",
+        "date": "2024-02-28",
+        "text": "佩雷斯医生是一位非常杰出的专业医生。我的面部提升术效果完美，看起来非常自然。"
+      },
+      {
+        "name": "Sofía Vargas",
+        "date": "2024-02-26",
+        "text": "对眼睑整形术的效果非常满意。佩雷斯医生注重细节，做事细心。"
+      },
+      {
+        "name": "Valentina López",
+        "date": "2024-02-24",
+        "text": "服务周到，效果完美。佩雷斯医生技术精湛。非常感谢。"
+      },
+      {
+        "name": "Mónica Jiménez",
+        "date": "2024-02-22",
+        "text": "整个过程体验极佳，从咨询到术后随访都很到位。非常专业。"
+      },
+      {
+        "name": "Gabriela Moreno",
+        "date": "2024-02-20",
+        "text": "我的鼻整形术效果令人惊喜。佩雷斯医生完全理解我想要的效果。"
+      },
+      {
+        "name": "Carolina Díaz",
+        "date": "2024-02-18",
+        "text": "出色的外科医生，富有同理心，非常专业。效果完全超出了我的预期。"
+      },
+      {
+        "name": "Andrea Fernández",
+        "date": "2024-02-16",
+        "text": "佩雷斯医生就是最好的。我的隆胸术效果完美，自然又比例协调。"
+      },
+      {
+        "name": "Natalia Romero",
+        "date": "2024-02-14",
+        "text": "一流的专业医生。整个过程都很出色，效果非常棒。"
+      },
+      {
+        "name": "Camila Ortega",
+        "date": "2024-02-12",
+        "text": "强烈推荐。佩雷斯医生让我重拾了自信。工作出色。"
+      },
+      {
+        "name": "Paola Sánchez",
+        "date": "2024-02-10",
+        "text": "这是我做过的最好的决定。佩雷斯医生是一位艺术家，效果无可挑剔。"
+      },
+      {
+        "name": "Laura González",
+        "date": "2024-02-08",
+        "text": "服务周到，效果完美。佩雷斯医生和团队都非常出色。"
+      },
+      {
+        "name": "Mariana Peña",
+        "date": "2024-02-06",
+        "text": "非常出色的专业医生。我的吸脂术效果正是我所期待的。"
+      },
+      {
+        "name": "Juliana Ramírez",
+        "date": "2024-02-04",
+        "text": "佩雷斯医生非常杰出。我的体验从头到尾都很完美。"
+      },
+      {
+        "name": "Adriana Mejía",
+        "date": "2024-02-02",
+        "text": "对我的臀部整形非常满意。佩雷斯医生完全做出了我想要的效果。"
+      },
+      {
+        "name": "Diana Aguilar",
+        "date": "2024-01-31",
+        "text": "出色的整形外科医生。效果自然又漂亮。强烈推荐。"
+      },
+      {
+        "name": "Estefanía Cruz",
+        "date": "2024-01-29",
+        "text": "佩雷斯医生的服务一流。效果完美，恢复顺利。"
+      },
+      {
+        "name": "Fernanda Vega",
+        "date": "2024-01-27",
+        "text": "难忘的体验。佩雷斯医生非常专业，效果令人惊艳。"
+      },
+      {
+        "name": "Helena Campos",
+        "date": "2024-01-25",
+        "text": "最好的整形外科医生。我的鼻整形术效果完美，正如我所想象的那样。"
+      },
+      {
+        "name": "Isabel Restrepo",
+        "date": "2024-01-23",
+        "text": "医术精湛，人也很好。我的腹部整形术效果令人难以置信。"
+      },
+      {
+        "name": "Karina Molina",
+        "date": "2024-01-21",
+        "text": "强烈推荐。佩雷斯医生经验丰富，效果就是最好的证明。"
+      },
+      {
+        "name": "Lorena Paredes",
+        "date": "2024-01-19",
+        "text": "最棒的体验。佩雷斯医生细心又注重细节。效果完美。"
+      },
+      {
+        "name": "Mercedes Salazar",
+        "date": "2024-01-17",
+        "text": "出色的外科医生。我的面部提升术看起来非常自然。我对效果非常满意。"
+      },
+      {
+        "name": "Nicole Guerrero",
+        "date": "2024-01-15",
+        "text": "服务周到，效果惊艳。佩雷斯医生是真正的专业人士。"
+      },
+      {
+        "name": "Olga Ramos",
+        "date": "2024-01-13",
+        "text": "整个过程体验极佳，从咨询到术后随访都很到位。"
+      },
+      {
+        "name": "Rocío Medina",
+        "date": "2024-01-11",
+        "text": "佩雷斯医生非常杰出。我的眼睑整形术效果完美。"
+      },
+      {
+        "name": "Sandra Delgado",
+        "date": "2024-01-09",
+        "text": "对我的隆胸术非常满意。佩雷斯医生完全做到了我想要的效果。"
+      },
+      {
+        "name": "Teresa Navarro",
+        "date": "2024-01-07",
+        "text": "出色的专业医生。效果自然又漂亮。强烈推荐。"
+      },
+      {
+        "name": "Úrsula Pineda",
+        "date": "2024-01-05",
+        "text": "这是我做过的最好的决定。佩雷斯医生是整形外科的艺术家。"
+      },
+      {
+        "name": "Viviana Cortés",
+        "date": "2024-01-03",
+        "text": "难忘的体验。佩雷斯医生非常专业，效果令人惊艳。"
+      },
+      {
+        "name": "Ximena Flores",
+        "date": "2024-01-01",
+        "text": "服务周到，效果完美。佩雷斯医生超出了我的预期。"
+      },
+      {
+        "name": "Yolanda Serrano",
+        "date": "2023-12-30",
+        "text": "佩雷斯医生就是最好的。我的体验在各方面都很完美。"
+      },
+      {
+        "name": "Zulema Ibarra",
+        "date": "2023-12-28",
+        "text": "强烈推荐。我的吸脂术效果正是我所期待的。"
+      },
+      {
+        "name": "Beatriz Ochoa",
+        "date": "2023-12-26",
+        "text": "出色的整形外科医生。我的鼻整形术效果完美，非常自然。"
+      },
+      {
+        "name": "Claudia Espinoza",
+        "date": "2023-12-24",
+        "text": "佩雷斯医生的服务非常出色。效果惊人，恢复顺利。"
+      },
+      {
+        "name": "Elena Márquez",
+        "date": "2023-12-22",
+        "text": "非常出色的专业医生。我的腹部整形术效果令人惊艳。"
+      },
+      {
+        "name": "Fátima Rojas",
+        "date": "2023-12-20",
+        "text": "佩雷斯医生是真正的艺术家。我的蜕变正是我梦寐以求的样子。"
+      }
+    ]
+  },
+  "doctor_page": {
+    "meta_title": "认识 Dr. Andrés Pérez Nieto｜面部整形外科医生",
+    "meta_description": "哥伦比亚面部年轻化与美容整形专家，拥有30余年经验及国际进修背景。",
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "国际整形外科医生",
+    "passion_section_title": "热爱引领前行",
+    "passion_p1": "<strong>佩雷斯</strong>医生在波哥大的<strong>罗萨里奥大学</strong>完成医学本科学业。求学期间，他观摩了多台面部重建手术，由此对整形外科产生了浓厚而持久的兴趣。",
+    "passion_p2": "医学院毕业后，他有幸进入<strong>哥伦比亚国立大学</strong>著名的整形外科研究生项目，在重建与美容两大领域接受全面的整形外科培训，并凭借优异的学业成绩与手术表现，荣膺整形外科住院总医师。",
+    "passion_p3": "随后，他前往美国，在该领域两所顶尖机构——<strong>伊利诺伊大学</strong>和<strong>纽约曼哈顿眼耳医院</strong>——完成面部美容外科的观摩进修。",
+    "passion_p4": "30年前，佩雷斯医生在波哥大开设诊所，此后始终坚持创新，不断更新最先进的手术技术与设备。他走访了世界各地重要的整形外科中心，与顶尖整形外科医生交流并共同完善许多构想。",
+    "education_title": "学历与经历",
+    "philosophy_title": "深厚的美学素养与天生的手术天赋，融汇成为每位患者量身打造的诊疗",
+    "philosophy_p1": "凭借近30年的经验，佩雷斯医生完美平衡了美学与科学，将卓越的艺术感与高水平的手术技术融为一体。他对各种艺术形式的热爱，造就了其独特的面部整形理念：每一台手术都是一件杰作，旨在凸显患者的自然之美。",
+    "philosophy_p2": "他对卓越的追求以及对面部和谐的重视，使他成为",
+    "philosophy_p3": "该领域的标杆，所呈现的效果自然、优雅而精准。",
+    "social_commitment_title": "他的社会责任",
+    "social_commitment_p1": "除了是一位知名的面部整形外科医生，佩雷斯医生也深切投身公益。他是威斯康星医学院下属组织“密尔沃基医疗使命”（Milwaukee Medical Mission）的成员，积极参与在哥伦比亚开展的手术义诊，与顶尖专家团队一同为低收入患者提供重建整形手术。",
+    "social_commitment_p2": "这项计划让患有先天畸形、烧伤后遗症及其他病症的人们得以接受手术治疗，大幅改善生活质量。对佩雷斯医生而言，整形外科不仅是一门艺术，更是帮助最需要的人重拾自信、功能与希望的工具。"
+  },
+  "international_patients": {
+    "meta_title": "国际患者 | 哥伦比亚整形外科",
+    "meta_description": "为外国患者提供全方位服务：接送、住宿与护理。预约波哥大佩雷斯医生（Dr. Andrés Pérez Nieto）的整形手术。",
+    "title": "国际及外地患者",
+    "comprehensive_care_title": "为外国患者提供全方位服务",
+    "comprehensive_care_p1": "我们有很大比例的患者来自国外或哥伦比亚其他城市。为此，我们设计了一套专业且井然有序的服务方案，让您在整个就诊过程中舒适、安心，留下难忘的体验。",
+    "comprehensive_care_p2": "从首次联系到您返程回家，我们的团队全程提供咨询指导，让每一步都轻松顺畅。我们的服务包括：",
+    "service_accommodation": "住宿",
+    "service_transport": "接送",
+    "service_nursing": "护理服务",
+    "service_bilingual": "为不会西班牙语的患者提供双语协助",
+    "virtual_consultation_title": "与 Dr. Andrés Pérez Nieto 进行线上问诊",
+    "virtual_consultation_desc": "对于不在波哥大居住的患者，我们提供与 Dr. Andrés Pérez Nieto 的线上问诊。通过安全的平台，您可以获得清晰、个性化的病例评估。",
+    "patient_role": "患者",
+    "doctor_role": "佩雷斯医生",
+    "step_payment": "通过以下方式支付问诊费：Paypal、Zelle、Nequi、Bancolombia",
+    "step_photos": "按手术类型发送照片。",
+    "step_data_title": "发送资料：",
+    "step_data_age": "年龄",
+    "step_data_procedure": "意向手术",
+    "step_data_email": "电子邮箱",
+    "step_review": "审阅照片，并将视频分析发送至您的邮箱。",
+    "step_confirmation": "确认线上问诊。",
+    "step_budget": "发送手术报价",
+    "step_scheduling": "安排手术。",
+    "video_process_title": "观看视频，了解完整流程：",
+    "video_consultation_label": "问诊流程",
+    "video_photos_label": "拍摄照片<br />线上问诊",
+    "after_consultation_title": "线上问诊之后",
+    "after_consultation_intro": "与佩雷斯医生确定手术方案后，您将收到：",
+    "after_consultation_list1": "• 详细的报价和付款方式。",
+    "after_consultation_list2": "• 结合您与佩雷斯医生的时间，共同确定手术日期。",
+    "pre_surgical_exams_title": "术前检查",
+    "pre_surgical_exams_desc": "- 您可以在本国完成（我们会发送检查单），也可以在波哥大完成，抵达次日上门采样。",
+    "travel_logistics_title": "行程安排",
+    "travel_logistics_subtitle": "我们的团队将协助您处理所有细节",
+    "logistics_transport_desc": "机场接送及住院期间的出行安排。",
+    "logistics_accommodation_desc": "预订精心挑选的住宿。",
+    "logistics_nursing_desc": "根据您的需求提供专业术后护理。",
+    "face_to_face_title": "与 Dr. Andrés Pérez Nieto 面对面问诊",
+    "face_to_face_subtitle": "通常安排在您抵达波哥大的次日。此次问诊中：",
+    "face_to_face_list1": "• 您将与佩雷斯医生直接敲定手术细节。",
+    "face_to_face_list2": "• 为您拍摄术前照片。",
+    "face_to_face_list3": "• 为您开具术后所需的处方。",
+    "face_to_face_list4": "• 通过 WhatsApp 向您发送清晰易懂的术前和术后须知。",
+    "pre_anesthesia_title": "麻醉术前评估",
+    "pre_anesthesia_desc": "这项医学评估在手术前一天于诊所进行。我们的麻醉医生将详细讲解麻醉过程及所需的准备工作。"
+  },
+  "mamoplastia_aumento": {
+    "meta_title": "波哥大隆胸术｜假体隆胸",
+    "meta_description": "增加胸部丰盈度，改善胸部形态。安全的假体隆胸手术，效果和谐自然。Dr. Andrés Pérez。",
+    "title": "隆胸术：",
+    "subtitle": "改善胸部的丰盈度与形态",
+    "description": "隆胸术是全球开展最多的整形手术之一，适合希望改善乳房大小、形态和突出度的女性，无论是出于美观需求、孕后变化，还是特殊的解剖条件。",
+    "candidates_title": "哪些人通常会咨询隆胸术？",
+    "candidates_group1_title": "30多岁的女性，不少人有怀孕和哺乳史：",
+    "candidates_group1_desc": "这是最常见的群体。她们的乳房容量有所流失，尤其是胸部上半部，同时皮肤的紧致度和弹性也有所下降。",
+    "candidates_group2_title": "20多岁的年轻女性：",
+    "candidates_group2_desc": "希望通过增大胸部尺寸，让身材更协调均衡，提升身体曲线与自信。",
+    "candidates_group3_title": "乳房不对称或有畸形的患者：",
+    "candidates_group3_desc": "部分女性双侧乳房差异明显，或存在先天性畸形。这类不对称可以得到矫正，呈现自然均衡的效果。",
+    "important_note_title": "请注意：乳房下垂怎么办？",
+    "important_note_desc": "需要说明的是，单纯隆胸术无法矫正乳房下垂。若乳房已经下垂，最理想的方案是乳房上提术联合假体置入，同时恢复乳房的形态与位置。",
+    "video_title": "隆胸术",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "technique_title": "佩雷斯医生的技术详解",
+    "technique_desc": "佩雷斯医生的隆胸理念，是在满足患者期望的同时，让效果自然并与整体身材协调。每台手术都会综合多项解剖及个人因素，进行细致的个性化设计。",
+    "planning_title": "个性化设计：",
+    "planning_desc": "初次咨询时，佩雷斯医生会进行全面评估，包括身高、胸廓宽度、皮肤质量和体型。基于这些信息，精确确定：",
+    "planning_list": "• 合适的假体容量。<br />• 假体类型（表面、形状、凸度）。<br />• 能获得最佳美学效果的理想位置。",
+    "incision_title": "切口类型",
+    "incision_desc": "多数情况下，佩雷斯医生采用乳晕周围切口，隐蔽地位于乳晕下半圈。这一位置既便于放置假体，又能使最终瘢痕几乎不可察觉。",
+    "dual_plane_title": "双平面技术",
+    "dual_plane_desc": "佩雷斯医生偏爱双平面技术，即将假体部分置于胸大肌后方。该技术有多重优势：",
+    "dual_plane_list": "• 效果更加自然。<br />• 胸部与假体之间过渡更好。<br />• 假体日后外露或可触及的风险更低。<br />• 降低包膜挛缩的风险。",
+    "closure_title": "美容缝合",
+    "closure_desc": "手术最后，佩雷斯医生使用可吸收缝线缝合伤口，无需日后拆线，也有利于瘢痕更美观。",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多隆胸术案例",
+    "faq_title": "常见问题",
+    "faqs": {
+      "q1": {
+        "question": "麻醉",
+        "answer": "手术在全身麻醉下进行，大约需要1小时。"
+      },
+      "q2": {
+        "question": "术后会有什么表现？",
+        "answer": "术后第一周出现中度肿胀属于正常现象。这段时间乳房看起来会比消肿后更大。<br /><br />胸部区域也常有暂时性的紧绷感，几天后会明显缓解。<br /><br />起初双侧乳房看起来有些“分开”，随着肿胀过程这一情况会改变，肿胀消退后，大约15天内一切恢复正常。"
+      },
+      "q3": {
+        "question": "术后建议",
+        "answer": "• 最初几天按照佩雷斯医生的指导保持适当清洁，以促进消肿。<br />• 术后最初10小时内避免胸部负重，以减轻肿胀。<br />• 按建议的时间持续穿戴塑身衣，日夜均需穿戴（依据手术具体要求）。"
+      },
+      "q4": {
+        "question": "假体有哪些类型？",
+        "answer": "硅胶假体按主要特征分为：<br />• 外壳表面。<br />• 凸度（高凸、中凸、低凸），标准取决于解剖因素和身体测量数据。<br />• 突出度同样取决于胸部测量数据（宽度和高度）。<br />• 形状：水滴形和圆形。<br />佩雷斯医生会根据您的具体解剖条件，帮助您比较合适的选择，并结合美学目标和个人特点，为每个案例提供最合适的方案。"
+      },
+      "q5": {
+        "question": "什么是包膜挛缩？",
+        "answer": "作为身体的自然反应，假体置入后周围会形成一层薄薄的包膜（膜状组织）。通常这层包膜保持柔软而有弹性，乳房可自然活动。少数患者的包膜可能出现不同程度的变硬和挛缩。"
+      }
+    }
+  },
+  "rinoplastia": {
+    "title": "鼻整形术",
+    "subtitle": "自然且兼顾功能的面部和谐",
+    "description_p1": "鼻子是面部最重要的结构之一，其形态、比例和位置对面部和谐感有着重要影响。",
+    "description_p2": "自整形外科专科培训阶段起，佩雷斯医生就对鼻整形术怀有浓厚热情。这份志向促使他赴美国深造，师从两位鼻部手术的世界级权威：Dr. Eugene Tardy 与 Dr. Dean Toriumi（伊利诺伊大学）。凭借25年以上的经验和2000余例鼻整形术，佩雷斯医生建立了一套以美学和谐、功能性和自然感为核心的综合手术理念。",
+    "video_label": "鼻整形术",
+    "video_sublabel": "Dr. Andrés Pérez",
+    "integral_focus_title": "整体理念",
+    "integral_focus_subtitle": "不止于鼻子：整体面部和谐",
+    "integral_focus_desc": "面部分析不局限于鼻子。佩雷斯医生会进行全面的面部评估，涵盖下巴和嘴唇等关键部位，因为这些区域对整体美学平衡至关重要。通过细致评估，制定个性化手术方案，提升面部和谐。",
+    "respiratory_function_title": "呼吸功能",
+    "respiratory_function_subtitle": "美丽，也要呼吸顺畅。",
+    "respiratory_function_desc": "鼻子的主要功能是让空气顺畅进入肺部。许多前来咨询佩雷斯医生的患者存在鼻中隔偏曲、鼻甲肥大或其他解剖异常所致的呼吸困难。他的手术技术不仅能改善鼻部外观，还能矫正这些功能问题，确保呼吸通畅。",
+    "naturalness_title": "自然感",
+    "naturalness_subtitle": "只做提升，不做改造。",
+    "naturalness_desc": "在佩雷斯医生看来，好的鼻整形术并非彻底改变患者的容貌，而是凸显其天然之美。他的目标是获得和谐、均衡且持久的效果，不留明显痕迹，也不影响鼻部功能。每一次手术都着重自然地突出面部特点，不夸张。",
+    "technique_title": "佩雷斯医生的技术：保留式开放<br />鼻整形术",
+    "technique_desc": "他的大多数患者采用保留式开放鼻整形术，这是一种现代先进的方法，较传统技术有多重优势",
+    "technique_list_1": "<strong>• 保留解剖结构：</strong>尊重鼻部原有结构，只调整其形态或位置而不切除，降低长期美观或功能并发症的风险。",
+    "technique_list_2": "<strong>• 精准可视：</strong>开放技术可直接、清晰地观察鼻背、鼻尖、鼻中隔及其他内部结构，保证更高的手术精准度。",
+    "technique_list_3": "<strong>• 更对称、更持久：</strong>效果随时间推移更加稳定和谐。",
+    "technique_list_4": "<strong>• 全面矫正功能：</strong>该技术便于处理鼻甲问题、鼻中隔偏曲或鼻瓣功能障碍等呼吸问题。",
+    "technique_conclusion": "佩雷斯医生发展的这套技术符合现代鼻整形术的最高国际标准，以保留结构为先，获得安全、自然且功能良好的效果。",
+    "video_open_rhinoplasty_label": "开放式鼻整形术",
+    "video_preservation_label": "保留式",
+    "candidates_title": "鼻整形术的理想人群",
+    "candidates_intro": "本手术适合：",
+    "candidate_1": "希望改善鼻子的形态、大小或比例，使面部更和谐的人群。",
+    "candidate_2": "因鼻中隔偏曲或鼻甲肥大等结构异常而鼻塞的患者。",
+    "candidate_3": "因外伤或既往鼻部手术而留有功能或外观后遗症者。",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多鼻整形术案例",
+    "testimonials_title": "患者评价",
+    "view_more_testimonials": "查看更多",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大鼻整形术｜隆鼻｜Dr. Andrés Pérez",
+    "meta_description": "超声骨刀与功能性鼻整形术专家。自然的效果，让面部更和谐。同时改善呼吸与鼻部外观。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉",
+        "answer": "鼻整形术在全身麻醉下进行，让患者更舒适、更安全。手术时间视病例复杂程度，约为1至3小时。"
+      },
+      "q2": {
+        "question": "术后应注意什么？",
+        "answer": "术后脸颊和下眼睑出现肿胀较为常见。为减轻肿胀，建议：• 最初几天仅以头部抬高的姿势睡眠 • 使用轻柔的冰敷 • 术后7天内避免剧烈运动和暴晒 • 对恢复过程保持耐心。"
+      },
+      "q3": {
+        "question": "建议在多大年龄进行？",
+        "answer": "待面部基本发育完成后即可进行鼻整形术，通常女性在16至17岁左右，男性在17至18岁左右。不过只要患者整体健康状况良好、对手术抱有合理期望，并无年龄上限。"
+      },
+      "q4": {
+        "question": "肿胀会持续多久？",
+        "answer": "大部分肿胀在一周至10天内消退，但少量肿胀可能持续数月。这种残余肿胀别人几乎看不出来，只有患者自己能察觉。为促进消肿，术后期间务必认真遵循医生的指导。"
+      },
+      "q5": {
+        "question": "鼻部手术的方式有何不同？",
+        "answer": "每个案例都是独特的，不同类型的鼻整形术可采用不同的手术方式。例如，可采用开放式（外部切口）或闭合式（内部切口）。方式的选择主要取决于每位患者具体的鼻部解剖及其美学目标。"
+      },
+      "q6": {
+        "question": "可以期待怎样的效果？",
+        "answer": "鼻整形术的效果总体是永久性的，并会随时间不断改善，大约在术后12至18个月完全定型。保持合理的期望很重要：虽然最终效果显著，但目标是打造与面部特征协调的鼻子，呈现自然而均衡的外观。"
+      },
+      "q7": {
+        "question": "术后建议",
+        "answer": "• 保持头部抬高，尤其是术后最初几天。 • 第一周内避免剧烈体力活动。 • 严格遵守所有医嘱，以获得最佳效果。 • 按时参加所有预约的复诊。"
+      },
+      "q8": {
+        "question": "完整的鼻整形术能带来什么效果？",
+        "answer": "大多数情况下，佩雷斯医生会实施功能性鼻整形术，不仅使外观更加和谐，还能改善呼吸功能，不会影响气道，相反，因为手术尊重鼻部功能，呼吸会更顺畅。"
+      }
+    }
+  },
+  "otoplastia": {
+    "title": "耳整形术：",
+    "subtitle": "美容耳部手术",
+    "description_p1": "耳整形术是一种用于矫正耳朵形态、大小或位置异常（无论先天或后天）的手术。其中最常见的是“招风耳”，即耳廓比正常情况更向外突出，与面部其余部分显得不成比例。",
+    "description_p2": "除了美观之外，耳整形术还具有重要的心理意义，对儿童尤其如此，可以帮助避免自卑或在学校被嘲笑的问题。因此建议在8至10岁进行，此时耳廓发育已基本完成。",
+    "technique_title": "佩雷斯医生的手术技术",
+    "technique_intro": "佩雷斯医生采用精细、安全而有效的技术，效果自然持久：手术通过隐藏在耳后的切口进行，确保瘢痕不可见。",
+    "technique_step1": "重塑耳廓软骨以矫正过度外突，并以永久缝线使耳朵贴近颅骨，恢复和谐的位置。",
+    "technique_step2": "效果尊重耳朵的天然弧度，最终外观完全自然、美观。",
+    "technique_step3": "采用可吸收缝线缝合，无需拆线。",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多耳整形术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大耳整形术｜耳部手术｜Dr. Andrés Pérez",
+    "meta_description": "通过耳整形术矫正招风耳。适合儿童和成人的安全手术。提升自信，改善面部和谐。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉",
+        "answer": "12岁以下患者建议在全身麻醉下手术，更舒适安全。<br />青少年和成人可采用局部麻醉加镇静。"
+      },
+      "q2": {
+        "question": "术后与恢复",
+        "answer": "术后会在头部包裹一层柔软的绷带，保护耳朵并控制肿胀。绷带于术后2至3天拆除。<br /><strong>术后建议：</strong><br />• 以半坐姿势（30°）睡眠，以利消肿。<br />• 最初15天内避免接触性体育活动。<br />• 认真遵循佩雷斯医生的指导，确保最佳恢复。"
+      },
+      "q3": {
+        "question": "我何时可以恢复日常活动？",
+        "answer": "大多数患者在术后第三或第四天即可恢复日常生活。"
+      }
+    }
+  },
+  "mentoplastia": {
+    "title": "下巴整形术",
+    "description": "均衡的下颌轮廓是面部美学和谐的关键，男女皆然。下巴整形术可塑造下巴的突出度和轮廓线条，不仅显著改善面部侧貌，也能改善颈部外观。",
+    "technique_title": "佩雷斯医生的技术",
+    "technique_intro": "佩雷斯医生通过置入硅橡胶（柔软硅胶）假体完成手术，假体专为适配每位患者的解剖结构而设计。他的理念是打造自然、安全而持久的效果。",
+    "technique_step1": "<strong>隐蔽的外部切口：</strong>他偏好通过位于下巴下方天然皮肤皱褶、紧邻颈部处的小切口进行手术。这一位置瘢痕愈合良好，并将并发症风险降到最低。",
+    "technique_step2": "<strong>个性化解剖型假体：</strong>佩雷斯医生使用带侧翼延伸的假体，确保与下颌轮廓完美融合，避免假体日后显形或可被触及。",
+    "technique_step3": "<strong>避免口内入路，</strong>因为接触唾液可能增加感染风险。",
+    "candidates_title": "下巴整形术的理想人群",
+    "candidates_desc": "下巴整形术适合下巴偏小或后缩的患者，这会影响面部平衡，尤其是与鼻子的关系。这种情况通常与遗传有关，待面部发育完成后（一般在青春期末）即可矫正。",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多下巴整形术案例",
+    "view_more_cases_short": "查看更多案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大下巴整形术｜下巴手术｜Dr. Andrés Pérez",
+    "meta_description": "通过下巴假体改善侧貌，塑造下颌轮廓。效果自然和谐。欢迎预约评估。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉与联合手术",
+        "answer": "• 若单独进行，下巴整形术可在局部麻醉加镇静下完成。 • 常与鼻整形术联合进行，一次手术即可全面改善面部侧貌。"
+      },
+      "q2": {
+        "question": "下巴假体能维持多久？",
+        "answer": "如今使用的硅橡胶假体生物相容性高、性状稳定，除特殊情况外，无需随时间更换。"
+      },
+      "q3": {
+        "question": "还有其他手术选择吗？",
+        "answer": "有。对于下巴极度后缩的患者，可能需要采用滑动式颏成形术：进行可控的截骨，将骨块向前推进，并以钛微型钢板固定。"
+      }
+    }
+  },
+  "bichectomia": {
+    "title": "颊脂垫切除术 <br /> 去除颊部脂肪",
+    "subtitle": "更清晰、更和谐的面部轮廓",
+    "description_p1": "颊脂垫（Bichat脂肪垫）是位于脸颊内侧的脂肪堆积，根据大小不同，为面颊增添饱满度。部分患者的这种丰盈会使面部显得圆润、轮廓不分明。",
+    "description_p2": "颊脂垫切除术是一种微创手术，通过切除部分脂肪垫，使面部更纤细、线条更精致，颧骨区域更有轮廓感。",
+    "technique_title": "佩雷斯医生的个性化技术",
+    "technique_intro": "凭借25年以上的经验，佩雷斯医生以保守且极具美感的理念实施这一手术，始终注重长期的面部和谐。其技术特点包括：",
+    "technique_step1": "在口腔内做一个小切口，确保没有可见瘢痕。",
+    "technique_step2": "对颊脂垫进行部分、可控的切除，避免切除过度，以免日后出现凹陷或显老。",
+    "technique_step3": "使用可吸收缝线，有利于恢复，无需拆线。",
+    "candidates_title": "颊脂垫切除术的理想人群",
+    "candidates_intro": "本手术适合：",
+    "candidate_1": "脸型圆润或脸颊突出、希望面部更有立体感的患者。",
+    "candidate_2": "希望突显颧骨、勾勒面部轮廓的人群。",
+    "candidate_3": "年满18岁、面部骨骼发育完成者。",
+    "decision_title": "基于专业判断与经验的决定",
+    "decision_desc": "佩雷斯医生强调，术前须经专业评估，判断是否真正需要颊脂垫切除术。许多患者要求做此手术，但并不是理想人选，因此坦诚而细致的评估是获得自然和谐效果的关键。",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大颊脂垫切除术｜瘦脸｜Dr. Andrés Pérez",
+    "meta_description": "通过颊脂垫切除术突显颧骨、让脸型更精致。快速安全，无可见瘢痕，效果自然。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉与手术时长",
+        "answer": "本手术通常在局部麻醉加镇静下进行，每次约30至45分钟，恢复迅速，无需住院。"
+      },
+      "q2": {
+        "question": "术后与恢复",
+        "answer": "最初几天脸颊出现中度肿胀较为常见，并会逐渐减轻。<br /><strong>佩雷斯医生为最佳恢复提出的建议：</strong><br />• 保持半坐姿势（30度），尤其在休息时，以减轻肿胀。<br />• 最初48小时内对脸颊局部冷敷。<br />• 最初5天内使用抗菌漱口水漱口，保持清洁，预防感染。"
+      }
+    }
+  },
+  "lifting_hamaca_mejilla_cuello": {
+    "title": "面颊与颈部吊床式面部提升术",
+    "subtitle": "面部吊床：认识面颊与颈部的衰老",
+    "description_p1": "面部软组织，尤其是面颊和颈部的结构，就像一张天然的吊床，由多个解剖固定点悬挂，横跨整个面部。这张“面部吊床”在医学上称为SMAS（浅表肌肉腱膜系统），由脂肪、面部肌肉和纤维筋膜层构成，外层覆盖皮肤。",
+    "description_p2": "随着年龄增长，这一面部支撑系统会自然衰退：皮肤失去弹性，脂肪间隔移位，韧带松弛。于是这张吊床逐渐松垂下坠，组织不断下垂。",
+    "description_p3": "这些变化不仅改变外貌，也破坏面部的美学平衡，使年轻面容应有的轮廓线条与紧致感逐渐消失。",
+    "description_p4": "理解这一解剖规律，是提供有效年轻化方案的关键。由Dr. Andrés Pérez Nieto研发的面颊与颈部吊床式面部提升术等先进术式，正是为了从深层基底重新定位并收紧这张组织网，自然而持久地恢复面部的张力与和谐。",
+    "video_hammock_effect": "吊床效应",
+    "technique_title": "我们的面颊与颈部吊床式面部提升术",
+    "technique_question": "何时适合考虑面颊与颈部吊床式面部提升术？",
+    "technique_intro": "面部衰老的迹象是逐渐出现的，出现时间并不只取决于实际年龄。遗传、生活方式、日晒、饮食、压力以及吸烟等习惯，都会显著影响面部衰老的速度和方式。",
+    "technique_desc": "由Dr. Andrés Pérez Nieto研发的面颊与颈部吊床式面部提升术，尤其适合因深层软组织松弛下垂而出现面部及颈部轮廓明显模糊的患者。",
+    "technique_signs": "以下是提示您可能适合该手术的最常见迹象：",
+    "sign_1": "面部轮廓丧失：面颊下移，中面部失去支撑，显得疲惫，法令纹更明显，下颌线消失（俗称“嘴边肉”）。",
+    "sign_2": "颈部线条不清、角度不明显：由于皮肤多余、颈阔肌松弛，侧面线条不够修长，并出现明显的条索或皱褶。",
+    "versatile_technique_title": "吊床式面部提升术：灵活多变的术式",
+    "versatile_technique_p1": "由Dr. Andrés Pérez Nieto研发的迷你吊床式提升术和扩展吊床式提升术，均基于久负盛名的深层平面技术，该技术被公认为面部年轻化手术中最先进、最有效的方法之一。",
+    "versatile_technique_p2": "与只拉紧皮肤的传统拉皮不同，深层平面技术作用于面部更深的层次：重新定位深层肌肉与组织，并松解限制其活动的韧带，不会在表面产生张力，效果更持久，外观完全自然。",
+    "variant_title": "哪种术式适合您？",
+    "mini_lifting_title": "迷你吊床式提升术（深层平面）",
+    "mini_lifting_desc": "适合较年轻，或面部与颈部轻中度松弛的患者。",
+    "mini_lifting_list_1": "✓ 切口短，隐藏于耳前。",
+    "mini_lifting_list_2": "✓ 微创深层组织复位。",
+    "mini_lifting_list_3": "✓ 恢复更快，疤痕几乎不可见。",
+    "mini_lifting_list_4": "✓ 适合追求细微而明显的改善、同时保持自然外观的求美者。",
+    "mini_lifting_footer": "该手术适合希望预防进一步衰老，或在不做大幅改变的前提下恢复面部清新感的人群。",
+    "extended_lifting_title": "扩展吊床式提升术（深层平面）",
+    "extended_lifting_desc": "专为衰老程度较重、松弛明显的患者设计。",
+    "extended_lifting_list_1": "✓ 切口位于耳前和耳后，操作视野更宽。",
+    "extended_lifting_list_2": "✓ 可全面重新定位面颊、下颌和颈部。",
+    "extended_lifting_list_3": "✓ 可加做颏下切口（下巴下方），去除局部脂肪、矫正颈部条索并重塑颈部角度。",
+    "extended_lifting_list_4": "✓ 效果更显著，同时始终保留面部自然的表情。",
+    "extended_lifting_footer": "该术式为希望深层、和谐地重塑面部结构的人群提供全面而有效的解决方案。",
+    "why_deep_plane_title": "为什么选择深层平面技术？",
+    "why_deep_plane_desc": "两种术式相比传统拉皮都有显著优势：",
+    "benefit_1": "效果持久自然",
+    "benefit_2": "不会有“绷紧感”，面部不僵硬",
+    "benefit_3": "保留患者的个人特征与表情",
+    "benefit_4": "面部特征变形风险低",
+    "why_deep_plane_footer": "对于追求高水准面部年轻化、效果明显而不张扬的人来说，这些术式先进、安全且量身定制。",
+    "invisible_incisions_title": "几乎无痕的切口",
+    "invisible_incisions_desc": "佩雷斯医生在设计和实施吊床式提升术的切口时，会将其完全隐藏在耳朵的沟壑与弧线之中，肉眼几乎难以察觉。通常2个月后，这些切口就几乎看不出来了。",
+    "results_title": "我们的卓越成果",
+    "view_more_results": "查看更多面颊与颈部吊床式面部提升术案例",
+    "testimonials_title": "患者评价",
+    "faq_title": "常见问题",
+    "postop_recommendations_btn": "术后注意事项",
+    "meta_title": "面颊与颈部吊床式面部提升术 | Dr. Andrés Pérez",
+    "meta_description": "先进的深层平面技术，实现面部年轻化。效果自然持久，重现清晰的面部与颈部轮廓。",
+    "faqs": {
+      "q1": {
+        "question": "吊床式面部提升术与其他面部年轻化技术有何不同？",
+        "answer": "吊床式面部提升术基于深层平面技术，这是面部外科中最先进的技术之一。与只拉紧皮肤的传统拉皮不同，该技术作用于深层，重新定位深层肌肉与组织，使年轻化效果更全面、自然、持久，不会产生表面张力或不自然的外观。"
+      },
+      "q2": {
+        "question": "我适合做迷你提升术还是扩展吊床式提升术？",
+        "answer": "选择取决于面部衰老程度和个人面部结构：• 迷你吊床式提升术适合较年轻，或有轻中度松弛的患者。• 扩展吊床式提升术适合衰老迹象更明显、面颊、下颌和颈部有明显松垂的患者。佩雷斯医生会进行个性化评估，为您确定最合适的术式。"
+      },
+      "q3": {
+        "question": "与其他技术相比，深层平面技术有哪些优势？",
+        "answer": "与传统方法相比，深层平面技术有多项优势：• 从深层基底发力，持久性出色。• 避免“拉扯脸”效应。• 保留自然的面部表情。• 效果更持久、更和谐。• 降低面部特征变形的风险。"
+      },
+      "q4": {
+        "question": "切口在哪里？疤痕明显吗？",
+        "answer": "切口经过精心设计，尽量减少可见度：• 迷你提升术的切口位于耳前。• 扩展提升术会增加耳后切口，部分情况下还有下巴下方的小切口。• 切口沿皮肤自然皱褶或发际线走行，因此疤痕通常非常隐蔽，随时间推移几乎无法察觉。"
+      },
+      "q5": {
+        "question": "吊床式面部提升术的效果能维持多久？",
+        "answer": "得益于深层平面技术的深度与精准，吊床式面部提升术的效果可维持10至15年，具体取决于以下因素：• 遗传• 皮肤类型与质量• 生活方式（饮食、护理、日晒等）它是面部美容外科中效果最持久、最稳定的年轻化技术之一。"
+      },
+      "q6": {
+        "question": "术后会有什么感觉？",
+        "answer": "术后头几天出现轻至中度不适属于正常现象，例如：• 治疗区域肿胀• 轻微瘀青，尤其是颈部和切口周围• 暂时的紧绷感佩雷斯医生及其团队会为您提供清晰、个性化的术后指导，并持续跟进，确保您安全、舒适、有效地恢复。"
+      }
+    }
+  },
+  "contact_page": {
+    "meta_title": "联系我们 | Dr. Andrés Pérez Nieto",
+    "meta_description": "联系我们预约咨询。哥伦比亚波哥大面部与身体整形外科。",
+    "hero_title": "我们随时为您服务",
+    "hero_subtitle": "预约您的专属咨询，了解我们如何帮助您实现心中所愿",
+    "form_title": "给我们留言",
+    "form_subtitle": "我们将在24小时内回复您",
+    "form_name": "姓名",
+    "form_name_placeholder": "例如：张伟",
+    "form_email": "电子邮箱",
+    "form_email_placeholder": "your@email.com",
+    "form_phone": "电话（选填）",
+    "form_phone_placeholder": "+1 555 123 4567",
+    "form_subject": "主题",
+    "form_subject_placeholder": "请选择咨询事项",
+    "form_message": "留言内容",
+    "form_message_placeholder": "请告诉我们您需要什么帮助……",
+    "subject_consultation": "手术咨询",
+    "subject_appointment": "预约就诊",
+    "subject_followup": "术后随访",
+    "subject_international": "海外患者",
+    "subject_other": "其他",
+    "submit_button": "发送留言",
+    "submitting": "发送中……",
+    "success_title": "留言已发送！",
+    "success_message": "感谢您与我们联系，我们会尽快回复。",
+    "error_title": "发送失败",
+    "error_message": "请重试，或通过WhatsApp联系我们。",
+    "info_title": "联系方式",
+    "office_hours": "门诊时间",
+    "hours_weekdays": "周一至周五：上午8:00 - 下午6:00",
+    "hours_saturday": "周六：上午9:00 - 下午1:00",
+    "hours_sunday": "周日：休息",
+    "phone_label": "电话",
+    "email_label": "邮箱",
+    "address_label": "地址",
+    "whatsapp_label": "WhatsApp",
+    "social_title": "关注我们",
+    "map_title": "找到我们",
+    "cta_title": "想直接沟通？",
+    "cta_subtitle": "立即通过WhatsApp与我们聊天",
+    "cta_button": "打开WhatsApp",
+    "validation_name_required": "请填写姓名",
+    "validation_email_required": "请填写邮箱",
+    "validation_email_invalid": "请输入有效的邮箱地址",
+    "validation_message_required": "请填写留言内容",
+    "validation_message_min": "留言内容至少需10个字符"
+  },
+  "ui": {
+    "loading": "加载中...",
+    "loading_procedures": "正在加载手术项目...",
+    "loading_gallery": "正在加载图库...",
+    "loading_testimonials": "正在加载患者评价...",
+    "loading_accreditations": "正在加载资质认证...",
+    "loading_services": "正在加载服务项目...",
+    "menu_title": "菜单",
+    "logo_alt": "Dr. Andrés Pérez Nieto - 整形外科医生"
+  },
+  "metadata": {
+    "title": "Dr. Andrés Pérez Nieto | 哥伦比亚波哥大整形外科医生 | 深层平面面部提升术",
+    "description": "哥伦比亚波哥大认证整形外科医生，专长吊床式面部提升术（深层平面）、鼻整形术与面部年轻化。30余年经验，效果自然。欢迎预约咨询。"
+  },
+  "lipofilling_celulas_madre": {
+    "title_part1": "脂肪填充",
+    "title_part2": "干细胞",
+    "intro_p1": "如果您希望逆转面部衰老迹象，重现面容的丰盈与光泽，干细胞注射是佩雷斯医生为您提供的一种出色而可靠的选择。",
+    "intro_p2": "提到干细胞，许多人首先想到的是来自脐带或骨髓的细胞。如今，我们也可以从自身脂肪中获取干细胞。",
+    "intro_p3": "因此，佩雷斯医生将干细胞脂肪填充引入其面部年轻化技术中，该术式使用的是经超纯化脂肪后获得的干细胞。",
+    "intro_p4": "佩雷斯医生认为，除了提升和悬吊已经下垂的面部软组织之外，恢复适度的面部容积同样非常重要，这会让面容显得更年轻、更迷人。",
+    "video_title": "脂肪填充",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "types_title_1": "佩雷斯医生采用的",
+    "types_title_2": "脂肪填充类型",
+    "types_intro": "得益于先进技术，面部脂肪移植已取得长足发展，可根据每位患者的具体需求定制治疗。Dr. Andrés Pérez 采用两种高度专业化的方式：MicroFat 和 NanoFat，两者均经超纯化处理，以确保安全、有效和自然的效果。",
+    "microfat_title": "Microfat",
+    "microfat_desc": "MicroFat 技术是通过精细微型套管注射纯化后的脂肪。",
+    "microfat_point_1": "尤其适用于因衰老而失去容积的面部区域，如颧骨、面颊或下颌区域。",
+    "microfat_point_2": "也可用于填充较深的沟纹和表情纹，如法令纹和眉间纹。",
+    "microfat_point_3": "矫正效果持久，质感柔软自然。",
+    "nanofat_title": "Nanofat",
+    "nanofat_desc": "NanoFat 技术可将富含干细胞和生长因子的液态脂肪成分注入皮肤内，具有强效的再生作用。",
+    "nanofat_point_1": "采用超细针头注射，可处理娇嫩而表浅的部位。",
+    "nanofat_point_2": "非常适合改善肤质，处理细纹、痤疮疤痕以及有明显衰老迹象的区域。",
+    "nanofat_point_3": "同时具有焕肤功效，可提亮肤色、增加弹性，使肤质更均匀。",
+    "types_conclusion": "两种技术可在同一次手术中联合使用，从容积和肤质两方面实现全面的面部年轻化，效果自然持久。",
+    "technique_title": "佩雷斯医生的技术细节",
+    "technique_intro": "面部脂肪移植是一种先进而自然的年轻化技术，利用患者自身脂肪恢复容积并改善肤质。Dr. Andrés Pérez 采用严谨且高度专业化的流程，确保效果安全、持久、协调美观。整个过程分为三个主要阶段：",
+    "step_1_title": "1. 脂肪抽取",
+    "step_1_desc": "从腹部或大腿内侧等天然脂肪较多的供区谨慎取脂。采用极细的微型套管，使取脂过程轻柔精准，不对组织造成不必要的创伤。",
+    "step_2_title": "2. 先进的脂肪纯化",
+    "step_2_desc": "脂肪抽取后需经过严格纯化，以确保其最佳品质和存活率。佩雷斯医生运用离心、过滤和沉淀等技术，去除杂质、多余液体和油性残留物。根据治疗目标，可再经乳化和精细处理，制备 MicroFat（用于恢复容积）或 NanoFat（最适合改善肤质）。",
+    "step_3_title": "3. 精准面部注射",
+    "step_3_desc": "最后，将纯化后的脂肪注射到事先评估好的面部特定区域，如颧骨、法令纹、黑眼圈或下颌区域。注射使用微型套管或超细针头，分布均匀可控，确保效果自然、无凹凸不平。该术式不仅能找回随时间流失的容积，还能借助脂肪中干细胞的再生特性改善肤质。",
+    "candidates_title": "干细胞脂肪填充适合人群",
+    "candidate_1": "因面部衰老而导致部分区域容积流失，显得苍老、缺乏美感的患者。",
+    "candidate_2": "部分20至40岁的年轻患者，可能因遗传原因在泪沟等特定区域出现容积流失。",
+    "candidate_3": "出于美学考虑，希望增加颧骨、嘴唇或下巴等面部区域丰满度的年轻患者。",
+    "candidate_4": "对于因意外或既往手术不当而出现畸形或容积流失的患者，这是极佳的选择。",
+    "advantages_title": "脂肪填充的优势",
+    "advantage_1": "该术式使用取自患者自身的超纯化脂肪细胞，可避免合成填充剂可能引起的排异或过敏反应。",
+    "advantage_2": "脂肪细胞取自患者自身脂肪，可根据个人情况按需使用。",
+    "advantage_3": "由于脂肪填充可注入大量干细胞，效果比合成填充剂更稳定持久。",
+    "advantage_4": "除了提供脂肪细胞和干细胞外，脂肪填充还带来生长因子，可促进皮肤胶原蛋白和弹性蛋白的生成。",
+    "comparison_lipofilling_title": "干细胞脂肪填充",
+    "comparison_fillers_title": "合成填充剂",
+    "comparison_vs": "对比",
+    "comparison_items": {
+      "item_1_lipo": "患者自体脂肪（天然）",
+      "item_1_criteria": "材料来源",
+      "item_1_filler": "合成或可吸收物质",
+      "item_2_lipo": "有，再生潜力强",
+      "item_2_criteria": "是否含干细胞",
+      "item_2_filler": "无，仅有填充作用",
+      "item_3_lipo": "持续时间长（数年，部分情况可永久）",
+      "item_3_criteria": "效果持续时间",
+      "item_3_filler": "暂时性（平均6至18个月）",
+      "item_4_lipo": "改善质地、弹性和光泽",
+      "item_4_criteria": "对肤质的影响",
+      "item_4_filler": "对皮肤无再生作用",
+      "item_5_lipo": "全脸、颈部、双手、疤痕等",
+      "item_5_criteria": "可治疗部位",
+      "item_5_filler": "主要为面部（特定区域）",
+      "item_6_lipo": "极低（自身组织）",
+      "item_6_criteria": "排异风险",
+      "item_6_filler": "合成成分可能引起炎症或反应",
+      "item_7_lipo": "更经济，无需频繁注射",
+      "item_7_criteria": "长期费用",
+      "item_7_filler": "需多次注射，长期费用较高",
+      "item_8_lipo": "需吸脂并在手术室进行",
+      "item_8_criteria": "手术方式",
+      "item_8_filler": "诊室注射，微创",
+      "item_9_lipo": "外观完全自然协调",
+      "item_9_criteria": "美学效果",
+      "item_9_filler": "部分情况下可能显得不自然"
+    },
+    "results_title": "我们的出色成果",
+    "view_more_cases": "查看更多干细胞脂肪填充案例",
+    "testimonials_title": "患者评价",
+    "view_more_testimonials": "查看更多",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大面部脂肪填充｜干细胞｜Dr. Andrés Pérez",
+    "meta_description": "用自己的脂肪焕新面容。干细胞脂肪填充，自然丰盈并改善肤质。Dr. Andrés Pérez。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式",
+        "answer": "通常采用局部麻醉联合镇静。"
+      },
+      "q2": {
+        "question": "面部脂肪移植的效果能维持多久？",
+        "answer": "得益于 Dr. Andrés Pérez 采用的先进取脂和纯化技术，脂肪填充的效果可以非常持久，甚至永久。移植的富含干细胞的脂肪不仅起到填充作用，还会逐渐融合，并随时间推移不断改善肤质。"
+      },
+      "q3": {
+        "question": "手术可以重复进行吗？",
+        "answer": "可以。该手术安全，可重复进行。建议至少间隔12个月再做下一次，因为在此期间干细胞已生成新的微血管，为再次注射优化了环境，并提升整体效果。"
+      },
+      "q4": {
+        "question": "多久能看到最终效果？",
+        "answer": "脂肪移植的效果是逐步显现的。虽然最初几周即可看到改善，但完整效果要在随后的几个月才会呈现，因为干细胞会促进组织再生、改善皮肤质地，并促进天然胶原蛋白生成。"
+      },
+      "q5": {
+        "question": "面部脂肪填充可以治疗哪些部位？",
+        "answer": "脂肪移植可用于面部多个部位：颧骨、法令纹、泪沟、下巴、下颌线和嘴唇等。此外，NanoFat 尤其适合改善细纹、痤疮疤痕和整体肤质。"
+      },
+      "q6": {
+        "question": "脂肪填充能取代合成填充剂吗？",
+        "answer": "在许多情况下可以。脂肪填充效果更自然持久，没有合成物质可能带来的排异风险。此外，由于含有干细胞，它还具有传统填充剂所没有的再生益处。"
+      }
+    }
+  },
+  "galeria_faciales": {
+    "title": "面部项目",
+    "subtitle": "自然蜕变，绽放您的美",
+    "back_to_gallery": "返回案例库",
+    "available_cases": "个可查看案例",
+    "view_clinical_cases": "查看临床案例",
+    "blefaroplastia_title": "眼睑整形术",
+    "blefaroplastia_desc": "眼周年轻化",
+    "rinoplastia_title": "鼻整形术",
+    "rinoplastia_desc": "鼻部和谐塑形",
+    "lifting_hamaca_title": "吊床式面部提升术",
+    "lifting_hamaca_desc": "全面部年轻化",
+    "lipofilling_title": "干细胞脂肪填充",
+    "lipofilling_desc": "自然年轻化",
+    "lip_lift_title": "上唇提升术",
+    "lip_lift_desc": "唇部提升",
+    "elevacion_cejas_title": "眉部提升术",
+    "elevacion_cejas_desc": "眉部年轻化",
+    "mentoplastia_title": "下巴整形术",
+    "mentoplastia_desc": "下巴年轻化",
+    "otoplastia_title": "耳整形术",
+    "otoplastia_desc": "招风耳矫正",
+    "meta_title": "面部案例库｜Dr. Andrés Pérez",
+    "meta_description": "面部手术效果：鼻整形术、眼睑整形术、面部提升术等。"
+  },
+  "galeria_corporales": {
+    "title": "身体项目",
+    "subtitle": "身形蜕变，成果卓越",
+    "back_to_gallery": "返回案例库",
+    "cases_label": "个案例",
+    "results_label": "个效果",
+    "view_clinical_cases": "查看临床案例",
+    "abdominoplastia_title": "腹部整形术",
+    "abdominoplastia_desc": "高清腹部塑形",
+    "lipoescultura_title": "吸脂塑形术",
+    "lipoescultura_desc": "全身综合塑形",
+    "mamoplastia_aumento_title": "隆胸术",
+    "mamoplastia_aumento_desc": "假体隆胸",
+    "mamoplastia_reduccion_title": "乳房缩小术",
+    "mamoplastia_reduccion_desc": "缩小乳房，更舒适轻盈",
+    "explantacion_mamaria_title": "乳房假体取出术",
+    "explantacion_mamaria_desc": "取出乳房假体，可同时进行组织重建",
+    "pexia_title": "乳房上提术",
+    "pexia_desc": "不使用假体的乳房提升",
+    "meta_title": "身体案例库｜Dr. Andrés Pérez",
+    "meta_description": "身体手术效果：吸脂塑形术、腹部整形术、乳房整形术等。"
+  },
+  "lip_lift": {
+    "title": "上唇提升术",
+    "subtitle": "上唇提升术",
+    "description": "让您的表情更年轻，拥有更和谐、<br className=\"hidden sm:block\" />更迷人的双唇",
+    "intro_text": "谈到面部年轻化，嘴唇、眼睑甚至下巴等部位常常被忽略。然而，嘴唇及其周围区域是面部美学的关键要素。在佩雷斯医生看来，嘴唇是我们最重要表情的框架：微笑、说话和亲吻。他的工作以追求和谐与自然为基础，深知每位患者都有独特的解剖特征，需要量身定制的尺度与技术，来完善她们的魅力。",
+    "why_changes_title": "为什么嘴唇会随 <br /> 时间变化？",
+    "why_changes_intro": "多年以后——无论是遗传原因还是自然衰老——嘴唇都会出现明显的变化：",
+    "change_1": "上唇逐渐下移，鼻底到唇缘的距离变长，显得苍老，表情也变得黯淡。",
+    "change_2": "唇部的立体感与丰盈度下降，尤其是上唇，使嘴唇显得更薄、轮廓不清。",
+    "change_3": "下唇也可能失去紧致度与立体感，打破嘴部天然的平衡。",
+    "changes_conclusion": "这些变化不仅影响微笑的和谐，也影响他人对面部年轻与活力的整体印象。",
+    "technique_title": "佩雷斯医生的技术细节",
+    "technique_subtitle": "每一台手术都追求精准、自然与和谐",
+    "technique_intro": "佩雷斯医生采用精细的个性化技术实施上唇提升术，力求效果自然持久，不留明显痕迹。",
+    "technique_point_1": "• 手术从鼻翼与鼻底之间的天然皱褶处精准切开，使疤痕得以完全隐藏。",
+    "technique_point_2": "• 皮肤切除的设计呈细长的“胡须”形，并根据每位患者的比例精心调整。",
+    "technique_point_3": "• 上提时左右对称、精准到位，确保与面部其他部分达到完美的美学平衡。",
+    "technique_point_4": "• 切除的皮肤量依据每位患者的解剖特点专门计算，确保效果和谐、年轻而自然。",
+    "lipofilling_title": "干细胞脂肪填充唇部",
+    "lipofilling_subtitle_bold": "利用自身资源，恢复丰盈与年轻",
+    "lipofilling_subtitle": "作为上唇提升术的理想补充，佩雷斯医生常规会配合干细胞脂肪填充，这是一种先进技术，可让嘴唇恢复自然丰盈，并淡化衰老迹象。",
+    "lipofilling_point_1": "该手术是将提取自患者自身、经过纯化且富含干细胞的脂肪，注射到唇部组织中。",
+    "lipofilling_point_2": "由于使用自体组织，不存在排异或不良反应的风险。",
+    "lipofilling_point_3": "干细胞不仅有助于恢复丰盈度，还能改善皮肤质量，让嘴唇自然保持水润。",
+    "lipofilling_point_4": "与常规填充剂相比，效果更自然、更持久。",
+    "lipofilling_conclusion": "精准的技术与全面的唇周年轻化理念，能够改变面部的表情。上唇提升术配合唇部脂肪填充，可以重获更年轻、更清新、更平衡的外观，同时不失自然",
+    "results_title": "我们的卓越成果",
+    "view_more_cases": "查看更多上唇提升术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大上唇提升术 | 上唇上提 | Dr. Andrés Pérez",
+    "meta_description": "通过上唇提升术让笑容更年轻。永久缩短上唇长度并增加丰盈度。效果自然。",
+    "faqs": {
+      "q1": {
+        "question": "上唇提升术是什么？",
+        "answer": "上唇提升术会改变唇形，永久性地缩短上唇的长度，露出更多牙龈，使鼻底与上唇缘之间的距离变小，从而呈现更年轻的外观。"
+      },
+      "q2": {
+        "question": "该手术有哪些好处？",
+        "answer": "恢复时间短，大多数患者1-2周后即可恢复正常社交活动。只要手术操作得当，效果永久且非常自然。"
+      },
+      "q3": {
+        "question": "手术会痛吗？",
+        "answer": "手术在局部麻醉下进行。术后不适感很轻，不影响基本日常生活，如有需要，用普通止痛药即可轻松缓解。"
+      },
+      "q4": {
+        "question": "多大年龄可以做上唇提升术？",
+        "answer": "18岁以上即可手术。无论年龄，上唇与鼻底距离较长的年轻患者都是理想人选。唇部丰盈度下降的中年患者同样可以从上唇提升术中获益。"
+      },
+      "q5": {
+        "question": "上唇提升术与面部填充有何区别？",
+        "answer": "上唇提升术可永久改变唇形与位置，缩短鼻子与上唇之间的距离。填充剂只有暂时的效果，而且只能增加丰盈度。"
+      },
+      "q6": {
+        "question": "与市售填充剂相比，干细胞脂肪填充有哪些优势？",
+        "answer": "脂肪填充使用患者自身的脂肪，效果更自然持久。此外，脂肪干细胞还能改善皮肤质量，带来水润感并自然促进再生，让外观更年轻。"
+      },
+      "q7": {
+        "question": "上唇提升术和脂肪填充的效果能维持多久？",
+        "answer": "上唇提升术是永久性的改变。脂肪填充的效果同样是永久的，但根据最初几周的情况，可能需要少量补充；强烈建议您尊重术后的变化，尤其是在评估正面效果时。"
+      }
+    }
+  },
+  "abdominoplastia": {
+    "title": "高清腹部整形术",
+    "subtitle": "重塑腹部，找回自信",
+    "description": "许多女性的腹部形态和外观会因多种因素发生明显变化，最常见的包括：",
+    "cause_1": "怀孕，以及由此引起的皮肤和腹部肌肉变化。",
+    "cause_2": "既往腹部手术留下明显疤痕，或影响美观。",
+    "cause_3": "体重大幅波动，导致皮肤松垂、紧致度下降。",
+    "intro_p2": "即使严格控制饮食、坚持锻炼或接受非侵入性美容治疗，很多情况下仍无法恢复腹部的紧致和线条，只能借助一劳永逸的手术方案。",
+    "candidates_title": "哪些人适合做腹部整形术？",
+    "candidates_intro": "许多女性的腹部形态和外观会因多种因素发生明显变化，最常见的包括：",
+    "candidate_1_title": "腹部皮肤松垂",
+    "candidate_1_desc": "存在多余皮肤，尤其是下腹部，通过饮食或运动无法改善。",
+    "candidate_2_title": "肌肉松弛",
+    "candidate_2_desc": "腹部肌肉变弱或分离（腹直肌分离），导致腹部隆起或缺乏紧实感。",
+    "candidate_3_title": "疤痕或外形缺陷",
+    "candidate_3_desc": "剖宫产、既往手术或大面积妊娠纹留下的明显难看的痕迹，破坏了腹部的自然形态。",
+    "technique_title": "佩雷斯医生的HD技术",
+    "technique_subtitle": "高精度效果的腹部整形术",
+    "technique_intro": "佩雷斯医生完善了高清（HD）腹部整形技术，效果远超传统的腹部吸脂术：不仅改善皮肤，还能让腹部和腰部的线条与轮廓更加精致。",
+    "technique_advantages_title": "佩雷斯医生HD技术的优势",
+    "advantage_1_title": "• 精准塑造腹部与腰线",
+    "advantage_1_desc": "与只切除多余皮肤的传统技术不同，高清腹部整形术包含全面的脂肪塑形，清除腹部和两侧不需要的脂肪堆积，使身体轮廓更清晰，效果更和谐自然。",
+    "advantage_2_title": "• 比基尼式切口，隐蔽美观",
+    "advantage_2_desc": "通过脂肪塑形减薄皮肤厚度，佩雷斯医生可将最终疤痕设计在很低的位置，紧贴耻骨上方，内衣或泳衣即可轻松遮盖。",
+    "advantage_3_title": "• 个性化的疤痕规划",
+    "advantage_3_desc": "每条切口都在术前根据患者的身体比例精心设计，确保疤痕对称，两侧不留多余皮肤。",
+    "advantage_4_title": "• 自然的肚脐，无可见疤痕",
+    "advantage_4_desc": "佩雷斯医生技术的一大优势是肚脐的美学重建。新的肚脐形态经过设计，疤痕完全隐藏在其内部，避免出现不自然或变形的肚脐。",
+    "advantage_5_title": "• “腹部束腹”式肌肉加固技术",
+    "advantage_5_desc": "作为手术的一部分，佩雷斯医生会对腹部肌肉壁进行折叠或重建，将因怀孕或体重增加而分离的腹直肌重新合拢。这不仅能让腹部更平坦，还能突出腰线，使身形更纤细、更有线条。",
+    "other_techniques_title": "佩雷斯医生还开展哪些腹部整形术式？",
+    "other_techniques_intro": "每位患者所需的手术类型并不相同。佩雷斯医生会在详细评估后选择最合适的术式，始终以安全和个性化的美学效果为先。",
+    "mini_tummy_tuck_title": "迷你腹部整形术",
+    "mini_tummy_tuck_desc": "适合皮肤松垂和松弛程度中等、且仅局限于下腹部的患者。",
+    "mini_tummy_tuck_point_1": "切口比传统术式短得多。",
+    "mini_tummy_tuck_point_2": "无需肚脐复位，恢复时间更短。",
+    "mini_tummy_tuck_point_3": "适合下腹有小“游泳圈”、难以通过饮食和运动消除的偏瘦人群。",
+    "results_title": "我们的卓越成果",
+    "view_more_cases": "查看更多腹部整形术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大腹部整形术 | 紧致腹部 | Dr. Andrés Pérez",
+    "meta_description": "通过腹部整形术获得平坦、有线条的腹部。去除多余皮肤和脂肪。效果自然安全。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉",
+        "answer": "手术在全身麻醉下进行，耗时约3小时。"
+      },
+      "q2": {
+        "question": "术后会有什么感觉？",
+        "answer": "术后第一周出现中度肿胀属于正常现象。在此期间，腹部可能比消肿后显得更肿。"
+      },
+      "q3": {
+        "question": "术后注意事项",
+        "answer": "• 术后头几天按照佩雷斯医生的指导保持适当的清洁，以利于消肿引流。<br />• 最初几周避免提重物。<br />• 按建议的时间持续穿戴塑身腹带，日夜均需穿戴。"
+      }
+    }
+  },
+  "elevacion_cola_cejas": {
+    "title": "眉尾提升",
+    "subtitle": "重塑上面部自然迷人的眉形轮廓",
+    "description_p1": "与面部其他区域一样，眉毛也会随着自然衰老而逐渐下垂。这一变化改变了眉毛原本的位置，并显著影响面部表情。",
+    "description_p2": "对女性而言，最明显的变化之一是眉毛修长的弧度逐渐消失，而这种弧度正是赋予面容女性气质与年轻感的关键。随着时间推移，眉毛趋于平直，严重时甚至向下倾斜，使人显得疲惫或忧伤。",
+    "vision_title": "佩雷斯医生的美学理念",
+    "vision_p1": "佩雷斯医生认为，眉毛的位置和形状是任何面部年轻化手术的关键要素。多年来，他深入研究了使眉毛在视觉上富有吸引力的特征及其变化，并将这些认识融入手术技术，以获得精致自然的效果。",
+    "vision_p2": "传统技术通常整体提拉眉毛，尤其是从额头中央进行悬吊；与之不同，佩雷斯医生避免采用可能造成表情不自然或永久惊讶神态的方法。",
+    "technique_title": "佩雷斯医生的技术细节",
+    "technique_subtitle": "细微调整，让眼神更和谐、更年轻",
+    "technique_desc": "佩雷斯医生认为，选择性提升眉尾是改善面部表情最有效、最美观的方式之一。与整体提拉眉毛的技术不同，他只重新调整眉毛外侧部分，保留面部的自然感，避免表情不自然或夸张。",
+    "benefits_title": "眉尾提升的益处：",
+    "benefit_1": "恢复眉毛自然协调的形状，使眉尾略高于眉头，柔化并美化眼神。",
+    "benefit_2": "减少上眼睑多余皮肤，使人显得更精神、更年轻。",
+    "benefit_3": "显著且持久地改善外眼角的表情纹，即“鱼尾纹”。",
+    "custom_techniques_title": "因人而异的定制技术",
+    "custom_techniques_intro": "佩雷斯医生为眉尾提升采用多种手术方式，并根据患者的解剖结构和期望选择最合适的一种。其中最常用的是：",
+    "short_temporal_title": "短颞部<br />提升",
+    "short_temporal_desc": "通过头皮内颞部的一个小切口进行，疤痕可完全隐藏。经此切口小心剥离眉毛周围的组织，然后提升并用高精度手术缝线固定。",
+    "short_temporal_point_1": "疤痕完全隐藏在头发内，不可见。",
+    "short_temporal_point_2": "恢复快，微创。",
+    "short_temporal_point_3": "效果自然协调，不改变面部表情。",
+    "extended_temporal_title": "扩展颞部<br />提升",
+    "extended_temporal_desc": "切口隐蔽地位于发际线内、鬓角上方。这一位置可使疤痕完全隐藏，恢复后不留明显痕迹。",
+    "extended_temporal_point_1": "精准切除外眼角多余皮肤，显著改善表情纹或鱼尾纹。",
+    "extended_temporal_point_2": "自然提升眼轮匝肌（眼睑周围）和眉毛，使眼神更开阔、协调、年轻。",
+    "extended_temporal_point_3": "同时改善面部上三分之一的轮廓。",
+    "extended_temporal_point_4": "可与面部提升术或眼睑整形术等其他手术联合进行。",
+    "extended_temporal_point_5": "恢复快，不会造成面部表情的不自然变化。",
+    "candidates_title": "眉尾提升适合人群",
+    "candidate_1": "眉毛下垂、失去正常形状和位置的患者。",
+    "candidate_2": "前来咨询眼睑整形术的患者，佩雷斯医生建议同时进行眉尾提升，以使上眼睑线条更清晰。",
+    "candidate_3": "外眼角鱼尾纹明显的患者。",
+    "results_title": "我们的出色成果",
+    "view_more_cases": "查看更多眉部提升案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大眉尾提升｜提眉｜Dr. Andrés Pérez",
+    "meta_description": "眉尾提升，焕新您的眼神。微创手术，让表情更清新、更年轻。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式",
+        "answer": "眉尾提升通常与眼睑整形术同时进行，因此采用局部麻醉联合镇静。"
+      },
+      "q2": {
+        "question": "术后会有什么情况？",
+        "answer": "颞部出现轻微肿胀属正常现象。很少出现淤青，但在某些情况下，因肿胀可能使眼部区域看起来略高于正常位置，几天后会完全消退。"
+      },
+      "q3": {
+        "question": "术后建议",
+        "answer": "建议保持45度半坐卧姿势，以利于消肿和手术部位愈合；并进行敷料湿敷，防止结痂粘连头发。"
+      },
+      "q4": {
+        "question": "之前打过肉毒素还能做手术吗？",
+        "answer": "可以。甚至之前注射过肉毒素，肌肉会更放松，手术操作也更容易。"
+      }
+    }
+  },
+  "galeria": {
+    "title": "案例分类",
+    "subtitle": "探索我们的成果",
+    "facial_procedures": "面部项目",
+    "body_procedures": "身体项目",
+    "testimonials": "患者见证",
+    "meta_title": "效果案例库｜Dr. Andrés Pérez",
+    "meta_description": "查看我们手术项目的术前术后效果。波哥大面部与身体整形外科。"
+  },
+  "explantacion_mamaria": {
+    "title": "乳房假体取出术",
+    "subtitle": "取出乳房假体，可同时进行组织重建",
+    "intro_p1": "越来越多的女性在世界各地选择乳房假体取出术，以恢复身体、情绪和外观上的舒适状态，原因可能是个人或医疗方面的，也可能只是觉得假体已不再属于自己。",
+    "intro_p2": "佩雷斯医生在乳房假体取出手术方面经验丰富，提供个体化方案，始终以每位患者的安全、美观和期望为先。",
+    "when_to_consider_title": "何时应考虑乳房假体取出术？",
+    "when_to_consider_intro": "患者选择取出乳房假体的原因有很多：",
+    "reason_1": "审美偏好或生活方式发生变化",
+    "reason_2": "出现包膜挛缩、破裂或假体移位等并发症",
+    "reason_3": "出现与ASIA综合征相关的症状，或假体带来的身体不适",
+    "reason_4": "胸部不适或有沉重感",
+    "reason_5": "希望恢复更自然的身体形象",
+    "types_title": "佩雷斯医生开展的取出术类型",
+    "types_intro": "根据具体情况，佩雷斯医生会选择不同的手术方式：",
+    "simple_explantation_title": "单纯假体取出",
+    "simple_explantation_desc": "经原植入切口取出乳房假体。适用于无包膜挛缩、周围组织无异常的情况。",
+    "capsulectomy_title": "假体取出合并部分或全部包膜切除",
+    "capsulectomy_desc": "对于出现包膜挛缩或其他症状的患者，在取出假体的同时，完整或部分切除假体周围形成的包膜。",
+    "pexia_title": "假体取出合并乳房上提术",
+    "pexia_desc": "当乳房组织失去紧致或明显下垂时，同期进行乳房上提术，使乳房提升并重塑为美观协调的形态。",
+    "technique_title": "佩雷斯医生的技术细节",
+    "technique_point_1": "• 每台手术都在面诊时精心规划，综合考虑胸部解剖结构、残留组织量和患者的目标。",
+    "technique_point_2": "• 出现包膜挛缩或疑似破裂时，进行整块全包膜切除，将假体与包膜一并完整取出。",
+    "technique_point_3": "• 必要时，结合利用患者自身乳腺组织的自然乳房重建技术，塑造出自然、比例协调的形态。",
+    "technique_point_4": "• 疤痕按美学标准设计，力求几乎不可见，并易于遮盖。",
+    "results_title": "我们的出色成果",
+    "view_more_cases": "查看更多乳房假体取出术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大乳房假体取出术｜假体取出｜Dr. Andrés Pérez",
+    "meta_description": "安全的乳房假体取出手术。与 Dr. Andrés Pérez 一起，重拾舒适与自然之美。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式和手术时长",
+        "answer": "乳房假体取出术在全身麻醉下进行。<br />手术时长视术式而定，约为1.5至3小时。"
+      },
+      "q2": {
+        "question": "术后会有什么情况？",
+        "answer": "• 肿胀与敏感：最初几天出现肿胀和压迫感属正常现象。<br />• 休息与术后护理：建议适度休息，并持续穿戴术后文胸以支撑组织。<br />• 手术引流管：部分情况下会留置引流管2至5天，以避免积液。<br />• 恢复工作：大多数患者在第4或第5天后可恢复轻度活动。<br />• 最终效果：乳房形态逐渐稳定，术后4至6周达到最终外观。"
+      },
+      "q3": {
+        "question": "我的乳房会恢复到隆胸前的形态吗？",
+        "answer": "不完全一样。最终形态取决于自身乳腺组织的量、皮肤弹性以及假体佩戴的时间。佩雷斯医生会在面诊时清楚说明可能的效果。"
+      },
+      "q4": {
+        "question": "是否一定需要同时做乳房上提？",
+        "answer": "不一定。在某些情况下，如果皮肤紧致度良好、容积充足，组织会自然回缩，无需上提。但若下垂明显，建议在同一次手术中进行上提，以获得更美观的效果。"
+      },
+      "q5": {
+        "question": "疤痕会怎样？",
+        "answer": "疤痕因所用术式而异。佩雷斯医生采用特定的缝合方法并精心选择切口位置，使疤痕尽可能不明显。只要护理得当，疤痕会随时间逐渐淡化。"
+      },
+      "q6": {
+        "question": "以后还可以再植入假体吗？",
+        "answer": "可以。如果患者日后有意愿，可以重新更换假体，并根据乳房组织的新状况调整手术方式。"
+      }
+    }
+  },
+  "liposuccion": {
+    "title": "吸脂术",
+    "subtitle": "身体雕塑吸脂",
+    "description": "身体雕塑吸脂已成为全球最受欢迎、需求最高的手术之一，男女皆宜。人的一生中，身体不同部位常会堆积脂肪，其成因包括：",
+    "factor_1": "体重变化",
+    "factor_2": "怀孕",
+    "factor_3": "衰老",
+    "factor_4": "久坐少动",
+    "intro_conclusion": "许多前来咨询佩雷斯医生的患者，已尝试过节食、运动或美容疗程等非手术方式，但身体曲线始终未见明显改善。此时，吸脂术提供了一种有效且持久的解决方案。",
+    "types_title": "佩雷斯医生采用的吸脂类型",
+    "types_intro": "目前有多种技术可助力脂肪抽取，并优化手术效果。其中最具代表性的包括：",
+    "type_1_title": "传统肿胀麻醉吸脂",
+    "type_1_desc": "这是最常用的技术。将含有局部麻醉药、肾上腺素和生理盐水的溶液注入目标区域，使组织膨胀，便于抽取脂肪并减少出血。",
+    "video_1_title": "传统吸脂",
+    "type_2_title": "VASER 技术",
+    "type_2_desc": "利用超声波将脂肪击碎并液化后再吸出。该技术尤其适合曾做过吸脂、组织较为纤维化的患者。",
+    "video_2_title": "Vaser 溶脂",
+    "type_3_title": "激光技术",
+    "type_3_desc": "与 VASER 技术类似，但以激光能量代替超声波来液化脂肪，在某些部位可获得更好的皮肤收紧效果。",
+    "technique_title": "佩雷斯医生的个性化技术",
+    "technique_desc": "Dr. Andrés Pérez 采用先进的吸脂技术，并根据患者个人情况和期望进行规划。技术目标主要包括：",
+    "technique_point_1": "• 在3个或更多层次精准处理脂肪，使塑形更精确、更协调。",
+    "technique_point_2": "• 采用先进技术，结合激光吸脂与超声波的各自特点，提升手术安全性。",
+    "technique_point_3": "• 呵护皮肤，采用高精度操作，在确保安全的前提下，塑造最自然有效的身体轮廓。",
+    "hd_title": "高清吸脂术（HD）",
+    "hd_desc_1": "这项先进技术通过吸脂与运动相结合的混合效果，凸显肌肉线条并雕刻特定身体部位。肌肉轮廓明显改善，腹部尤为突出。",
+    "hd_desc_2": "• 佩雷斯医生为大部分患者采用该技术，获得动感、美观且功能性极佳的效果。",
+    "results_title": "我们的出色成果",
+    "view_more_cases": "查看更多身体雕塑案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大吸脂术｜身体雕塑｜Dr. Andrés Pérez",
+    "meta_description": "吸脂塑造身形。去除局部脂肪，勾勒优美曲线。提供 VASER 和激光技术。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式和手术时长",
+        "answer": "吸脂术可在全身麻醉下进行，通常需要2至3小时，视治疗部位数量以及是否联合腹部整形术或脂肪移植等其他手术而定。"
+      },
+      "q2": {
+        "question": "术后会有什么情况？",
+        "answer": "术后最初几周，请保持健康的日常活动，避免任何剧烈运动。从术后第一天起尽早消肿，对获得更好的效果至关重要。"
+      },
+      "q3": {
+        "question": "术后需要注意什么？",
+        "answer": "建议采取佩雷斯医生推荐的简单措施，通常结合3至4种方法：<br />减轻肿胀：根据个人情况搭配使用相应设备，医生会视具体情况给出建议。<br />需持续穿戴塑身衣，至少6周，以帮助控制肿胀、塑造身形并优化效果。"
+      },
+      "q4": {
+        "question": "效果能长期保持吗？",
+        "answer": "可以，前提是患者保持体重和健康的生活习惯。吸脂术能有效去除脂肪，但需要配合：<br />• 均衡饮食<br />• 规律运动<br />• 稳定体重<br />若缺乏这些习惯，脂肪仍可能随时间重新堆积。"
+      }
+    }
+  },
+  "mamoplastia_reduccion": {
+    "title": "乳房缩小术：",
+    "subtitle": "乳房过大下垂：影响生活质量的问题",
+    "description_p1": "对许多女性而言，乳房过大且下垂（乳房下垂）不仅是美观上的困扰，更会严重影响生活质量。这种情况会妨碍体育活动，限制某些服装的选择，并给日常生活带来不适。",
+    "description_p2": "除了功能性的不适，胸部过重还可能引发一系列健康问题，包括：",
+    "problem_1": "• 慢性背痛、颈痛和头痛。",
+    "problem_2": "• 脊柱逐渐变形。",
+    "problem_3": "• 因摩擦和持续潮湿，乳房下方皮肤出现刺激和感染。",
+    "description_p3": "面对这种情况，许多患者会考虑通过医疗或手术方式，找回舒适、活动自如与身心健康。",
+    "technique_title": "佩雷斯医生的技术详解",
+    "technique_intro": "乳房缩小术有多种手术技术，选择取决于多项个体因素，佩雷斯医生会为每位患者仔细评估。这些因素包括乳房大小与形态、皮肤质量、下垂程度以及患者的美学期望。通常这些技术按所用切口类型来分类。",
+    "technique_subtitle": "垂直切口技术：佩雷斯医生最常用的方法",
+    "technique_desc": "具有重要的美学和功能优势：",
+    "vertical_tech_title": "隐蔽的微创切口：",
+    "vertical_tech_desc": "该技术通过一条从乳晕下缘延伸至乳房下皱襞的垂直切口完成。切口尽可能缩短，随时间推移通常愈合得很好。仅在乳房极大的情况下，才可能需要在乳房下皱襞增加一条短的水平切口，以获得更好的效果。",
+    "aesthetic_results_title": "更出色的美学效果：",
+    "aesthetic_results_desc": "该技术可重塑乳腺组织，获得自然、和谐且挺拔的形态。相比其他可能使乳房偏扁平或轮廓不清晰的技术，垂直切口技术能带来紧致、年轻的效果。",
+    "candidates_title": "哪些人适合做乳房缩小术？",
+    "candidates_intro_1": "乳房缩小术适合因乳房过大而出现身体不适或外观困扰的女性。该手术不仅改善胸部外观，还能缓解相关症状，提高生活质量。",
+    "candidates_intro_2": "理想人群是出现以下一种或多种体征或症状的患者：",
+    "candidate_1": "• 乳房大而下垂，与身体其他部位不成比例。",
+    "candidate_2": "• 因胸部过重导致慢性颈痛、肩痛或背痛。",
+    "candidate_3": "• 因乳房负重引起肌肉紧张，经常头痛。",
+    "candidate_4": "• 因不适或疼痛而难以进行体育或运动。",
+    "candidate_5": "• 乳房下方皮肤刺激、起疹或感染。",
+    "candidate_6": "• 难以找到合适的衣物或能提供支撑和舒适感的内衣。",
+    "video_title": "哪些人适合？",
+    "results_title": "我们的优秀成果",
+    "view_more_cases": "查看更多乳房缩小术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大乳房缩小术｜乳房手术｜Dr. Andrés Pérez",
+    "meta_description": "通过乳房缩小术缓解背痛，改善身材曲线。安全有效的手术。Dr. Andrés Pérez。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉",
+        "answer": "乳房缩小术在全身麻醉下进行，手术时间约2至3小时。"
+      },
+      "q2": {
+        "question": "术后会有什么表现？",
+        "answer": "• 术后最初7天出现中度肿胀属于正常现象。<br />• 持续穿戴术后胸衣至关重要，它能提供支撑和舒适感，有助于良好恢复。<br />• 建议至少在最初10天内避免体育运动和剧烈体力活动，并始终遵循个性化医嘱。"
+      },
+      "q3": {
+        "question": "乳房会再次变大吗？",
+        "answer": "乳房缩小术后，乳房大小通常能长期保持稳定。不过需要注意，体重大幅增加或日后怀孕等因素，可能改变胸部的容量和形态。"
+      },
+      "q4": {
+        "question": "乳头的敏感度能保留吗？",
+        "answer": "佩雷斯医生采用的手术技术旨在保留乳头敏感度。手术中会最大限度地保护负责乳房感觉的神经完整，因此永久丧失感觉的风险较低。"
+      },
+      "q5": {
+        "question": "乳房缩小术后还能哺乳吗？",
+        "answer": "可以。大多数情况下哺乳能力得以保留，因为所用技术会保护输乳管（将乳汁从乳腺输送至乳头的管道）。不过每个案例都是独特的，将在咨询时进行个体化评估。"
+      }
+    }
+  },
+  "pexia": {
+    "title": "乳房上提术：",
+    "subtitle": "乳房提升与紧致",
+    "description_p1": "随着时间推移，怀孕、哺乳、体重变化和重力等因素会使乳房失去紧致并下垂。乳房上提术是专为矫正这种下垂（乳房下垂）而设计的手术，将乳腺组织重新定位到更高、更美观的位置。",
+    "description_p2": "该手术不仅能提升胸部高度，还能重塑轮廓，使乳房恢复更年轻、更紧致的外观。",
+    "when_to_consider_title": "何时应考虑乳房上提术？",
+    "when_to_consider_intro": "乳房上提术适用于出现以下情况的女性：",
+    "candidate_1": "乳房松弛下垂，乳头位于乳房下皱襞以下。",
+    "candidate_2": "容积和紧致度下降，乳房上部显得“空瘪”。",
+    "candidate_3": "因乳腺组织重量导致皮肤松弛、乳晕扩大。",
+    "candidate_4": "乳房不对称，一侧低于另一侧。",
+    "types_title": "乳房上提术的类型",
+    "types_intro": "根据每位患者的需求，佩雷斯医生可进行不同类型的上提术：",
+    "pexia_with_implants_title": "上提合并假体植入",
+    "pexia_with_implants_desc": "适合除提升胸部外，还希望增大尺寸或恢复流失容积的患者。",
+    "pexia_without_implants_title": "单纯上提（不植入假体）",
+    "pexia_without_implants_desc": "利用乳腺自身组织重塑并提升乳房，无需假体即可获得自然的效果。",
+    "technique_title": "佩雷斯医生的技术细节",
+    "technique_intro": "佩雷斯医生采用先进技术，尽量减少疤痕并确保效果持久。切口根据下垂程度精心设计：",
+    "technique_point_1": "• 乳晕周围切口：环绕乳晕，适用于轻度下垂。",
+    "technique_point_2": "• 垂直切口：环绕乳晕并向下垂直延伸，适用于中度下垂。",
+    "technique_point_3": "• 倒T形切口：适用于重度下垂或需要切除大量皮肤的情况。",
+    "results_title": "我们的出色成果",
+    "view_more_cases": "查看更多乳房上提术案例",
+    "faq_title": "常见问题",
+    "meta_title": "波哥大乳房上提术｜乳房提升｜Dr. Andrés Pérez",
+    "meta_description": "通过乳房上提术重拾乳房的紧致与位置。安全的手术，可合并或不合并假体。Dr. Andrés Pérez。",
+    "faqs": {
+      "q1": {
+        "question": "麻醉方式",
+        "answer": "乳房上提术在全身麻醉下进行，手术约需2至3小时。"
+      },
+      "q2": {
+        "question": "术后会有什么情况？",
+        "answer": "• 最初几天出现肿胀和敏感属正常现象。<br />• 第一个月内需日夜穿戴术后文胸。<br />• 大多数患者在5至7天后可恢复日常活动（不含体力活动）。"
+      },
+      "q3": {
+        "question": "疤痕明显吗？",
+        "answer": "疤痕是手术不可避免的一部分，但佩雷斯医生采用皮内缝合技术，使疤痕尽可能纤细隐蔽。随着时间推移，疤痕会明显淡化。"
+      },
+      "q4": {
+        "question": "会影响日后哺乳吗？",
+        "answer": "大多数情况下，由于乳腺导管得以保留，哺乳能力不受影响。不过，这也可能因所用的具体术式而有所不同。"
+      }
+    }
+  },
+  "acido_hialuronico": {
+    "title": "玻尿酸",
+    "intro_p1": "玻尿酸是现代医学美容中应用最广泛、最安全的治疗之一。它具有",
+    "intro_highlight": "补水、填充和焕颜",
+    "intro_p2": "的功效，是无需手术即可恢复面部和谐的高效方式。",
+    "intro_p3": "它是人体内天然存在的物质，尤其存在于皮肤中，主要作用是锁住水分，使皮肤保持水润、紧致和饱满。随着年龄增长，其生成量减少，导致皱纹、弹性下降和松弛。",
+    "what_is_title": "什么是玻尿酸？它如何发挥作用？",
+    "what_is_desc": "医学美容所用的玻尿酸具有生物相容性且可被吸收，能自然融入组织，不引起不良反应。",
+    "mechanism_title": "作用机制：",
+    "mechanism_desc": "与放松肌肉的肉毒素不同，玻尿酸是一种真皮填充剂，通过直接注射到皮肤中，填充细纹、皱纹和沟纹。它还可用于恢复流失的面部容积，或塑造嘴唇、颧骨等特定部位。",
+    "types_title": "玻尿酸的类型及用途",
+    "types_intro": "玻尿酸有多种配方，密度和黏度各不相同，因此佩雷斯医生可根据治疗部位选择最合适的类型。",
+    "type_low_title": "低密度玻尿酸：",
+    "type_low_desc": "适合细纹和唇部轮廓。",
+    "type_medium_title": "中密度玻尿酸：",
+    "type_medium_desc": "用于法令纹、木偶纹和黑眼圈。",
+    "type_high_title": "高密度玻尿酸：",
+    "type_high_desc": "用于恢复面颊、颧骨、下巴或下颌线的容积。",
+    "zones_title": "可应用于哪些部位？",
+    "zones_intro": "玻尿酸最常见的应用部位包括：",
+    "zone_nasolabial": "法令纹",
+    "zone_nasolabial_desc": "（鼻与嘴之间的纹路）",
+    "zone_marionette": "木偶纹",
+    "zone_marionette_desc": "（从嘴角延伸至下巴）",
+    "zone_lips": "嘴唇",
+    "zone_lips_desc": "（增加丰满度、勾勒轮廓、补水）",
+    "zone_dark_circles": "黑眼圈",
+    "zone_dark_circles_desc": "（改善凹陷和色素沉着）",
+    "zone_cheekbones": "颧骨和面颊",
+    "zone_cheekbones_desc": "（增加容积、强化立体感）",
+    "zone_chin": "下巴和下颌线",
+    "zone_chin_desc": "（协调面部侧面轮廓）",
+    "zone_rhinomodeling": "非手术鼻塑形",
+    "zone_rhinomodeling_desc": "（无需手术改善鼻形）",
+    "zone_perioral": "口周纹",
+    "zone_perioral_desc": "（条形码纹）",
+    "technique_title": "佩雷斯医生的注射技术",
+    "technique_intro": "佩雷斯医生会先进行全面的面部评估，根据每位患者的需求制定最佳治疗方案。他追求细微、协调、自然的效果，并保留面部表情。",
+    "technique_features_title": "其技术特点：",
+    "technique_feature_1": "使用顶级品质、享誉国际的产品",
+    "technique_feature_2": "采用表面麻醉，让您更舒适",
+    "technique_feature_3": "根据治疗部位选用微型套管或细针",
+    "technique_feature_4": "每次疗程单独规划，注重面部对称与自然",
+    "duration_title": "效果能维持多久？",
+    "duration_intro": "玻尿酸的效果是暂时性的，但持续时间较长，可维持8至18个月，取决于：",
+    "duration_factor_1": "所用产品的类型",
+    "duration_factor_2": "治疗部位",
+    "duration_factor_3": "患者的代谢情况",
+    "duration_factor_4": "生活习惯（日晒、吸烟、剧烈运动）",
+    "duration_conclusion": "此后，产品会被身体自然吸收，可再次进行治疗，不会有任何问题。",
+    "side_effects_title": "有副作用吗？",
+    "side_effects_intro": "副作用轻微且为暂时性，例如：",
+    "side_effect_1": "注射部位轻微发红或肿胀",
+    "side_effect_2": "触痛或轻微淤青，几天内消退",
+    "side_effects_conclusion": "在专业医生手中，玻尿酸是一种非常安全有效的治疗。",
+    "meta_title": "波哥大玻尿酸｜面部填充｜Dr. Andrés Pérez",
+    "meta_description": "玻尿酸非手术面部年轻化。填充皱纹、丰唇、鼻塑形，立竿见影。"
+  },
+  "testimonios_page": {
+    "title": "患者见证",
+    "description": "聆听患者的真实经历，了解佩雷斯医生如何以自然而卓越的效果改变他们的生活。",
+    "procedures_title": "手术项目",
+    "facial_procedures_title": "面部项目",
+    "real_testimonials_subtitle": "佩雷斯医生患者的真实见证",
+    "patient_verified": "已验证患者",
+    "watch_on_youtube": "在 YouTube 观看",
+    "testimonio_label": "见证",
+    "categories": {
+      "rinoplastia": "鼻整形术",
+      "lipofilling": "干细胞面部脂肪填充",
+      "lifting": "吊床式面部提升术",
+      "blefaroplastia": "眼睑整形术"
+    }
+  },
+  "videoteca": {
+    "header_tag": "Dr. Andrés Pérez Nieto 医生的视频库",
+    "title_main": "一分钟了解整形外科，",
+    "title_accent": "轻松掌握",
+    "subtitle": "Dr. Andrés 在 Instagram 发布的视频，按手术项目分类。点击卡片即可在本页直接观看。",
+    "view_on_instagram": "在 Instagram 观看",
+    "load_video": "加载 Instagram 视频",
+    "close_video": "关闭视频",
+    "placeholder_note": "（演示版中，ID 为占位符；使用真实 reel ID 后，视频将在此处播放）",
+    "transcription_note": "正式版中，此处将附上视频文字稿：这是 Google 和 AI 搜索引擎可读取并引用的真实文本，嵌入式视频则无法做到。",
+    "know_more_procedure": "了解更多：",
+    "book_appointment": "预约 Dr. Andrés 的面诊",
+    "categories": {
+      "all": "全部",
+      "lifting": "面部提升术",
+      "explantacion": "乳房假体取出术",
+      "parpados": "眼睑手术",
+      "rinoplastia": "鼻整形术",
+      "celulas": "干细胞",
+      "consejos": "医生建议"
+    }
+  }
+}

@@ -37,7 +37,7 @@
     "facial_rejuvenation_title": "Gesichtsverjüngung",
     "facial_rejuvenation_alt": "Gesichtsverjüngung - Brunette Frau",
     "facial_rejuvenation_fallback": "Brunette Frau Bild",
-    "hammock_facelift_subtitle": "Hammock Facelift",
+    "hammock_facelift_subtitle": "Hamaca-Facelift",
     "hammock_facelift_description_p1": "Es bietet Ihnen die Möglichkeit, Ihr Gesicht auf völlig natürliche und dauerhafte Weise zu verjüngen.",
     "hammock_facelift_description_p2": "Im Wesentlichen ist es eine Kombination von chirurgischen Verfahren, die es schaffen, die Zeichen der Gesichtsalterung umzukehren und so die Frische und Jugendlichkeit wiederherzustellen, die Sie jung und schön aussehen lassen.",
     "dr_perez_nieto": "Dr. Andrés Pérez Nieto",
@@ -65,7 +65,7 @@
     "slide3_description": "Sehen Sie Angelas wahres Zeugnis 4 Wochen nach der OP. Keine gezogenen Gesichter oder veränderte Merkmale. Jeder wird es bemerken, aber niemand wird dein Geheimnis kennen.",
     "slide3_cta": "Termin zur Beratung vereinbaren",
     "slide4_title": "Eine frische und harmonische Gesichtsverjüngung",
-    "slide4_subtitle": "Cervical Definition & Rejuvenated Jawline",
+    "slide4_subtitle": "Definierte Halskontur und verjüngte Kieferlinie",
     "slide4_description": "Angela teilt ihre Verwandlung nach einer tiefen Gesichtsverjüngung. Stellen Sie Halsfestigkeit und Helligkeit für Ihre Augen wieder her.",
     "slide4_cta": "Termin zur Beratung vereinbaren",
     "slide5_title": "Internationale Sicherheit und Seelenfrieden",
@@ -274,7 +274,7 @@
       }
     },
     "nav": {
-      "prev": "← Previous",
+      "prev": "← Zurück",
       "next": "Nächste →"
     }
   },
@@ -282,7 +282,7 @@
     "home": "Startseite",
     "procedures": "Behandlungen",
     "gallery": "Galerie",
-    "testimonials": "Testimonials",
+    "testimonials": "Patientenstimmen",
     "contact": "Kontakt"
   },
   "procedures": {
@@ -290,7 +290,7 @@
     "body": "Körperverfahren",
     "rhinoplasty": "Rhinoplastik",
     "blepharoplasty": "Blepharoplastik",
-    "facelift": "Facelift",
+    "facelift": "Gesichtsstraffung",
     "lipofilling": "Facial Fat Grafting mit Stammzellen"
   },
   "header_nav": {
@@ -352,7 +352,7 @@
     "location_title": "Standort",
     "youtube_title": "YouTube",
     "address": "Calle 119 # 7 – 14 Bogotá, Colombia",
-    "copyright": "Copyright 2025 Andrés Pérez Nieto | Alle Rechte vorbehalten.",
+    "copyright": "Copyright 2027 Andrés Pérez Nieto | Alle Rechte vorbehalten.",
     "floating_button_tooltip": "Anruf oder Text über WhatsApp",
     "floating_button_tooltip_short": "Kontaktieren Sie uns"
   },
@@ -458,7 +458,7 @@
     "posts": {
       "p1_title": "Wie wählt man seinen plastischen Chirurgen aus?",
       "p1_content": "Die Wahl eines plastischen Chirurgen ist eine entscheidende Entscheidung, die auf Vertrauen, Erfahrung und Ergebnissen basiert.",
-      "p2_title": "Facial Trends 2024",
+      "p2_title": "Gesichtstrends 2024",
       "p2_content": "Entdecken Sie die neuesten Trends in der Gesichtsverjüngung, die in diesem Jahr den Standard setzen.",
       "p3_title": "Alles, was Sie über Rhinoplastik wissen müssen",
       "p3_content": "Rhinoplastik ist eines der am häufigsten nachgefragten Verfahren zur Verbesserung der Gesichtsharmonie.",
@@ -616,7 +616,7 @@
       "lasting_changes_alt": "Dauerhafte Änderungen Icon",
       "lasting_changes_desc": "Unser Ziel ist es, Ergebnisse zu erzielen, die im Laufe der Zeit erhalten bleiben, weshalb Dr. Pérez chirurgische Techniken durchführt, bei denen sowohl die Mobilisierung als auch die Verankerung von abgestiegenem Gewebe an Fixpunkten durchgeführt werden.",
       "support_title": "Unterstützung",
-      "support_alt": "Support Icon",
+      "support_alt": "Symbol für Unterstützung",
       "support_desc": "Es gibt nichts, worüber Sie sich Sorgen machen müssen, denn während Ihres gesamten Prozesses, sowohl vor als auch nach Ihrer Operation, stehen Sie unter der Aufsicht von Dr. Pérez und seinem Arbeitspersonal, um Ihnen eine sichere und sehr angenehme Erfahrung zu bieten."
     }
   },
@@ -649,7 +649,7 @@
     "why_different_c3": "Umfassende Betreuung vor, während und nach der Operation.",
     "results_title": "Unsere hervorragenden Ergebnisse",
     "view_more_cases": "Mehr Blepharoplastik Fälle ansehen",
-    "testimonials_title": "Testimonials",
+    "testimonials_title": "Patientenstimmen",
     "view_more_button": "Mehr ansehen",
     "faq_title": "Häufig gestellte Fragen",
     "faqs": {
@@ -676,12 +676,12 @@
     }
   },
   "lifting_facial_hamaca": {
-    "title": "Hammock Facelift",
+    "title": "Hamaca-Facelift",
     "p1": "Der Prozess des Gesichtsalterns ist unvermeidlich, wird aber oft in den alltäglichen Momenten deutlich: in den Spiegel schauen, ein Foto machen oder mit anderen Menschen interagieren. Diese Veränderungen können, obwohl natürlich, unsere Sicherheit und unser Selbstwertgefühl beeinflussen, indem sie nicht widerspiegeln, wie wir uns wirklich im Inneren fühlen.",
     "p2": "Glücklicherweise ist das Hammock Facelift-Verfahren von Dr. Pérez die ideale Lösung, die Sie suchen.",
     "gallery_before": "VOR",
     "gallery_after": "NACH",
-    "gallery_procedure": "Hammock Facelift",
+    "gallery_procedure": "Hamaca-Facelift",
     "section2_title": "Entdecken Sie Ihre beste Version mit dem Hammock Facelift",
     "section2_p1": "Gesichtsalterung ist ein unvermeidlicher Prozess, wird aber oft in den alltäglichen Momenten deutlich: in den Spiegel schauen, ein Foto machen oder mit anderen Menschen interagieren. Diese Veränderungen können, obwohl natürlich, unsere Sicherheit und unser Selbstwertgefühl beeinflussen, indem sie nicht widerspiegeln, wie wir uns wirklich im Inneren fühlen.",
     "section2_p2": "Im Bewusstsein dieser Realität hat Dr. Andrés Pérez jahrelange Erfahrung, Studium und Verfeinerung gewidmet, um seine exklusive Hammock Facelift-Technik zu entwickeln.",
@@ -700,11 +700,11 @@
     "section4_p1": "Eine der offensichtlichsten und transformativsten Veränderungen des Gesichtsalterns ist der fortschreitende Abstieg von Weichgeweben. Diese Verschiebung erfolgt vertikal, beginnend im oberen Teil des Gesichts und in Richtung des unteren Bereichs voranschreitend, was zu einem Verlust der Festigkeit und Definition führt.",
     "section4_p2": "Wenn wir jung sind, neigt die Gesichtskontur dazu, eine dreieckige Form oder ein \"umgedrehtes Dreieck\" zu haben, wobei die breiteste Basis im oberen Bereich des Gesichts (Wangeknochen) und der Scheitelpunkt zum Kinn zeigt.",
     "section4_p3": "Im Laufe der Zeit und des natürlichen Alterungsprozesses beginnen die Gesichtsgewebe jedoch, Kollagen, Elastin und Volumen zu verlieren. Die Haut wird lockerer und die Fettfächer sinken ab, was zu einem Definitionsverlust in den Wangenknochen und einer Volumenansammlung im unteren Teil des Gesichts wie Kiefer und Hals führt. Diese progressive Veränderung verwandelt die Gesichtsform von einem umgekehrten Dreieck in eine quadratischere oder rechteckigere Figur.",
-    "section5_title": "Hammock Facelift",
+    "section5_title": "Hamaca-Facelift",
     "section5_subtitle": "„DEEP PLANE",
     "section5_p1": "Das Hammock Facelift ist eine fortschrittliche Verjüngungstechnik, die von Dr. Andrés Pérez entwickelt wurde und eine innovative und effektive Lösung zur Behandlung von Gesichtsschlaffen bietet. Im Gegensatz zu traditionellen Methoden, die nur auf die oberflächlichen Schichten wirken, arbeitet diese Technik in der Tiefe \"Deep Plane\", strategisch die inneren Gewebe des Gesichts durch eine Suspension in Form einer \"Hängematte\" neu zu positionieren. Dadurch können die Strukturen des mittleren und unteren Drittels des Gesichts auf natürliche Weise angehoben werden, wodurch eine harmonische Wiederherstellung der Gesichtskonturen erreicht wird.",
     "section5_p2": "Das Ergebnis ist eine umfassende Verjüngung, ohne übermäßige Spannung oder Verlust des Ausdrucks, die Erhaltung der Natürlichkeit des Gesichts. Das Hammock Facelift ist besonders für diejenigen geeignet, die dauerhafte Ergebnisse und ein revitalisiertes Aussehen wünschen und die Authentizität ihrer Merkmale respektieren.",
-    "video2_title": "Deep Plane Video",
+    "video2_title": "Deep-Plane-Video",
     "section6_title": "Verfahren für eine umfassende Gesichtsverjüngung",
     "section6_p1": "Um das Absacken von Weichteilen effektiv umzukehren und eine harmonische Gesichtsverjüngung zu erreichen, kombiniert Dr. Andrés Pérez sorgfältig verschiedene chirurgische Verfahren, die nach den individuellen Bedürfnissen jedes Patienten ausgewählt werden.",
     "section6_p2": "Zu den am häufigsten verwendeten gehören:",
@@ -721,7 +721,7 @@
     "section8_title": "Frische und Vitalität für die Haut wiederherstellen",
     "section8_p1": "Wenn wir älter werden, erfährt die Gesichtshaut erhebliche strukturelle Veränderungen: Sie dünnert, verliert an Elastizität und Ton und zeigt sichtbare Anzeichen wie Absacken und Falten.",
     "section8_p2": "Um diesen Effekten entgegenzuwirken, verwendet Dr. Andrés Pérez die Nano Fat-Technik, eine fortschrittliche Behandlung, die aus der Injektion von ultragereinigtem Fett in die oberflächlichsten Schichten der Haut besteht. Dieses Fett, reich an regenerativen Faktoren und Stammzellen, wirkt, indem es die Zellerneuerung stimuliert und die Textur, Helligkeit und allgemeine Qualität der Haut sichtbar verbessert.",
-    "section9_vs_title1": "Hammock Facelift",
+    "section9_vs_title1": "Hamaca-Facelift",
     "section9_vs_title2": "Gesichtsausdehnung",
     "section9_title": "Natürlichkeit und Präzision: der Schlüssel zum Hammock Facelift",
     "section9_p1": "Viele der traditionellen Gesichtsverjüngungstechniken, die allgemein als \"Facelifts\" bezeichnet werden, konzentrieren sich ausschließlich darauf, die Haut horizontal zu ziehen, im Allgemeinen in Richtung der Ohren. Dieser oberflächliche Ansatz kann unnatürliche Ergebnisse mit übermäßig angespannten und disharmonischen Gesichtern erzeugen.",
@@ -731,7 +731,7 @@
     "section10_title": "Unsere hervorragenden Ergebnisse",
     "view_more_cases_btn": "Mehr anzeigen Hammock Lift Cases",
     "view_more_cases_btn_mobile": "Mehr Fälle ansehen",
-    "testimonials_title": "Testimonials",
+    "testimonials_title": "Patientenstimmen",
     "video3_title": "Patient Testimonium 1",
     "video1_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
     "video2_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
@@ -1162,7 +1162,7 @@
     "candidate_3": "Diejenigen mit funktionellen oder ästhetischen Folgeerkrankungen, die aus Traumata oder früheren Nasenoperationen stammen.",
     "results_title": "Unsere hervorragenden Ergebnisse",
     "view_more_cases": "Mehr Rhinoplastik Fälle ansehen",
-    "testimonials_title": "Testimonials",
+    "testimonials_title": "Patientenstimmen",
     "view_more_testimonials": "Mehr ansehen",
     "faq_title": "Häufig gestellte Fragen",
     "meta_title": "Rhinoplastik in Bogotá | Nose Job | Dr. Andrés Pérez",
@@ -1290,7 +1290,7 @@
       },
       "q2": {
         "question": "Nach der Operation und Erholung",
-        "answer": "Es ist üblich, in den ersten Tagen eine moderate Entzündung in den Wangen zu zeigen, die progressiv abnimmt. <br /><strong>ZDr.ZZZZZZZZZZZZZZZZZ Pérezs Empfehlungen für eine optimale Genesung:</strong>Z<br />• Halten Sie eine halbsitzende Position (30 Grad), insbesondere während der Ruhe, um Entzündungen zu reduzieren. <br /> Tragen Sie lokale Kälte auf die Wangen während der ersten 48 Stunden. <br />• Führen Sie in den ersten 5 Tagen eine Mundspülung mit Antiseptikum durch, um die Hygiene zu erhalten und Infektionen zu vermeiden."
+        "answer": "In den ersten Tagen kann es zu einer mäßigen Schwellung der Wangen kommen, die allmählich abklingt.<br /><strong>Empfehlungen von Dr. Pérez für eine optimale Erholung:</strong><br />• Halten Sie besonders während der Ruhezeiten eine halb sitzende Position (30 Grad) ein, um die Schwellung zu verringern.<br />• Kühlen Sie die Wangen in den ersten 48 Stunden örtlich.<br />• Spülen Sie den Mund in den ersten 5 Tagen mit einem Antiseptikum, um die Hygiene zu erhalten und Infektionen vorzubeugen."
       }
     }
   },
@@ -1338,7 +1338,7 @@
     "invisible_incisions_desc": "Dr. Pérez plant und führt die für die Durchführung des Hängemattenlifts erforderlichen Einschnitte so aus, dass er sie vollständig in den Rillen und Kurven der Ohren tarnt und für das menschliche Auge nur sehr wenig sichtbar macht. Normalerweise sind diese Einschnitte nach 2 Monaten praktisch nicht wahrnehmbar.",
     "results_title": "Unsere hervorragenden Ergebnisse",
     "view_more_results": "Weitere Ergebnisse von Cheek and Neck Hammock Lift",
-    "testimonials_title": "Testimonials",
+    "testimonials_title": "Patientenstimmen",
     "faq_title": "Häufig gestellte Fragen",
     "postop_recommendations_btn": "Postoperative Empfehlungen",
     "meta_title": "Cheek und Neck Hammock Lift | Dr. Andrés Pérez",
@@ -1507,7 +1507,7 @@
     },
     "results_title": "Unsere hervorragenden Ergebnisse",
     "view_more_cases": "Mehr Fälle von Lipofilling mit Stammzellen anzeigen",
-    "testimonials_title": "Testimonials",
+    "testimonials_title": "Patientenstimmen",
     "view_more_testimonials": "Mehr ansehen",
     "faq_title": "Häufig gestellte Fragen",
     "meta_title": "Facial Lipofilling in Bogotá | Stammzellen | Dr. Andrés Pérez",
@@ -1555,10 +1555,10 @@
     "lipofilling_desc": "Natürliche Verjüngung",
     "lip_lift_title": "Lift Lift",
     "lip_lift_desc": "Lippenhöhe",
-    "elevacion_cejas_title": "Brow Lift",
+    "elevacion_cejas_title": "Brauenlifting",
     "elevacion_cejas_desc": "Augenbrauenverjüngung",
     "mentoplastia_title": "Mentoplastik",
-    "mentoplastia_desc": "Chin Rejuvenation",
+    "mentoplastia_desc": "Kinnverjüngung",
     "otoplastia_title": "Otoplastik",
     "otoplastia_desc": "Korrektur von prominenten Ohren",
     "meta_title": "Gesichtsgalerie | Dr. Andrés Pérez",
@@ -1583,7 +1583,7 @@
     "explantacion_mamaria_desc": "Entfernung von Brustimplantaten mit oder ohne Geweberekonstruktion",
     "pexia_title": "Pexy — Breast Lift",
     "pexia_desc": "Bruststraffung ohne Implantate",
-    "meta_title": "Body Gallery | Dr. Andrés Pérez",
+    "meta_title": "Körpergalerie | Dr. Andrés Pérez",
     "meta_description": "Körperverfahren Ergebnisse: Liposculpture, Abdominoplastik, Mammoplastik und mehr."
   },
   "lip_lift": {
@@ -1615,7 +1615,7 @@
     "results_title": "Unsere hervorragenden Ergebnisse",
     "view_more_cases": "Weitere Lip Lift Cases ansehen",
     "faq_title": "Häufig gestellte Fragen",
-    "meta_title": "Lip Lift in Bogotá | Lip Elevation | Dr. Andrés Pérez",
+    "meta_title": "Lippenlift in Bogotá | Anhebung der Oberlippe | Dr. Andrés Pérez",
     "meta_description": "Verjüngen Sie Ihr Lächeln mit einem Lip Lift. Definitives Verfahren zur Verkürzung der Oberlippe und Volumenerhöhung. Natürliche Ergebnisse.",
     "faqs": {
       "q1": {
@@ -1722,7 +1722,7 @@
     "benefit_3": "Bemerkenswert und nachhaltig verbessert Ausdruckslinien im seitlichen Augenbereich, bekannt als \"Krähenfüße\".",
     "custom_techniques_title": "Maßgeschneiderte Techniken für jeden Fall",
     "custom_techniques_intro": "Dr. Pérez verwendet chirurgische Varianten zum Anheben des Augenbrauenschwanzes und wählt die am besten geeignete nach Anatomie und Erwartungen des Patienten aus. Eine der am häufigsten verwendeten ist:",
-    "short_temporal_title": "Short Temporal<br />Lift",
+    "short_temporal_title": "Kurzes temporales<br />Lifting",
     "short_temporal_desc": "Diese Technik wird durch einen kleinen Schnitt innerhalb der Kopfhaut in der Tempelregion durchgeführt, so dass die Narbe vollständig verborgen wird. Durch diese Öffnung wird eine sorgfältige Ablösung der Gewebe um die Augenbrauen durchgeführt, gefolgt von ihrem Anheben und Fixieren mit hochpräzisen chirurgischen Nähten.",
     "short_temporal_point_1": "Unsichtbare Narbe, da sie vollständig im Haar verbleibt.",
     "short_temporal_point_2": "Schnelle und minimal-invasive Erholung.",
@@ -1767,7 +1767,7 @@
     "subtitle": "Entdecken Sie unsere Ergebnisse",
     "facial_procedures": "Gesichtsbehandlungen",
     "body_procedures": "Körperverfahren",
-    "testimonials": "Testimonials",
+    "testimonials": "Patientenstimmen",
     "meta_title": "Ergebnisse Galerie | Dr. Andrés Pérez",
     "meta_description": "Sehen Sie vor und nach den Ergebnissen unserer Verfahren. Gesichts- und Körperplastische Chirurgie in Bogotá."
   },
@@ -2039,7 +2039,7 @@
     "meta_description": "Nicht chirurgische Gesichtsverjüngung mit Hyaluronsäure. Faltenfüllung, Lippenvergrößerung und Rhinomodellierung. Sofortige Ergebnisse."
   },
   "testimonios_page": {
-    "title": "Testimonials",
+    "title": "Patientenstimmen",
     "description": "Hören Sie sich die realen Erfahrungen unserer Patienten an und entdecken Sie, wie Dr. Pérez ihr Leben mit natürlichen und außergewöhnlichen Ergebnissen verändert hat.",
     "procedures_title": "Verfahren",
     "facial_procedures_title": "Gesichtsbehandlungen",
@@ -2050,7 +2050,7 @@
     "categories": {
       "rinoplastia": "Rhinoplastik",
       "lipofilling": "Facial Lipofilling mit Stammzellen",
-      "lifting": "Hammock Facelift",
+      "lifting": "Hamaca-Facelift",
       "blefaroplastia": "Blepharoplastik"
     }
   },

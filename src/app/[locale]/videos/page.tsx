@@ -16,6 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const isPortuguese = locale === 'pt-BR';
   const isFrench = locale === 'fr';
   const isGerman = locale === 'de';
+  const isItalian = locale === 'it';
+  const isChinese = locale === 'zh-CN';
+  const isJapanese = locale === 'ja';
 
   return {
     title: isSpanish
@@ -26,6 +29,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           ? 'Vidéos de chirurgie plastique à Bogotá | Dr Andrés Pérez'
         : isGerman
           ? 'Videos zur Plastischen Chirurgie in Bogotá | Dr. Andrés Pérez'
+        : isItalian
+          ? 'Video di chirurgia plastica a Bogotá | Dr. Andrés Pérez'
+        : isChinese
+          ? '哥伦比亚波哥大整形外科视频 | Andrés Pérez 博士'
+        : isJapanese
+          ? 'ボゴタの形成外科動画 | Andrés Pérez 医師'
+        : locale === 'ar'
+          ? 'مكتبة فيديوهات الجراحة التجميلية في بوغوتا | Dr. Andrés Pérez'
         : 'Plastic Surgery Video Library in Bogota | Dr. Andres Perez',
     description: isSpanish
       ? 'Aprende sobre lifting facial, explantación mamaria y cirugía plástica en videos cortos explicados por el Dr. Andrés Pérez Nieto.'
@@ -35,6 +46,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           ? 'Découvrez le lifting facial, le retrait d’implants mammaires et la chirurgie plastique dans de courtes vidéos expliquées par le Dr Andrés Pérez Nieto.'
         : isGerman
           ? 'Erfahren Sie in kurzen Videos vom Dr. Andrés Pérez Nieto mehr über Facelifting, Implantatentfernung und Plastische Chirurgie.'
+        : isItalian
+          ? 'Scopri lifting, rimozione degli impianti mammari e chirurgia plastica in brevi video spiegati dal Dr. Andrés Pérez Nieto.'
+        : isChinese
+          ? '通过 Andrés Pérez Nieto 博士的短视频了解面部提升、乳房假体取出和整形外科。'
+        : isJapanese
+          ? 'Andrés Pérez Nieto 医師の短い動画で、フェイスリフト、豊胸バッグ抜去術、形成外科について学べます。'
+        : locale === 'ar'
+          ? 'تعرّف على شد الوجه وإزالة حشوات الثدي والجراحة التجميلية من خلال مقاطع فيديو قصيرة يشرحها Dr. Andrés Pérez Nieto.'
         : 'Learn about facelifts, breast explants, and plastic surgery in short videos explained by Dr. Andres Perez.',
     alternates: {
       canonical: `https://www.drandrespereznieto.com/${locale}/videos/`,
@@ -44,6 +63,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         'pt-BR': `https://www.drandrespereznieto.com/pt-BR/videos/`,
         'fr-FR': `https://www.drandrespereznieto.com/fr/videos/`,
         'de-DE': `https://www.drandrespereznieto.com/de/videos/`,
+        'it-IT': `https://www.drandrespereznieto.com/it/videos/`,
+        'zh-CN': `https://www.drandrespereznieto.com/zh-CN/videos/`,
+        'ja-JP': `https://www.drandrespereznieto.com/ja/videos/`,
+        'ar': `https://www.drandrespereznieto.com/ar/videos/`,
         'x-default': `https://www.drandrespereznieto.com/es/videos/`
       }
     }

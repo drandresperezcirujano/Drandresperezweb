@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     setRequestLocale(locale);
 
     const t = await getTranslations({ locale, namespace: 'metadata' });
-    const openGraphLocale = locale === 'es' ? 'es_CO' : locale === 'pt-BR' ? 'pt_BR' : locale === 'fr' ? 'fr_FR' : locale === 'de' ? 'de_DE' : 'en_US'
+    const openGraphLocale = locale === 'es' ? 'es_CO' : locale === 'pt-BR' ? 'pt_BR' : locale === 'fr' ? 'fr_FR' : locale === 'de' ? 'de_DE' : locale === 'it' ? 'it_IT' : locale === 'zh-CN' ? 'zh_CN' : locale === 'ja' ? 'ja_JP' : locale === 'ar' ? 'ar_AR' : 'en_US'
     const canonicalUrl = `${BASE_URL}/${locale}/`;
 
     return {
@@ -75,6 +75,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
                 'pt-BR': `${BASE_URL}/pt-BR/`,
                 'fr-FR': `${BASE_URL}/fr/`,
                 'de-DE': `${BASE_URL}/de/`,
+                'it-IT': `${BASE_URL}/it/`,
+                'zh-CN': `${BASE_URL}/zh-CN/`,
+                'ja-JP': `${BASE_URL}/ja/`,
+                'ar': `${BASE_URL}/ar/`,
                 'x-default': `${BASE_URL}/es/`
             }
         },
@@ -130,7 +134,7 @@ export default async function LocaleLayout({
     const messages = await getMessages()
 
     return (
-        <html lang={locale} suppressHydrationWarning>
+        <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
             <head />
             {/* Google Analytics 4 & Google Ads tag — loaded after page interactive */}
             <Script 

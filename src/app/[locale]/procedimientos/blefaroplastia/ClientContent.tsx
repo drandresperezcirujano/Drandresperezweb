@@ -4,11 +4,12 @@ import Link from 'next/link'
 import FaqSection from './FaqSection'
 import { useTranslations } from 'next-intl'
 import { useParams } from 'next/navigation'
+import { localizeProcedureLabel } from '@/lib/localize-procedure-label'
 import { internationalPatientFaqsPtBr } from '../pt-BR-copy'
 
 export default function ClientContent() {
   const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
-  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' ? 'en' : 'es';
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' ? 'en' : 'es';
   const t = useTranslations('blefaroplastia');
 
   const galleryItems = [
@@ -72,7 +73,7 @@ export default function ClientContent() {
             <div className="space-y-8">
               <div>
                 <h1 className="font-prototype text-4xl lg:text-5xl font-normal mb-4" style={{ color: '#1d3c5d' }}>
-                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' ? 'in Bogotá' : 'in Colombia'}
+                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' || locale === 'it' ? 'in Bogotá' : 'in Colombia'}
                 </h1>
                 <div className="w-72 h-1 mb-6" style={{ backgroundColor: '#1d3c5d' }}></div>
                 <h2 className="font-sansation text-xl lg:text-2xl mb-8 font-bold" style={{ color: '#1d3c5d' }}>
@@ -84,11 +85,11 @@ export default function ClientContent() {
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : locale === 'it' ? 'Oltre 30 anni di esperienza | Membro SCCP e ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : locale === 'it' ? '⚠️ Posti chirurgici limitati' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
 
@@ -336,7 +337,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Mirada Amplia y Elevación Directa' : activeLocale === 'pt-BR' ? 'Olhar aberto e elevação direta das sobrancelhas' : 'Wide Open Gaze & Direct Brow Lift'}
+                  {localizeProcedureLabel(locale, 'wideOpenGazeDirectBrowLift')}
                 </h4>
               </div>
             </div>
@@ -353,7 +354,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Blefaroplastia: Rejuvenece con Naturalidad' : activeLocale === 'pt-BR' ? 'Blefaroplastia: rejuvenescimento natural' : 'Blepharoplasty: Natural Rejuvenation'}
+                  {localizeProcedureLabel(locale, 'blepharoplastyNaturalRejuvenation')}
                 </h4>
               </div>
             </div>
@@ -454,14 +455,10 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
+              {localizeProcedureLabel(locale, 'transcribedTestimonials')}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
-              {activeLocale === 'es' 
-                ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : activeLocale === 'pt-BR'
-                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
-                  : 'Real patient experiences transcribed directly from their video testimonials.'}
+              {localizeProcedureLabel(locale, 'transcribedTestimonialsDescription')}
             </p>
           </div>
 

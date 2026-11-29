@@ -12,8 +12,8 @@ const Header = () => {
   const t = useTranslations('header_nav');
   const t_home = useTranslations('home');
   const t_ui = useTranslations('ui');
-  const mobileMenuToggleLabel = locale === 'pt-BR' ? 'Abrir menu' : locale === 'fr' ? 'Ouvrir le menu' : locale === 'de' ? 'Menü öffnen' : locale === 'en' ? 'Open menu' : 'Abrir menú';
-  const mobileMenuCloseLabel = locale === 'pt-BR' ? 'Fechar menu' : locale === 'fr' ? 'Fermer le menu' : locale === 'de' ? 'Menü schließen' : locale === 'en' ? 'Close menu' : 'Cerrar menú';
+  const mobileMenuToggleLabel = locale === 'pt-BR' ? 'Abrir menu' : locale === 'fr' ? 'Ouvrir le menu' : locale === 'de' ? 'Menü öffnen' : locale === 'it' ? 'Apri menu' : locale === 'zh-CN' ? '打开菜单' : locale === 'ja' ? 'メニューを開く' : locale === 'ar' ? 'فتح القائمة' : locale === 'en' ? 'Open menu' : 'Abrir menú';
+  const mobileMenuCloseLabel = locale === 'pt-BR' ? 'Fechar menu' : locale === 'fr' ? 'Fermer le menu' : locale === 'de' ? 'Menü schließen' : locale === 'it' ? 'Chiudi menu' : locale === 'zh-CN' ? '关闭菜单' : locale === 'ja' ? 'メニューを閉じる' : locale === 'ar' ? 'إغلاق القائمة' : locale === 'en' ? 'Close menu' : 'Cerrar menú';
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
@@ -265,7 +265,7 @@ const Header = () => {
             </div>
 
             {/* Menú Desktop */}
-            <nav className="hidden lg:flex items-center space-x-8">
+            <nav className="hidden xl:flex items-center space-x-8">
               {menuItems.map((item, index) => (
                 <div
                   key={index}
@@ -396,18 +396,18 @@ const Header = () => {
               ))}
             </nav>
 
-            <div className="hidden lg:flex items-center ml-4">
+            <div className="hidden xl:flex items-center ml-4">
               <LanguageSwitcher variant="desktop" />
             </div>
 
             {/* Selector de idioma visible en la parte superior central en móvil */}
-            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 lg:hidden">
+            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 xl:hidden">
               <LanguageSwitcher variant="header" />
             </div>
 
             {/* Botón Hamburguesa */}
             <button
-              className="lg:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
+              className="xl:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
               onClick={toggleMobileMenu}
               type="button"
               aria-label={mobileMenuToggleLabel}
@@ -425,7 +425,7 @@ const Header = () => {
       {/* Overlay para móvil */}
       {isMobileMenuOpen && (
         <div
-          className="fixed inset-0 bg-black bg-opacity-50 z-40 lg:hidden"
+          className="fixed inset-0 bg-black bg-opacity-50 z-40 xl:hidden"
           onClick={closeMobileMenu}
         />
       )}
@@ -433,7 +433,7 @@ const Header = () => {
       {/* Menú Móvil */}
       <div
         ref={mobileMenuRef}
-        className={`fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-xl z-50 lg:hidden transform transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-xl z-50 xl:hidden transform transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
       >
         <div className="flex flex-col h-full">

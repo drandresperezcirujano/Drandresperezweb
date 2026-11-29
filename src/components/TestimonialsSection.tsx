@@ -29,7 +29,43 @@ interface VideoTestimonial {
 const TestimonialsSection = () => {
   const locale = useLocale();
   const t = useTranslations('testimonials_section');
-  const controlCopy = locale === 'de'
+  const controlCopy = locale === 'ar'
+    ? {
+        fullscreen: 'ملء الشاشة',
+        close: 'إغلاق',
+        restart: 'إعادة التشغيل',
+        unmute: 'تشغيل الصوت',
+        mute: 'كتم الصوت',
+        videoUnsupported: 'متصفحك لا يدعم عنصر الفيديو.',
+      }
+    : locale === 'ja'
+    ? {
+        fullscreen: '全画面',
+        close: '閉じる',
+        restart: '最初から再生',
+        unmute: '音声をオン',
+        mute: 'ミュート',
+        videoUnsupported: 'お使いのブラウザは動画要素に対応していません。',
+      }
+    : locale === 'zh-CN'
+    ? {
+        fullscreen: '全屏',
+        close: '关闭',
+        restart: '重新播放',
+        unmute: '开启声音',
+        mute: '静音',
+        videoUnsupported: '您的浏览器不支持视频元素。',
+      }
+    : locale === 'it'
+    ? {
+        fullscreen: 'Schermo intero',
+        close: 'Chiudi',
+        restart: 'Riavvia',
+        unmute: 'Attiva audio',
+        mute: 'Disattiva audio',
+        videoUnsupported: 'Il tuo browser non supporta il video.',
+      }
+    : locale === 'de'
     ? {
         fullscreen: 'Vollbild',
         close: 'Schließen',
@@ -107,6 +143,10 @@ const TestimonialsSection = () => {
     ? 'Lifting facial Hamaca'
     : locale === 'fr'
       ? 'Lifting facial Hamaca'
+    : locale === 'it'
+      ? 'Lifting Hamaca'
+    : locale === 'zh-CN'
+      ? '吊床式面部提升术'
     : locale === 'de'
       ? 'Hamaca-Facelifting'
     : locale === 'en'

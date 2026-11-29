@@ -4,11 +4,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { localizeProcedureLabel } from '@/lib/localize-procedure-label';
 import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
   const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
-  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' ? 'en' : 'es';
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' ? 'en' : 'es';
   const t = useTranslations('elevacion_cola_cejas');
   const t_testimonials = useTranslations('results_gallery');
   const [openQuestion, setOpenQuestion] = useState<number | null>(null);
@@ -149,7 +150,7 @@ export default function ClientContent() {
             <div className="space-y-4 sm:space-y-6 md:space-y-8">
               <div className="mb-6 sm:mb-10 md:mb-14 lg:mb-12 mt-6 sm:mt-10 md:mt-14 lg:mt-12">
                 <h1 className="font-prototype text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-normal mb-3 sm:mb-4 md:mb-5 lg:mb-4 leading-tight" style={{ color: '#1d3c5d' }}>
-                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' ? 'in Bogotá' : 'in Colombia'}
+                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' || locale === 'it' ? 'in Bogotá' : 'in Colombia'}
                 </h1>
                 <div className="w-16 sm:w-24 md:w-40 lg:w-48 xl:w-73 h-1 mb-4 sm:mb-6 md:mb-7 lg:mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
                 <h2 className="font-sansation text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl mb-4 sm:mb-6 md:mb-7 lg:mb-8 font-medium leading-tight max-w-4xl" style={{ color: '#1d3c5d' }}>
@@ -160,11 +161,11 @@ export default function ClientContent() {
                 <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl mb-6 md:mb-8">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : locale === 'it' ? 'Oltre 30 anni di esperienza | Membro SCCP e ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : '⚠️ Limited Surgical Slots'}
+                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : locale === 'it' ? '⚠️ Posti chirurgici limitati' : '⚠️ Limited Surgical Slots'}
                   </span>
                 </div>
                 <div className="font-sansation space-y-3 sm:space-y-4 md:space-y-5 lg:space-y-6 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl" style={{ color: '#1d3c5d' }}>
@@ -199,7 +200,7 @@ export default function ClientContent() {
                     poster="/images/cejas/img-video.webp"
                   >
                     <source src="https://media.drandrespereznieto.com/images/videos/Elevación-Cola-Cejas.webm" type="video/webm" />
-                    {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'de' ? 'Ihr Browser unterstützt dieses Video nicht.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento de video.'}
+                    {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'de' ? 'Ihr Browser unterstützt dieses Video nicht.' : locale === 'it' ? 'Il tuo browser non supporta questo video.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento de video.'}
                   </video>
                 </div>
               </div>
@@ -519,7 +520,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Elevación Directa de Cejas' : activeLocale === 'pt-BR' ? 'Elevação direta das sobrancelhas' : 'Direct Brow Lift'}
+                  {localizeProcedureLabel(locale, 'directBrowLift')}
                 </h4>
               </div>
             </div>
@@ -536,7 +537,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Blefaroplastia & Mirada' : activeLocale === 'pt-BR' ? 'Blefaroplastia e rejuvenescimento do olhar' : 'Blepharoplasty & Gaze'}
+                  {localizeProcedureLabel(locale, 'blepharoplastyAndGaze')}
                 </h4>
               </div>
             </div>
@@ -550,14 +551,10 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
+              {localizeProcedureLabel(locale, 'transcribedTestimonials')}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
-              {activeLocale === 'es' 
-                ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : activeLocale === 'pt-BR'
-                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
-                  : 'Real patient experiences transcribed directly from their video testimonials.'}
+              {localizeProcedureLabel(locale, 'transcribedTestimonialsDescription')}
             </p>
           </div>
 

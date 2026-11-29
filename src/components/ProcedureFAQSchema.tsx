@@ -31,7 +31,15 @@ export default async function ProcedureFAQSchema({
         ? { home: 'Accueil', procedures: 'Interventions' }
         : locale === 'de'
           ? { home: 'Startseite', procedures: 'Behandlungen' }
-          : { home: 'Home', procedures: 'Procedures' };
+            : locale === 'it'
+              ? { home: 'Home', procedures: 'Interventi' }
+              : locale === 'zh-CN'
+                ? { home: '首页', procedures: '手术项目' }
+                : locale === 'ja'
+                  ? { home: 'ホーム', procedures: '施術一覧' }
+                  : locale === 'ar'
+                    ? { home: 'الرئيسية', procedures: 'الإجراءات' }
+                    : { home: 'Home', procedures: 'Procedures' };
 
   if (faqsMessages && typeof faqsMessages === 'object') {
     Object.keys(faqsMessages).forEach((key) => {

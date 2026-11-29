@@ -100,6 +100,71 @@ const CHAT_COPY: Record<string, ChatCopy> = {
     general: 'Ich kann Indikationen, allgemeine Risiken, Heilungsdauer und Vorbereitung erklären. Bitte nennen Sie Ihr Ziel, ungefähres Alter, Krankheitsvorgeschichte und Voroperationen.',
     closing: 'Welchen Eingriff oder welche Symptome möchten Sie besprechen?',
   },
+  it: {
+    lifting: 'Il lifting Hamaca/Deep Plane riposiziona i tessuti profondi e lo SMAS, cercando un ringiovanimento naturale senza eccessiva tensione della pelle. La scelta dipende dall’anatomia, dalla lassità e dalla salute generale.',
+    blepharoplasty: 'La blefaroplastica corregge l’eccesso di pelle o le borse adipose delle palpebre. Può includere il riposizionamento del grasso per preservare contorni naturali.',
+    explant: 'L’explantation mammaria rimuove gli impianti e può includere una capsulectomia parziale o En Bloc. Mastopessi o lipofilling possono contribuire a recuperare forma e volume.',
+    breastReduction: 'La riduzione del seno può alleviare dolori cervicali, dorsali e irritazioni causate dal peso eccessivo. La tecnica dipende da dimensione, ptosi e qualità della pelle.',
+    breastAugmentation: 'L’aumento del seno ripristina o accresce il volume con impianti. La scelta dipende da anatomia, obiettivi estetici, qualità della pelle e tessuto mammario.',
+    rhinoplasty: 'La rinoplastica può migliorare l’armonia del naso e, se necessario, la respirazione. La tecnica dipende dall’anatomia e da interventi precedenti.',
+    lipLift: 'Il lip lift accorcia in modo permanente la distanza tra il naso e il labbro superiore. La scelta dipende dalle proporzioni facciali.',
+    lipofilling: 'Il lipofilling usa il grasso proprio del paziente per ripristinare volume e contorni. Una parte può essere riassorbita.',
+    abdomen: 'L’addominoplastica rimuove l’eccesso di pelle e può correggere la separazione muscolare. La tecnica dipende da lassità, grasso e obiettivi.',
+    recovery: 'Il recupero varia secondo l’intervento. Sono indicati riposo relativo, testa sollevata dopo la chirurgia facciale, controllo di dolore e gonfiore e nessuno sforzo intenso fino all’autorizzazione medica.',
+    international: 'I pazienti internazionali possono iniziare con una visita virtuale e proseguire con il follow-up al Santa Ana Medical Center di Bogotá.',
+    cost: 'Valori indicativi: blefaroplastica COP 4–7,5 milioni; lifting Hamaca/Deep Plane COP 20–32 milioni; lip lift COP 4–6 milioni; explantazione COP 14–24 milioni. Il preventivo finale richiede una visita.',
+    general: 'Posso spiegare indicazioni, rischi generali, recupero e preparazione. Indica il tuo obiettivo, l’età approssimativa, la storia clinica e eventuali interventi precedenti.',
+    closing: 'Quale intervento o quali sintomi vorresti consultare?',
+  },
+  'zh-CN': {
+    lifting: '吊床式/深层平面面部提升术可重新定位深层面部组织和SMAS，以自然方式恢复年轻效果，而不是过度拉紧皮肤。是否适合取决于面部结构、松弛程度和整体健康状况。',
+    blepharoplasty: '眼睑整形术可以改善皮肤松弛或脂肪袋。必要时可将脂肪重新定位，以保持自然轮廓并避免眼窝凹陷。',
+    explant: '乳房假体取出术会移除假体，并可能根据解剖结构和症状采用部分或En Bloc包膜切除术。有时需要乳房提升或脂肪填充来恢复形态和体积。',
+    breastReduction: '乳房缩小术可以缓解因乳房过大引起的颈部、背部疼痛和皮肤摩擦不适，并改善身体比例。具体技术取决于乳房大小、下垂程度和皮肤质量。',
+    breastAugmentation: '隆胸手术可通过假体恢复或增加乳房体积。假体选择取决于身体结构、审美目标、皮肤质量和乳腺组织。',
+    rhinoplasty: '鼻整形术可以改善鼻部比例，必要时改善呼吸功能。具体技术取决于鼻部结构和既往手术史。',
+    lipLift: '上唇提升术可永久缩短鼻底与上唇之间的距离。是否适合取决于面部比例和目标效果。',
+    lipofilling: '脂肪填充使用患者自身脂肪恢复体积或改善轮廓。部分脂肪可能被吸收，最终效果需数月后评估。',
+    abdomen: '腹部整形术可去除多余皮肤，并在需要时修复腹直肌分离。具体方法取决于皮肤松弛、脂肪和轮廓目标。',
+    recovery: '恢复过程因手术而异。一般包括相对休息、面部手术后抬高头部、控制疼痛和肿胀、按需使用支撑衣或支撑文胸，以及在医生许可前避免剧烈运动。',
+    international: '国际患者可以先进行虚拟咨询，再在波哥大的Santa Ana Medical Center进行面诊和术后随访。',
+    cost: '参考费用：眼睑整形术COP 400万至750万；吊床式/深层平面面部提升术COP 2000万至3200万；上唇提升术COP 400万至600万；乳房假体取出术COP 1400万至2400万。最终费用需面诊评估。',
+    general: '我可以解释适应症、一般风险、恢复过程、术前准备及手术方案。为了更准确地建议，请说明您的目标、年龄、病史和既往手术情况。',
+    closing: '您想咨询哪项手术或哪些症状？',
+  },
+  ja: {
+    lifting: 'ハンモック／ディーププレーンフェイスリフトは、深層組織とSMASを再配置し、皮膚を過度に引っぱらない自然な若返りを目指します。適応は顔の構造、たるみ、全身状態によって判断します。',
+    blepharoplasty: '眼瞼形成術は余剰な皮膚や脂肪袋を改善します。必要に応じて脂肪を再配置し、自然な輪郭を保ちます。',
+    explant: '豊胸バッグ抜去術はインプラントを取り除き、解剖学的状態や症状に応じて部分的またはEn Blocの被膜摘出を行います。形やボリュームの回復には乳房リフトや脂肪注入が必要な場合があります。',
+    breastReduction: '乳房縮小術は過度な乳房重量による首、肩、背中の痛みや皮膚の刺激を軽減し、体のバランスを整えます。方法は乳房の大きさ、下垂度、皮膚の質で決定します。',
+    breastAugmentation: '豊胸術はインプラントで乳房のボリュームを回復または増加させます。選択は解剖学、希望する形、皮膚の質、乳腺組織に基づきます。',
+    rhinoplasty: '鼻形成術は鼻のバランスを整え、必要に応じて呼吸機能も改善します。方法は鼻の構造や既往手術で決定します。',
+    lipLift: 'リップリフトは鼻から上唇までの距離を永久的に短縮します。適応は顔の比率と希望する効果で判断します。',
+    lipofilling: '脂肪注入は自己脂肪を使用してボリュームや輪郭を回復します。一部は吸収されるため、最終的な結果は数か月後に評価します。',
+    abdomen: '腹部形成術は余剰皮膚を除去し、必要に応じて腹直筋の離開を修正します。方法は皮膚のたるみ、脂肪、輪郭の目標によります。',
+    recovery: '回復は施術により異なります。一般的には安静、顔の手術後は頭部を高く保つこと、痛み・腫れの管理、必要なサポート衣やブラ、医師の許可まで激しい運動を避けることが推奨されます。',
+    international: '海外からの患者様はまずオンライン相談を開始し、ボゴタのSanta Ana Medical Centerで対面カウンセリングと術後フォローを受けられます。',
+    cost: '目安：眼瞼形成術COP 400万～750万、ハンモック／ディーププレーンフェイスリフトCOP 2000万～3200万、リップリフトCOP 400万～600万、豊胸バッグ抜去術COP 1400万～2400万。最終費用はカウンセリングで決定します。',
+    general: '適応、一般的なリスク、回復、準備、施術選択について説明できます。目的、おおよその年齢、病歴、過去の手術について教えてください。',
+    closing: 'どの施術や症状について相談しますか？',
+  },
+  ar: {
+    greeting: 'مرحبًا! أنا المساعدة الافتراضية للدكتور أندريس بيريز.',
+    lifting: 'شد الوجه بتقنية الأرجوحة (Hamaca/Deep Plane) يعيد تموضع الأنسجة العميقة وطبقة SMAS للحصول على تجديد طبيعي دون شدّ مفرط للجلد. تعتمد ملاءمته على بنية الوجه ودرجة الترهل والحالة الصحية العامة.',
+    blepharoplasty: 'تجميل الجفون يعالج فائض الجلد أو أكياس الدهون في الجفون. وقد يُضاف إعادة توزيع الدهون للحفاظ على مظهر طبيعي وتجنب الغؤور.',
+    explant: 'إزالة حشوات الثدي تعني استخراج الحشوات، وقد تشمل استئصال الكبسولة جزئيًا أو بالكامل (En Bloc) بحسب التشريح والأعراض. وقد تلزم عملية شد الثدي أو الحقن الدهني لاستعادة الشكل والحجم.',
+    breastReduction: 'تصغير الثدي يخفف آلام الرقبة والظهر وتهيّج الجلد الناتج عن كِبر الحجم، ويحسّن تناسق الجسم. تُحدَّد التقنية بحسب الحجم ودرجة الترهل وجودة الجلد.',
+    breastAugmentation: 'تكبير الثدي يستعيد حجم الثدي أو يزيده باستخدام الحشوات. يعتمد اختيار الحشوة على التشريح والهدف الجمالي وجودة الجلد وكمية نسيج الثدي.',
+    rhinoplasty: 'تجميل الأنف يحسّن تناسق الأنف، وعند الحاجة وظيفة التنفس. وتُختار التقنية بحسب تشريح الأنف والعمليات السابقة.',
+    lipLift: 'رفع الشفة العليا (Lip Lift) يقصّر بشكل دائم المسافة بين الأنف والشفة العليا فيُظهر مساحة أكبر من الجزء الأحمر. وتتحدد ملاءمته بحسب تناسق الوجه والنتيجة المرغوبة.',
+    lipofilling: 'الحقن الدهني (Lipofilling) يستخدم دهون المريض نفسه لاستعادة الحجم وتحسين الكنتورات. قد يُمتص جزء من الدهون، ويُقيَّم الأثر النهائي بعد عدة أشهر.',
+    abdomen: 'شد البطن يزيل فائض الجلد ويمكنه إصلاح تباعد العضلات عند الحاجة. وتختلف التقنية بحسب الترهل والدهون وأهداف الكنتور.',
+    recovery: 'يختلف التعافي بحسب العملية. تشمل الإرشادات العامة الراحة النسبية، ورفع الرأس بعد جراحات الوجه، والعناية بالألم والتورم، واستخدام مشدّ أو حمالة عند الحاجة، وتجنب التمارين الشاقة حتى يسمح الطبيب.',
+    international: 'يمكن للمرضى من خارج كولومبيا البدء باستشارة افتراضية ثم المتابعة حضوريًا في Santa Ana Medical Center في بوغوتا. يُرجى إخبارنا ببلد الإقامة وتواريخ السفر والإجراء المطلوب.',
+    cost: 'أسعار تقريبية: تجميل الجفون 4–7.5 ملايين بيزو كولومبي؛ شد الوجه بتقنية الأرجوحة 20–32 مليون؛ رفع الشفة 4–6 ملايين؛ إزالة حشوات الثدي 14–24 مليون. يتحدد السعر النهائي بعد الاستشارة.',
+    general: 'يمكنني شرح دواعي الاستخدام والمخاطر العامة والتعافي والتحضير وخيارات الجراحة. لاختيار الإجراء المناسب، أخبرني بهدفك وعمرك التقريبي وتاريخك الطبي وأي عمليات سابقة.',
+    closing: 'ما هو الإجراء أو الأعراض التي تودّ الاستفسار عنها؟',
+  },
 };
 
 function getChatCopy(locale: string): ChatCopy {
@@ -127,24 +192,24 @@ function createLocalAnswer(userText: string, locale: string): string {
   const copy = getChatCopy(locale);
   const text = userText.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-  if (!text || /^(hola|hello|hi|bonjour|olá|ola|hallo|guten tag|buenas)/.test(text)) {
+  if (!text || /^(hola|hello|hi|ciao|buongiorno|bonjour|olá|ola|hallo|guten tag|buenas|你好|您好|こんにちは|مرحبا|مرحبًا|اهلا|أهلا|السلام)/.test(text)) {
     return `${copy.greeting || 'Puedo ayudarte con cirugías y tratamientos del Dr. Andrés Pérez.'}\n\n${copy.general}\n\n${copy.closing}`;
   }
 
   let answer = copy.general;
-  if (/lifting|facelift|facial|hamaca|hamac|deep plane|flacidez|flaccid|erschlaff/.test(text)) answer = copy.lifting;
-  else if (/blefaro|parpado|paupiere|lid|augede|eyelid|palpebra/.test(text)) answer = copy.blepharoplasty;
-  else if (/explant|implante|prosthe|asia|bii|breast implant/.test(text)) answer = copy.explant;
-  else if (/reduccion|reduction|verkleiner|réduction|mamoplastik|mamoplastia redutora|senos grandes|brust/.test(text)) answer = copy.breastReduction;
-  else if (/aumento|augmentation|vergroesser|agrand|implantes mamarios|breast implant/.test(text)) answer = copy.breastAugmentation;
-  else if (/rinoplast|nariz|nose|nasal|rhinoplast/.test(text)) answer = copy.rhinoplasty;
-  else if (/lip lift|labio|lippen|levre/.test(text)) answer = copy.lipLift;
-  else if (/lipofilling|celulas madre|stammzellen|stem cell|células/.test(text)) answer = copy.lipofilling;
-  else if (/abdomen|abdomin|barriga|bauch/.test(text)) answer = copy.abdomen;
+  if (/lifting|facelift|facial|hamaca|hamac|deep plane|flacidez|flaccid|erschlaff|lassita|提升|拉皮|面部|フェイスリフト|たるみ|شد الوجه|الوجه|ترهل|الأرجوحة/.test(text)) answer = copy.lifting;
+  else if (/blefaro|parpado|paupiere|lid|augede|eyelid|palpebra|palpebre|眼睑|眼袋|眼瞼|まぶた|جفن|جفون|الجفون/.test(text)) answer = copy.blepharoplasty;
+  else if (/explant|implante|prosthe|asia|bii|breast implant|假体|取出|抜去|インプラント|إزالة الحشو|استخراج الحشو|حشوات|حشوة/.test(text)) answer = copy.explant;
+  else if (/reduccion|reduction|verkleiner|réduction|mamoplastik|mamoplastia redutora|riduzione|senos grandes|brust|乳房缩小|缩胸|乳房縮小|تصغير الثدي|تصغير الصدر/.test(text)) answer = copy.breastReduction;
+  else if (/aumento|augmentation|vergroesser|agrand|implantes mamarios|breast implant|ingrandimento|隆胸|丰胸|豊胸|تكبير الثدي|تكبير الصدر/.test(text)) answer = copy.breastAugmentation;
+  else if (/rinoplast|nariz|nose|nasal|rhinoplast|鼻|الأنف|أنف/.test(text)) answer = copy.rhinoplasty;
+  else if (/lip lift|labio|lippen|levre|labbro|唇|リップリフト|الشفة|شفة|الشفاه/.test(text)) answer = copy.lipLift;
+  else if (/lipofilling|celulas madre|stammzellen|stem cell|células|脂肪填充|干细胞|脂肪注入|الحقن الدهني|خلايا جذعية|الخلايا الجذعية|نقل الدهون/.test(text)) answer = copy.lipofilling;
+  else if (/abdomen|abdomin|barriga|bauch|addomin|腹部|البطن|بطن/.test(text)) answer = copy.abdomen;
 
-  if (/cuanto|costo|precio|cost|preis|prix|quanto|tarif|valor/.test(text)) answer += `\n\n${copy.cost}`;
-  if (/recuper|postoperator|heilung|guérison|pos operatorio|after surgery/.test(text)) answer += `\n\n${copy.recovery}`;
-  if (/extranjero|internacional|international|viaj|viagem|voyage|ausland|abroad/.test(text)) answer += `\n\n${copy.international}`;
+  if (/cuanto|costo|precio|cost|preis|prix|quanto|tarif|valor|多少钱|费用|价格|いくら|費用|価格|كم تكلف|كم سعر|كم ثمن|تكلفة|تكاليف|سعر|أسعار|الأسعار/.test(text)) answer += `\n\n${copy.cost}`;
+  if (/recuper|postoperator|heilung|guérison|pos operatorio|after surgery|恢复|康复|回復|術後|تعافي|التعافي|نقاهة|بعد العملية/.test(text)) answer += `\n\n${copy.recovery}`;
+  if (/extranjero|internacional|international|viaj|viagem|voyage|ausland|abroad|国际|外国|海外|دولي|أجنبي|سفر|خارج كولومبيا/.test(text)) answer += `\n\n${copy.international}`;
 
   return `${answer}\n\n${copy.closing}`;
 }

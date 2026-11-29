@@ -1,0 +1,2079 @@
+{
+  "home": {
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "Chirurgia Plastica Internazionale",
+    "description": "L'esperienza che fa la differenza",
+    "knowDoctor": "Incontra il Dottore",
+    "virtualConsult": "Consulenza virtuale",
+    "schedule": "Nomina di programma",
+    "gallery": "Galleria",
+    "drFaceTitle": "Dr Face",
+    "drFaceSubtitle": "Considerato dai suoi pazienti come artista della chirurgia facciale",
+    "drFaceButton": "Vi presento Dr Face",
+    "welcome_title": "Benvenuto",
+    "welcome_p1": "Grazie per aver visitato il mio sito web. Come specialista in chirurgia plastica, sono impegnato a offrire i più elevati standard di cura e risultati eccezionali.",
+    "welcome_p2": "Vi invito a conoscere i miei servizi e la mia filosofia di lavoro.",
+    "schedule_appointment": "Pianifica il tuo appuntamento",
+    "virtual_consultation_btn": "Consulenza virtuale",
+    "video_unsupported": "Il tuo browser non supporta l'elemento video.",
+    "video_description": "Scopri di più sulla mia filosofia di lavoro e impegno per l'eccellenza",
+    "whatsapp_message_welcome": "Ciao! Vorrei fissare un appuntamento.",
+    "philosophy_title": "Tutti se ne accorgeranno, ma nessuno saprà",
+    "philosophy_p1_part1": "È un concetto che il Dr. Andrés Pérez, attraverso la sua vasta esperienza, è riuscito a incorporare nel suo modo di concepire e praticare l'arte della chirurgia plastica. Il suo impegno per ogni paziente è quello di valorizzare la loro bellezza naturale, preservando l'essenza che li rende unici. Competenze chirurgiche e un profondo senso artistico si fondono per ottenere risultati che vanno oltre l'eccellenza. Con le sue tecniche chirurgiche e la tecnologia all'avanguardia, sarete",
+    "philosophy_p1_part2": "Nelle mani migliori",
+    "philosophy_p1_part3": ".",
+    "more_information_btn": "Maggiori informazioni",
+    "philosophy_bg_desktop_alt": "Filosofia sfondo Desktop",
+    "philosophy_bg_mobile_alt": "Filosofia Background Mobile",
+    "philosophy_bg_desktop_fallback": "Immagine di sfondo del desktop",
+    "philosophy_bg_mobile_fallback": "Immagine di sfondo mobile",
+    "treatments_main_title": "Guarda giovane come ti senti",
+    "cellular_regeneration_title": "Rigenerazione cellulare",
+    "cellular_regeneration_alt": "Rigenerazione cellulare - donna bionda",
+    "cellular_regeneration_fallback": "Immagine donna bionda",
+    "lipofilling_subtitle": "Lipofilling con cellule staminali",
+    "lipofilling_description": "L'iniezione con cellule staminali ottenute dal proprio grasso è un'alternativa eccellente e affidabile per ripristinare il volume del viso e rivitalizzare la pelle. L'utilità di questa procedura si è espansa ed è effettuata per ringiovanire il dorso delle mani e ridurre le rughe in alcune aree del viso.",
+    "more_info_btn": "Maggiori informazioni",
+    "facial_rejuvenation_title": "ringiovanimento facciale",
+    "facial_rejuvenation_alt": "Ringiovanimento facciale - Bruna donna",
+    "facial_rejuvenation_fallback": "Bruna donna immagine",
+    "hammock_facelift_subtitle": "Lifting Hamaca",
+    "hammock_facelift_description_p1": "Ti offre la possibilità di ringiovanire il viso in modo completamente naturale e duraturo.",
+    "hammock_facelift_description_p2": "In sostanza, è una combinazione di procedure chirurgiche che riescono a invertire i segni dell'invecchiamento facciale, ripristinando così la freschezza e la giovinezza che ti fanno sembrare giovani e belli.",
+    "dr_perez_nieto": "Dr. Andrés Pérez Nieto",
+    "international_plastic_surgeon": "Chirurgo plastico internazionale",
+    "experience_makes_difference": "L'esperienza che fa la differenza.",
+    "meet_the_doctor_btn": "Incontra il Dottore",
+    "doctor_icon_alt": "Dottore Icon",
+    "virtual_consultation_btn_drface": "Consulenza virtuale",
+    "virtual_consultation_icon_alt": "Consulenza virtuale Icon",
+    "whatsapp_chat_title": "WhatsApp",
+    "whatsapp_chat_description": "chat diretta",
+    "website_page_title": "Pagina web",
+    "more_information_description": "Maggiori informazioni",
+    "schedule_appointment_btn_drface": "Nomina di programma",
+    "schedule_appointment_icon_alt": "Appuntamento programma Icon",
+    "gallery_btn": "Galleria",
+    "gallery_icon_alt": "Galleria Icon",
+    "whatsapp_virtual_consultation_message": "Ciao, sono interessato a una consultazione virtuale",
+    "whatsapp_schedule_appointment_message": "Salve, vorrei fissare un appuntamento.",
+    "dr_face_title": "Dr Face",
+    "dr_face_subtitle": "Considerato dai suoi pazienti come artista di chirurgia facciale.",
+    "meet_dr_face_btn": "Vi presento Dr Face",
+    "slide3_title": "Reclama la tua fiducia, tieni la tua Essenza",
+    "slide3_subtitle": "Hammock Lift: Risultati naturali a 1 mese",
+    "slide3_description": "Guarda la vera testimonianza di Angela 4 settimane dopo. Nessuna faccia tirata o caratteristiche alterate. Tutti se ne accorgeranno, ma nessuno saprà il tuo segreto.",
+    "slide3_cta": "Nomina della Valutazione del Programma",
+    "slide4_title": "Un ringiovanimento facciale fresco e armonioso",
+    "slide4_subtitle": "Definizione del collo e profilo mandibolare ringiovanito",
+    "slide4_description": "Angela condivide la sua trasformazione dopo un profondo ringiovanimento facciale aereo. Ripristina la fermezza del collo e la luminosità agli occhi.",
+    "slide4_cta": "Nomina della Valutazione del Programma",
+    "slide5_title": "Sicurezza internazionale e pace della mente",
+    "slide5_subtitle": "Lucy & sua figlia: dalla paura iniziale alla gioia completa",
+    "slide5_description": "Le competenze del Dr. Andres Perez Nieto e le certificazioni di bordo forniscono una pace completa della mente ai pazienti e alle loro famiglie. La tua faccia in mani esperte.",
+    "slide5_cta": "Nomina della Valutazione del Programma"
+  },
+  "instalaciones": {
+    "title": "Strutture e Personale",
+    "subtitle": "Scopri i nostri servizi moderni e il team professionale",
+    "consultorio_title": "Camera di consulenza",
+    "consultorio_p1": "L'ufficio del Dr. Perez si trova nell'edificio <strong> Santa Ana Medical Center </strong> a Bogotá. Questa è una delle aree della città con la più grande proiezione e sviluppo nel settore medico, avendo importanti centri ospedalieri come la Fundación Santa Fe de Bogotá tra gli altri.",
+    "consultorio_p2": "Inoltre, questa zona della città è di grande importanza turistica in quanto ha una vasta gamma di hotel, grande varietà di ristoranti e centri commerciali eccellenti.",
+    "surgery_rooms_title": "Camere di chirurgia",
+    "surgery_rooms_p1": "I centri chirurgici dove Dr. Perez esegue i suoi interventi sono specializzati nell'area della chirurgia plastica, contando così sulla tecnologia all'avanguardia e un gruppo multidisciplinare di anestesisti e infermieri che forniscono tutta la sicurezza e la fiducia richiesti dai suoi pazienti.",
+    "surgery_rooms_p2": "È degno di nota che essendo centri chirurgici dove vengono eseguite esclusivamente procedure di chirurgia plastica, l'esposizione alle infezioni ospedaliere è estremamente bassa. Inoltre, sono debitamente attrezzati e qualificati, in conformità con i protocolli internazionali.",
+    "surgery_rooms_p3": "Ci sforziamo di offrire ai nostri pazienti un ambiente di comfort e trattamento personalizzato che fa la differenza."
+  },
+  "guias": {
+    "title": "Guide Operative Pre e Post",
+    "description": "Risorse educative per il vostro processo chirurgico",
+    "intro_p1": "Per il Dr. Pérez, aiutandoti a sembrare giovane e bella come ti senti dentro è più di uno scopo: è il nostro più grande impegno. Molto presto inizierete un'esperienza trasformativa, e ci sentiamo profondamente onorati di accompagnarvi su questo percorso verso una versione migliore di voi stessi.",
+    "intro_p2": "Come chirurgo plastico, è un privilegio essere stato scelto per eseguire questa procedura che avete desiderato con tale entusiasmo. Il mio impegno – e quello di tutta la mia squadra – è totale: lavoreremo con professionalità, precisione e dedizione per raggiungere risultati armoniosi e naturali. Vogliamo che tu sappia che siamo qui per te in ogni momento... ma che nessun altro lo sa. Durante ogni fase del trattamento, puoi contare sul nostro accompagnamento e consigli personalizzati. Siamo qui per te.",
+    "general_considerations_title": "Considerazioni generali",
+    "general_considerations_p1": "Buona preparazione è fondamentale per raggiungere ottimi risultati e garantire un recupero ottimale. Pertanto, è fondamentale sapere cosa fare prima dell'intervento chirurgico e cosa aspettarsi dopo. Questo vi permetterà di affrontare ogni fase del processo con la pace della mente e la fiducia.",
+    "general_considerations_p2": "È importante capire che ogni corpo reagisce in modo diverso. L'infiammazione, la cicatrice e il ritmo di recupero variano tra i pazienti, quindi si consiglia di non confrontare il processo con quello degli altri. La pazienza e le seguenti istruzioni mediche saranno i tuoi migliori alleati.",
+    "general_considerations_p3": "Con più di 30 anni di esperienza e migliaia di procedure eseguite, posso assicurarvi che la maggior parte dei nostri pazienti sperimenta un recupero calmo senza complicazioni. Questo perché utilizziamo tecniche chirurgiche minimamente invasive, altamente prevedibili e supportate dalla tecnologia all'avanguardia.",
+    "recovery_phases_title": "Fasi di recupero",
+    "phase_early_title": "1. Fase iniziale (0 a 14 giorni):",
+    "phase_early_desc": "Questa fase comprende i primi giorni dopo l'intervento chirurgico. Durante le prime 48 a 72 ore, è normale presentare una maggiore infiammazione. Tuttavia, dal terzo giorno in poi, di solito inizia un rapido miglioramento. Alla seconda settimana, molti pazienti si sentono pronti a tornare alle loro attività quotidiane e di lavoro, anche se il processo di recupero è ancora in corso. Tra i segni più comuni che possono indicare che una persona è un candidato per questa procedura sono:",
+    "phase_late_title": "2. Fase tardiva (fino a 6 mesi o più):",
+    "phase_late_desc_1": "In questa fase, il corpo continua a guarire internamente. Le cicatrici progressivamente ammorbidiscono e i risultati finali iniziano a consolidare. È in questo periodo quando l'aspetto raggiunge la sua massima naturalezza.",
+    "phase_late_desc_2": "Per aiutarti a visualizzare questo processo, abbiamo creato un video che chiamiamo \"Le montagne russe del recupero\", dove spieghiamo chiaramente e legalmente come il corpo evolve giorno dopo giorno dopo l'intervento chirurgico.",
+    "with_you_title": "Siamo con te ogni passo del cammino",
+    "with_you_p1": "Ricordate: la chirurgia plastica è un'esperienza trasformativa e positiva, purché sia accompagnata da aspettative realistiche, cure adeguate e un team medico impegnato nel vostro benessere.",
+    "with_you_p2": "Siamo orgogliosi di accompagnarvi in questo importante processo. Grazie per la vostra fiducia.",
+    "preop_instructions_title": "Istruzioni preoperative",
+    "preop_instructions_p1": "Prima di qualsiasi tipo di procedura chirurgica, una serie di istruzioni deve essere presa in considerazione che sarà fondamentale sia per il successo della chirurgia che per la prevenzione di possibili complicazioni. Per questo motivo, consigliamo ai nostri pazienti di seguire attentamente ciascuna delle istruzioni che potete trovare di seguito nel video:",
+    "timeline_title": "Timeline pre e postoperatorio",
+    "what_to_expect_title": "Cosa si può aspettare dopo la chirurgia?",
+    "what_to_expect_p1": "È fondamentale che tu capisca che, dopo una procedura chirurgica, possono verificarsi alcuni sintomi collaterali. La maggior parte di queste manifestazioni sono normali, transitorie e variano a seconda di ogni paziente. Anche se gravi complicazioni sono rare, è fondamentale essere in costante comunicazione con noi per risolvere qualsiasi dubbio si può avere circa la vostra evoluzione.",
+    "what_to_expect_p2": "Di seguito, spieghiamo le reazioni più comuni e attesi nel periodo post-operatorio:",
+    "reminder_text": "<strong> Ricorda: </strong> Dato qualsiasi sintomo che ti riguarda o se noti cambiamenti imprevisti, non esitare a comunicare con il nostro team. Siamo qui per accompagnarvi in ogni fase della vostra guarigione.",
+    "postop_care_title": "La chiave del successo: buona cura postoperatoria",
+    "postop_care_p1": "Il successo di un intervento chirurgico non dipende esclusivamente dalla procedura stessa, ma anche dall'impegno del paziente nel processo di recupero. Seguire correttamente le istruzioni mediche e mantenere un impegno responsabile per le indicazioni del nostro team è fondamentale per ottenere i migliori risultati e vivere un'esperienza soddisfacente.",
+    "postop_care_p2": "Pertanto, abbiamo preparato una serie di video educativi che coprono la cura postoperatoria delle procedure chirurgiche che eseguiamo più frequentemente. Questi materiali sono stati accuratamente progettati in modo che tu abbia accesso in qualsiasi momento e in modo che sia facile e accessibile per te seguire ciascuna delle istruzioni che ti aiutano a recuperare nel modo migliore.",
+    "postop_care_rec_1": "Si consiglia di guardare questi video prima della procedura.",
+    "postop_care_rec_2": "Essi vi aiuterà a comprendere meglio ogni fase di recupero e vi permetterà di affrontare il processo con maggiore pace della mente e fiducia.",
+    "video_lifting_title": "Cura postoperatoria del lifting facciale",
+    "video_blefaro_title": "Cura postoperatoria della Blefaroplastica",
+    "video_rino_title": "Cura postoperatoria della Rinoplastica",
+    "maintenance_title": "Manutenzione dei risultati postoperatori",
+    "maintenance_p1": "Come per molti aspetti importanti della nostra vita, i risultati della chirurgia estetica hanno anche bisogno di manutenzione. È vitale proteggere i miglioramenti estetici raggiunti nel tempo.",
+    "maintenance_p2": "Una procedura chirurgica può aiutare a ringiovanire il vostro aspetto o migliorare alcune aree del vostro corpo o viso. Tuttavia, è importante capire che il passaggio del tempo continua e che certe abitudini e trattamenti non chirurgici possono contribuire significativamente a mantenere quei risultati permanenti. Ciò che può essere fatto è quello di prendersi cura e migliorare quei risultati per tenerli nella loro versione migliore nel tempo.",
+    "maintenance_p3": "Qui di seguito, condividiamo alcune raccomandazioni per preservare gli effetti della vostra chirurgia, sia nelle procedure del viso che del corpo:",
+    "facial_procedures_title": "Procedure facciali",
+    "corporal_procedures_title": "Procedure dell'organo",
+    "symptoms": {
+      "inflammation": {
+        "title": "Infiammazione e \"ecchimosi\"",
+        "description": "È comune per loro di apparire nei giorni seguenti chirurgia. La loro intensità può variare a seconda del tipo di procedura eseguita. Bruises cambierà colore durante il loro processo di risoluzione, passando attraverso toni verdi e gialli prima di scomparire completamente."
+      },
+      "pain": {
+        "title": "Dolore delicato a moderato",
+        "description": "A seconda del tipo di chirurgia e sensibilità individuale, è possibile sentire disagio o dolore lieve. Questo è solitamente controllabile con i farmaci indicati. Se il dolore aumenta progressivamente o diventa intenso, è importante contattare immediatamente la squadra medica."
+      },
+      "bleeding": {
+        "title": "Sanguinamento lieve",
+        "description": "Il sanguinamento scarso attraverso incisioni o scarichi chirurgici può essere considerato normale nei primi giorni. Tuttavia, se il sanguinamento è significativo o persistente, il team medico deve essere informato immediatamente."
+      },
+      "numbness": {
+        "title": "Numità o perdita di sensibilità",
+        "description": "È comune sentirsi intorpidimento nelle aree vicino alle incisioni. Questa sensazione può essere temporanea e migliorare gradualmente, nel rispetto del tempo che il corpo ha bisogno in settimane o mesi."
+      },
+      "nausea": {
+        "title": "Nausea o Vomito",
+        "description": "Possono verificarsi come effetto collaterale dell'anestesia o alcuni farmaci utilizzati durante l'intervento chirurgico. Se avete una storia di sensibilità a questi farmaci, si prega di comunicarlo prima della procedura per prendere le misure preventive necessarie."
+      },
+      "redness": {
+        "title": "Redità o prurito nelle ferite",
+        "description": "Durante il processo di guarigione, le ferite possono cambiare colore (da rosa a rossastro) e generare qualche prurito. Dopo la cura corretta, di solito migliorano rapidamente. Se il rossore è eccessivo, c'è scarico con un cattivo odore, o febbre si verifica, dovrebbe essere indicato a un conto immediatamente per uso prolungato, come appropriato."
+      }
+    },
+    "maintenance": {
+      "facial": {
+        "skincare": {
+          "title": "Cura quotidiana della pelle",
+          "items": [
+            "Stabilimento di una routine di qualità medica come l'acido ascorbico, la vitamina C, in particolare, la crema solare ad ampio spettro. I suoi risultati aiutano a mantenere la pelle sana, solida e luminosa per più a lungo.",
+            "Trattamenti cosmetici complementari: L'applicazione di procedure che permettono la protezione naturale del collagene nella pelle: Hifu, Platelet-Rich Plasma, Biostimolatori, Microneedling con plasma contenenti piastrine e altri trattamenti di manutenzione."
+          ]
+        },
+        "lipofilling": {
+          "title": "Lipofilling facciale con cellule staminali",
+          "items": [
+            "Secondo l'esperienza del Dr. Pérez, questa procedura ogni 2 o 3 anni aiuta a mantenere la qualità della pelle e il volume del viso. È una strategia eccellente per prevenire l'invecchiamento precoce e preservare i risultati naturalmente."
+          ]
+        },
+        "botox": {
+          "title": "Applicazione della Tossina di Botulinum (Botox)",
+          "items": [
+            "Effettuare questa applicazione approssimativamente ogni anno aiuta a prevenire l'aspetto di linee di espressione facciale fine, mantenendo un aspetto giovane e riposato."
+          ]
+        }
+      },
+      "corporal": {
+        "nutrition": {
+          "title": "Nutrizione bilanciata e personalizzata",
+          "items": [
+            "Un piano nutrizionale che comprende alimenti nutrienti che contribuiscono non solo a mantenere risultati estetici ma anche al benessere generale."
+          ]
+        },
+        "exercise": {
+          "title": "Attività fisica regolare",
+          "items": [
+            "esercizio 3 a 4 volte a settimana favorisce il tono muscolare, migliora la circolazione e rafforza il vostro benessere generale, aiutando a mantenere con successo i risultati di procedure come liposuzione o chirurgia addominale."
+          ]
+        }
+      }
+    }
+  },
+  "paso_a_paso": {
+    "title": "I vostri passi verso un'esperienza indimenticabile",
+    "steps": {
+      "1": "Il tuo contatto",
+      "2": "Il tuo primo appuntamento",
+      "3": "Il tuo assistente",
+      "4": "Il tuo passaporto",
+      "5": "La tua chirurgia",
+      "6": "Il tuo seguito",
+      "7": "Ritorno alla normalità"
+    },
+    "content": {
+      "1": {
+        "title": "La tua esperienza fa la differenza",
+        "subtitle": "Contattaci",
+        "p1": "Se avete già preso la decisione o state pensando di sottoporsi a una procedura per migliorare e illuminare il vostro aspetto, non esitate a contattarci.",
+        "p2": "Il nostro team è sempre pronto ad aiutarti e abbiamo diverse opzioni:",
+        "list": [
+          "<span class=\"font-sansation font-bold\"> Potete chiamarci a uno dei nostri telefoni: </span> <br/> 3164953755 – 6299551",
+          "<span class=\"font-sansation font-bold\"> Contattaci su WhatsApp: </span> +573164953755",
+          "<span class=\"font-sansation font-bold\"> Compila il modulo che trovi su questo sito: </span> <br/> https://drandrespereznieto.com/contactenos/",
+          "<span class=\"font-sansation font-bold\"> Inviateci un'email a: </span> info@drandrespereznieto.com",
+          "<span class=\"font-sansation font-bold\"> Scrivici su qualsiasi dei nostri social network: </span> <br/> Facebook o Instagram"
+        ]
+      },
+      "2": {
+        "title": "Sarà un piacere assistervi",
+        "subtitle": "Il tuo primo appuntamento",
+        "sub1_title": "Appuntamento in persona",
+        "sub1_text": "Per tutti quei pazienti che possono frequentare l'appuntamento direttamente all'ufficio del dottor Pérez.",
+        "sub2_title": "Appuntamento virtuale",
+        "sub2_text1": "Per tutti quei pazienti che vivono fuori Bogotá, sia in Colombia che all'estero. Si effettua tramite internet grazie al fatto che abbiamo moderne piattaforme online per eseguire questi appuntamenti virtuali con la necessaria sicurezza e privacy.",
+        "sub2_text2": "Per la realizzazione dell'appuntamento virtuale, il Dr. Pérez richiede in anticipo l'invio di foto e in alcuni casi video delle aree del vostro corpo che si desidera migliorare; questo è allo scopo di essere in grado di effettuare una valutazione adeguata di ogni caso particolare."
+      },
+      "3": {
+        "title": "Vi accompagniamo ogni passo del vostro processo",
+        "subtitle": "La tua assistente",
+        "p1": "Con lo scopo di fornire tutte le indicazioni e consigli durante il processo prima e dopo l'intervento chirurgico, uno dei nostri assistenti sarà pronto a fornire tutte le informazioni relative:",
+        "list": [
+          "Quali sono i requisiti prima della chirurgia",
+          "Sfruttando la data e l'ora della chirurgia e l'appuntamento pre-anestesia.",
+          "Le diverse forme di pagamento"
+        ],
+        "p2": "Per i pazienti provenienti dall'estero, abbiamo un coordinatore bilingue che vi contatterà direttamente per consigliarvi su tutti i dettagli relativi alle date di viaggio, alle opzioni di alloggio e al trasporto tra molti altri."
+      },
+      "4": {
+        "title": "La vostra sicurezza è la nostra priorità",
+        "subtitle": "Passaporto per l'intervento",
+        "p1": "Per il Dr. Pérez e per tutta la sua squadra di lavoro, la vostra sicurezza e il vostro benessere è una delle nostre più alte priorità, per questo motivo abbiamo creato questo passaporto che una volta completato vi permetterà di arrivare completamente preparato e sicuro alla vostra chirurgia. Non dovete preoccuparvi perché ogni dettaglio della vostra preparazione sarà supervisionato, e se avete dubbi o preoccupazioni saremo pronti a risolverli.",
+        "p2": "Questo passaporto chirurgico include l'approvazione di ciascuno dei seguenti requisiti:",
+        "list": [
+          "<span class=\"font-sansation font-bold\"> Laboratori e altri esami paraclinici ordinati dal Dr. Pérez. </span>",
+          "<span class=\"font-sansation font-bold\"> Preanesthesia appuntamento, </span> che si svolge presso la clinica personalmente con uno degli anestesiologi e si svolge uno a due giorni prima della procedura.",
+          "<span class=\"font-sansation font-bold\"> Approvazione e firma da parte del paziente del consenso informato per ciascuna delle procedure da eseguire. </span>"
+        ]
+      },
+      "5": {
+        "title": "Il giorno che hai desiderato è arrivato, lo faremo molto speciale",
+        "subtitle": "Il tuo intervento",
+        "p1": "Quando arriverà questo giorno tanto atteso, tutto sarà preparato dal team del Dr. Pérez, al fine di fornirvi la migliore esperienza possibile.",
+        "p2": "Prima dell'inizio dell'intervento chirurgico, il Dr. Pérez effettua diversi passaggi importanti:",
+        "list1": [
+          "Vengono scattate foto preoperative, secondo le procedure da eseguire.",
+          "Dr. Pérez svolge la demarcazione delle incisioni che saranno necessarie e altri dettagli rilevanti per la corretta realizzazione dell'intervento. Questo mira a catturare e chiarire la pianificazione preoperatoria di ciascuna delle procedure."
+        ],
+        "p3": "<span class=\"font-sansation font-bold\"> Una volta terminato l'intervento chirurgico: </span>",
+        "list2": [
+          "Il paziente rimarrà nell'area di recupero, per quanto tempo necessario, sotto la supervisione permanente e il monitoraggio del personale medico e infermieristico incaricato.",
+          "Una volta confermato che il paziente è in condizioni ottimali, la loro partenza dalla clinica sarà autorizzata e saranno fornite le raccomandazioni necessarie per la gestione della casa."
+        ]
+      },
+      "6": {
+        "title": "Ogni passo del vostro recupero sarà monitorato da noi",
+        "subtitle": "Controllo di recupero e postoperatorio",
+        "p1": "Per il Dr. Pérez, è altrettanto importante sia l'esecuzione di un'eccellente procedura chirurgica, sia la supervisione di un adeguato processo postoperatorio.",
+        "p2": "Per questo motivo, qualcuno del suo team di lavoro ti contatterà la mattina dopo l'intervento chirurgico e generalmente ti viene chiesto di inviare un video o alcune foto per valutare il tuo stato e la tua corretta evoluzione. All'interno del team di lavoro del dottor Pérez abbiamo infermiere specializzate che possono, se siete d'accordo, fare una visita o il necessario accompagnamento domestico.",
+        "p3": "A seconda del tipo di procedure che sono state eseguite, i controlli post-operatori saranno coordinati con il Dr. Pérez, durante il quale verrà effettuata la rimozione di suture e bende necessarie, allo stesso modo tutte le istruzioni che garantiscono una corretta evoluzione saranno date a voi.",
+        "p4": "Consapevole che una delle paure più frequenti dei pazienti prima di una procedura chirurgica è il dolore post-operatorio e l'infiammazione, Dr. Pérez ha lavorato per anni su tutte quelle alternative che permettono il recupero più liscia e con processi infiammatori molto minimi. Per questo motivo ha implementato diverse alternative terapeutiche della medicina naturale per la vostra preparazione preoperativa, oltre ad avere tecniche di chirurgia atraumatica e minimamente invasiva."
+      },
+      "7": {
+        "title": "Godetevi un cambiamento naturale fatto per misurare",
+        "subtitle": "Ritorno alla normalità",
+        "p1": "Uno degli aspetti che genera maggior soddisfazione nei pazienti del Dr. Pérez è la possibilità di poter tornare alle loro normali attività prima e in modo sicuro. Ciò è dovuto a tutte le misure che svolge sia nella vostra preparazione precedente che all'interno della vostra chirurgia, finalizzato a minimizzare il processo infiammatorio post-operatorio.",
+        "p2": "Durante il vostro processo di recupero e secondo l'evoluzione che si presenta, vi verrà data tutte le informazioni che vi permette di sapere quali attività è possibile riprendere senza mettere il vostro recupero a rischio. È importante che tu capisca che i risultati della tua chirurgia diventeranno progressivamente evidenti nella misura in cui il processo infiammatorio scompare e questo è diverso per ogni tipo di procedura."
+      }
+    },
+    "nav": {
+      "prev": "← Precedente",
+      "next": "Il prossimo →"
+    }
+  },
+  "nav": {
+    "home": "Inizio",
+    "procedures": "Interventi",
+    "gallery": "Galleria",
+    "testimonials": "Testimonianze",
+    "contact": "Contatto"
+  },
+  "procedures": {
+    "facial": "Procedure facciali",
+    "body": "Procedure dell'organo",
+    "rhinoplasty": "Rhinoplasty",
+    "blepharoplasty": "Blefaroplastica",
+    "facelift": "Facelift",
+    "lipofilling": "Grafting grasso facciale con cellule staminali"
+  },
+  "header_nav": {
+    "home": "HOME",
+    "dr_perez": "DR. PÉREZ",
+    "meet_the_doctor": "INCONTRA IL DR. PÉREZ",
+    "facilities_and_staff": "STRUTTURE E STAFF",
+    "procedures": "INTERVENTI",
+    "facials": "VISO",
+    "eyebrow_lift": "LIFTING DELLE SOPRACCIGLIA",
+    "blepharoplasty": "BLEFAROPLASTICA",
+    "cheek_and_neck_hammock_lift": "LIFTING HAMACA DI GUANCE E COLLO",
+    "facial_hammock_lift": "LIFTING FACCIALE HAMACA",
+    "lipofilling_stem_cells": "LIPOFILLING CON CELLULE STAMINALI",
+    "lip_lift": "LIP LIFT",
+    "rhinoplasty": "RINOPLASTICA",
+    "mentoplasty": "MENTOPLASTICA",
+    "otoplasty": "OTOPLASTICA",
+    "bichectomy": "BICHECTOMIA",
+    "body_procedures": "CORPO",
+    "breasts": "SENO",
+    "breast_augmentation": "MAMMOPLASTICA ADDITIVA",
+    "breast_reduction": "MAMMOPLASTICA RIDUTTIVA",
+    "breast_explantation": "RIMOZIONE DELLE PROTESI MAMMARIE",
+    "mastopexy": "MASTOPESSI - LIFTING DEL SENO",
+    "body_subcategory": "CORPO",
+    "abdominoplasty_hd": "ADDOMINOPLASTICA HD",
+    "liposuction": "LIPOSUZIONE",
+    "non_surgical": "TRATTAMENTI NON CHIRURGICI",
+    "botox": "BOTOX",
+    "hyaluronic_acid": "ACIDO IALURONICO",
+    "gallery": "GALLERIA",
+    "before_after_photos": "FOTO PRIMA E DOPO",
+    "testimonials": "TESTIMONIANZE",
+    "foreign_patients": "PAZIENTI INTERNAZIONALI",
+    "foreigners": "PAZIENTI STRANIERI",
+    "virtual_consultation": "CONSULENZA VIRTUALE",
+    "blog": "DR. FACE ACADEMY",
+    "resources": "RISORSE",
+    "your_step_by_step": "IL TUO PERCORSO PASSO DOPO PASSO",
+    "guides": "GUIDE PRE E POST-OPERATORIE",
+    "videoteca": "VIDEOTECA",
+    "need_help": "HAI BISOGNO DI AIUTO?",
+    "contact_us": "CONTATTACI",
+    "explore_details": "SCOPRI I DETTAGLI",
+    "menu": "Menu",
+    "doctor_name": "Dr. Andrés Pérez Nieto",
+    "specialty_description": "Chirurgia plastica specializzata",
+    "whatsapp_message": "Ciao! Vorrei chiedere informazioni sulle procedure.",
+    "my_techniques": "LE MIE TECNICHE"
+  },
+  "footer": {
+    "contact_us_title": "CONTATTI:",
+    "whatsapp_title": "WhatsApp",
+    "facebook_title": "Facebook",
+    "instagram_title": "Instagram",
+    "email_title": "Email",
+    "call_title": "Chiamata",
+    "location_title": "Posizione",
+    "youtube_title": "YouTube",
+    "address": "Calle 119 # 7 – 14 Bogotá, Colombia",
+    "copyright": "Copyright 2027 Andrés Pérez Nieto | Tutti i diritti riservati.",
+    "floating_button_tooltip": "Chiama o invia SMS tramite WhatsApp",
+    "floating_button_tooltip_short": "Contattaci"
+  },
+  "accreditations": {
+    "main_title": "Crediti",
+    "isaps_name": "ISAPS",
+    "isaps_full_name": "Società internazionale di chirurgia plastica estetica",
+    "asps_name": "ASPS",
+    "asps_full_name": "American Society of Plastic Surgeons",
+    "sccp_name": "SCCP",
+    "sccp_full_name": "Società colombiana di chirurgia plastica",
+    "filacp_name": "FILACP",
+    "filacp_full_name": "Federazione Ibero-Latinoamericana di Chirurgia Plastica"
+  },
+  "four_cards_section": {
+    "card1_title": "Dr. Face",
+    "card1_description": "Riconosciuto come tale dai suoi pazienti e colleghi, grazie alla sua esperienza e talento nella chirurgia facciale.",
+    "card2_title": "Innovazione",
+    "card2_description": "È il creatore della tecnica del lifting del hammock per il ringiovanimento facciale.",
+    "card3_title": "Esperienza",
+    "card3_description": "30 anni come chirurgo plastico e migliaia di procedure eseguite, rendendolo un punto di riferimento soprattutto nella chirurgia facciale",
+    "card4_title": "Traiettoria internazionale",
+    "card4_description": "Viene visitato permanentemente da pazienti provenienti da più paesi del mondo."
+  },
+  "results_gallery": {
+    "main_title_p1": "Più di 5k",
+    "main_title_p2": "Risultati naturali",
+    "sandra_name": "Sandra",
+    "sandra_procedure": "Rhinoplasty",
+    "sandra_description": "Rifinimento nasale che ha raggiunto perfetta armonia con le sue caratteristiche naturali, mantenendo la sua essenza unica.",
+    "nubia_name": "Nubia",
+    "nubia_procedure": "Facelift",
+    "nubia_description": "Riconoscimento facciale completo che ha ripristinato la fermezza e la luminosità naturale della sua pelle.",
+    "angelica_name": "Angelica",
+    "angelica_procedure": "Botox e Filler",
+    "angelica_description": "Trattamento combinato che liscia le linee di espressione e il volume del viso ripristinato naturalmente.",
+    "liliana_name": "Liliana",
+    "liliana_procedure": "Blefaroplastica",
+    "liliana_description": "ringiovanimento Eyelid che ha eliminato la pelle in eccesso, ottenendo un look più giovane e più riposato.",
+    "result_of_patient": "Risultato di {patientName}",
+    "photo_of_patient": "Foto di {patientName}",
+    "view_result_btn": "Visualizza il risultato",
+    "view_gallery_btn": "Visualizza la galleria dei risultati",
+    "modal_title": "Risultato di {patientName}",
+    "before_label": "Prima",
+    "after_label": "Dopo",
+    "before_alt": "Prima - {patientName}",
+    "after_alt": "Dopo - {patientName}",
+    "before_photo_fallback": "Foto PRIMA",
+    "after_photo_fallback": "Foto AFTER",
+    "go_to_procedure_gallery_btn": "Vai alla galleria di procedura"
+  },
+  "surgical_procedures": {
+    "title_part1": "Chirurgia",
+    "title_part2": "Procedure",
+    "description_p1": "Dr. Pérez combina precisione e arte per ottenere risultati che non solo sembrano incredibili ma si sentono ancora meglio.",
+    "description_p2": "Esplora e sperimenta in prima persona le tecniche avanzate e le soluzioni mediche che ha sviluppato per offrire risultati eccezionali.",
+    "main_title_p1": "Chirurgia",
+    "main_title_p2": "Procedure",
+    "subtitle": "Scopri l'arte dietro risultati armoniosi e naturali.",
+    "p1_part1": "Dr. Pérez combina precisione e arte per raggiungere",
+    "p1_part2": "risultati che non solo sembrano incredibili, ma anche",
+    "p1_part3": "Si sente ancora meglio.",
+    "p2_part1": "Esplora e impara in prima persona le tecniche avanzate",
+    "p2_part2": "e soluzioni mediche che ha sviluppato",
+    "p2_part3": "offrire risultati eccezionali.",
+    "mobile_hint": "*Tap i punti sull'immagine per saperne di più dettagli.",
+    "desktop_hint": "*Learn di più saltando sopra i punti sull'immagine.",
+    "image_alt": "Procedure chirurgiche",
+    "more_information_btn": "Maggiori informazioni",
+    "blepharoplasty_title": "Blefaroplastica",
+    "blepharoplasty_description": "La chirurgia della Blepharoplasty viene eseguita con tecnologia laser o radiofrequenza, permettendo l'infiammazione postoperatoria minima e quindi un processo di recupero più breve.",
+    "eyebrow_lift_title": "Sollevamento del sopracciglio",
+    "eyebrow_lift_description": "Sopracciglia, come altre aree del viso, subiscono una discesa graduale con il normale processo di invecchiamento che cambia il loro aspetto e la posizione normale.",
+    "otoplasty_title": "Otoplastica",
+    "otoplasty_description": "Otoplasty è una procedura chirurgica con la quale si possono correggere alcune alterazioni nella forma e nella dimensione delle orecchie.",
+    "rhinoplasty_title": "Rhinoplasty",
+    "rhinoplasty_description": "Un eccellente intervento chirurgico al naso non è quello che genera un cambiamento drammatico nell'aspetto e non mantiene un equilibrio estetico con il resto del viso.",
+    "bichectomy_title": "Bichectomia",
+    "bichectomy_description": "Bichectomy è una procedura chirurgica che permette l'estrazione di grasso di Bichat al fine di raggiungere i volti più sottili.",
+    "lip_lift_title": "Sollevamento labbra",
+    "lip_lift_description": "Si compone dell'iniezione di cellule di grasso staminali purificate nello spessore delle labbra.",
+    "facelift_title": "Hammock Lift per Cheeks e Neck",
+    "facelift_description": "La struttura dei tessuti molli delle guance e del collo ha una distribuzione che simula un hammock.",
+    "lipofilling_title": "Lipofill per cellule staminali",
+    "lipofilling_description": "Riferendosi alle cellule staminali, oggi è possibile ottenere cellule staminali dal grasso del nostro corpo.",
+    "mentoplasty_title": "Mentoplastica",
+    "mentoplasty_description": "Il Dr. Pérez tratta frequentemente pazienti che hanno piccoli e retratti i mentoni."
+  },
+  "blog": {
+    "title": "Dr. Face Academy",
+    "subtitle": "Dr Face non invecchia perché le rughe della pelle. Si invecchia perché perde il suo profondo sostegno strutturale.",
+    "read_more": "Leggi tutto",
+    "meta_title": "Dr. Face Academy | Base di conoscenza del ringiovanimento facciale",
+    "meta_description": "Scoprite la scienza del ringiovanimento facciale naturale, l'Ammock Lift, e la chirurgia aereo profonda con Dr. Andrés Pérez Nieto.",
+    "search_placeholder": "Articoli di ricerca...",
+    "category_label": "Categorie",
+    "sort_label": "Ordina per",
+    "sort_recent": "Il primo più recente",
+    "sort_oldest": "Il primo vecchio",
+    "no_results": "Nessun articolo trovato corrispondente alla tua ricerca.",
+    "clear_filters": "Cancella filtri",
+    "posts": {
+      "p1_title": "Come scegliere il chirurgo plastico?",
+      "p1_content": "Scegliere un chirurgo plastico è una decisione cruciale basata sulla fiducia, sull'esperienza e sui risultati.",
+      "p2_title": "Tendenze facciali 2024",
+      "p2_content": "Scopri le ultime tendenze del ringiovanimento facciale che fissa lo standard di quest'anno.",
+      "p3_title": "Tutto quello che devi sapere su Rhinoplasty",
+      "p3_content": "Rhinoplasty è una delle procedure più richieste per migliorare l'armonia del viso.",
+      "p4_title": "Facelift: Tecniche moderne",
+      "p4_content": "Scopri le tecniche di lifting avanzato come Deep Plane e Hammock Lift.",
+      "p5_title": "Rinnova lo sguardo: Blefaroplastica",
+      "p5_content": "Chirurgia palpebra può rinfrescare l'aspetto rimuovendo la pelle in eccesso e le borse.",
+      "p6_title": "Filler naturali: acido ialuronico e altro ancora",
+      "p6_content": "I filler facciali sono un'ottima opzione non chirurgica per ripristinare il volume e la gioventù."
+    }
+  },
+  "structured_data": {
+    "physician_name": "Dr. Andrés Pérez Nieto",
+    "physician_image": "https://drandrespereznieto.com/images/dr-perez.webp",
+    "physician_telephone": "+573164953755",
+    "street_address": "Edificio Santa Ana Medical Center, Cl. 119 #7-14, Ufficio 814",
+    "address_locality": "Bogotà",
+    "address_region": "Cundinamarca",
+    "address_country": "CO",
+    "postal_code": "1101",
+    "neighborhood": "Usaquén",
+    "geo_latitude": "4.6946",
+    "geo_longitude": "- 74.0324",
+    "medical_specialty_plastic": "Chirurgia plastica",
+    "medical_specialty_cosmetic": "Chirurgia estetica",
+    "organization_name": "Dr. Andrés Pérez Nieto - Chirurgia Plastica a Bogotá",
+    "organization_description": "Clinica di chirurgia plastica ed estetica a Bogotá, Colombia. Specialisti in lifting facciale Deep Plane, rinoplastica, blefaroplastica e procedure del corpo. Oltre 30 anni di esperienza.",
+    "facebook_url": "https://www.facebook.com/drandresperezcirujano",
+    "instagram_url": "https://www.instagram.com/drandresperezcirujano/",
+    "youtube_url": "https://www.youtube.com/@DrAndresPerezNieto/shorts"
+  },
+  "botox": {
+    "meta_title": "Botox in Bogotá | Riconoscimento facciale non chirurgico",
+    "meta_description": "Trattamento Botox per eliminare le rughe e le linee di espressione. Risultati naturali e sicuri. Organizza il tuo appuntamento con il dottor Andrés Pérez.",
+    "title": "Botox",
+    "main_description_1": "Fin dalla sua approvazione della FDA nel 2002, Botox® è diventato uno dei trattamenti estetici più ricercati in tutto il mondo. La sua capacità di",
+    "main_description_highlight": "ammorbidire le linee di espressione in modo rapido, sicuro e senza intervento chirurgico",
+    "main_description_2": "ha rivoluzionato il campo della medicina estetica.",
+    "main_description_3": "Dr. Pérez ha una vasta esperienza nell'applicazione Botox®, concentrandosi sul raggiungimento dei risultati naturali e armonici adattati alle caratteristiche del viso di ogni paziente.",
+    "what_is_it_title": "Che cosa è Botox e come funziona?",
+    "what_is_it_p1": "Botox® è una proteina purificata derivata dalla tossina botulinica tipo A. La sua applicazione in dosi minime direttamente su alcuni muscoli facciali provoca un rilassamento temporaneo e controllato, diminuendo la contrazione eccessiva che provoca rughe e linee di espressione.",
+    "application_areas_title": "Principali aree di applicazione:",
+    "application_zones": {
+      "forehead": "La fronte",
+      "forehead_desc": "(linee orizzontali)",
+      "glabellar": "Tra le sopracciglia",
+      "glabellar_desc": "(linee glabellari o \"linee fritte\")",
+      "crows_feet": "I piedi della folla",
+      "crows_feet_desc": "(linee intorno agli occhi)",
+      "perioral": "Linee periorali",
+      "perioral_desc": "(linee di codice a barre)",
+      "neck": "Negativo",
+      "neck_desc": "(bande platysmal)",
+      "brow_lift": "Sollevamento del sopracciglio o del labbro",
+      "brow_lift_desc": "(più sguardo aperto)"
+    },
+    "result_description": "Il risultato è una faccia con un aspetto più riposato, fresco e ringiovanito, senza perdere l'espressione naturale.",
+    "medical_uses_title": "Altri usi medici di Botox",
+    "medical_uses_p1": "Oltre all'uso estetico, Botox viene utilizzato anche nei trattamenti clinici per migliorare le varie condizioni:",
+    "medical_uses": {
+      "migraine": "Emicrania cronica:",
+      "migraine_desc": "diminuisce la frequenza e l'intensità degli episodi.",
+      "hyperhidrosis": "Iperidrosi (sudorazione eccessiva):",
+      "hyperhidrosis_desc": "riduce la produzione di sudore in ascelle, palme e suole.",
+      "bruxism": "Bruxismo e dolore alla mascella:",
+      "bruxism_desc": "da muscoli massaggiatori rilassanti.",
+      "blepharospasm": "Blefarospasmo:",
+      "blepharospasm_desc": "spasmi oculari involontari.",
+      "facial_asymmetry": "Asimmetrie facciali post-paralisi:",
+      "facial_asymmetry_desc": "migliora l'equilibrio estetico muscolare."
+    },
+    "technique_title": "Tecnica di applicazione del Dr. Pérez",
+    "technique_p1": "Dr. Pérez esegue una meticolosa valutazione del viso prima di ogni applicazione per identificare i muscoli responsabili delle linee di espressione e definire punti di iniezione precisi.",
+    "technique_features_title": "Caratteristiche della sua tecnica:",
+    "technique_features": {
+      "needles": "Utilizza aghi ultrafine per ridurre al minimo il disagio ed evitare lividi.",
+      "anesthesia": "Anestesia localizzata utilizzando freddo per una maggiore comodità del paziente",
+      "natural_effect": "Si basa sul prodotto in punti strategici, ottenendo un effetto naturale ed espressivo, senza \"faccia congelata\".",
+      "custom_dose": "Regola la dose e la tecnica secondo l'anatomia individuale del paziente e le esigenze."
+    },
+    "duration_title": "Quanto dura l'effetto Botox?",
+    "duration_p1": "L'effetto Botox non è immediato. Comincia ad essere notato tra il 3° e il 5° giorno dopo l'applicazione, raggiungendo l'effetto massimo in circa 7-10 giorni.",
+    "duration_result": "Durata del risultato:",
+    "duration_result_time": "In media, tra 4 e 6 mesi.",
+    "duration_varies_p1": "La durata può variare a seconda di:",
+    "duration_factors": {
+      "metabolism": "Il metabolismo del paziente",
+      "technique": "Tecnica e dosi utilizzate",
+      "quality": "Qualità del prodotto",
+      "frequency": "Frequenza dei trattamenti precedenti"
+    },
+    "duration_recommendation": "Per mantenere i risultati, si consiglia di ripetere il trattamento due volte all'anno.",
+    "side_effects_title": "Ci sono effetti collaterali?",
+    "side_effects_p1": "Botox è un trattamento sicuro quando applicato da un professionista con esperienza e profonda conoscenza dell'anatomia facciale.",
+    "side_effects": {
+      "discomfort": "Minimal disagio durante l'applicazione",
+      "discomfort_desc": "Sentirsi simili a un pizzico leggero",
+      "redness": "Possibile arrossamento temporaneo",
+      "redness_desc": "Sparisce in poche ore",
+      "swelling": "L'infiammazione leggera",
+      "swelling_desc": "Molto temporaneo e localizzato",
+      "downtime": "Nessun downtime",
+      "downtime_desc": "Ritorno immediato alle attività"
+    },
+    "side_effects_recommendation": "Ecco perché il dottor Pérez insiste sull'importanza che questo trattamento sia eseguito esclusivamente da un medico certificato e addestrato.",
+    "faq_title": "Domande frequenti",
+    "faqs": {
+      "q1": {
+        "question": "Botox cambia la mia espressione facciale?",
+        "answer": "No, se applicato correttamente. L'obiettivo è quello di ammorbidire le linee senza alterare la vostra naturalezza o capacità espressiva. Il Dr. Pérez dà priorità ai risultati sottili ed eleganti."
+      },
+      "q2": {
+        "question": "Da che età può essere applicato?",
+        "answer": "Non esiste un'età specifica. Generalmente inizia tra 25 e 35 anni, sia come prevenzione o trattamento di rughe dinamiche già visibili."
+      },
+      "q3": {
+        "question": "Quanto dura la sessione?",
+        "answer": "La procedura dura tra 15 e 30 minuti e non richiede tempo di recupero. Puoi riprendere immediatamente le tue attività."
+      },
+      "q4": {
+        "question": "Può essere combinato con altri trattamenti?",
+        "answer": "Si'. Botox può essere combinato con altre procedure come filler facciali (acido ialuronico), peeling chimico, laser facciale o biostimolatori di collagene per migliorare i risultati di ringiovanimento."
+      }
+    }
+  },
+  "dr_face": {
+    "title": "Dr Face",
+    "subtitle": "Considerato dai suoi pazienti come artista di chirurgia facciale.",
+    "section1_title": "Illuminare ed esprimere la vostra bellezza naturale",
+    "section1_p1": "Dr. <strong> Perez </strong> ha perfezionato l'arte di ottenere risultati completamente naturali, dando ai suoi pazienti l'opportunità di soddisfare le loro aspettative e guardare come giovane e fresco come si sentono.",
+    "section1_p2": "Un NO definitivo per affrontare quello sguardo teso e senza espressione, al naso capovolto, e in generale a tutti quei risultati che non mantengono ed esaltano l'essenza intrinseca e la bellezza di ogni persona, ma al contrario lo distorcono.",
+    "section1_p3": "Il Dr. <strong> Perez </strong> crede fermamente che con l'esecuzione di tecniche chirurgiche sufficientemente precise e delicate, i cambiamenti sottili possono essere raggiunti che fanno una grande differenza. Egli comprende anche che i migliori risultati sono ottenuti privilegiando le aspettative e le esigenze di ogni paziente, utilizzando contemporaneamente tecniche avanzate.",
+    "mission_title": "La nostra missione",
+    "mission_p1": "Una delle priorità del Dr. Pérez è di ripristinare l'autostima, la bellezza e la freschezza di ciascuno dei suoi pazienti raggiungendo i loro obiettivi estetici. Per questo, dedica sempre il tempo necessario per ascoltare tutti i loro desideri e le loro aspettative proponendo soluzioni realistiche.",
+    "commitment_title": "Il nostro impegno",
+    "commitment_subtitle": "A te e ai tuoi risultati",
+    "commitment_intro": "Al fine di raggiungere questi obiettivi, Dr. Perez ha stabilito una serie di impegni con i suoi pazienti:",
+    "commitments": {
+      "c1": "Ottenere il miglior risultato estetico mantenendo la naturalezza e la propria essenza.",
+      "c2": "Fornire diverse opzioni che permettono a ogni paziente di scegliere quello che meglio si adatta alle loro esigenze.",
+      "c3": "Utilizzare tecniche chirurgiche sicure e avanzate, supportate dalla tecnologia all'avanguardia.",
+      "c4": "Offrire informazioni chiare e precise su ciascuna delle procedure previste.",
+      "c5": "Mantenere tutte le cure possibili e la supervisione permanente durante ciascuna delle fasi pre e postoperative."
+    },
+    "planning_title": "Un piano su misura per voi",
+    "planning_p1": "Dr. Perez ha una vasta gamma di procedure e tecniche chirurgiche che mette al servizio dei suoi pazienti al fine di ottenere il miglior risultato possibile, completando le aspettative e i desideri di ciascuno di loro. Ci sono quattro pilastri su cui basa la sua pratica chirurgica:",
+    "pillars": {
+      "security_title": "Sicurezza",
+      "security_alt": "Icona di sicurezza",
+      "security_desc": "È una delle nostre priorità più alte, motivo per cui il Dr. Pérez ha un team multidisciplinare di anestesisti e infermieri altamente esperti che supervisioneranno ogni fase della vostra esperienza sia prima che dopo la vostra chirurgia.",
+      "natural_results_title": "Risultati naturali",
+      "natural_results_alt": "Risultati naturali Icon",
+      "natural_results_desc": "Questo è uno dei motivi per cui il Dr. Pérez si è stabilito come uno dei grandi riferimenti nella chirurgia facciale ed è consultato da pazienti di più paesi in tutto il mondo.",
+      "lasting_changes_title": "Cambiamenti di durata",
+      "lasting_changes_alt": "Cambiamenti di emergenza",
+      "lasting_changes_desc": "Il nostro obiettivo è quello di ottenere risultati che vengono mantenuti nel tempo, motivo per cui Dr. Pérez esegue tecniche chirurgiche in cui sia la mobilitazione e l'ancoraggio dei tessuti discesi a punti fissi sono effettuati.",
+      "support_title": "Supporto",
+      "support_alt": "Supporto Icona",
+      "support_desc": "Non c'è nulla di cui preoccuparsi perché durante l'intero processo, sia prima che dopo l'intervento chirurgico, sarete sotto la supervisione del Dr. Pérez e del suo personale di lavoro, al fine di fornire un'esperienza sicura e molto piacevole."
+    }
+  },
+  "blefaroplastia": {
+    "meta_title": "Blepharoplasty in Bogotá | Chirurgia Eyelid | Dr. Andrés Pérez",
+    "meta_description": "ringiovanisci lo sguardo con Blepharoplasty. Elimina le borse e la pelle in eccesso sulle palpebre. Risultati naturali con Dr. Andrés Pérez.",
+    "title": "Blefaroplastica",
+    "subtitle": "Ringiovanimento delle palpebre",
+    "p1": "Lo sguardo riflette le nostre emozioni, personalità e vitalità. Per questo motivo, il Dr. Pérez rende a disposizione di ogni paziente tutta la sua esperienza, tecnica e sensibilità estetica, con l'obiettivo di recuperare freschezza, gioventù e naturalezza nell'espressione delle palpebre.",
+    "p2": "Attraverso un approccio personalizzato e una valutazione completa dell'area periorbitale, il Dr. Pérez ottiene risultati che non solo ringiovaniscono lo sguardo ma preservano anche l'identità e l'essenza del viso.",
+    "gallery_before": "Prima",
+    "gallery_after": "Dopo",
+    "gallery_procedure": "Blefaroplastica",
+    "rejuvenation_title": "ringiovanimento dello sguardo",
+    "rejuvenation_p1": "L'Hammock Lift è una tecnica chirurgica sicura ed efficace sostenuta da risultati che riflettono bellezza, naturalezza e permanenza nel tempo.",
+    "rejuvenation_p2": "Il successo di questa tecnica chirurgica risiede nella visione completa e personalizzata del Dr. Andrés Pérez. Durante la consultazione di valutazione, Dr. Pérez progetta un piano chirurgico unico per ogni paziente, affrontando con precisione le tre principali cause di invecchiamento del viso: sagging del tessuto, perdita di volume e cambiamenti nella qualità della pelle.",
+    "video_unsupported": "Il tuo browser non supporta l'elemento video.",
+    "superior_bleph_title": "Blefaroplastica superiore",
+    "superior_bleph_subtitle": "Effetti della tenda: come ripristinare la freschezza allo sguardo",
+    "superior_bleph_p1": "Corregge sagging pelle palpebra superiore che crea un aspetto stanco.",
+    "inferior_bleph_title": "Blefaroplastica inferiore",
+    "inferior_bleph_subtitle": "Effetto cerchi scuri: soluzione avanzata con risultati naturali",
+    "inferior_bleph_p1": "Tratta borse e cerchi scuri sotto gli occhi per un look riposato.",
+    "fat_sliding_title": "Tecnica di scivolamento grasso:",
+    "fat_sliding_subtitle": "Ridefinire il trattamento dei cerchi scuri",
+    "fat_sliding_p1": "Una tecnica per riposizionare il grasso e lisciare la transizione tra la palpebra e la guancia.",
+    "why_different_title": "Perché è diverso?",
+    "why_different_c1": "Approccio personalizzato nel rispetto delle vostre caratteristiche naturali.",
+    "why_different_c2": "Tecniche avanzate per lo scarring minimo e il recupero più veloce.",
+    "why_different_c3": "Cura completa prima, durante e dopo l'intervento chirurgico.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di Blepharoplasty",
+    "testimonials_title": "Testimonianze",
+    "view_more_button": "Vedi di più",
+    "faq_title": "Domande frequenti",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "Generalmente, la procedura è effettuata sotto anestesia locale e sedazione endovenosa. Il tempo chirurgico è di circa un'ora e mezza."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "Durante i primi due giorni, gonfiore moderato nelle palpebre è normale. Questo diminuisce progressivamente e, nella maggior parte dei casi, dal quarto giorno è poco evidente. Le suture vengono rimosse tra il giorno postoperatorio 5 e 6. Una volta che le ferite sono completamente guarite, Dr. Pérez indicherà l'uso di una crema di guarigione specializzata per ottimizzare il recupero e migliorare il risultato estetico."
+      },
+      "q3": {
+        "question": "E' normale avere una visione offuscata?",
+        "answer": "Sì, in alcuni casi può verificarsi una visione leggermente offuscata durante i primi giorni. Questo può essere dovuto all'uso di gocce lubrificanti oftalmiche o leggera infiammazione della congiuntiva. È un effetto temporaneo che si risolve spontaneamente senza la necessità di un trattamento aggiuntivo."
+      },
+      "q4": {
+        "question": "Quando posso applicare il trucco?",
+        "answer": "Il trucco sull'area dell'occhio può essere applicato una volta che le suture sono state rimosse, cioè dal quinto giorno dopo l'intervento chirurgico, a condizione che la pelle sia in buone condizioni."
+      },
+      "q5": {
+        "question": "Posso guardare gli schermi dopo l'intervento?",
+        "answer": "Durante i primi due giorni, si consiglia di evitare l'uso prolungato di schermi (computer, telefono cellulare, o televisione), in quanto l'infiammazione può generare secchezza, bruciore, o stanchezza degli occhi. Dal terzo giorno, è possibile riprendere il loro uso, preferibilmente in brevi periodi e con frequenti pause per non sforzare gli occhi."
+      }
+    }
+  },
+  "lifting_facial_hamaca": {
+    "title": "Hammock Lift",
+    "p1": "Il processo di invecchiamento facciale è inevitabile, ma spesso diventa evidente nei momenti più quotidiani: guardare allo specchio, scattare una foto o interagire con altre persone. Questi cambiamenti, anche se naturali, possono influenzare la nostra sicurezza e autostima non riflettendo come ci sentiamo veramente dentro.",
+    "p2": "Fortunatamente, la procedura Hammock Lift eseguita dal Dr. Pérez è la soluzione ideale che stai cercando.",
+    "gallery_before": "PRIMA",
+    "gallery_after": "DOPO",
+    "gallery_procedure": "Hammock Lift",
+    "section2_title": "Riscopri la tua versione migliore con Hammock Lift",
+    "section2_p1": "L'invecchiamento facciale è un processo inevitabile, ma spesso diventa evidente nei momenti più quotidiani: guardare allo specchio, scattare una foto o interagire con altre persone. Questi cambiamenti, anche se naturali, possono influenzare la nostra sicurezza e autostima non riflettendo come ci sentiamo veramente dentro.",
+    "section2_p2": "Consapevole di questa realtà, Dr. Andrés Pérez ha dedicato anni di esperienza, studio e raffinatezza per sviluppare la sua esclusiva tecnica Hammock Lift.",
+    "section2_p3": "Questa procedura è stata attentamente studiata per adattarsi alle particolarità di ogni paziente, ottenendo risultati che non solo ringiovaniscono il volto ma lo fanno in modo sottile, armonico e duraturo.",
+    "video1_title": "Effetto di hammocks",
+    "video1_subtitle": "Effetto di hammocks",
+    "section3_title": "Garanzia di ottimi risultati",
+    "section3_p1": "L'Hammock Lift è una tecnica chirurgica sicura ed efficace sostenuta da risultati che riflettono bellezza, naturalezza e permanenza nel tempo.",
+    "section3_p2": "Il successo di questa tecnica chirurgica risiede nella visione completa e personalizzata del Dr. Andrés Pérez. Durante la consultazione di valutazione, Dr. Pérez progetta un piano chirurgico unico per ogni paziente, affrontando con precisione le tre principali cause di invecchiamento del viso: sagging del tessuto, perdita di volume e cambiamenti nella qualità della pelle.",
+    "causes": {
+      "c1": "Sagging di tessuti molli",
+      "c2": "Lassità della pelle",
+      "c3": "Perdita di volume facciale"
+    },
+    "section4_title": "Sollevamento di tessuti molli",
+    "section4_p1": "Uno dei cambiamenti più evidenti e trasformativi dell'invecchiamento facciale è la progressiva discesa dei tessuti molli. Questo spostamento avviene verticalmente, partendo dalla parte superiore del viso e avanzando verso l'area inferiore, causando una perdita di fermezza e definizione.",
+    "section4_p2": "Quando siamo giovani, il contorno facciale tende ad avere una forma triangolare o \"triangolo invertito\", con la base più ampia nella zona superiore del viso (cheekbones) e il vertice che punta verso il mento.",
+    "section4_p3": "Tuttavia, con il passare del tempo e il processo di invecchiamento naturale, i tessuti del viso iniziano a perdere collagene, elastin e volume. La pelle diventa più sciolta e i comparti di grasso discendono, causando una perdita di definizione negli zigomi e un accumulo di volume nella parte inferiore del viso, come la mascella e il collo. Questo cambiamento progressivo trasforma la forma del viso da un triangolo invertito a una figura più quadrata o rettangolare.",
+    "section5_title": "Hammock Lift",
+    "section5_subtitle": "\"DEEP PLANE\"",
+    "section5_p1": "L'Hammock Lift è una tecnica di ringiovanimento avanzata sviluppata dal Dr. Andrés Pérez, che offre una soluzione innovativa ed efficace per il trattamento del sagging facciale. A differenza dei metodi tradizionali che agiscono solo sugli strati superficiali, questa tecnica funziona in profondità \"Deep Plane\", riposizionando strategicamente i tessuti interni del viso attraverso una sospensione sotto forma di \"hammock\". Questo permette alle strutture del terzo medio e inferiore del viso di essere sollevate naturalmente, ottenendo un armonioso restauro dei contorni facciali.",
+    "section5_p2": "Il risultato è un ringiovanimento completo, senza eccessiva tensione o perdita di espressione, preservando la naturalezza del viso. L'Hammock Lift è particolarmente indicato per coloro che cercano risultati duraturi e un aspetto rivitalizzato, rispettando l'autenticità delle loro caratteristiche.",
+    "video2_title": "Video a Deep Plane",
+    "section6_title": "Procedure per il ringiovanimento facciale completo",
+    "section6_p1": "Per invertire efficacemente il sagging dei tessuti molli e ottenere un armonioso ringiovanimento facciale, Dr. Andrés Pérez combina accuratamente diverse procedure chirurgiche, selezionate secondo le esigenze uniche di ogni paziente.",
+    "section6_p2": "Tra i più utilizzati ci sono:",
+    "procedures": {
+      "p1": "Blefaroplastica",
+      "p2": "Brow lift",
+      "p3": "Ascensore guancia e collo",
+      "p4": "Sollevamento labbra"
+    },
+    "section7_title": "Ripristinare il volume del viso",
+    "section7_p1": "Nel corso del tempo, il viso perde volume e fermezza a causa della diminuzione del tessuto grasso facciale, generando un aspetto più sottile e schizzato.",
+    "section7_p2": "Per invertire questi segni di invecchiamento, Dr. Andrés Pérez esegue Lipofilling con cellule staminali: una tecnica avanzata che estrae, purifica e trasferisce il grasso autologo alle aree che lo richiedono.",
+    "section7_p3": "Questo trattamento non solo ripristina il volume naturalmente e duraturo, ma migliora anche la qualità della pelle grazie alle proprietà rigenerative delle cellule staminali.",
+    "section8_title": "Ripristina freschezza e vitalità alla pelle",
+    "section8_p1": "Con l'invecchiamento, la pelle del viso subisce significativi cambiamenti strutturali: si assottiglia, perde elasticità e tono, e inizia a mostrare segni visibili come il sagging e le rughe.",
+    "section8_p2": "Per contrastare questi effetti, Dr. Andrés Pérez utilizza la tecnica Nano Fat, un trattamento avanzato che consiste nell'iniezione di grasso ultra-purificato negli strati più superficiali della pelle. Questo grasso, ricco di fattori rigenerativi e cellule staminali, agisce stimolando il rinnovamento cellulare, migliorando visibilmente la texture, la luminosità e la qualità generale della pelle.",
+    "section9_vs_title1": "Hammock Lift",
+    "section9_vs_title2": "Stretching facciale",
+    "section9_title": "Naturalità e precisione: la chiave del Hammock Lift",
+    "section9_p1": "Molte delle tradizionali tecniche di ringiovanimento facciale, comunemente conosciute come \"facelifts\", si concentrano esclusivamente su tirare la pelle orizzontalmente, generalmente verso le orecchie. Questo approccio superficiale può generare risultati innaturali, con volti eccessivamente tensi e disonorizzati.",
+    "section9_p2": "Al contrario, l'Hammock Lift sviluppato dal Dr. Andrés Pérez evita completamente questi svantaggi grazie ad un approccio chirurgico molto più profondo e anatomicamente preciso. Questa tecnica si concentra sulla mobilitazione e sul riposizionamento verticale dei tessuti molli profondi, in particolare il Superficial Musculoaponeurotic System (SMAS), che è il vero supporto strutturale del viso.",
+    "section9_result_title": "Il risultato:",
+    "section9_result_p1": "Una procedura su misura per voi",
+    "section10_title": "I nostri ottimi risultati",
+    "view_more_cases_btn": "Vedi altri casi di sollevamento Hammock",
+    "view_more_cases_btn_mobile": "Visualizza più casi",
+    "testimonials_title": "Testimonianze",
+    "video3_title": "Testimonial paziente 1",
+    "video1_unsupported": "Il tuo browser non supporta il tag video.",
+    "video2_unsupported": "Il tuo browser non supporta il tag video.",
+    "video3_unsupported": "Il tuo browser non supporta il tag video.",
+    "video4_unsupported": "Il tuo browser non supporta il tag video.",
+    "view_more_btn": "Vedi di più",
+    "recovery_title": "Il tuo recupero",
+    "recovery_p1": "Il recupero dopo il ringiovanimento facciale con il Dr. Andrés Pérez assomiglia ad un roller coaster: con alcuni alti e bassi all'inizio, ma sempre in movimento verso un grande risultato.",
+    "recovery_p2": "Grazie alle sue tecniche precise e poco traumatiche, i lividi sono poco comuni e l'infiammazione, anche se notevole nelle prime 24 ore, comincia a diminuire costantemente. Al quarto o quinto giorno, molti pazienti riprendono le loro attività quotidiane.",
+    "recovery_p3": "Nelle settimane successive, l'infiammazione residua subisce progressivamente, e il viso rivela un aspetto più fresco, più armonico e ringiovanito.",
+    "recovery_p4": "Anche se il viaggio può avere alti e bassi, la destinazione è una faccia naturalmente rivitalizzata.",
+    "video4_title": "Video",
+    "video4_subtitle": "recupero",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Hammock Lift a Bogotá | Deep Plane Facelift | Dr. Andrés Pérez Nieto",
+    "meta_description": "Esclusiva tecnica Hammock Lift (Deep Plane) a Bogotá, Colombia. Ringiovanimento facciale naturale e duraturo. Dr. Andrés Pérez Nieto, 30+ anni di esperienza di chirurgia facciale.",
+    "faqs": {
+      "q1": {
+        "question": "Cos'è l'Hammock Lift?",
+        "answer": "Si tratta di una tecnica avanzata di ringiovanimento facciale che utilizza il metodo Deep Plane per ottenere risultati naturali e duraturi, sollevando tessuti in modo completo."
+      },
+      "q2": {
+        "question": "Quanto tempo ci vuole il recupero?",
+        "answer": "Il recupero iniziale è di 7-10 giorni, con risultati visibili immediati. Il recupero completo richiede circa 3-4 settimane."
+      },
+      "q3": {
+        "question": "I risultati sono permanenti?",
+        "answer": "I risultati durano tra 8-12 anni, a seconda di fattori individuali come l'età, la cura della pelle e lo stile di vita."
+      },
+      "q4": {
+        "question": "La procedura è dolorosa?",
+        "answer": "Viene eseguita sotto anestesia generale, quindi non c'è dolore durante la procedura. L'assistenza postoperatoria è gestita con efficaci analgesici."
+      },
+      "q5": {
+        "question": "Cosa differenzia il dottor Pérez in questa tecnica?",
+        "answer": "Dr. Pérez è uno specialista nella tecnica Deep Plane con oltre 15 anni di esperienza, garantendo risultati naturali e sicuri."
+      }
+    }
+  },
+  "testimonials_section": {
+    "main_title": "Testimonianze",
+    "rating_label": "ECCELLENTE",
+    "based_on_reviews": "Sulla base delle recensioni {count}",
+    "read_more": "Leggi tutto",
+    "verified": "Verificato",
+    "patient_videos_title": "Video dei nostri pazienti",
+    "view_more_testimonials": "Visualizza più testimonianze",
+    "pagination_of": "di",
+    "testimonials": [
+      {
+        "name": "Martha Lozano",
+        "date": "2024-03-17",
+        "text": "L'esperienza con il Dr. Pérez e il suo team è indescrivibile perché non ho le parole per esprimere la mia grande soddisfazione e gratitudine per il risultato ottenuto."
+      },
+      {
+        "name": "Svetlana Lajan",
+        "date": "2024-03-15",
+        "text": "Ho avuto la blefaroplastica e lifting facciale meno di 4 settimane fa. Sono ancora in recupero, ma i risultati sono incredibili. Il dottor Andres Perez è un grande professionista."
+      },
+      {
+        "name": "Carmen Rodriguez",
+        "date": "2024-03-14",
+        "text": "Ottimo professionale, molto dedicato e con risultati straordinari. Il dottor Pérez ha superato tutte le mie aspettative. 100% consigliato."
+      },
+      {
+        "name": "Ana Maria Silva",
+        "date": "2024-03-12",
+        "text": "La mia esperienza con il dottor Pérez era eccezionale. Dalla prima consultazione al risultato finale, tutto era perfetto. Molto professionale."
+      },
+      {
+        "name": "Isabella Torres",
+        "date": "2024-03-10",
+        "text": "I risultati della mia rinoplastica hanno superato le mie aspettative. Il dottor Pérez è un artista, ha raggiunto esattamente quello che volevo."
+      },
+      {
+        "name": "Lucía Mendoza",
+        "date": "2024-03-08",
+        "text": "Incredibile attenzione dal primo momento. Dr. Pérez ha spiegato tutto in dettaglio e i risultati sono fantastici."
+      },
+      {
+        "name": "Patricia Gómez",
+        "date": "2024-03-05",
+        "text": "La decisione migliore che potrei prendere. Il dottor Pérez e tutta la sua squadra sono eccellenti. Altamente consigliato per qualsiasi procedura."
+      },
+      {
+        "name": "Victoria Herrera",
+        "date": "2024-03-03",
+        "text": "Professionalità di prima classe. Il dottor Pérez ha le mani magiche. Sono super felice della mia trasformazione."
+      },
+      {
+        "name": "Alejandra Ruiz",
+        "date": "2024-03-01",
+        "text": "Eccellente chirurgo plastico. I risultati della mia abdominoplastica sono incredibili. Totalmente raccomandato."
+      },
+      {
+        "name": "Daniela Castro",
+        "date": "2024-02-28",
+        "text": "Il dottor Pérez è un professionista eccezionale. Il mio lifting si è rivelato perfetto, sembra molto naturale."
+      },
+      {
+        "name": "Sofía Vargas",
+        "date": "2024-02-26",
+        "text": "Super felice dei risultati della mia blefaroplastica. Il dottor Pérez è molto orientato ai dettagli e attento."
+      },
+      {
+        "name": "Valentina López",
+        "date": "2024-02-24",
+        "text": "Eccezionale attenzione e risultati perfetti. Il dottor Pérez sa davvero cosa sta facendo. Molto grato."
+      },
+      {
+        "name": "Mónica Jiménenez",
+        "date": "2024-02-22",
+        "text": "L'esperienza completa è stata eccellente. Dalla consultazione al follow-up post-operatorio. Molto professionale."
+      },
+      {
+        "name": "Gabriela Moreno",
+        "date": "2024-02-20",
+        "text": "Risultati incredibili sulla mia rinoplastica. Il dottor Pérez ha capito perfettamente cosa volevo."
+      },
+      {
+        "name": "Carolina Díaz",
+        "date": "2024-02-18",
+        "text": "Ottimo chirurgo, molto empatico e professionale. I risultati hanno superato completamente le mie aspettative."
+      },
+      {
+        "name": "Andrea Fernández",
+        "date": "2024-02-16",
+        "text": "Il dottor Pérez e' semplicemente il migliore. Il mio aumento del seno è risultato perfetto, molto naturale e ben proporzionato."
+      },
+      {
+        "name": "Natalia Romero",
+        "date": "2024-02-14",
+        "text": "Professionista di prima classe. L'intero processo è stato eccellente e i risultati sono fantastici."
+      },
+      {
+        "name": "Camila Ortega",
+        "date": "2024-02-12",
+        "text": "Altamente raccomandato. Il dottor Pérez mi ha ridato la mia autostima. Ottimo lavoro."
+      },
+      {
+        "name": "Paola Sánchez",
+        "date": "2024-02-10",
+        "text": "La decisione migliore che ho preso. Il dottor Pérez è un artista, i risultati sono impeccabili."
+      },
+      {
+        "name": "Laura González",
+        "date": "2024-02-08",
+        "text": "Ottima attenzione e risultati perfetti. Il dottor Pérez e la sua squadra sono straordinari."
+      },
+      {
+        "name": "Mariana Peña",
+        "date": "2024-02-06",
+        "text": "Incredibile professionista. I risultati della mia liposuzione sono esattamente quello che mi aspettavo."
+      },
+      {
+        "name": "Juliana Ramírez",
+        "date": "2024-02-04",
+        "text": "Il dottor Pérez e' eccezionale. La mia esperienza è stata perfetta dall'inizio alla fine."
+      },
+      {
+        "name": "Adriana Mejía",
+        "date": "2024-02-02",
+        "text": "Super felice della mia gluteoplastica. Il dottor Pérez ha ottenuto esattamente il risultato che volevo."
+      },
+      {
+        "name": "Diana Aguilar",
+        "date": "2024-01-31",
+        "text": "Eccellente chirurgo plastico. I risultati sono naturali e belli. Altamente raccomandato."
+      },
+      {
+        "name": "Estefanía Cruz",
+        "date": "2024-01-29",
+        "text": "L'attenzione del dottor Pérez e' di prima classe. Risultati perfetti e recupero eccellente."
+      },
+      {
+        "name": "Fernanda Vega",
+        "date": "2024-01-27",
+        "text": "Esperienza incredibile. Dr. Pérez è molto professionale e i risultati sono spettacolari."
+      },
+      {
+        "name": "Helena Campos",
+        "date": "2024-01-25",
+        "text": "Il miglior chirurgo plastico. La mia rinoplastica si è rivelata perfetta, esattamente come immaginavo."
+      },
+      {
+        "name": "Isabel Restrepo",
+        "date": "2024-01-23",
+        "text": "Ottimo professionale e persona. I risultati della mia abdominoplastica sono incredibili."
+      },
+      {
+        "name": "Karina Molina",
+        "date": "2024-01-21",
+        "text": "Altamente raccomandato. Il dottor Pérez ha molta esperienza e i risultati lo mostrano."
+      },
+      {
+        "name": "Lorena Paredes",
+        "date": "2024-01-19",
+        "text": "La migliore esperienza. Il dottor Pérez è molto attento e orientato al dettaglio. Risultati perfetti."
+      },
+      {
+        "name": "Mercedes Salazar",
+        "date": "2024-01-17",
+        "text": "Ottimo chirurgo. Il mio lifting sembra molto naturale. Sono super felice del risultato."
+      },
+      {
+        "name": "Nicole Guerrero",
+        "date": "2024-01-15",
+        "text": "Incredibile attenzione e risultati spettacolari. Il dottor Pérez e' un vero professionista."
+      },
+      {
+        "name": "Olga Ramos",
+        "date": "2024-01-13",
+        "text": "L'esperienza completa è stata eccellente. Dalla consultazione al follow-up post-operatorio."
+      },
+      {
+        "name": "Rocío Medina",
+        "date": "2024-01-11",
+        "text": "Il dottor Pérez e' eccezionale. I risultati della mia blefaroplastica sono perfetti."
+      },
+      {
+        "name": "Sandra Delgado",
+        "date": "2024-01-09",
+        "text": "Super felice con il mio aumento del seno. Il dottor Pérez ha ottenuto esattamente quello che volevo."
+      },
+      {
+        "name": "Teresa Navarro",
+        "date": "2024-01-07",
+        "text": "Ottimo professionista. I risultati sono naturali e belli. Altamente raccomandato."
+      },
+      {
+        "name": "Úrsula Pineda",
+        "date": "2024-01-05",
+        "text": "La decisione migliore che potrei prendere. Il dottor Pérez è un artista di chirurgia plastica."
+      },
+      {
+        "name": "Viviana Cortés",
+        "date": "2024-01-03",
+        "text": "Esperienza incredibile. Dr. Pérez è molto professionale e i risultati sono spettacolari."
+      },
+      {
+        "name": "Ximena Flores",
+        "date": "2024-01-01",
+        "text": "Ottima attenzione e risultati perfetti. Il dottor Pérez ha superato le mie aspettative."
+      },
+      {
+        "name": "Yolanda Serrano",
+        "date": "2023-12-30",
+        "text": "Il dottor Pérez e' semplicemente il migliore. La mia esperienza è stata perfetta in ogni aspetto."
+      },
+      {
+        "name": "Zulema Ibarra",
+        "date": "2023-12-28",
+        "text": "Altamente raccomandato. I risultati della mia liposuzione sono esattamente quello che mi aspettavo."
+      },
+      {
+        "name": "Beatriz Ochoa",
+        "date": "2023-12-26",
+        "text": "Eccellente chirurgo plastico. La mia rinoplastica si è rivelata perfetta, molto naturale."
+      },
+      {
+        "name": "Claudia Espinoza",
+        "date": "2023-12-24",
+        "text": "L'attenzione del dottor Pérez è eccezionale. Risultati incredibili e recupero eccellente."
+      },
+      {
+        "name": "Elena Márquez",
+        "date": "2023-12-22",
+        "text": "Incredibile professionista. I risultati della mia abdominoplastica sono spettacolari."
+      },
+      {
+        "name": "Fátima Roja",
+        "date": "2023-12-20",
+        "text": "Il dottor Pérez è un vero artista. La mia trasformazione è esattamente ciò che ho sognato."
+      }
+    ]
+  },
+  "doctor_page": {
+    "meta_title": "Incontra Dr. Andrés Pérez Nieto | Chirurgia Plastica Facial",
+    "meta_description": "Chirurgo di plastica esperto in ringiovanimento facciale e chirurgia estetica in Colombia. Oltre 30 anni di esperienza e formazione internazionale.",
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "Chirurgia Plastica Internazionale",
+    "passion_section_title": "Guidato dalla sua passione",
+    "passion_p1": "Dr. <strong> Pérez </strong> ha completato i suoi studi medici universitari presso la <strong> Universidad del Rosario </strong> a Bogotá. Era lì che il suo instancabile interesse per la chirurgia plastica è stato risvegliato dopo aver partecipato a varie procedure di ricostruzione facciale come studente.",
+    "passion_p2": "Una volta terminato gli studi medici, ha avuto l'onore di entrare in studi post-laurea nel prestigioso programma di chirurgia plastica del <strong> Universidad Nacional de Colombia </strong> . Era lì che si è formato come un chirurgo plastico completo, sia nelle aree ricostruttive che estetiche, e aveva l'onore di essere eletto capo residente del servizio di chirurgia plastica a causa dei suoi meriti accademici e prestazioni chirurgiche.",
+    "passion_p3": "Successivamente, ha viaggiato negli Stati Uniti dove ha completato un osservatore Fellow in chirurgia estetica facciale in due delle istituzioni più prestigiose del settore, come <strong> L'Università dell'Illinois </strong> e <strong> Il Manhattan Eye and Ear Hospital di New York </strong> .",
+    "passion_p4": "30 anni fa, Dr. Pérez ha stabilito la sua pratica nella città di Bogotá e da allora ha mantenuto un desiderio permanente di innovare e aggiornarsi sulle tecniche e tecnologie chirurgiche più avanzate disponibili. Questo lo ha portato a visitare importanti centri di chirurgia plastica in varie parti del mondo, condividendo e sviluppando molte delle sue idee con chirurghi plastici di alto livello.",
+    "education_title": "Istruzione e esperienza",
+    "philosophy_title": "Un profondo senso estetico e innate capacità chirurgiche si fondono in una pratica su misura per ogni paziente",
+    "philosophy_p1": "Con quasi 30 anni di esperienza, il Dr. Pérez ha perfezionato l'equilibrio tra estetica e scienza, combinando il suo grande senso artistico con competenze chirurgiche di alto livello. La sua passione per l'arte in tutte le sue espressioni gli ha permesso di sviluppare un approccio unico alla chirurgia plastica facciale, dove ogni procedura è un capolavoro progettato per evidenziare la bellezza naturale dei suoi pazienti.",
+    "philosophy_p2": "Il suo impegno per l'eccellenza e l'armonia facciale lo hanno reso un punto di riferimento",
+    "philosophy_p3": "il suo campo, fornendo risultati che riflettono naturalezza, eleganza e precisione.",
+    "social_commitment_title": "Il suo impegno sociale",
+    "social_commitment_p1": "Oltre ad essere un rinomato chirurgo plastico facciale, il Dr. Pérez ha un profondo impegno nel lavoro sociale. Come membro della Milwaukee Medical Mission, un'organizzazione del Medical College del Wisconsin, partecipa attivamente alle missioni chirurgiche in Colombia dove, insieme ad un team di specialisti di alto livello, forniscono interventi di plastica ricostruttiva a pazienti a basso reddito.",
+    "social_commitment_p2": "Questa iniziativa permette alle persone con malformazioni congenite, sequele di ustioni e altre condizioni di accedere a trattamenti chirurgici che migliorano significativamente la loro qualità di vita. Per il Dr. Pérez, la chirurgia plastica non è solo un'arte ma anche uno strumento per ripristinare la fiducia, la funzionalità e la speranza a coloro che ne hanno più bisogno."
+  },
+  "international_patients": {
+    "meta_title": "Pazienti internazionali | Chirurgia plastica in Colombia",
+    "meta_description": "Cura completa per i pazienti stranieri: trasporto, alloggio e allattamento. Programmate la vostra chirurgia plastica a Bogotá con il Dr. Andrés Pérez.",
+    "title": "Pazienti internazionali ed esterni",
+    "comprehensive_care_title": "Cura completa per i pazienti stranieri",
+    "comprehensive_care_p1": "Un'alta percentuale dei nostri pazienti proviene dall'estero o da altre città in Colombia. Pertanto, abbiamo progettato un programma specializzato e altamente organizzato per offrirvi un'esperienza confortevole, sicura e indimenticabile durante il vostro processo con noi.",
+    "comprehensive_care_p2": "Dal primo contatto fino al vostro ritorno a casa, il nostro team vi accompagna con consigli permanenti, facilitando ogni passo della strada. I servizi includono:",
+    "service_accommodation": "Alloggio",
+    "service_transport": "Trasporti",
+    "service_nursing": "Cura dell'infermiera",
+    "service_bilingual": "Assistenza bilingue per pazienti non spagnoli",
+    "virtual_consultation_title": "Consultazione virtuale con Dr. Andrés Pérez",
+    "virtual_consultation_desc": "Per i pazienti che non risiedono a Bogotá, offriamo consultazioni virtuali con Dr. Andrés Pérez. Attraverso una piattaforma sicura, sarete in grado di ricevere una valutazione chiara e personalizzata del vostro caso.",
+    "patient_role": "Paziente",
+    "doctor_role": "Dr. Pérez",
+    "step_payment": "Pagamento tramite: Paypal, Zelle, Nequi, Bancolombia",
+    "step_photos": "Inviare fotografie secondo la procedura.",
+    "step_data_title": "Invio di dati:",
+    "step_data_age": "Età",
+    "step_data_procedure": "Procedura richiesta",
+    "step_data_email": "Email",
+    "step_review": "Recensione di fotografie e l'invio di analisi video per e-mail.",
+    "step_confirmation": "Conferma dell'appuntamento virtuale.",
+    "step_budget": "Invio del budget di chirurgia",
+    "step_scheduling": "Chirurgia di studio.",
+    "video_process_title": "Imparare il processo passo-passo in questo video:",
+    "video_consultation_label": "Processo di consultazione",
+    "video_photos_label": "Fotografie <br /> Consultazione virtuale",
+    "after_consultation_title": "Dopo la consultazione virtuale",
+    "after_consultation_intro": "Una volta che avrai definito le tue procedure con il dottor Pérez, riceverai:",
+    "after_consultation_list1": "• Un budget dettagliato e opzioni di pagamento.",
+    "after_consultation_list2": "• Programmazione congiunta della data di chirurgia, considerando la vostra disponibilità e il Dr. Pérez.",
+    "pre_surgical_exams_title": "Esami pre-chirurgici",
+    "pre_surgical_exams_desc": "- Potete farlo nel vostro paese di origine (vi invieremo l'ordine) o In Bogotá, con la raccolta di casa il giorno dopo il vostro arrivo.",
+    "travel_logistics_title": "Logistica di viaggio",
+    "travel_logistics_subtitle": "Il nostro team vi aiuterà con tutti i dettagli",
+    "logistics_transport_desc": "Trasporto da e per l'aeroporto, così come durante il vostro soggiorno.",
+    "logistics_accommodation_desc": "Prenotazione alloggi con opzioni accuratamente selezionate.",
+    "logistics_nursing_desc": "Infermieristica postoperatoria specializzata, adattata alle vostre esigenze.",
+    "face_to_face_title": "Consultazione in persona con Dr. Andrés Pérez",
+    "face_to_face_subtitle": "Solitamente tenuto il giorno dopo il vostro arrivo a Bogotá. Durante questo appuntamento:",
+    "face_to_face_list1": "• Con il Dr. Pérez si completano i dettagli dell'intervento.",
+    "face_to_face_list2": "• Le tue fotografie preoperative saranno scattate.",
+    "face_to_face_list3": "• Ti verranno fornite le prescrizioni mediche per il periodo post-operatorio.",
+    "face_to_face_list4": "• Riceverai istruzioni pre e post-operative tramite WhatsApp, in modo chiaro e accessibile.",
+    "pre_anesthesia_title": "Consulenza preanestesia",
+    "pre_anesthesia_desc": "Questa valutazione medica si svolge il giorno prima dell'intervento chirurgico, direttamente presso la clinica. Uno dei nostri anestesisti spiegherà il processo anestetico e la preparazione necessaria in dettaglio."
+  },
+  "mamoplastia_aumento": {
+    "meta_title": "Aumento del seno in Bogotá | Implant del seno",
+    "meta_description": "Aumentare il volume e migliorare la forma del busto. Chirurgia proteica al seno sicura con risultati armoniosi. Dottor Andrés Pérez.",
+    "title": "Aumento del seno:",
+    "subtitle": "Migliorare il volume e la forma del busto",
+    "description": "L'aumento del seno è una delle procedure di chirurgia plastica più eseguite in tutto il mondo. È indicato nelle donne che desiderano migliorare la dimensione, la forma e la proiezione del loro seno, sia per ragioni estetiche, cambiamenti dopo la gravidanza, o particolari condizioni anatomiche.",
+    "candidates_title": "Chi di solito si consulta per un aumento del seno?",
+    "candidates_group1_title": "Donne nei loro 30 anni, molti con una storia di gravidanza e allattamento:",
+    "candidates_group1_desc": "Questo è il gruppo più comune. Sono pazienti che hanno sperimentato una perdita di volume del seno, soprattutto nella parte superiore del busto, così come una diminuzione della fermezza e del tono della pelle.",
+    "candidates_group2_title": "Giovani donne, generalmente nei loro 20 anni:",
+    "candidates_group2_desc": "Cercano un aumento delle dimensioni che permette loro di raggiungere un corpo più armonioso ed equilibrato, migliorando la loro proiezione del corpo e la fiducia in se stessi.",
+    "candidates_group3_title": "Pazienti con asimmetrie o deformità del seno:",
+    "candidates_group3_desc": "Alcune donne presentano notevoli differenze tra entrambi i seni o deformità congenite. In questo gruppo, detto asimmetrie può essere corretto, fornendo un risultato naturale ed equilibrato.",
+    "important_note_title": "Importante da tenere a mente: E se i seni fossero incalliti?",
+    "important_note_desc": "È fondamentale chiarire che l'aumento del seno non corregge il taglio del seno o la ptosi da solo. Quando i seni sono scesi, la procedura ideale è una chirurgia combinata di sollevamento del seno (mastopexy) con il posizionamento dell'impianto, per ripristinare sia la forma che la posizione del seno.",
+    "video_title": "Aumento del seno",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_desc": "L'approccio del Dr. Pérez all'aumento del seno si basa sul raggiungimento di un risultato estetico che non solo soddisfa le aspettative del paziente ma anche sembra naturale e armonioso con il resto del corpo. Ogni intervento chirurgico è attentamente pianificato individualmente, tenendo conto di molteplici fattori anatomici e personali.",
+    "planning_title": "Pianificazione personalizzata:",
+    "planning_desc": "Durante la consultazione iniziale, Dr. Pérez esegue una valutazione completa che include aspetti quali altezza, larghezza del petto, qualità della pelle e biotipo dell'utente. Con queste informazioni, le seguenti sono definite con precisione:",
+    "planning_list": "• Il volume appropriato dell'impianto. <br /> • Il tipo di impianto (texture, forma, proiezione). <br /> • La posizione ideale per ottenere il miglior risultato estetico.",
+    "incision_title": "Tipo di incisione",
+    "incision_desc": "Nella maggior parte dei casi, Dr. Pérez utilizza l'incisione periareolare, che viene eseguita discretamente intorno alla metà inferiore dell'areola. Questa posizione consente un accesso efficace per posizionare l'impianto e, allo stesso tempo, una cicatrice finale praticamente impercettibile.",
+    "dual_plane_title": "Tecnica a doppio piano",
+    "dual_plane_desc": "La tecnica preferita dal Dr. Pérez è Dual Plane, in cui l'impianto è posto parzialmente dietro il muscolo pettorale maggiore. Questa tecnica offre molteplici vantaggi:",
+    "dual_plane_list": "• Risultato con un aspetto più naturale. <br /> • Migliore transizione tra il petto e l'impianto. <br /> • Rischio inferiore dell'impianto visibile o palpabile nel tempo. <br /> • Riduzione del rischio di contrattura capsulare.",
+    "closure_title": "Chiusura chirurgica estetica",
+    "closure_desc": "Per completare la procedura, Dr. Pérez esegue la chiusura della ferita con suture assorbenti, che evita la necessità di rimuovere i punti in seguito e favorisce una maggiore cicatrizzazione estetica.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di aumento del seno",
+    "faq_title": "Domande frequenti",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "L'intervento è effettuato in anestesia generale e dura circa 1 ora."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "È normale sperimentare l'infiammazione moderata durante la prima settimana postoperatoria. Durante questo periodo, i seni possono apparire più grandi di quanto sarà una volta che l'infiammazione subsides. <br /> <br /> È anche comune sperimentare la rigidità temporanea nella zona toracica, che migliora notevolmente nei giorni. <br /> <br /> Inizialmente, i seni sembrano un po' \"separati\", ma questo cambia durante il processo infiammatorio, e una volta che l'infiammazione migliora, tutto ritorna alla normalità in circa 15 giorni."
+      },
+      "q3": {
+        "question": "Raccomandazioni postoperative",
+        "answer": "• Mantenere l'igiene adeguata seguendo le istruzioni del Dr. Pérez durante i primi giorni per facilitare il drenaggio infiammazione. <br /> • Evitare di sollevare il peso sul seno durante le prime 10 ore permettendo di ridurre l'infiammazione. <br /> • Utilizzare la cintura permanente per il tempo raccomandato, sia di giorno che di notte (secondo le indicazioni di procedura)."
+      },
+      "q4": {
+        "question": "Quali tipi di impianti esistono?",
+        "answer": "Impianti in silicone secondo le principali caratteristiche: <br /> • Texture di copertura. <br /> • Profilo (alto profilo, moderato, basso profilo) standard dipende da fattori anatomici e corpo (misure). <br /> • La proiezione dipende anche dalle misure del torace (altezza della larghezza). <br /> • Forma: anatomico e rotondo. <br /> Dr. Pérez vi aiuterà a rivedere le opzioni appropriate in base alla specifica anatomia disponibile offrendo le caratteristiche più adatte per ogni caso. Anche aspetti come obiettivi estetici e specifiche caratteristiche del paziente."
+      },
+      "q5": {
+        "question": "Cos'è la contrattura capsulare?",
+        "answer": "Come risposta naturale del corpo, una capsula sottile (membrana) si forma intorno all'impianto dopo il suo posizionamento. Successivamente, di solito la capsula formata rimane flessibile e morbido, permettendo movimento naturale del seno. In una piccola percentuale di pazienti, la capsula può indurire e contrarsi in gradi variabili."
+      }
+    }
+  },
+  "rinoplastia": {
+    "title": "Rhinoplasty",
+    "subtitle": "Concordia facciale con risultati naturali e funzionali",
+    "description_p1": "Il naso è una delle strutture più importanti del viso. La sua forma, proporzione e posizione influenzano significativamente la percezione dell'armonia facciale.",
+    "description_p2": "Dal momento che la sua fase di specializzazione in chirurgia plastica, Dr. Pérez ha sviluppato una profonda passione per la rinoplastica. Questa vocazione lo ha portato a perfezionare la sua formazione tecnica negli Stati Uniti con due leader mondiali nella chirurgia nasale: Dr. Eugene Tardy e Dr. Dean Toriumi, presso l'Università dell'Illinois. Con oltre 25 anni di esperienza e oltre 2.000 rinoplastiche eseguite, Dr. Pérez ha creato un approccio chirurgico completo, focalizzato sull'armonia estetica, la funzionalità e la naturalezza.",
+    "video_label": "Rhinoplasty",
+    "video_sublabel": "Dr. Andrés Pérez",
+    "integral_focus_title": "Focus completo",
+    "integral_focus_subtitle": "Oltre il naso: completa armonia facciale",
+    "integral_focus_desc": "L'analisi del viso non è limitata solo al naso. Dr. Pérez esegue una valutazione completa del viso che include aree chiave come il mento e le labbra, in quanto queste zone svolgono un ruolo cruciale nell'equilibrio estetico generale. Questa valutazione dettagliata permette di progettare un piano chirurgico personalizzato che migliora l'armonia del viso.",
+    "respiratory_function_title": "Funzione respiratoria",
+    "respiratory_function_subtitle": "Bellezza che respira salute.",
+    "respiratory_function_desc": "La funzione principale del naso è quella di consentire un adeguato passaggio dell'aria ai polmoni. Molti pazienti che consultano il Dr. Pérez presentano difficoltà respiratorie causate da deviazioni del setto, ipertrofia turbinata, o altre alterazioni anatomiche. La sua tecnica chirurgica permette non solo di migliorare l'estetica nasale, ma anche di correggere questi problemi funzionali, garantendo una respirazione ottimale.",
+    "naturalness_title": "Natura",
+    "naturalness_subtitle": "Risultati che migliorano, non trasformano.",
+    "naturalness_desc": "Per il Dr. Pérez, una buona rinoplastica non cerca di cambiare completamente l'aspetto del paziente, ma di migliorare la loro bellezza naturale. Il suo obiettivo è quello di ottenere un risultato armonioso, equilibrato e duraturo, che non lascia tracce visibili o compromette la funzione nasale. Ogni intervento si concentra sull'evidenziare le caratteristiche naturalmente e senza esagerazioni.",
+    "technique_title": "La tecnica del Dr. Pérez - Conservazione aperta rinoplastica <br />",
+    "technique_desc": "La maggior parte dei suoi pazienti sono trattati con tecnica di conservazione della rinoplastica aperta, un approccio moderno e avanzato che offre molteplici vantaggi rispetto alle tecniche tradizionali",
+    "technique_list_1": "<strong> • Conservazione anatomica: </strong> Le strutture del naso originali sono rispettate, modificando la loro forma o posizione senza eliminarle, riducendo il rischio di complicazioni estetiche o funzionali a lungo termine.",
+    "technique_list_2": "<strong> • Visualizzazione precisa: </strong> La tecnica aperta permette una visione diretta e dettagliata del dorsum nasale, punta, setto e altre strutture interne, garantendo una maggiore precisione chirurgica.",
+    "technique_list_3": "<strong> • Maggiore simmetria e durata: </strong> I risultati sono più stabili e armoniosi nel tempo.",
+    "technique_list_4": "<strong> • Correzione funzionale completa: </strong> Questa tecnica facilita il trattamento di alterazioni respiratorie come problemi di turbinate, deviazioni del setto, o disfunzione valvola nasale.",
+    "technique_conclusion": "La tecnica sviluppata dal Dr. Pérez si allinea con i più elevati standard internazionali della rinoplastica moderna, privilegiando la conservazione strutturale per ottenere risultati sicuri, naturali e funzionali.",
+    "video_open_rhinoplasty_label": "Rinoplastica aperta",
+    "video_preservation_label": "conservazione",
+    "candidates_title": "Candidati ideali per Rhinoplasty",
+    "candidates_intro": "Questa procedura è indicata per:",
+    "candidate_1": "Persone che desiderano migliorare la forma, la dimensione o la proporzione del naso per raggiungere una maggiore armonia facciale.",
+    "candidate_2": "I pazienti che presentano ostruzione nasale causata da alterazioni strutturali come deviazioni del setto o ipertrofia turbinata.",
+    "candidate_3": "Quelli con sequele funzionali o estetiche derivate da trauma o precedenti interventi chirurgici.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di Rhinoplasty",
+    "testimonials_title": "Testimonianze",
+    "view_more_testimonials": "Vedi di più",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Rinoplastica a Bogotá | Chirurgia del naso | Dr. Andrés Pérez",
+    "meta_description": "Specialista in Rhinoplastica ultrasononica e funzionale. Risultati naturali che armonizzano il viso. Migliora la respirazione e l'estetica nasale.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "La rinoplastica viene eseguita in anestesia generale, garantendo maggiore comfort e sicurezza per il paziente. La durata della procedura può variare tra 1 e 3 ore, a seconda della complessità del caso."
+      },
+      "q2": {
+        "question": "Cosa dovresti fare prima dell'intervento?",
+        "answer": "Dopo l'intervento, è comune presentare l'infiammazione si trova nelle guance e nelle palpebre più basse. Per attenuare questo, si consiglia: • Solo dormire con testa elevata i primi giorni • Utilizzare ghiaccio leggero per l'applicazione • Evitare l'esercizio pesante o l'esposizione e 7 giorni della procedura • Sii paziente con il processo di recupero."
+      },
+      "q3": {
+        "question": "A che età si consiglia di eseguirlo?",
+        "answer": "La rinoplastica può essere eseguita una volta che lo sviluppo facciale di base è completo, che normalmente si verifica intorno a 16-17 anni in donne e 17-18 anni negli uomini. Tuttavia, non vi è limite di età massimo a condizione che il paziente abbia buone aspettative di salute generale e procedura realistica."
+      },
+      "q4": {
+        "question": "Quanto dura l'infiammazione?",
+        "answer": "La maggior parte dell'infiammazione scompare in una settimana a 10 giorni, ma una piccola quantità può persistere per mesi. Questa infiammazione residua è praticamente invisibile agli altri ma può essere notato dal paziente. Per facilitare il processo di desinflammazione, è importante seguire attentamente le istruzioni del chirurgo durante il periodo post-operatorio."
+      },
+      "q5": {
+        "question": "Come differisce l'intervento chirurgico del naso?",
+        "answer": "Ogni caso è unico e ogni tipo di rinoplastica può utilizzare diversi tipi di procedura. Ad esempio, una tecnica aperta (incisione esterna) o chiusa (incisioni interne) può essere eseguita. La scelta del metodo dipende principalmente dalla specifica anatomia nasale di ogni paziente e dai loro obiettivi estetici."
+      },
+      "q6": {
+        "question": "Quali risultati posso aspettarmi?",
+        "answer": "I risultati generali della rinoplastica sono permanenti e migliorano nel tempo fino a completare completamente circa 12-18 mesi dopo la chirurgia. È importante mantenere aspettative realistiche poiché, anche se i risultati finali della rinoplastica sono significativi, l'obiettivo è quello di creare un naso che sembra armonioso con le caratteristiche del viso, creando un aspetto naturale ed equilibrato."
+      },
+      "q7": {
+        "question": "Raccomandazioni postoperative",
+        "answer": "• Tenere la testa elevata soprattutto durante i primi giorni dopo l'intervento chirurgico. • Evitare attività fisiche intense durante la prima settimana. • Seguire rigorosamente tutte le indicazioni mediche per ottenere risultati ottimali. • Partecipa a tutti gli appuntamenti previsti."
+      },
+      "q8": {
+        "question": "Quali risultati offre la rinoplastica completa?",
+        "answer": "Nella maggior parte dei casi, Dr. Pérez svolge una funzionale Rhinoplasty attraverso il periodo post-operatorio, grazie al quale non solo raggiungiamo un'estetica più armoniosa, ma anche miglioriamo le funzionalità respiratorie, non interessando le vie respiratorie, al contrario, perché la procedura rispetta la funzione nasale."
+      }
+    }
+  },
+  "otoplastia": {
+    "title": "Otoplastica:",
+    "subtitle": "Chirurgia dell'orecchio cosmetica",
+    "description_p1": "Otoplasty è una procedura chirurgica progettata per correggere le alterazioni nella forma, dimensione o posizione delle orecchie, sia congenita che acquisita. La più comune di queste alterazioni è conosciuta come \"orecchie prominenti\", in cui le auricelle protrudono più del solito, generando un aspetto sproporzionato con il resto del viso.",
+    "description_p2": "Oltre all'estetica, Otoplasty soddisfa un'importante funzione emotiva, soprattutto nei bambini, in quanto aiuta a prevenire problemi di autostima o stuzzicamento scolastico. Per questo motivo, si consiglia di eseguirlo tra 8 e 10 anni di età, una volta che lo sviluppo auricolare è praticamente completo.",
+    "technique_title": "La tecnica chirurgica del dottor Pérez",
+    "technique_intro": "Dr. Pérez utilizza una tecnica altamente raffinata, sicura ed efficace, con risultati naturali e duraturi: L'intervento viene eseguito attraverso un'incisione nascosta nel retro dell'orecchio, garantendo una cicatrice invisibile.",
+    "technique_step1": "La cartilagine auricolare viene rimodellata per correggere l'eccessiva proiezione, e le suture permanenti vengono poste avvicinando l'orecchio al cranio, ripristinando una posizione armoniosa.",
+    "technique_step2": "Il risultato rispetta le curve naturali dell'orecchio, quindi l'aspetto finale è completamente naturale ed estetico.",
+    "technique_step3": "La chiusura viene eseguita con suture assorbenti, quindi la rimozione non è necessaria.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di Otoplasty",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Otoplasty in Bogotá | Chirurgia dell'orecchio | Dr. Andrés Pérez",
+    "meta_description": "Correzione di orecchie prominenti con Otoplasty. Procedura sicura per bambini e adulti. Migliora la tua autostima e l'armonia facciale.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "Nei pazienti sotto i 12 anni, si consiglia di eseguire un intervento chirurgico sotto anestesia generale per un maggiore comfort e sicurezza. <br /> In adolescenti e adulti, può essere eseguita con anestesia locale e sedazione."
+      },
+      "q2": {
+        "question": "Postoperativo e recupero",
+        "answer": "Dopo la procedura, una benda morbida è posizionata intorno alla testa, aiutando a proteggere le orecchie e controllare l'infiammazione. Questo bendaggio viene rimosso tra 2 e 3 giorni dopo l'intervento chirurgico. <br /> <strong> Raccomandazioni postoperative: </strong> <br /> • Dormire in una posizione semi-spostata (30°) per facilitare il drenaggio infiammazione. <br /> • Evitare le attività fisiche di contatto durante i primi 15 giorni. <br /> • Seguire attentamente le istruzioni del Dr. Pérez per garantire un recupero ottimale."
+      },
+      "q3": {
+        "question": "Quando posso riprendere le mie attività?",
+        "answer": "La maggior parte dei pazienti può tornare alla loro routine abituale dal terzo o quarto giorno post-operatorio."
+      }
+    }
+  },
+  "mentoplastia": {
+    "title": "Mentoplastica",
+    "description": "Un contorno mandibolare equilibrato è fondamentale per un viso esteticamente armonioso, sia negli uomini che nelle donne. La mentoplastica è una procedura chirurgica che consente la proiezione e la definizione del mento, ottenendo un significativo miglioramento non solo nel profilo facciale ma anche nell'aspetto del collo.",
+    "technique_title": "Tecnica del dottor Pérez",
+    "technique_intro": "Dr. Pérez esegue questa procedura attraverso l'inserimento di un impianto silastic (silicone morbido), specificamente progettato per adattarsi all'anatomia di ogni paziente. La sua attenzione si basa sulla creazione di un risultato naturale, sicuro e duraturo.",
+    "technique_step1": "<strong> Incisione esterna discreta: </strong> Preferisce eseguire l'intervento attraverso una piccola incisione situata nella pelle naturale piega sotto il mento, proprio dove incontra il collo. Questa posizione consente un'eccellente cicatrice e riduce al minimo i rischi di complicazione.",
+    "technique_step2": "<strong> Impianti anatomici personalizzati: </strong> Dr. Pérez utilizza impianti con estensioni laterali, garantendo una perfetta integrazione con il contorno mandibolare e impedendo la visibilità o la palpabilità degli impianti nel tempo.",
+    "technique_step3": "<strong> Evitare il percorso intraorale, </strong> in quanto questo può aumentare il rischio di infezione essendo in contatto con la saliva.",
+    "candidates_title": "Candidati ideali per Mentoplasty",
+    "candidates_desc": "La mentoplastica è indicata per i pazienti che presentano un mento piccolo o retratto, che può alterare l'equilibrio facciale, soprattutto nel suo rapporto con il naso. Questa condizione è generalmente ereditaria e può essere corretta una volta che lo sviluppo facciale è finito, generalmente alla fine dell'adolescenza.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di Mentoplasty",
+    "view_more_cases_short": "Visualizza più casi",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Mentoplastica a Bogotá | Chin Surgery | Dr. Andrés Pérez",
+    "meta_description": "Migliora il tuo profilo e definisci il tuo profilo mandibolare con un impianto mento. Risultati naturali e armoniosi. Pianificare la valutazione.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia e procedure combinate",
+        "answer": "• Se eseguito in isolamento, la mentoplastica può essere effettuata in anestesia locale con sedazione. • È spesso combinato con la rinoplastica, in quanto permette di ottenere un miglioramento estetico completo del profilo facciale in un'unica procedura."
+      },
+      "q2": {
+        "question": "Quanto dura un impianto mento?",
+        "answer": "Gli impianti silastici utilizzati oggi sono altamente biocompatibili e stabili, quindi non richiedono la sostituzione nel tempo, tranne in casi eccezionali."
+      },
+      "q3": {
+        "question": "Ci sono altre opzioni chirurgiche?",
+        "answer": "Si'. Nei pazienti con mento estremamente retrattile, può essere necessario ricorrere ad una tecnica chiamata genioplastica scorrevole, che consiste nell'esecuzione di un taglio osseo controllato (osteotomia) e avanzarlo in avanti, fissandolo con micropiastre di titanio."
+      }
+    }
+  },
+  "bichectomia": {
+    "title": "Bichectomia <br /> Rimozione grassa buccale",
+    "subtitle": "Contour facciale più definito e armonioso",
+    "description_p1": "Le borse di Bichat sono accumulazioni di grasso situate all'interno delle guance che, a seconda delle loro dimensioni, forniscono volume a questa zona del viso. In alcuni pazienti, questo volume può generare un aspetto facciale arrotondato o poco definito.",
+    "description_p2": "Bichectomy è una procedura chirurgica minimamente invasiva che cerca di rimuovere rigorosamente parte di questi sacchetti di grasso per raggiungere un volto più sottile e stilizzato con una maggiore definizione nella zona di zigomi.",
+    "technique_title": "La tecnica personalizzata del dottor Pérez",
+    "technique_intro": "Con oltre 25 anni di esperienza, il Dr. Pérez esegue questo intervento con un approccio conservatore e altamente estetico, sempre curando l'armonia facciale a lungo termine. La sua tecnica è caratterizzata da:",
+    "technique_step1": "Esecuzione di una piccola incisione intraorale, cioè all'interno della bocca, che garantisce l'assenza di cicatrici visibili.",
+    "technique_step2": "Eseguire una resezione parziale e controllata delle borse di Bichat, evitando un risultato eccessivo che potrebbe generare affondamento o un aspetto invecchiato nel tempo.",
+    "technique_step3": "Utilizzando suture assorbenti, che facilita il recupero ed evita la necessità di rimuovere i punti.",
+    "candidates_title": "I candidati ideali per la bichectomia",
+    "candidates_intro": "Questa procedura è indicata per:",
+    "candidate_1": "Pazienti con facce arrotondate o guance prominenti che desiderano un aspetto più scolpito.",
+    "candidate_2": "Persone che cercano di evidenziare i loro zigomi e profilare il loro profilo facciale.",
+    "candidate_3": "Oltre 18 anni di età, una volta lo sviluppo osseo facciale è completo.",
+    "decision_title": "Una decisione basata su criteri ed esperienze",
+    "decision_desc": "Dr. Pérez evidenzia l'importanza di una valutazione professionale preliminare per determinare se la bichectomia è davvero necessaria. Molti pazienti richiedono questa procedura senza essere candidati ideali, quindi una valutazione onesta e dettagliata è fondamentale per ottenere risultati naturali e armoniosi.",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Bichectomia a Bogotá | Affinamento del viso | Dr. Andrés Pérez",
+    "meta_description": "Definisci i tuoi zigomi e stilizza il tuo viso con Bichectomy. Procedura rapida e sicura senza cicatrici visibili. Risultati naturali.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia e durata",
+        "answer": "Questa procedura è generalmente eseguita con anestesia locale e sedazione, e dura circa 30 a 45 minuti per sessione, permettendo il rapido recupero senza ricovero."
+      },
+      "q2": {
+        "question": "Postoperativo e recupero",
+        "answer": "È comune presentare l'infiammazione moderata nelle guance durante i primi giorni, che diminuisce progressivamente. <br /> <strong> Raccomandazioni del Dr. Pérez per il recupero ottimale: </strong> <br /> • Mantenere una posizione semiriscaldata (30 gradi), soprattutto durante il riposo, per ridurre l'infiammazione. <br /> • Applicare il freddo locale alle guance durante le prime 48 ore. <br /> • Eseguire risciacquo bocca con antisettico durante i primi 5 giorni per mantenere l'igiene ed evitare infezioni."
+      }
+    }
+  },
+  "lifting_hamaca_mejilla_cuello": {
+    "title": "Ascensore guancia e collo",
+    "subtitle": "Il hammock facciale: comprensione della guancia e dell'invecchiamento del collo",
+    "description_p1": "La struttura dei tessuti molli del viso, soprattutto nelle guance e nel collo, può essere paragonata a un hammock naturale che si estende da un lato del viso all'altro, sospeso da punti di ancora anatomici. Questo \"amaca facciale\" è, in termini medici, quello che sappiamo come il SMAS (sistema muscoloaponeurotico superficiale), che è costituito da grassi, muscoli facciali e fogli fibrosi, tutti coperti da pelle.",
+    "description_p2": "Nel corso del tempo, questo sistema di supporto facciale inizia a indebolirsi come parte del processo di invecchiamento naturale. La pelle perde elasticità, scomparti di grasso anche spostamento posizione, e legamenti rilassarsi. Di conseguenza, questo hammock comincia a sag e scendere, causando progressivo tessuto sbavatura.",
+    "description_p3": "Questi cambiamenti non solo modificano l'aspetto ma anche l'equilibrio estetico del viso, causando gli angoli e la fermezza che caratterizzano una giovane fisionomia da perdere.",
+    "description_p4": "Comprendere questa dinamica anatomica è fondamentale per offrire soluzioni di ringiovanimento efficaci. Tecniche chirurgiche avanzate, come il Hammock Lift delle guance e del collo sviluppato dal Dr. Andrés Pérez, sono specificamente progettati per riposizionare e stringere questa rete di tessuti dalla sua base profonda, ripristinando la tensione del viso e l'armonia naturale e permanente.",
+    "video_hammock_effect": "Effetto di hammocks",
+    "technique_title": "La nostra tecnica di sollevamento guanciale e collo",
+    "technique_question": "Quando prendere in considerazione un sollevamento guancia e collo Hammock?",
+    "technique_intro": "Segni di invecchiamento facciale appaiono progressivamente, e la loro comparsa non dipende solo dall'età cronologica. Fattori ereditari, stile di vita, esposizione al sole, dieta, stress e abitudini come il fumo influenzano significativamente la velocità e il modo in cui il viso invecchia.",
+    "technique_desc": "Il sollevatore di guancia e collo, sviluppato dal Dr. Andrés Pérez, è particolarmente indicato per i pazienti che presentano alterazioni visibili nella definizione del viso e del collo, associate al sagging e all'indebolimento dei tessuti molli profondi.",
+    "technique_signs": "Tra i segni più comuni che possono indicare una persona è un candidato per questa procedura sono:",
+    "sign_1": "Perdita di contorno facciale, un prodotto di discesa di guancia e perdita di sostegno a metà faccia. Questo genera un aspetto stanco, con maggiore prominenza di pieghe nasolabial e la perdita di contorno mandibolare (comunemente conosciuto come \"giochi\").",
+    "sign_2": "Neck con scarsa definizione e poca angolazione, a causa della pelle in eccesso e del sagging del muscolo platysma, che dà luogo a un profilo meno stilizzato e la formazione di bande o pieghe visibili.",
+    "versatile_technique_title": "Sollevamento delle munizioni - Una tecnica versatile",
+    "versatile_technique_p1": "Sia il Mini Hammock Lift che l'Extended Hammock Lift, sviluppato dal Dr. Andrés Pérez, si basano sulla rinomata tecnica Deep Plane, considerata una delle più avanzate ed efficaci nel ringiovanimento facciale.",
+    "versatile_technique_p2": "A differenza dei lifting convenzionali che restringono solo la pelle, l'approccio Deep Plane agisce sugli strati più profondi del viso. Si riposiziona muscoli e tessuti sottostanti, e rilascia legamenti che limitano la loro mobilità, senza generare tensione superficiale, consentendo risultati duraturi e un aspetto completamente naturale.",
+    "variant_title": "Quale variante è giusta per te?",
+    "mini_lifting_title": "Mini ascensore Hammock (Piano Proiettile)",
+    "mini_lifting_desc": "Indicato per i giovani pazienti o quelli con lieve a moderata cedimento facciale e cervicale.",
+    "mini_lifting_list_1": "✓ Breve incisione, discretamente situato davanti alle orecchie.",
+    "mini_lifting_list_2": "✓ Riposizionamento del tessuto profondo con minima invasione.",
+    "mini_lifting_list_3": "✓ Recupero più veloce e cicatrici virtualmente invisibili.",
+    "mini_lifting_list_4": "✓ Ideale per chi cerca un miglioramento sottile ma significativo, mantenendo un aspetto naturale.",
+    "mini_lifting_footer": "Questa procedura è perfetta per coloro che desiderano prevenire l'invecchiamento più avanzato o ripristinare la freschezza del viso senza cambiamenti drastici.",
+    "extended_lifting_title": "Lifting Hamaca esteso (Deep Plane)",
+    "extended_lifting_desc": "Progettato per i pazienti con un maggiore grado di invecchiamento e di sagging marcato.",
+    "extended_lifting_list_1": "✓ Incisioni davanti e dietro le orecchie per un accesso più ampio.",
+    "extended_lifting_list_2": "✓ Consente il riposizionamento completo di guance, mandibola e collo.",
+    "extended_lifting_list_3": "✓ Può includere un'incisione submentale (sotto il mento) per rimuovere il grasso localizzato, le bande muscolari corrette e ridefinire l'angolo cervicale.",
+    "extended_lifting_list_4": "✓ Offre risultati più trasformativi, preservando sempre l'espressione naturale del viso.",
+    "extended_lifting_footer": "Questo ascensore offre una soluzione completa ed efficace per coloro che desiderano ripristinare l'architettura facciale profondamente e armoniosamente.",
+    "why_deep_plane_title": "Perché scegliere una tecnica Deep Plane?",
+    "why_deep_plane_desc": "Entrambe le varianti offrono notevoli vantaggi rispetto ai lifting tradizionali:",
+    "benefit_1": "Risultati naturali e duraturi",
+    "benefit_2": "Nessun aspetto \"tight\" o rigidità del viso",
+    "benefit_3": "Manutenzione dell'identità e dell'espressione del paziente",
+    "benefit_4": "Basso rischio di distorsione delle caratteristiche facciali",
+    "why_deep_plane_footer": "Queste tecniche rappresentano un'alternativa avanzata, sicura e personalizzata per chi desidera ringiovanimento facciale di alto livello, con risultati visibili ma discreti.",
+    "invisible_incisions_title": "Incisioni impercettibili",
+    "invisible_incisions_desc": "Dr. Pérez progetta ed esegue le incisioni necessarie per effettuare l'Ammock Lift in modo tale che li camuffa completamente all'interno delle scanalature e curve delle orecchie, rendendole molto poco visibili all'occhio umano. Di solito, queste incisioni sono praticamente impercettibili dopo 2 mesi.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_results": "Vedi altri risultati di guance e collo Hammock Lift",
+    "testimonials_title": "Testimonianze",
+    "faq_title": "Domande frequenti",
+    "postop_recommendations_btn": "Raccomandazioni postoperative",
+    "meta_title": "guance e collo Hammock Lift | Dr. Andrés Pérez",
+    "meta_description": "Profondo avanzato Tecnica aerodinamica per ringiovanimento facciale. Risultati naturali e duraturi. Recuperare la definizione del viso e del collo.",
+    "faqs": {
+      "q1": {
+        "question": "Cosa distingue l'Ammock Lift da altre tecniche di ringiovanimento facciale?",
+        "answer": "L'Hammock Lift si basa sulla tecnica Deep Plane, una delle più avanzate nella chirurgia facciale. A differenza di ascensori tradizionali che solo stringere la pelle, questa tecnica agisce sugli strati profondi, riposizionando muscoli e tessuti sottostanti. Questo permette un ringiovanimento più completo, naturale e duraturo, senza generare tensione superficiale o un aspetto artificiale."
+      },
+      "q2": {
+        "question": "Come faccio a sapere se sono un candidato per il Mini Lift o l'Extended Hammock Lift?",
+        "answer": "La scelta dipende dal grado di invecchiamento del viso e dalla struttura individuale del viso: • Il Mini Hammock Lift è indicato per i giovani pazienti o per quelli con sagging delicato e moderato. • L'Extended Hammock Lift è l'ideale per chi presenta segni più avanzati di invecchiamento, con cedimento visibile nelle guance, nella mascella e nel collo. Dr. Pérez esegue una valutazione personalizzata per determinare la tecnica più adatta per voi."
+      },
+      "q3": {
+        "question": "Quali vantaggi ha la tecnica Deep Plane su altre tecniche?",
+        "answer": "La tecnica Deep Plane offre molteplici vantaggi rispetto ai metodi convenzionali: • Eccezionale durata dalla sua base profonda. • Evita l'effetto \"pulito\". • Conserva l'espressione facciale naturale. • Fornisce risultati più duraturi e armoniosi. • Riduce il rischio di distorsione delle caratteristiche del viso."
+      },
+      "q4": {
+        "question": "Dove sono fatte le incisioni e come sono visibili le cicatrici?",
+        "answer": "Le incisioni sono posizionate strategicamente per minimizzare la loro visibilità: • Nel Mini Lift, si trovano di fronte alle orecchie. • Nel sollevatore esteso, le incisioni vengono aggiunte dietro le orecchie e, in alcuni casi, una piccola incisione sotto il mento. Questi sono fatti seguendo le pieghe naturali della pelle o delle linee di capelli, così le cicatrici sono di solito molto discrete e diventano quasi impercettibili nel tempo."
+      },
+      "q5": {
+        "question": "Quanto durano i risultati dell'Hammock Lift?",
+        "answer": "Grazie alla profondità e alla precisione della tecnica Deep Plane, i risultati dell'Ammock Lift possono essere mantenuti tra i 10 e i 15 anni, a seconda dei fattori quali: • Genetica • Tipo e qualità della pelle • Stile di vita (dieta, cura, esposizione al sole, ecc.) È una delle tecniche di ringiovanimento più durature e stabili nella chirurgia estetica del viso."
+      },
+      "q6": {
+        "question": "Cosa posso aspettarmi dopo l'intervento?",
+        "answer": "E 'normale sperimentare un po 'di disagio da lieve a moderata durante i primi giorni, come: • Gonfiore in aree trattate • Aspetto di lieve lividi, soprattutto sul collo e intorno incisioni • Temporanea sensazione di tenuta Dr. Pérez e il suo team vi fornirà chiare e personalizzate istruzioni postperative, così come follow-up continuo per garantire un sicuro, comodo ed efficace recupero."
+      }
+    }
+  },
+  "contact_page": {
+    "meta_title": "Contatto | Dr. Andrés Pérez Nieto",
+    "meta_description": "Contattateci per pianificare la vostra consultazione. Chirurgia facciale e corpo plastica a Bogotá, Colombia.",
+    "hero_title": "Siamo qui per te",
+    "hero_subtitle": "Pianifica la tua consulenza personalizzata e scopri come possiamo aiutarti a raggiungere i tuoi obiettivi",
+    "form_title": "Inviaci un messaggio",
+    "form_subtitle": "Torneremo da te in meno di 24 ore",
+    "form_name": "Nome completo",
+    "form_name_placeholder": "Per esempio: John Smith",
+    "form_email": "Indirizzo email",
+    "form_email_placeholder": "your@email.com",
+    "form_phone": "Telefono (opzionale)",
+    "form_phone_placeholder": "+1 555 123 4567",
+    "form_subject": "Oggetto",
+    "form_subject_placeholder": "Seleziona un motivo",
+    "form_message": "Messaggio",
+    "form_message_placeholder": "Dicci come possiamo aiutarti...",
+    "subject_consultation": "Procedura di consultazione",
+    "subject_appointment": "Calendario appuntamento",
+    "subject_followup": "Seguito postoperatorio",
+    "subject_international": "Paziente internazionale",
+    "subject_other": "Altri",
+    "submit_button": "Invia messaggio",
+    "submitting": "Invio...",
+    "success_title": "Messaggio inviato!",
+    "success_message": "Grazie per averci contattato. Risponderemo presto.",
+    "error_title": "Invio di errori",
+    "error_message": "Si prega di riprovare o contattarci via WhatsApp.",
+    "info_title": "Informazioni di contatto",
+    "office_hours": "Ore di ufficio",
+    "hours_weekdays": "Lunedì a Venerdì: 8:00 - 18:00",
+    "hours_saturday": "Sabato: 9:00 - 1:00 PM",
+    "hours_sunday": "Domenica: Chiuso",
+    "phone_label": "Telefoni",
+    "email_label": "Email",
+    "address_label": "Indirizzo",
+    "whatsapp_label": "WhatsApp",
+    "social_title": "Seguici",
+    "map_title": "Trovaci",
+    "cta_title": "Preferisci parlare direttamente?",
+    "cta_subtitle": "Parlare con noi su WhatsApp ora",
+    "cta_button": "Apri WhatsApp",
+    "validation_name_required": "Il nome è richiesto",
+    "validation_email_required": "E-mail è richiesta",
+    "validation_email_invalid": "Inserisci una email valida",
+    "validation_message_required": "Il messaggio è richiesto",
+    "validation_message_min": "Il messaggio deve essere almeno 10 caratteri"
+  },
+  "ui": {
+    "loading": "Caricamento...",
+    "loading_procedures": "Le procedure di carico...",
+    "loading_gallery": "Caricamento in galleria...",
+    "loading_testimonials": "Caricamento di testimonianze...",
+    "loading_accreditations": "Caricamento di accreditamenti...",
+    "loading_services": "Servizi di caricamento...",
+    "menu_title": "Menu",
+    "logo_alt": "Dr. Andrés Pérez Nieto - Chirurgia Plastica"
+  },
+  "metadata": {
+    "title": "Dr. Andrés Pérez Nieto | Chirurgia Plastica a Bogotá, Colombia | Deep Plane Facelift",
+    "description": "Chirurgo plastico a Bogotá, Colombia. Specialista in Hammock Lift (Deep Plane), rinoplastica e ringiovanimento facciale. 30 anni di esperienza. Risultati naturali. Organizza il tuo appuntamento."
+  },
+  "lipofilling_celulas_madre": {
+    "title_part1": "Lipofilling",
+    "title_part2": "di cellule staminali",
+    "intro_p1": "Se si desidera invertire i segni di invecchiamento facciale, ripristinando il volume e la freschezza del viso, l'iniezione di cellule staminali è un'alternativa eccellente e affidabile che Dr. Pérez mette a disposizione.",
+    "intro_p2": "Quando si riferisce alle cellule staminali, molte persone penseranno immediatamente a quelle cellule provenienti dal midollo osseo ombelicale. Al giorno d'oggi, è possibile ottenere cellule staminali dal grasso del nostro corpo.",
+    "intro_p3": "Per questo motivo, Dr. Pérez ha implementato all'interno delle sue tecniche di ringiovanimento facciale, la Stem Cell Lipofilling, una procedura in cui vengono utilizzate cellule staminali ottenute dopo l'ultra-purificazione del grasso.",
+    "intro_p4": "Per il Dr. Pérez, è molto importante, oltre a sollevare e sospendere i tessuti molli facciali che sono scesi, per ripristinare il volume facciale adeguato, che fornisce un aspetto più giovane e più attraente.",
+    "video_title": "Lipofilling",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "types_title_1": "Tipi di lipofilling utilizzati",
+    "types_title_2": "di Dr. Pérez",
+    "types_intro": "L'innesto grasso facciale si è evoluto in modo significativo grazie alle tecniche avanzate che permettono la personalizzazione del trattamento secondo le esigenze specifiche di ciascun paziente. Il Dr. Andrés Pérez utilizza due modalità altamente specializzate: MicroFat e NanoFat, entrambi ottenuti attraverso processi di ultra-purificazione per garantire la sicurezza, l'efficacia e i risultati naturali.",
+    "microfat_title": "Microsonda",
+    "microfat_desc": "La tecnica MicroFat consiste nell'iniezione di grasso purificato ottenuto attraverso microcannule fini.",
+    "microfat_point_1": "È particolarmente indicato per ripristinare il volume in aree del viso che hanno perso con invecchiamento, come zigomi, guance, o regione mandibolare.",
+    "microfat_point_2": "È anche usato per riempire profonde solchi e linee di espressione, come pieghe nasolabial e tra le sopracciglia.",
+    "microfat_point_3": "Fornisce correzione duratura con un aspetto morbido e naturale.",
+    "nanofat_title": "Nanofat",
+    "nanofat_desc": "La tecnica NanoFat permette di iniettare all'interno della pelle una frazione liquida di grasso ricca di cellule staminali e fattori di crescita, con potenti effetti rigenerativi.",
+    "nanofat_point_1": "Viene applicato con aghi ultrafine, permettendo il trattamento di zone delicate e superficiali.",
+    "nanofat_point_2": "È ideale per migliorare la qualità della pelle, trattare linee di espressione fine, cicatrici di acne e aree con segni visibili di invecchiamento.",
+    "nanofat_point_3": "Funziona anche come rivitalizzatore della pelle, fornendo luminosità, elasticità e una texture più uniforme.",
+    "types_conclusion": "Entrambe le tecniche possono essere combinate nella stessa procedura per ottenere il ringiovanimento facciale completo, sia in volume che in qualità della pelle, con risultati naturali e duraturi.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_intro": "La procedura di innesto del grasso facciale è una tecnica di ringiovanimento avanzata e naturale utilizzando il grasso del paziente per ripristinare il volume e migliorare la qualità della pelle. Il Dr. Andrés Pérez utilizza un protocollo meticoloso e altamente specializzato per garantire risultati sicuri, duraturi ed esteticamente armoniosi. Il processo si svolge in tre fasi principali:",
+    "step_1_title": "1. Estrazione grassa",
+    "step_1_desc": "Il grasso è ottenuto con attenzione dalle aree donatorie dove c'è un surplus naturale, come l'addome o le cosce interne. Questo processo viene eseguito utilizzando microcannule molto sottili che permettono la raccolta delicata e precisa, senza causare traumi inutili ai tessuti.",
+    "step_2_title": "2. purificazione del grasso avanzata",
+    "step_2_desc": "Una volta estratto, il grasso subisce un rigoroso processo di purificazione per garantire la sua massima qualità e affidabilità. Dr. Pérez applica tecniche come centrifugazione, filtrazione e decantazione, eliminando impurità, liquidi in eccesso e residui oleosi. A seconda dell'obiettivo di trattamento, MicroFat (per ripristinare il volume) o NanoFat (ideale per migliorare la texture e la qualità della pelle) può essere preparato, applicando ulteriori procedure di emulsificazione e raffinazione.",
+    "step_3_title": "3. Precisa iniezione in faccia",
+    "step_3_desc": "Infine, il grasso purificato viene iniettato in aree specifiche del viso precedentemente valutato, come zigomi, pieghe naso-labiali, cerchi scuri, o regione mandibolare. Questa fase viene eseguita con microcannule o aghi ultrafine che permettono la distribuzione controllata e uniforme, garantendo una finitura naturale senza irregolarità. Questa procedura non solo restituisce il volume perso nel tempo, ma migliora anche la qualità della pelle grazie alle proprietà rigenerative delle cellule staminali contenute nel grasso.",
+    "candidates_title": "Candidati per il lipofilling delle cellule staminali",
+    "candidate_1": "Quei pazienti che, a seguito del processo di invecchiamento facciale, hanno perso il volume in alcune aree del viso generando un aspetto invecchiato e poco attraente.",
+    "candidate_2": "Alcuni giovani pazienti in genere tra i 20 e i 40 anni, possono, per motivi ereditari, presentare perdite di volume in alcune aree specifiche come la laceratrice.",
+    "candidate_3": "Giovani pazienti che per motivi estetici desiderano ottenere più volume in alcune aree del viso come zigomi, labbra, o mento.",
+    "candidate_4": "È un'opzione eccellente in pazienti che presentano deformità o perdite di volume secondarie a incidenti o precedenti interventi chirurgici scarsamente eseguiti.",
+    "advantages_title": "Vantaggi del lipofilling",
+    "advantage_1": "Questa procedura con cellule di grasso ultra-purificate ottenuta dallo stesso paziente elimina la possibilità di rifiuto o reazioni allergiche che possono verificarsi con filler sintetici.",
+    "advantage_2": "La quantità di cellule di grasso necessarie può essere utilizzato a seconda di ogni caso particolare, perché sono ottenuti dai depositi di grasso del paziente.",
+    "advantage_3": "Poiché Lipofilling inietta una buona quantità di cellule staminali, i risultati della procedura sono più stabili e duraturi che con riempitivi sintetici.",
+    "advantage_4": "Oltre a fornire cellule di grasso e cellule staminali, Lipofilling porta fattori di crescita che sono sostanze che inducono la produzione di collagene ed elastin nella pelle.",
+    "comparison_lipofilling_title": "Lipofill per cellule staminali",
+    "comparison_fillers_title": "Filler sintetici",
+    "comparison_vs": "V",
+    "comparison_items": {
+      "item_1_lipo": "Grasso autologo del paziente (naturale)",
+      "item_1_criteria": "Origine del materiale",
+      "item_1_filler": "Sostanze sintetiche o assorbenti",
+      "item_2_lipo": "Sì, con alto potenziale rigenerativo",
+      "item_2_criteria": "Presenza di cellule staminali",
+      "item_2_filler": "No, solo effetto di riempimento",
+      "item_3_lipo": "Durata lunga (ogni anno o permanente in alcuni casi)",
+      "item_3_criteria": "Durata dei risultati",
+      "item_3_filler": "Temporaneo (6-18 mesi in media)",
+      "item_4_lipo": "Migliora la texture, l'elasticità e la luminosità",
+      "item_4_criteria": "Effetto sulla qualità della pelle",
+      "item_4_filler": "Nessun effetto rigenerativo sulla pelle",
+      "item_5_lipo": "Faccia piena, collo, mani, cicatrici, ecc.",
+      "item_5_criteria": "Zone trattate",
+      "item_5_filler": "Principalmente faccia (zone specifiche)",
+      "item_6_lipo": "Molto basso (materiale proprio del corpo)",
+      "item_6_criteria": "Rischio di rifiuto",
+      "item_6_filler": "Possibile infiammazione o reazione ai componenti sintetici",
+      "item_7_lipo": "Più economico, in quanto non richiede applicazioni frequenti",
+      "item_7_criteria": "Costo a lungo termine",
+      "item_7_filler": "Economico a lungo termine a causa della necessità di sessioni multiple",
+      "item_8_lipo": "Richiede liposuzione e procedura in sala operatoria",
+      "item_8_criteria": "Tecnica chirurgica",
+      "item_8_filler": "Applicazione in ufficio, minimamente invasiva",
+      "item_9_lipo": "Completamente naturale e armonioso aspetto",
+      "item_9_criteria": "Risultato estetico",
+      "item_9_filler": "Può sembrare artificiale in alcuni casi"
+    },
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di Lipofilling con celle staminali",
+    "testimonials_title": "Testimonianze",
+    "view_more_testimonials": "Vedi di più",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Lipofilling facciale in Bogotá | Cellule staminali | Dr. Andrés Pérez",
+    "meta_description": "ringiovanisci la tua faccia con il tuo grasso. Lipofilling con cellule staminali per il volume naturale e il miglioramento della pelle. Dottor Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "Generalmente, la procedura è effettuata sotto anestesia locale completato con sedazione."
+      },
+      "q2": {
+        "question": "Quanto durano i risultati dell'innesto del grasso facciale?",
+        "answer": "I risultati del Lipofilling possono essere molto duraturi, e anche permanenti, grazie alle tecniche di estrazione e purificazione avanzate impiegate dal Dr. Andrés Pérez. Il grasso trasferito, ricco di cellule staminali, non solo riempie ma integra e migliora progressivamente la qualità della pelle nel tempo."
+      },
+      "q3": {
+        "question": "La procedura può essere ripetuta?",
+        "answer": "Si'. La procedura è sicura e ripetibile. Idealmente, attendere almeno 12 mesi per eseguire una nuova sessione, poiché durante quel periodo le cellule staminali hanno già generato una nuova microvascolarizzazione, ottimizzando l'ambiente per una nuova applicazione e migliorando i risultati globali."
+      },
+      "q4": {
+        "question": "Quanto tempo ci vuole per vedere il risultato finale?",
+        "answer": "L'effetto di innesto grasso è graduale. Anche se il miglioramento iniziale è notato nelle prime settimane, il risultato completo è osservato nei mesi seguenti, come le cellule staminali stimolano la rigenerazione del tessuto, migliorano la struttura della pelle e promuovono la produzione di collagene naturale."
+      },
+      "q5": {
+        "question": "Quali aree possono essere trattate con Lipofilling facciale?",
+        "answer": "Innesto grasso può essere applicato in più aree del viso: zigomi, pieghe naso-labiali, trote lacrima, mento, mandibola e labbra, tra gli altri. Inoltre, la versione NanoFat è ideale per migliorare le linee sottili, cicatrici acne e la qualità della pelle generale."
+      },
+      "q6": {
+        "question": "Il lipofilling sostituisce i riempitivi sintetici?",
+        "answer": "In molti casi, sì. Lipofilling offre un risultato più naturale e duraturo, senza rischi di rifiuto che possono verificarsi con sostanze sintetiche. Inoltre, contenente cellule staminali, fornisce un beneficio rigenerativo che i filler convenzionali non offrono."
+      }
+    }
+  },
+  "galeria_faciales": {
+    "title": "Procedure facciali",
+    "subtitle": "Trasformazioni naturali che esaltano la tua bellezza",
+    "back_to_gallery": "Torna alla Galleria",
+    "available_cases": "casi disponibili",
+    "view_clinical_cases": "Visualizza casi clinici",
+    "blefaroplastia_title": "Blefaroplastica",
+    "blefaroplastia_desc": "Ringiovanimento delle palpebre",
+    "rinoplastia_title": "Rhinoplasty",
+    "rinoplastia_desc": "Armonizzazione nasale",
+    "lifting_hamaca_title": "Ascensore delle munizioni",
+    "lifting_hamaca_desc": "ringiovanimento facciale completo",
+    "lipofilling_title": "Lipofill per cellule staminali",
+    "lipofilling_desc": "Ringiovanimento naturale",
+    "lip_lift_title": "Sollevamento labbra",
+    "lip_lift_desc": "Elemosina",
+    "elevacion_cejas_title": "Sollevamento della freccia",
+    "elevacion_cejas_desc": "Ringiovanimento del sopracciglio",
+    "mentoplastia_title": "Mentoplastica",
+    "mentoplastia_desc": "Chin ringiovanimento",
+    "otoplastia_title": "Otoplastica",
+    "otoplastia_desc": "Correzione di orecchie prominenti",
+    "meta_title": "Galleria facciale | Dr. Andrés Pérez",
+    "meta_description": "Risultati della procedura facciale: Rhinoplasty, Blepharoplasty, Lifting e altro ancora."
+  },
+  "galeria_corporales": {
+    "title": "Procedure dell'organo",
+    "subtitle": "Trasformazioni corporee con risultati eccezionali",
+    "back_to_gallery": "Torna alla Galleria",
+    "cases_label": "casi",
+    "results_label": "risultati",
+    "view_clinical_cases": "Visualizza casi clinici",
+    "abdominoplastia_title": "Abdominoplastica",
+    "abdominoplastia_desc": "Contolazione ad alta definizione addominale",
+    "lipoescultura_title": "Liposcultura",
+    "lipoescultura_desc": "Ristrutturazione completa del corpo",
+    "mamoplastia_aumento_title": "Aumento del seno",
+    "mamoplastia_aumento_desc": "Aumento del seno con impianti",
+    "mamoplastia_reduccion_title": "Riduzione del seno",
+    "mamoplastia_reduccion_desc": "Riduzione del seno per maggiore comfort",
+    "explantacion_mamaria_title": "Espianto di seno",
+    "explantacion_mamaria_desc": "Rimozione degli impianti del seno con o senza ricostruzione del tessuto",
+    "pexia_title": "Pexy - Sollevamento al seno",
+    "pexia_desc": "Alzare il seno senza impianti",
+    "meta_title": "Galleria del corpo | Dr. Andrés Pérez",
+    "meta_description": "Risultati della procedura corporea: Liposcultura, Abdominoplastica, Mammoplastica e altro ancora."
+  },
+  "lip_lift": {
+    "title": "Sollevamento labbra",
+    "subtitle": "Sollevamento labbra superiore",
+    "description": "ringiovanisci la tua espressione con le labbra più armoniche <br className=\"hidden sm:block\" /> e attraenti",
+    "intro_text": "Quando si parla di ringiovanimento facciale, aree come labbra, palpebre, o anche mento sono spesso dimenticati. Tuttavia, le labbra e la loro regione periorale sono elementi chiave nell'estetica del viso. Per il Dr. Pérez, le labbra sono la cornice delle nostre espressioni più importanti: sorridere, parlare e baciare. Il suo lavoro si basa sulla ricerca di armonia e naturalezza, comprendendo che ogni paziente ha caratteristiche anatomiche uniche che richiedono misure e tecniche che affinano la loro presenza.",
+    "why_changes_title": "Perché il labbro cambia con il tempo <br />?",
+    "why_changes_intro": "Nel corso degli anni — sia a causa di cause genetiche o di invecchiamento naturale — le labbra subiscono trasformazioni visibili:",
+    "change_1": "Il labbro superiore tende a scendere, allungando la distanza tra la base del naso e il bordo del labbro, generando un aspetto invecchiato e l'espressione del viso.",
+    "change_2": "Una perdita di proiezione e volume si verifica, soprattutto nel labbro superiore, rendendo le labbra più sottili e meno definite.",
+    "change_3": "Il labbro inferiore può anche perdere fermezza e proiezione, sbilanciando l'equilibrio naturale della bocca.",
+    "changes_conclusion": "Questi cambiamenti non solo sorridono l'armonia ma anche la percezione generale della gioventù e della vitalità del volto.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_subtitle": "Precisione, naturalezza e armonia in ogni procedura",
+    "technique_intro": "Dr. Pérez esegue il Lip Lift con una tecnica meticolosa e personalizzata progettata per offrire risultati naturali e duraturi senza lasciare tracce visibili.",
+    "technique_point_1": "• L'intervento inizia con un'incisione perfettamente collocata nella piega naturale tra le ali nasali e la base del naso, permettendo un completo cedimento della cicatrice.",
+    "technique_point_2": "• Il disegno della resezione della pelle è sagomato come un sottile \"mustache\" allungato, accuratamente adattato alle proporzioni di ogni paziente.",
+    "technique_point_3": "• L'elevazione del labbro viene eseguita simmetricamente e precisamente, garantendo un perfetto equilibrio estetico con il resto del viso.",
+    "technique_point_4": "• La quantità di pelle rimossa è calcolata specificamente, in base alle caratteristiche anatomiche di ciascun paziente, garantendo un risultato armonioso, giovanile e naturale.",
+    "lipofilling_title": "Stem Cell Lipofilling in Labbra",
+    "lipofilling_subtitle_bold": "Ripristino del volume e della gioventù con le risorse proprie del corpo",
+    "lipofilling_subtitle": "Come complemento ideale per il lifting del labbro, Dr. Pérez esegue di routine una Stem Cell Lipofilling, una tecnica avanzata che restituisce il volume naturale al labbro e liscia i segni di invecchiamento.",
+    "lipofilling_point_1": "Questa procedura consiste nell'iniezione di grasso purificato ricco di cellule staminali, estratto dal paziente stesso, nello spessore del labbro.",
+    "lipofilling_point_2": "Utilizzando il tessuto autologo, non ci sono rischi di rifiuto o reazioni avverse.",
+    "lipofilling_point_3": "Le cellule staminali aiutano non solo a ripristinare il volume, ma anche a migliorare la qualità della pelle e l'idratazione naturale delle labbra.",
+    "lipofilling_point_4": "I risultati sono più naturali e duraturi rispetto ai filler convenzionali.",
+    "lipofilling_conclusion": "Una tecnica precisa e un approccio di ringiovanimento periorale completo possono trasformare l'espressione del viso. Il Lip Lift, insieme al lip lipofilling, permette di recuperare un aspetto più giovane, più fresco ed equilibrato, senza perdere la naturalezza",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di sollevamento labbra",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Lip lift a Bogotá | Sollevamento del labbro superiore | Dr. Andrés Pérez",
+    "meta_description": "ringiovanisci il tuo sorriso con un lifting labbra. Procedura definitiva per accorciare il labbro superiore e aumentare il volume. Risultati naturali.",
+    "faqs": {
+      "q1": {
+        "question": "Di cosa consiste l'aumento del labbro o del labbro?",
+        "answer": "Il Lip Lift modifica la forma del labbro e allunga specificamente permanentemente il labbro e mostra più gomma, dando meno spazio tra la base del naso e il bordo superiore del labbro, generando un aspetto più giovanile."
+      },
+      "q2": {
+        "question": "Quali sono i vantaggi della procedura?",
+        "answer": "Il tempo di recupero è breve; la maggior parte dei pazienti può riprendere le normali attività sociali dopo 1-2 settimane. I risultati sono permanenti e molto naturali quando viene eseguita una procedura corretta."
+      },
+      "q3": {
+        "question": "La procedura è dolorosa?",
+        "answer": "Viene eseguita sotto anestesia locale. Discomfort durante postoperatorio è minimo e le attività di vita quotidiana di base non sono alterate. Può essere facilmente gestito con analgesici di base, se necessario."
+      },
+      "q4": {
+        "question": "A che età può essere eseguito un Lip Lift?",
+        "answer": "Può essere eseguito da 18 anni in poi. I giovani pazienti con una lunga distanza tra il labbro superiore e la base del naso sono candidati ideali, indipendentemente dall'età. I pazienti di mezza età che hanno perso il volume del labbro possono anche beneficiare del lifting del labbro."
+      },
+      "q5": {
+        "question": "Cosa differenzia Lip Lift dai filler facciali?",
+        "answer": "Il Lip Lift modifica la forma del labbro e la posizione permanente, accorciando la distanza tra naso e labbro superiore. I filler danno semplicemente un effetto temporaneo e aggiungono solo il volume."
+      },
+      "q6": {
+        "question": "Quali vantaggi ha il lipofilling delle cellule staminali su riempitivi commerciali?",
+        "answer": "Lipofilling offre un risultato più naturale e duraturo, utilizzando il grasso del paziente. Inoltre, le cellule staminali grassi migliorano la qualità della pelle, fornendo idratazione e stimolazione naturale per un look più giovane."
+      },
+      "q7": {
+        "question": "Quanto durano i risultati Lip Lift e Lipofilling?",
+        "answer": "Il Lip Lift è una modifica permanente. I cambiamenti di Lipofilling sono anche permanenti, ma un piccolo importo aggiuntivo può essere necessario a seconda delle prime settimane, ma è altamente raccomandato che i cambiamenti siano rispettati, specificamente quando decifra i risultati nel piano anteriore."
+      }
+    }
+  },
+  "abdominoplastia": {
+    "title": "Abdominoplastica ad alta definizione",
+    "subtitle": "Rimodellare il vostro addome, recuperare la vostra fiducia",
+    "description": "Molte donne sperimentano notevoli cambiamenti nella forma e nell'aspetto dell'addome a causa di una varietà di fattori, tra i più comuni sono:",
+    "cause_1": "Gravidanza e i cambiamenti che comportano nella pelle e nella muscolatura addominale.",
+    "cause_2": "Precedente interventi addominali che lasciano cicatrici visibili o alterano l'estetica.",
+    "cause_3": "Fluttuazioni di peso significative, che generano la pelle in eccesso e la perdita di fermezza.",
+    "intro_p2": "Nonostante le diete rigorose, le routine di esercizio, o sottoposte a trattamenti estetici non invasivi, in molti casi non è possibile recuperare l'addome fermezza e il contorno senza ricorrere a una soluzione chirurgica definitiva.",
+    "candidates_title": "Chi sono i candidati per un abdominoplastica?",
+    "candidates_intro": "Molte donne sperimentano notevoli cambiamenti nella forma e nell'aspetto dell'addome a causa di una varietà di fattori, tra i più comuni sono:",
+    "candidate_1_title": "Pelle addominale eccessiva",
+    "candidate_1_desc": "Presenza di pelle ridondante, soprattutto nell'addome inferiore, che non migliora con dieta o esercizio fisico.",
+    "candidate_2_title": "flaccidità muscolare",
+    "candidate_2_desc": "Debolezzamento o separazione dei muscoli addominali (diastasi), che genera un aspetto rigonfiamento o la mancanza di tono.",
+    "candidate_3_title": "Sciarpe o deformità estetiche",
+    "candidate_3_desc": "Segni visibili e sgradevoli derivanti da sezioni cesaree, interventi chirurgici precedenti, o ampi tratti che distorcono la forma naturale dell'addome.",
+    "technique_title": "Tecnica HD del Dr. Pérez",
+    "technique_subtitle": "Abdominoplastica con risultati di alta precisione",
+    "technique_intro": "Dr. Pérez ha perfezionato una tecnica di abdominoplastica ad alta definizione (HD) che supera ampiamente i risultati della liposuzione addominale convenzionale, offrendo non solo un miglioramento estetico della pelle, ma anche una definizione più specializzata e contorno dell'addome e della vita.",
+    "technique_advantages_title": "Vantaggi della tecnica HD del Dr. Pérez",
+    "advantage_1_title": "• Stampaggio preciso dell'addome e della vita",
+    "advantage_1_desc": "A differenza della tecnica tradizionale che rimuove solo la pelle in eccesso, HD Abdominoplasty include lipomodelling completo, eliminando i depositi di grasso indesiderati dall'addome e fianchi. Questo permette di definire meglio il contorno del corpo e ottenere un risultato molto più armonioso e naturale.",
+    "advantage_2_title": "• Incisione tipo Bikini, discreta ed estetica",
+    "advantage_2_desc": "Grazie alla riduzione dello spessore della pelle con il lipomodelling, il Dr. Pérez può individuare la cicatrice finale in una posizione molto bassa, appena sopra il pubis, dove è facilmente nascosta da biancheria intima o costumi da bagno.",
+    "advantage_3_title": "• Progettazione personalizzata delle cicatrici",
+    "advantage_3_desc": "Ogni incisione è attentamente progettata prima dell'intervento chirurgico, considerando le proporzioni anatomiche del paziente, per garantire una cicatrice simmetrica senza pelle in eccesso sui lati.",
+    "advantage_4_title": "• Ombelico naturale senza cicatrici visibili",
+    "advantage_4_desc": "Uno dei grandi vantaggi della tecnica del Dr. Pérez è la ricostruzione estetica dell'ombelico. La nuova forma è progettata in modo che le cicatrici rimangano completamente nascoste dentro di essa, evitando navate artificiali o deformate.",
+    "advantage_5_title": "• Rinforzo muscolare con tecnica \"Abdominal Corset\"",
+    "advantage_5_desc": "Come parte della procedura, Dr. Pérez esegue una plicazione o ricostruzione della parete muscolare addominale, unendo i muscoli dell'addominis retto che sono di solito separati da gravidanze o aumento di peso. Questo non solo appiattisce l'addome ma aiuta anche ad accentuare la vita, offrendo una silhouette più sottile e più definita.",
+    "other_techniques_title": "Quali altre tecniche di abdominoplastica svolge il Dr. Pérez?",
+    "other_techniques_intro": "Comprendendo che non tutti i pazienti richiedono lo stesso tipo di procedura, Dr. Pérez seleziona la tecnica chirurgica più appropriata dopo una valutazione dettagliata, privilegiando sempre la sicurezza e il risultato estetico personalizzato.",
+    "mini_tummy_tuck_title": "Mini Abdominoplastica o Mini Tummy Tuck",
+    "mini_tummy_tuck_desc": "Indicato per i pazienti che presentano moderata pelle in eccesso e flaccidità limitata esclusivamente all'addome inferiore.",
+    "mini_tummy_tuck_point_1": "Richiede un'incisione molto più breve della tecnica convenzionale.",
+    "mini_tummy_tuck_point_2": "Il riposizionamento navel non viene eseguito, che riduce il tempo di recupero.",
+    "mini_tummy_tuck_point_3": "Ideale per persone sottili con un piccolo \"roll\" nella pancia inferiore difficile da eliminare con dieta ed esercizio fisico.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di abdominoplastica",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Abdominoplastica in Bogotá | Tummy Tuck | Dr. Andrés Pérez",
+    "meta_description": "Ottenere un addome piatto e definito con Abdominoplasticy. Rimuovere la pelle in eccesso e il grasso. Risultati naturali e sicuri.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "L'intervento è effettuato in anestesia generale e dura circa 3 ore."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "È normale sperimentare l'infiammazione moderata durante la prima settimana postoperatoria. Durante questo periodo, l'addome può apparire più gonfio di quanto sarà una volta che l'infiammazione subsides."
+      },
+      "q3": {
+        "question": "Raccomandazioni postoperative",
+        "answer": "• Mantenere l'igiene adeguata seguendo le istruzioni del Dr. Pérez durante i primi giorni per facilitare il drenaggio infiammazione. <br /> • Evitare il sollevamento del peso durante le prime settimane. <br /> • Utilizzare la cintura permanente per il tempo raccomandato, sia di giorno che di notte."
+      }
+    }
+  },
+  "elevacion_cola_cejas": {
+    "title": "Sollevamento della coda del sopracciglio",
+    "subtitle": "Restaurare la forma naturale e attraente del telaio superiore del viso",
+    "description_p1": "Proprio come altre aree del viso, le sopracciglia soffrono anche una progressiva discesa come parte del processo di invecchiamento naturale. Questo cambiamento altera la loro posizione originale e colpisce significativamente l'espressione del viso.",
+    "description_p2": "Nelle donne, una delle trasformazioni più evidenti è la perdita della curvatura allungata che dà femminilità e gioventù al viso. Nel corso del tempo, le sopracciglia tendono a diventare più orizzontale e anche inclinarsi verso il basso in casi gravi, dando un aspetto stanco o triste.",
+    "vision_title": "Visione Estetica del Dr. Pérez",
+    "vision_p1": "Il Dr. Pérez ritiene che la posizione e la forma delle sopracciglia siano elementi chiave in qualsiasi procedura di ringiovanimento facciale. Durante tutta la sua carriera, ha studiato attentamente le caratteristiche che rendono le sopracciglia visivamente attraente e cambiamenti, integrando questa conoscenza nelle sue tecniche chirurgiche per ottenere risultati raffinati e naturali.",
+    "vision_p2": "A differenza delle tecniche tradizionali che sollevano le sopracciglia in genere—soprattutto quelle che eseguono sospensioni dal centro della fronte—Dr. Pérez evita approcci che possono generare un'espressione artificiale o un look permanente di sorpresa.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_subtitle": "Una tecnica sottile per un look più armonico e ringiovanito",
+    "technique_desc": "Il Dr. Pérez ritiene che il sollevamento selettivo della coda del sopracciglio sia uno degli interventi più efficaci ed esteticamente gradevoli per migliorare l'espressione del viso. A differenza di tecniche che sollevano l'intero sopracciglio, il suo obiettivo è quello di riposizionare solo la parte esterna, preservando la naturalezza del viso ed evitando espressioni artificiali o esagerate.",
+    "benefits_title": "Vantaggi del sollevamento del sopracciglio:",
+    "benefit_1": "Ripristina la forma naturale e armoniosa del sopracciglio, posizionando la coda leggermente superiore alla testa, che ammorbidisce e stilizza lo sguardo.",
+    "benefit_2": "Riduce la pelle in eccesso sulle palpebre superiori, fornendo un aspetto più riposato e giovanile.",
+    "benefit_3": "In modo significativo e duraturo migliora le linee di espressione nell'area dell'occhio laterale, nota come 'piedi di corvo'.",
+    "custom_techniques_title": "Tecniche personalizzate per ogni caso",
+    "custom_techniques_intro": "Dr. Pérez utilizza varianti chirurgiche per il sollevamento della coda del sopracciglio, selezionando quella più appropriata secondo l'anatomia e le aspettative del paziente. Uno dei più utilizzati è:",
+    "short_temporal_title": "<br /> Ascensore",
+    "short_temporal_desc": "Questa tecnica viene eseguita attraverso una piccola incisione all'interno del cuoio capelluto, nella regione del tempio, permettendo la cicatrice di essere completamente nascosta. Attraverso questa apertura si effettua un attento distacco dei tessuti intorno alle sopracciglia, seguito dal loro sollevamento e fissazione utilizzando suture chirurgiche ad alta precisione.",
+    "short_temporal_point_1": "Cicatrice invisibile in quanto rimane completamente all'interno dei capelli.",
+    "short_temporal_point_2": "Ricupero rapido e minimo invasivo.",
+    "short_temporal_point_3": "Risultato naturale e armonioso, senza alterare l'espressione facciale.",
+    "extended_temporal_title": "<br /> prolungato Ascensore",
+    "extended_temporal_desc": "L'intervento viene eseguito attraverso un'incisione discretamente situata nella linea dei capelli, appena sopra le scottature laterali. Questa posizione strategica consente alla cicatrice di essere completamente nascosta e senza prove visibili dopo il recupero.",
+    "extended_temporal_point_1": "Precisa resezione della pelle in eccesso nella regione dell'occhio laterale, in particolare migliorare le linee di espressione o i piedi del corvo.",
+    "extended_temporal_point_2": "Sollevamento naturale del muscolo orbicolare (intorno alle sopracciglia) e sopracciglia, ottenendo un aspetto più aperto, armonico e giovanile.",
+    "extended_temporal_point_3": "Migliora il contorno del terzo superiore del viso contemporaneamente.",
+    "extended_temporal_point_4": "Tecnica combinata con altre procedure come lifting facciale o blefaroplastica.",
+    "extended_temporal_point_5": "Rapido recupero e senza cambiamenti artificiali in espressione del viso.",
+    "candidates_title": "Candidati per il sollevamento del sopracciglio",
+    "candidate_1": "Pazienti che presentano discesa e perdita della normale forma e posizione delle sopracciglia.",
+    "candidate_2": "I pazienti che si consultano per la blefaroplastica, per i quali il Dr. Pérez raccomanda il sollevamento simultaneo della coda del sopracciglio per ottenere una migliore definizione delle palpebre superiori.",
+    "candidate_3": "Quei pazienti che presentano linee di espressione pronunciate nella zona dei piedi del corvo.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di sollevamento del sopracciglio",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Sollevamento del sopracciglio a Bogotá | Brow Lift | Dr. Andrés Pérez",
+    "meta_description": "ringiovanisci lo sguardo con l'ascensore di coda del sopracciglio. Procedura minimamente invasiva per un'espressione più fresca e giovanile.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "La procedura di sollevamento della coda del sopracciglio è di solito effettuata simultaneamente con la canfaroplastica, motivo per cui la sua anestesia è locale con sedazione."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "È normale avere infiammazione lieve che coinvolge l'area del tempio. La levigazione appare molto raramente, tuttavia, in alcuni casi a causa di infiammazione, le aree oculari possono essere viste un po 'più alte del normale, che scompare completamente in pochi giorni."
+      },
+      "q3": {
+        "question": "Raccomandazioni postoperative",
+        "answer": "Si consiglia di mantenere una posizione semi-seduta a 45 gradi per facilitare il drenaggio migliore di infiammazione e la guarigione del sito operato, e applicare una compressa per evitare che le truffe di formarsi e aderire ai capelli."
+      },
+      "q4": {
+        "question": "La procedura può essere eseguita se Botox è stato applicato in precedenza?",
+        "answer": "Sì, può essere eseguito, e anche avendo applicato Botox in precedenza, i muscoli sono più rilassati e quindi più facile da lavorare con."
+      }
+    }
+  },
+  "galeria": {
+    "title": "Categorie",
+    "subtitle": "Scopri i nostri risultati",
+    "facial_procedures": "Procedure facciali",
+    "body_procedures": "Procedure dell'organo",
+    "testimonials": "Testimonianze",
+    "meta_title": "Risultati Gallery | Dr. Andrés Pérez",
+    "meta_description": "Vedere prima e dopo i risultati delle nostre procedure. Chirurgia plastica facciale e corpo a Bogotá."
+  },
+  "explantacion_mamaria": {
+    "title": "Espianto di seno",
+    "subtitle": "Rimozione degli impianti del seno con o senza ricostruzione del tessuto",
+    "intro_p1": "Sempre più donne in tutto il mondo stanno considerando l'espianto di seno come alternativa per recuperare il benessere fisico, emotivo ed estetico, sia per ragioni personali, mediche o semplicemente perché sentono che i loro impianti non sono più parte della loro identità.",
+    "intro_p2": "Dr. Pérez ha una vasta esperienza nella chirurgia di rimozione dell'impianto mammario, offrendo un approccio individualizzato che privilegia la sicurezza, l'estetica e le aspettative di ogni paziente.",
+    "when_to_consider_title": "Quando considerare l'espianto di seno?",
+    "when_to_consider_intro": "Ci sono molteplici motivi per cui un paziente può scegliere di rimuovere i suoi impianti al seno:",
+    "reason_1": "Cambiamenti nelle priorità estetiche o nello stile di vita",
+    "reason_2": "Complicazioni come la contrattura capsulare, la rottura o lo spostamento dell'impianto",
+    "reason_3": "Sintomi relativi alla sindrome di ASIA o al disagio fisico associato agli impianti",
+    "reason_4": "Discomfort o sensazione di pesantezza nel petto",
+    "reason_5": "Desiderio recuperare un'immagine del corpo più naturale",
+    "types_title": "Tipi di impianto eseguito dal Dr. Pérez",
+    "types_intro": "A seconda del caso particolare, Dr. Pérez può optare per diverse tecniche chirurgiche:",
+    "simple_explantation_title": "Semplice impianto",
+    "simple_explantation_desc": "Rimozione degli impianti del seno attraverso la stessa incisione in cui sono stati posizionati. È indicato quando non c'è contrattura capsulare o alterazioni del tessuto circostante.",
+    "capsulectomy_title": "Espianto con capsulactomia parziale o totale",
+    "capsulectomy_desc": "Nei pazienti che presentano contrattura capsulare o altri sintomi, si procede alla rimozione completa o parziale della capsula che si è formata intorno all'impianto, oltre ad estrarre la protesi.",
+    "pexia_title": "Impianti con pexy (ascensore di petto)",
+    "pexia_desc": "Quando il tessuto del seno ha perso la fermezza o presenta un notevole drooping, un pexy viene eseguito simultaneamente per sollevare e ridefinire il seno esteticamente e armoniosamente.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_point_1": "• Ogni intervento è attentamente pianificato in consultazione, tenendo conto dell'anatomia del torace, della quantità di tessuto residuo e degli obiettivi del paziente.",
+    "technique_point_2": "• In caso di contrattura capsulare o di rottura sospetta, viene eseguita la capsulactomia totale in blocco, rimuovendo l'impianto e la capsula in un unico pezzo.",
+    "technique_point_3": "• Quando necessario, si combinano tecniche naturali di ricostruzione del seno utilizzando il tessuto del seno del paziente, ottenendo una forma piacevole e proporzionale.",
+    "technique_point_4": "• Le cicatrici sono progettate con criteri estetici, cercando di essere a malapena visibile e facile da nascondere.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di impianto del seno",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Explantation del seno in Bogotá | Rimozione dell'impianto | Dr. Andrés Pérez",
+    "meta_description": "Chirurgia sicura per la rimozione dell'impianto mammario (espianto). Recuperare il vostro benessere e l'estetica naturale con Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia e durata della procedura",
+        "answer": "L'esplantazione del seno viene eseguita in anestesia generale. <br /> La durata dell'intervento dipende dal tipo di procedura, che va da 1,5 a 3 ore."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "• Infiammazione e sensibilità: è normale sperimentare gonfiore e una sensazione di pressione durante i primi giorni. <br /> • Riposo e cura postoperatoria: Riposo relativo e uso permanente del reggiseno postoperatorio sono consigliati per sostenere il tessuto. <br /> • Scarico chirurgico: In alcuni casi, gli scarichi servono per 2-5 giorni per evitare l'accumulo di fluidi. <br /> • Disabilità: La maggior parte dei pazienti può riprendere attività di luce dopo il 4 ° o 5 ° giorno. <br /> • Risultato finale: La forma del seno si stabilizza gradualmente, raggiungendo il suo aspetto definitivo tra 4 e 6 settimane post-chirurgia."
+      },
+      "q3": {
+        "question": "I miei seni torneranno alla forma che avevano prima di aumentare?",
+        "answer": "Non esattamente. La forma finale dipenderà dal volume del tessuto del seno naturale, dall'elasticità della pelle, e gli impianti del tempo sono stati indossati. Il dottor Pérez spiega chiaramente i possibili risultati durante la consultazione."
+      },
+      "q4": {
+        "question": "Un ascensore è sempre necessario?",
+        "answer": "No. In alcuni casi, se c'è un buon tono della pelle e un volume adeguato, il tessuto ospita naturalmente senza la necessità di pexy. Tuttavia, se c'è drooping marcato, si consiglia di eseguire l'ascensore nello stesso atto chirurgico per ottenere un risultato più estetico."
+      },
+      "q5": {
+        "question": "Che succede con la cicatrice?",
+        "answer": "Le cicatrici variano secondo la tecnica utilizzata. Dr. Pérez utilizza metodi di chiusura e posizione strategica in modo che siano il meno visibile possibile. Con buona cura, queste cicatrici tendono a svanire nel tempo."
+      },
+      "q6": {
+        "question": "Posso avere nuovi impianti in futuro?",
+        "answer": "Si'. Se il paziente desidera in seguito, è possibile eseguire una sostituzione dell'impianto, regolando la tecnica alle nuove condizioni del tessuto del seno."
+      }
+    }
+  },
+  "liposuccion": {
+    "title": "Liposuzione",
+    "subtitle": "Liposcultura del corpo",
+    "description": "La liposcultura del corpo si è consolidata come una delle procedure chirurgiche più popolari e richieste in tutto il mondo, sia nelle donne che negli uomini. Durante tutta la vita, è comune sviluppare accumuli di grasso in diverse aree del corpo, influenzati da fattori come:",
+    "factor_1": "Cambiamenti di peso",
+    "factor_2": "Gravidanza",
+    "factor_3": "Invecchiamento",
+    "factor_4": "Stile di vita sedentario",
+    "intro_conclusion": "Molti pazienti che consultano il Dr. Pérez hanno già provato soluzioni non chirurgiche come le diete, l'esercizio o trattamenti estetici senza ottenere un notevole miglioramento nel loro contorno del corpo. Qui la liposuzione offre una soluzione definitiva ed efficace.",
+    "types_title": "Tipi di liposuzione utilizzati dal Dr. Pérez",
+    "types_intro": "Attualmente, ci sono varie tecnologie che facilitano l'estrazione del grasso e ottimizzare i risultati della procedura. I più importanti includono:",
+    "type_1_title": "Liposuzione Tumescent tradizionale",
+    "type_1_desc": "È la tecnica più usata. Si compone di infiltrarsi in una soluzione contenente anestetico locale, adrenalina e siero salina nelle aree di destinazione. Questo consente ai tessuti di gonfiarsi, facilitando l'estrazione di grasso e riducendo al minimo l'emorragia.",
+    "video_1_title": "Liposuzione tradizionale",
+    "type_2_title": "Tecnica VASER",
+    "type_2_desc": "Utilizza gli ultrasuoni per abbattere il grasso e convertirlo in uno stato liquido prima di essere estratto. Questa tecnologia è particolarmente utile per i pazienti che hanno subito precedenti liposuctions e presentano tessuti più fibrosi.",
+    "video_2_title": "Lipolisi Vaser",
+    "type_3_title": "Tecnica LASER",
+    "type_3_desc": "Simile alla tecnica VASER, ma utilizza energia laser invece di ultrasuoni per liquefare il grasso, ottenendo risultati migliori in termini di retrazione della pelle in alcune aree.",
+    "technique_title": "Tecnica personalizzata del Dr. Pérez",
+    "technique_desc": "Dr. Andrés Pérez utilizza tecniche di liposuzione avanzate basate sulla pianificazione personale del paziente e le loro aspettative. Tra gli obiettivi tecnici spiccano:",
+    "technique_point_1": "• Efficace precisione limitando il grasso in 3 o più piani, consentendo uno stampaggio più preciso e armonico.",
+    "technique_point_2": "• Tecnologia superiore e manutenzione unica, combinando caratteristiche specifiche di liposuzione laser e miscelazione ad ultrasuoni che consente di modificare le procedure di sicurezza.",
+    "technique_point_3": "• Attenzione con la pelle, procedure ad alta precisione focalizzate sui principi fisici necessari per la sicurezza al contorno facciale naturale più efficace rispetto alla funzionale su larga scala.",
+    "hd_title": "Liposuzione ad alta definizione (HD)",
+    "hd_desc_1": "Questa tecnica avanzata cerca di evidenziare la muscolatura e definire aree specifiche del corpo utilizzando l'effetto di una liposuzione ibrida con l'esercizio. La definizione del muscolo è significativamente migliorata, specialmente nell'addome.",
+    "hd_desc_2": "• Il Dr. Pérez impiega questa tecnica in un'alta percentuale dei suoi pazienti, ottenendo risultati dinamici, estetici e altamente funzionali.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di liposcultura",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Liposuzione in Bogotá | Liposculpture | Dr. Andrés Pérez",
+    "meta_description": "Molda il tuo corpo con Liposuzione. Eliminare il grasso localizzato e definire la vostra silhouette. Tecniche VASER e Laser disponibili.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia e durata",
+        "answer": "La liposuzione può essere eseguita in anestesia generale, e la sua durata abituale è di 2 a 3 ore, a seconda del numero di aree trattate e se combinato con altre procedure come l'addominoplastica o il trasferimento di grasso."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "È importante che nelle prime settimane mantieni attività fisiche sane ed eviti qualsiasi tipo di esercizio faticoso. La riduzione precoce dell'infiammazione dal primo giorno postoperatorio è fondamentale per ottenere risultati migliori."
+      },
+      "q3": {
+        "question": "Le esigenze postoperative?",
+        "answer": "È importante usare misure semplici, suggerite dal Dr. Pérez classificate in 3 a 4 tecniche combinate: <br /> Per ridurre l'infiammazione. Dispositivi basati su singole associazioni. I pazienti possono essere consigliati durante inoltre per determinare il termine tra quale modo seguire. <br /> Fondamentalmente utilizzare continuamente, per adattarsi, se almeno per 6 settimane, per aiutare a controllare l'infiammazione e accelerare la figura e ottimizzare i risultati."
+      },
+      "q4": {
+        "question": "I risultati vengono mantenuti nel tempo?",
+        "answer": "Sì, finché il paziente mantiene un peso corporeo e una routine sana. Liposuzione elimina correttamente come: <br /> • Dieta bilanciata <br /> • Regolare attività fisica <br /> • Peso stabile <br /> Senza queste abitudini, è possibile che si verifichino accumulazioni di grasso nel tempo."
+      }
+    }
+  },
+  "mamoplastia_reduccion": {
+    "title": "Riduzione del seno:",
+    "subtitle": "Seni grandi e taglianti: una condizione che influisce sulla qualità della vita",
+    "description_p1": "Per molte donne, avere seni grandi e sagging (tosi di petto) rappresenta non solo una preoccupazione estetica, ma anche un problema che influisce significativamente sulla loro qualità di vita. Questa condizione può rendere le attività fisiche difficili, limitare l'uso di alcuni indumenti di abbigliamento, e generare disagio nella vita quotidiana.",
+    "description_p2": "Oltre al disagio funzionale, il peso eccessivo del busto può causare una serie di problemi di salute, tra cui:",
+    "problem_1": "• Schiena cronica, collo e mal di testa.",
+    "problem_2": "• Deviazioni spinali progressive.",
+    "problem_3": "• irritazioni cutanee e infezioni sotto il seno, a causa di attrito e umidità costante.",
+    "description_p3": "Data questa situazione, molti pazienti considerano le procedure mediche o chirurgiche che permettono loro di recuperare comfort, mobilità e benessere.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_intro": "Ci sono diverse tecniche chirurgiche per eseguire una riduzione del seno, e la loro scelta dipende da più fattori individuali che Dr. Pérez valuta con attenzione in ogni paziente. Tra questi fattori sono la dimensione del seno e la forma, la qualità della pelle, il grado di drooping (ptosis), e le aspettative estetiche del paziente. Generalmente, queste tecniche sono classificate secondo il tipo di incisioni utilizzate per realizzarle.",
+    "technique_subtitle": "Tecnica verticale: il più usato dal Dr. Pérez",
+    "technique_desc": "Offre importanti vantaggi estetici e funzionali:",
+    "vertical_tech_title": "Incisione discreta e minimamente invasiva:",
+    "vertical_tech_desc": "La tecnica viene eseguita attraverso un'incisione verticale che si estende dal fondo dell'areola alla piega submammarica. Questa incisione è mantenuta il più breve possibile e di solito guarisce molto bene nel tempo. Solo in caso di seni estremamente grandi, può essere necessario aggiungere una breve incisione orizzontale nella scanalatura inframammarica per ottenere un risultato migliore.",
+    "aesthetic_results_title": "Risultati estetici superiori:",
+    "aesthetic_results_desc": "Questa tecnica permette di rimodellare il tessuto del seno ottenendo una forma naturale, armonica con una buona proiezione. A differenza di altre tecniche che possono lasciare un risultato più piatto o senza contorno definito, la tecnica verticale favorisce un risultato solido e giovanile.",
+    "candidates_title": "Chi sono i candidati per una riduzione del seno?",
+    "candidates_intro_1": "La riduzione del seno è indicata per le donne che presentano disagio fisico o disagio estetico a causa di eccessiva dimensione del seno. Questa procedura cerca non solo di migliorare l'aspetto busto, ma anche di alleviare i sintomi associati e migliorare la qualità della vita.",
+    "candidates_intro_2": "I candidati ideali sono quei pazienti che presentano uno o più dei seguenti segni o sintomi:",
+    "candidate_1": "• Seni grandi e sagging, sproporzionati rispetto al resto del corpo.",
+    "candidate_2": "• Collo cronico, spalla o mal di schiena causati da un eccessivo peso di busto.",
+    "candidate_3": "• Frequenti mal di testa associati alla tensione muscolare generata dal carico del seno.",
+    "candidate_4": "• Limitazioni per svolgere attività fisica o sportiva a causa di disagio o dolore.",
+    "candidate_5": "• Irritazione, eruzioni o infezioni sulla pelle sotto il seno.",
+    "candidate_6": "• Difficoltà a trovare abbigliamento o reggiseno adatti che forniscono supporto e comfort.",
+    "video_title": "Chi sono i candidati?",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi di riduzione del seno",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Riduzione del seno in Bogotá | Chirurgia del seno | Dr. Andrés Pérez",
+    "meta_description": "Alleviare il dolore alla schiena e migliorare la tua figura con una riduzione del seno. Procedura sicura ed efficace. Dottor Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "La riduzione del seno è effettuata in anestesia generale e la procedura dura tra 2 e 3 ore."
+      },
+      "q2": {
+        "question": "Cosa ci si può aspettare dopo l'intervento chirurgico?",
+        "answer": "• È normale che l'infiammazione moderata avvenga durante i primi 7 giorni dopo la procedura. <br /> • L'uso costante di un reggiseno post-operatorio è fondamentale, progettato per fornire supporto e comfort, favorendo un recupero adeguato. <br /> • Si consiglia di evitare attività sportive e sforzi fisici intensi per almeno i primi 10 giorni, sempre seguendo indicazioni mediche personalizzate."
+      },
+      "q3": {
+        "question": "I seni possono aumentare di nuovo di dimensioni?",
+        "answer": "Dopo una riduzione del seno, la dimensione del seno di solito rimane stabile nel lungo termine. Tuttavia, è importante tenere a mente che fattori come aumento di peso significativo o gravidanze successive possono modificare il volume e la forma del busto."
+      },
+      "q4": {
+        "question": "La sensibilità del capezzolo è conservata?",
+        "answer": "Le tecniche chirurgiche utilizzate dal Dr. Pérez sono progettate per preservare la sensibilità dei capezzoli. Durante la procedura, l'integrità dei nervi responsabili della sensibilità al seno è rispettata al massimo, quindi il rischio di perdita permanente è basso."
+      },
+      "q5": {
+        "question": "È possibile allattare dopo una riduzione del seno?",
+        "answer": "Si'. Nella maggior parte dei casi, la capacità di allattare è preservata, dal momento che le tecniche impiegate conservano i condotti lactiferi (quelli che trasportano il latte dalla ghiandola mammaria al capezzolo). Tuttavia, ogni caso è unico, e sarà valutato individualmente durante la consultazione."
+      }
+    }
+  },
+  "pexia": {
+    "title": "Pexy del seno:",
+    "subtitle": "Sollevamento del seno e stabilizzazione",
+    "description_p1": "Con il passare del tempo, fattori come la gravidanza, l'allattamento al seno, i cambiamenti di peso, e la gravità può causare la perdita del seno e la discesa. Pexy del seno, o sollevamento del seno, è la procedura chirurgica progettata per correggere questo drooping (ptosis), trasferendo il tessuto del seno ad una posizione più alta e più estetica.",
+    "description_p2": "Questa procedura non solo migliora l'altezza del busto, ma permette anche di rimodellare il suo contorno e restituire un aspetto più giovane e solido.",
+    "when_to_consider_title": "Quando prendere in considerazione un petto pexy?",
+    "when_to_consider_intro": "Pessia al seno è indicato per le donne che presentano:",
+    "candidate_1": "Seni abrasivi o flaccidi, dove il capezzolo si trova sotto la piega inframammarica.",
+    "candidate_2": "Perdita di volume e fermezza, dando un aspetto del seno \"vuoto\" nella parte superiore.",
+    "candidate_3": "Pelle allungata e areole allargate a causa del peso del tessuto al seno.",
+    "candidate_4": "Asimmetria del seno, dove un seno è più basso dell'altro.",
+    "types_title": "Tipi di Pexy al seno",
+    "types_intro": "A seconda delle esigenze di ogni paziente, il Dr. Pérez può eseguire diversi tipi di pexy:",
+    "pexia_with_implants_title": "Pexy con impianti",
+    "pexia_with_implants_desc": "Ideale per i pazienti che, oltre a sollevare il busto, desiderano aumentare le sue dimensioni o recuperare il volume perso.",
+    "pexia_without_implants_title": "Pexy senza impianti",
+    "pexia_without_implants_desc": "Utilizza il tessuto del seno stesso per rimodellare e sollevare il seno, ottenendo un risultato naturale senza la necessità di protesi.",
+    "technique_title": "Dettagli della tecnica del Dr. Pérez",
+    "technique_intro": "Dr. Pérez utilizza tecniche avanzate che minimizzano le cicatrici e garantiscono risultati duraturi. Le incisioni sono accuratamente pianificate secondo il grado di sbavatura:",
+    "technique_point_1": "• Periareolar: Attorno all'areola, per un leggero sagging.",
+    "technique_point_2": "• Verticale: Intorno all'areola e verticalmente verso il basso, per una moderata sagging.",
+    "technique_point_3": "• T invertito: per il sagging grave o quando è richiesta una rimozione significativa della pelle.",
+    "results_title": "I nostri ottimi risultati",
+    "view_more_cases": "Vedi altri casi Breast Pexy",
+    "faq_title": "Domande frequenti",
+    "meta_title": "Breast Pexy a Bogotá | Sollevamento al seno | Dr. Andrés Pérez",
+    "meta_description": "Recuperare la fermezza e la posizione del vostro seno con un Pexy del seno. Procedura sicura con o senza impianti. Dottor Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anestesia",
+        "answer": "Pessia al seno viene eseguita sotto anestesia generale e dura circa 2 a 3 ore."
+      },
+      "q2": {
+        "question": "Cosa aspettarsi dopo l'intervento?",
+        "answer": "• È normale sperimentare l'infiammazione e la sensibilità durante i primi giorni. <br /> • Un reggiseno postoperatorio deve essere utilizzato giorno e notte durante il primo mese. <br /> • La maggior parte dei pazienti può riprendere le loro attività quotidiane (senza sforzo fisico) dopo 5-7 giorni."
+      },
+      "q3": {
+        "question": "Le cicatrici sono visibili?",
+        "answer": "Le cicatrici sono una parte inevitabile della chirurgia, ma il Dr. Pérez utilizza tecniche di sutura intradermica in modo che siano il più fine e discreto possibile. Nel corso del tempo, tendono a svanire in modo significativo."
+      },
+      "q4": {
+        "question": "Colpisce l'allattamento futuro?",
+        "answer": "Nella maggior parte dei casi, la capacità di allattare è preservata, dal momento che i condotti lactiferosi sono conservati. Tuttavia, questo può variare a seconda della tecnica specifica utilizzata."
+      }
+    }
+  },
+  "acido_hialuronico": {
+    "title": "Acido ialuronico",
+    "intro_p1": "L'acido ialuronico è uno dei trattamenti più utilizzati e più sicuri nella medicina estetica moderna. La sua capacità di",
+    "intro_highlight": "idratare, riempire e ringiovanire",
+    "intro_p2": "lo rende uno strumento altamente efficace per ripristinare l'armonia facciale senza intervento chirurgico.",
+    "intro_p3": "È una sostanza naturalmente trovata nel corpo umano, soprattutto nella pelle, la cui funzione principale è quella di conservare l'acqua per mantenere la pelle idratata, solida e voluminosa. Nel tempo, la sua produzione diminuisce, portando a rughe, perdita di elasticità e sagging.",
+    "what_is_title": "Cos'è l'acido ialuronico e come agisce?",
+    "what_is_desc": "L'acido ialuronico utilizzato nell'estetica è una forma biocompatibile e assorbibile, progettata per integrare naturalmente nei tessuti senza causare reazioni avverse.",
+    "mechanism_title": "Meccanismo d'azione:",
+    "mechanism_desc": "A differenza di Botox, che rilassa i muscoli, l'acido ialuronico agisce come un filler dermico, il che significa che riempie linee, rughe e solchi attraverso l'iniezione diretta nella pelle. Viene anche utilizzato per ripristinare i volumi del viso persi o per migliorare alcune aree come labbra o zigomi.",
+    "types_title": "Tipi di acido ialuronico e loro uso",
+    "types_intro": "Ci sono diverse formulazioni di acido ialuronico, che variano in densità e viscosità. Questo consente al Dr. Pérez di selezionare il tipo più adatto a seconda della zona da trattare.",
+    "type_low_title": "Acido ialuronico a bassa densità:",
+    "type_low_desc": "ideale per linee sottili e contorno labbra.",
+    "type_medium_title": "Acido ialuronico a media densità:",
+    "type_medium_desc": "usato per pieghe nasolabial, linee marionette e cerchi scuri.",
+    "type_high_title": "Acido ialuronico ad alta densità:",
+    "type_high_desc": "recuperare il volume in guance, zigomi, mento o mandibola.",
+    "zones_title": "In quali zone si applica?",
+    "zones_intro": "Le applicazioni più comuni dell'acido ialuronico includono:",
+    "zone_nasolabial": "Ripiegazioni nasolabiche",
+    "zone_nasolabial_desc": "(linee tra naso e bocca)",
+    "zone_marionette": "Linee di Marionette",
+    "zone_marionette_desc": "(dagli angoli della bocca al mento)",
+    "zone_lips": "Labbra",
+    "zone_lips_desc": "(aumento volume, definizione profilo, idratazione)",
+    "zone_dark_circles": "Cerchi scuri",
+    "zone_dark_circles_desc": "(miglioramento della cavità e della pigmentazione)",
+    "zone_cheekbones": "Orecchie e guance",
+    "zone_cheekbones_desc": "(volume e definizione)",
+    "zone_chin": "Chin e mandibola",
+    "zone_chin_desc": "(armonizzazione del profilo facciale)",
+    "zone_rhinomodeling": "Rinoplastica non chirurgica",
+    "zone_rhinomodeling_desc": "(migliorare la forma del naso senza intervento chirurgico)",
+    "zone_perioral": "Linee periorali",
+    "zone_perioral_desc": "(linee di codice a barre)",
+    "technique_title": "Tecnica di applicazione del Dr. Pérez",
+    "technique_intro": "Dr. Pérez esegue una valutazione completa del viso per definire il miglior piano di trattamento secondo le esigenze di ogni paziente. Il suo approccio si basa sull'ottenimento di risultati sottili, armonici e naturali, preservando l'espressione del viso.",
+    "technique_features_title": "Caratteristiche della sua tecnica:",
+    "technique_feature_1": "Utilizza prodotti di alta qualità e prestigio internazionale",
+    "technique_feature_2": "Si applica anestesia locale topica per un maggiore comfort",
+    "technique_feature_3": "Utilizza microcannule o aghi fini, a seconda della zona da trattare",
+    "technique_feature_4": "Pianifica ogni sessione individualmente, concentrandosi sulla simmetria facciale e sulla naturalezza",
+    "duration_title": "Quanto durano gli effetti?",
+    "duration_intro": "L'effetto dell'acido ialuronico è temporaneo ma prolungato, e può durare tra 8 e 18 mesi, a seconda di:",
+    "duration_factor_1": "Il tipo di prodotto utilizzato",
+    "duration_factor_2": "L'area trattata",
+    "duration_factor_3": "Il metabolismo del paziente",
+    "duration_factor_4": "Abitudini e stile di vita (esposizione al sole, fumo, esercizio intenso)",
+    "duration_conclusion": "Dopo quel periodo, il prodotto è naturalmente riassorbimento, e il trattamento può essere ripetuto senza problemi.",
+    "side_effects_title": "Ci sono effetti collaterali?",
+    "side_effects_intro": "Gli effetti collaterali sono minimi e transitori, come:",
+    "side_effect_1": "Rosso lieve o gonfiore al sito di applicazione",
+    "side_effect_2": "Tenerezza o piccoli lividi che scompaiono in pochi giorni",
+    "side_effects_conclusion": "In mani esperte, l'acido ialuronico è un trattamento altamente sicuro ed efficace.",
+    "meta_title": "Acido ialuronico a Bogotá | Filler facciali | Dr. Andrés Pérez",
+    "meta_description": "ringiovanimento facciale non chirurgico con acido ialuronico. Riempimento delle rughe, aumento del labbro e rinomo. Risultati immediati."
+  },
+  "testimonios_page": {
+    "title": "Testimonianze",
+    "description": "Ascolta le esperienze reali dei nostri pazienti e scopri come il Dr. Pérez ha trasformato la loro vita con risultati naturali ed eccezionali.",
+    "procedures_title": "Procedure",
+    "facial_procedures_title": "Procedure facciali",
+    "real_testimonials_subtitle": "Testimonianze reali dei pazienti del Dr. Pérez",
+    "patient_verified": "Paziente verificato",
+    "watch_on_youtube": "Guarda su YouTube",
+    "testimonio_label": "Testimonianza",
+    "categories": {
+      "rinoplastia": "Rhinoplasty",
+      "lipofilling": "Lipofilling facciale con cellule staminali",
+      "lifting": "Hammock Lift",
+      "blefaroplastia": "Blefaroplastica"
+    }
+  },
+  "videoteca": {
+    "header_tag": "Biblioteca Video del Dr. Andrés Pérez Nieto",
+    "title_main": "Scopri di chirurgia plastica,",
+    "title_accent": "in un minuto",
+    "subtitle": "I video Dr. Andrés pubblica su Instagram, organizzato per procedura. Toccare una scheda per guardare il video senza lasciare la pagina.",
+    "view_on_instagram": "Guarda su Instagram",
+    "load_video": "Caricamento video Instagram",
+    "close_video": "Chiudi il video",
+    "placeholder_note": "(Nella demo, l'ID è un segnaposto; con il vero ID bobina, il video gioca qui)",
+    "transcription_note": "Nella versione finale, ecco la trascrizione video: testo reale che Google e AI motori di ricerca possono leggere e citare, a differenza del video incorporato.",
+    "know_more_procedure": "Scopri di più su",
+    "book_appointment": "Organizza la tua consultazione con il Dr. Andrés",
+    "categories": {
+      "all": "Tutti",
+      "lifting": "Facelift",
+      "explantacion": "Estratto di seno",
+      "parpados": "Chirurgia Eyelid",
+      "rinoplastia": "Rhinoplasty",
+      "celulas": "Celle staminali",
+      "consejos": "Consigli del dottor"
+    }
+  }
+}

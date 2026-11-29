@@ -13,7 +13,7 @@ interface BlogClientContentProps {
 export default function BlogClientContent({ locale }: BlogClientContentProps) {
   const t = useTranslations('blog');
   const posts = getPostsByLocale(locale);
-  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : locale === 'de' ? 'Alle' : 'All';
+  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : locale === 'de' ? 'Alle' : locale === 'it' ? 'Tutte' : locale === 'zh-CN' ? '全部' : locale === 'ja' ? 'すべて' : locale === 'ar' ? 'الكل' : 'All';
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState(allCategoriesLabel);
@@ -52,7 +52,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
   }, [posts, searchQuery, selectedCategory, sortOrder]);
 
   const formatDate = (dateString: string) => {
-    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : 'en-US';
+    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : locale === 'it' ? 'it-IT' : locale === 'zh-CN' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'ar' ? 'ar' : 'en-US';
     return new Date(dateString).toLocaleDateString(dateLocale, {
       year: 'numeric',
       month: 'long',

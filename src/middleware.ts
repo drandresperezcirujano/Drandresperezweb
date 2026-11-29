@@ -14,6 +14,18 @@ const frenchSpeakingCountries = new Set([
 const germanSpeakingCountries = new Set([
   'DE', 'AT', 'LI'
 ]);
+const italianSpeakingCountries = new Set([
+  'IT', 'SM', 'VA', 'CH'
+]);
+const chineseCountries = new Set([
+  'CN', 'SG'
+]);
+const japaneseCountries = new Set([
+  'JP'
+]);
+const arabicCountries = new Set([
+  'SA', 'AE', 'QA', 'KW', 'BH', 'OM', 'JO', 'LB', 'IQ', 'EG', 'LY', 'TN', 'YE', 'SY', 'PS', 'SD'
+]);
 const localeCookieName = 'NEXT_LOCALE';
 
 function getCountry(request: NextRequest) {
@@ -31,6 +43,11 @@ function browserPrefersSupportedLocale(acceptLanguage: string | null) {
       tag === 'en' || tag.startsWith('en-') ||
     tag === 'fr' || tag.startsWith('fr-') ||
     tag === 'de' || tag.startsWith('de-') ||
+    tag === 'it' || tag.startsWith('it-') ||
+    tag === 'zh' || tag === 'zh-cn' || tag.startsWith('zh-cn') ||
+    tag === 'zh-sg' || tag.startsWith('zh-sg') ||
+    tag === 'ja' || tag.startsWith('ja-') ||
+    tag === 'ar' || tag.startsWith('ar-') ||
       tag === 'pt' || tag === 'pt-br' || tag.startsWith('pt-br-');
   }) ?? false;
 }
@@ -50,7 +67,15 @@ export default function middleware(request: NextRequest) {
         ? 'es'
         : frenchSpeakingCountries.has(country)
           ? 'fr'
-          : germanSpeakingCountries.has(country) ? 'de' : 'en';
+          : germanSpeakingCountries.has(country)
+            ? 'de'
+            : italianSpeakingCountries.has(country)
+              ? 'it'
+              : chineseCountries.has(country)
+                ? 'zh-CN'
+                : japaneseCountries.has(country)
+                  ? 'ja'
+                  : arabicCountries.has(country) ? 'ar' : 'en';
     const destination = request.nextUrl.clone();
     destination.pathname = `/${locale}/`;
 
@@ -64,5 +89,5 @@ export default function middleware(request: NextRequest) {
 
 export const config = {
   // Match only internationalized pathnames
-  matcher: ['/', '/(es|en|pt-BR|fr|de)/:path*']
+  matcher: ['/', '/(es|en|pt-BR|fr|de|it|zh-CN|ja|ar)/:path*']
 };

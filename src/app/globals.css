@@ -448,3 +448,9 @@ body {
     background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
   }
 }
+
+/* Arabic: letter-spacing and forced caps break letter joining */
+html[lang='ar'] * {
+  letter-spacing: normal !important;
+  text-transform: none !important;
+}

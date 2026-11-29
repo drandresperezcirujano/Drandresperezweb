@@ -50,91 +50,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
         const isHome = route === ''
         const isProcedure = route.startsWith('/procedimientos/')
         const urlSuffix = isHome ? '/' : `${route}/`
+        const localeConfig = [
+            { locale: 'es', priority: isHome ? 1 : isProcedure ? 0.9 : 0.7, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'en', priority: isHome ? 0.9 : isProcedure ? 0.8 : 0.6, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'pt-BR', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'fr', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'de', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'it', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'zh-CN', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'ja', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'ar', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+        ]
 
-        // Spanish (primary locale)
-        sitemapEntries.push({
-            url: `${BASE_URL}/es${urlSuffix}`,
-            lastModified: new Date(),
-            changeFrequency: isProcedure ? 'monthly' : 'weekly',
-            priority: isHome ? 1 : isProcedure ? 0.9 : 0.7,
-            alternates: {
-                languages: {
-                    es: `${BASE_URL}/es${urlSuffix}`,
-                    en: `${BASE_URL}/en${urlSuffix}`,
-                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
-                    fr: `${BASE_URL}/fr${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
+        localeConfig.forEach(({ locale, priority, priority2 }) => {
+            sitemapEntries.push({
+                url: `${BASE_URL}/${locale}${urlSuffix}`,
+                lastModified: new Date(),
+                changeFrequency: priority2 as 'monthly' | 'weekly',
+                priority,
+                alternates: {
+                    languages: {
+                        es: `${BASE_URL}/es${urlSuffix}`,
+                        en: `${BASE_URL}/en${urlSuffix}`,
+                        'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                        fr: `${BASE_URL}/fr${urlSuffix}`,
+                        de: `${BASE_URL}/de${urlSuffix}`,
+                        it: `${BASE_URL}/it${urlSuffix}`,
+                        'zh-CN': `${BASE_URL}/zh-CN${urlSuffix}`,
+                        ja: `${BASE_URL}/ja${urlSuffix}`,
+                        ar: `${BASE_URL}/ar${urlSuffix}`,
+                    }
                 }
-            }
-        })
-
-        // English
-        sitemapEntries.push({
-            url: `${BASE_URL}/en${urlSuffix}`,
-            lastModified: new Date(),
-            changeFrequency: isProcedure ? 'monthly' : 'weekly',
-            priority: isHome ? 0.9 : isProcedure ? 0.8 : 0.6,
-            alternates: {
-                languages: {
-                    es: `${BASE_URL}/es${urlSuffix}`,
-                    en: `${BASE_URL}/en${urlSuffix}`,
-                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
-                    fr: `${BASE_URL}/fr${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
-                }
-            }
-        })
-
-        // Brazilian Portuguese
-        sitemapEntries.push({
-            url: `${BASE_URL}/pt-BR${urlSuffix}`,
-            lastModified: new Date(),
-            changeFrequency: isProcedure ? 'monthly' : 'weekly',
-            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
-            alternates: {
-                languages: {
-                    es: `${BASE_URL}/es${urlSuffix}`,
-                    en: `${BASE_URL}/en${urlSuffix}`,
-                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
-                    fr: `${BASE_URL}/fr${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
-                }
-            }
-        })
-
-        // French
-        sitemapEntries.push({
-            url: `${BASE_URL}/fr${urlSuffix}`,
-            lastModified: new Date(),
-            changeFrequency: isProcedure ? 'monthly' : 'weekly',
-            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
-            alternates: {
-                languages: {
-                    es: `${BASE_URL}/es${urlSuffix}`,
-                    en: `${BASE_URL}/en${urlSuffix}`,
-                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
-                    fr: `${BASE_URL}/fr${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
-                }
-            }
-        })
-
-        // German
-        sitemapEntries.push({
-            url: `${BASE_URL}/de${urlSuffix}`,
-            lastModified: new Date(),
-            changeFrequency: isProcedure ? 'monthly' : 'weekly',
-            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
-            alternates: {
-                languages: {
-                    es: `${BASE_URL}/es${urlSuffix}`,
-                    en: `${BASE_URL}/en${urlSuffix}`,
-                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
-                    fr: `${BASE_URL}/fr${urlSuffix}`,
-                    de: `${BASE_URL}/de${urlSuffix}`,
-                }
-            }
+            })
         })
     })
 

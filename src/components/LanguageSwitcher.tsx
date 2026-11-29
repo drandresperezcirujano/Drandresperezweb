@@ -3,7 +3,7 @@
 import { useLocale } from 'next-intl';
 import { usePathname } from 'next/navigation';
 
-type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de';
+type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de' | 'it' | 'zh-CN' | 'ja' | 'ar';
 
 type Language = {
     locale: Locale;
@@ -17,6 +17,10 @@ const languageLabels: Record<Locale, string> = {
     'pt-BR': 'Selecione seu idioma',
     fr: 'Choisissez votre langue',
     de: 'Wählen Sie Ihre Sprache',
+    it: 'Seleziona la tua lingua',
+    'zh-CN': '选择您的语言',
+    ja: '言語を選択',
+    ar: 'اختر لغتك',
 };
 
 const SpainFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
@@ -75,8 +79,43 @@ const GermanyFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
     </svg>
 );
 
+const ItalyFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="300" height="600" fill="#009246" />
+        <rect x="300" width="300" height="600" fill="#fff" />
+        <rect x="600" width="300" height="600" fill="#ce2b37" />
+    </svg>
+);
+
+const ChinaFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="900" height="600" fill="#de2910" />
+        <g fill="#ffde00">
+            <path d="m150 150 18 55h58l-47 34 18 55-47-34-47 34 18-55-47-34h58z" />
+            <circle cx="265" cy="95" r="10" />
+            <circle cx="300" cy="145" r="10" />
+            <circle cx="300" cy="205" r="10" />
+            <circle cx="260" cy="250" r="10" />
+        </g>
+    </svg>
+);
+
+const JapanFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="900" height="600" fill="#fff" />
+        <circle cx="450" cy="300" r="180" fill="#bc002d" />
+    </svg>
+);
+
+const ArabicFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="900" height="600" fill="#006c35" />
+        <text x="450" y="415" fill="#fff" fontSize="380" fontWeight="700" textAnchor="middle" fontFamily="Arial, sans-serif">ع</text>
+    </svg>
+);
+
 function isLocale(locale: string): locale is Locale {
-    return locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de';
+    return locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar';
 }
 
 function LanguageFlag({ locale }: { locale: Locale }) {
@@ -84,6 +123,10 @@ function LanguageFlag({ locale }: { locale: Locale }) {
     if (locale === 'en') return <USAFlag className="h-5 w-7 rounded-sm object-cover" />;
     if (locale === 'fr') return <FranceFlag className="h-5 w-7 rounded-sm object-cover" />;
     if (locale === 'de') return <GermanyFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'it') return <ItalyFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'zh-CN') return <ChinaFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'ja') return <JapanFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'ar') return <ArabicFlag className="h-5 w-7 rounded-sm object-cover" />;
     return <BrazilFlag className="h-5 w-7 rounded-sm object-cover" />;
 }
 
@@ -115,6 +158,10 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
         { locale: 'pt-BR', name: 'Português (Brasil)', href: getLocalizedPath('pt-BR') },
         { locale: 'fr', name: 'Français', href: getLocalizedPath('fr') },
         { locale: 'de', name: 'Deutsch', href: getLocalizedPath('de') },
+        { locale: 'it', name: 'Italiano', href: getLocalizedPath('it') },
+        { locale: 'zh-CN', name: '中文（简体）', href: getLocalizedPath('zh-CN') },
+        { locale: 'ja', name: '日本語', href: getLocalizedPath('ja') },
+        { locale: 'ar', name: 'العربية', href: getLocalizedPath('ar') },
     ];
 
     const textColor = variant === 'desktop' || variant === 'header' ? 'text-white' : 'text-[#1d3c5d]';
@@ -137,7 +184,7 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
                     <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.09 1.03l-4.25 4.3a.75.75 0 01-1.08 0l-4.25-4.3a.75.75 0 01.02-1.05z" clipRule="evenodd" />
                 </svg>
             </summary>
-            <div className="absolute right-0 z-[100] mt-2 w-56 rounded-lg border border-gray-200 bg-white p-2 text-gray-800 shadow-xl">
+            <div className="absolute end-0 z-[100] mt-2 w-56 rounded-lg border border-gray-200 bg-white p-2 text-gray-800 shadow-xl">
                 <p className="px-3 py-2 text-xs font-semibold uppercase tracking-wide text-gray-500">
                     {label}
                 </p>
