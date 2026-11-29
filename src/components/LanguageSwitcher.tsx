@@ -164,8 +164,17 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
         { locale: 'ar', name: 'العربية', href: getLocalizedPath('ar') },
     ];
 
-    const textColor = variant === 'desktop' || variant === 'header' ? 'text-white' : 'text-[#1d3c5d]';
-    const hoverBackground = variant === 'desktop' || variant === 'header' ? 'hover:bg-white/10' : 'hover:bg-[#1d3c5d]/10';
+    const isMobileSurface = variant === 'mobile';
+    const usesDarkSurface = variant === 'desktop' || variant === 'header' || isMobileSurface;
+    const textColor = usesDarkSurface ? 'text-white' : 'text-[#1d3c5d]';
+    const hoverBackground = usesDarkSurface ? 'hover:bg-white/10' : 'hover:bg-[#1d3c5d]/10';
+    const dropdownSurface = isMobileSurface
+        ? 'border-white/20 bg-[#10273b]/95 text-white shadow-xl backdrop-blur-xl'
+        : 'border-gray-200 bg-white text-gray-800 shadow-xl';
+    const dropdownHeading = isMobileSurface ? 'text-white/60' : 'text-gray-500';
+    const dropdownItemHover = isMobileSurface ? 'hover:bg-white/10' : 'hover:bg-gray-100';
+    const selectedLanguage = isMobileSurface ? 'font-semibold text-white' : 'font-semibold text-[#1d3c5d]';
+    const unselectedLanguage = isMobileSurface ? 'text-white/80' : 'text-gray-700';
 
     return (
         <details className="group relative">
@@ -184,8 +193,8 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
                     <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.09 1.03l-4.25 4.3a.75.75 0 01-1.08 0l-4.25-4.3a.75.75 0 01.02-1.05z" clipRule="evenodd" />
                 </svg>
             </summary>
-            <div className="absolute end-0 z-[100] mt-2 w-56 rounded-lg border border-gray-200 bg-white p-2 text-gray-800 shadow-xl">
-                <p className="px-3 py-2 text-xs font-semibold uppercase tracking-wide text-gray-500">
+            <div className={`absolute end-0 z-[100] mt-2 w-56 rounded-lg border p-2 ${dropdownSurface}`}>
+                <p className={`px-3 py-2 text-xs font-semibold uppercase tracking-wide ${dropdownHeading}`}>
                     {label}
                 </p>
                 {languages.map((language) => (
@@ -193,8 +202,8 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
                         key={language.locale}
                         href={language.href}
                         aria-current={locale === language.locale ? 'page' : undefined}
-                        className={`flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100 ${
-                            locale === language.locale ? 'font-semibold text-[#1d3c5d]' : 'text-gray-700'
+                        className={`flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors ${dropdownItemHover} ${
+                            locale === language.locale ? selectedLanguage : unselectedLanguage
                         }`}
                     >
                         <LanguageFlag locale={language.locale} />

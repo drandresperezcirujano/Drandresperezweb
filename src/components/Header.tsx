@@ -7,6 +7,10 @@ import { Link, useRouter } from '../navigation';
 
 const LanguageSwitcher = dynamic(() => import('./LanguageSwitcher'), { ssr: false });
 
+const SIGNATURE_ANIMATION_INTERVAL_MS = 10_000;
+// Matches one full playback of firma-animada.gif.
+const SIGNATURE_ANIMATION_DURATION_MS = 2_280;
+
 const Header = () => {
   const locale = useLocale();
   const t = useTranslations('header_nav');
@@ -19,12 +23,46 @@ const Header = () => {
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
   const [isMounted, setIsMounted] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [signatureAnimation, setSignatureAnimation] = useState({ isPlaying: false, cycle: 0 });
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const mobileMenuRef = useRef<HTMLDivElement>(null);
+  const mobileMenuToggleRef = useRef<HTMLButtonElement>(null);
   const router = useRouter();
 
   useEffect(() => {
     setIsMounted(true);
+  }, []);
+
+  useEffect(() => {
+    let hideAnimationTimeout: ReturnType<typeof setTimeout> | null = null;
+
+    const playSignatureAnimation = () => {
+      setSignatureAnimation((current) => ({
+        isPlaying: true,
+        cycle: current.cycle + 1,
+      }));
+
+      if (hideAnimationTimeout) {
+        clearTimeout(hideAnimationTimeout);
+      }
+
+      hideAnimationTimeout = setTimeout(() => {
+        setSignatureAnimation((current) => ({ ...current, isPlaying: false }));
+      }, SIGNATURE_ANIMATION_DURATION_MS);
+    };
+
+    playSignatureAnimation();
+    const animationInterval = setInterval(
+      playSignatureAnimation,
+      SIGNATURE_ANIMATION_INTERVAL_MS,
+    );
+
+    return () => {
+      clearInterval(animationInterval);
+      if (hideAnimationTimeout) {
+        clearTimeout(hideAnimationTimeout);
+      }
+    };
   }, []);
 
   useEffect(() => {
@@ -222,6 +260,7 @@ const Header = () => {
   const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
     setOpenMobileDropdown(null);
+    mobileMenuToggleRef.current?.focus();
   };
 
   const handleMobileItemClick = (item: any) => {
@@ -263,7 +302,11 @@ const Header = () => {
                   className={`absolute left-0 z-0 rounded-full border border-white/35 bg-[#10273b]/70 shadow-[0_8px_24px_rgba(0,0,0,0.2)] backdrop-blur-[2px] transition-all duration-300 ${logoBadgeClass}`}
                 />
                 <Image
-                  src="/images/firma-animada.gif"
+                  src={
+                    signatureAnimation.isPlaying
+                      ? `/images/firma-animada.gif?cycle=${signatureAnimation.cycle}`
+                      : '/images/firma-animada-poster.png'
+                  }
                   alt={t_ui('logo_alt')}
                   width={320}
                   height={320}
@@ -422,10 +465,13 @@ const Header = () => {
               <LanguageSwitcher variant="header" />
               {/* Botón Hamburguesa */}
               <button
+                ref={mobileMenuToggleRef}
                 className="xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
                 onClick={toggleMobileMenu}
                 type="button"
                 aria-label={mobileMenuToggleLabel}
+                aria-controls="mobile-menu"
+                aria-expanded={isMobileMenuOpen}
               >
                 <div className="w-6 h-6 relative">
                   <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 top-3' : 'top-1'}`}></span>
@@ -439,26 +485,38 @@ const Header = () => {
       </header>
 
       {/* Overlay para móvil */}
-      {isMobileMenuOpen && (
-        <div
-          className="fixed inset-0 bg-black bg-opacity-50 z-40 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden"
-          onClick={closeMobileMenu}
-        />
-      )}
+      <div
+        aria-hidden="true"
+        className={`fixed inset-0 z-40 bg-[#10273b]/55 backdrop-blur-[2px] transition-opacity duration-500 ease-out motion-reduce:transition-none xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden ${
+          isMobileMenuOpen ? 'opacity-100' : 'pointer-events-none opacity-0'
+        }`}
+        onClick={closeMobileMenu}
+      />
 
       {/* Menú Móvil */}
       <div
         ref={mobileMenuRef}
-        className={`fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-xl z-50 xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden transform transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
-          }`}
+        id="mobile-menu"
+        inert={!isMobileMenuOpen}
+        className={`fixed inset-x-4 top-16 bottom-4 z-50 flex flex-col rounded-[2rem] border border-white/20 bg-[#1d3c5d]/80 shadow-[0_24px_70px_rgba(4,17,31,0.5)] backdrop-blur-xl origin-top-right transform-gpu transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none xl:hidden [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:hidden ${
+          isMobileMenuOpen
+            ? 'translate-y-0 scale-100 opacity-100'
+            : '-translate-y-3 scale-[0.97] opacity-0 pointer-events-none'
+        }`}
+        style={{
+          top: 'max(4rem, calc(env(safe-area-inset-top) + 1rem))',
+          bottom: 'max(1rem, calc(env(safe-area-inset-bottom) + 0.5rem))',
+        }}
       >
-        <div className="flex flex-col h-full">
+        <div className="flex h-full min-h-0 flex-col">
           {/* Header del menú móvil */}
-          <div className="flex items-center justify-between p-6 border-b border-gray-200" style={{ backgroundColor: '#1d3c5d' }}>
-            <h2 className="text-white font-semibold text-lg">{t_ui('menu_title')}</h2>
+          <div className="flex items-center justify-between border-b border-white/15 px-5 py-4 sm:px-6">
+            <h2 id="mobile-menu-title" className="text-xs font-semibold uppercase tracking-[0.18em] text-white/75">
+              {t_ui('menu_title')}
+            </h2>
             <button
               onClick={closeMobileMenu}
-              className="text-white p-2"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-white/5 text-white transition-colors hover:bg-white/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/70"
               aria-label={mobileMenuCloseLabel}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -468,19 +526,27 @@ const Header = () => {
           </div>
 
           {/* Contenido del menú móvil */}
-          <div className="flex-1 overflow-y-auto">
-            <nav className="py-4">
+          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1 flex flex-col">
+            <nav className="space-y-1 py-4">
               {menuItems.map((item, index) => (
-                <div key={index} className="px-3 py-1">
+                <div
+                  key={index}
+                  className={`px-2 py-1 transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none ${
+                    isMobileMenuOpen ? 'translate-y-0 opacity-100' : 'translate-y-2 opacity-0'
+                  }`}
+                  style={{ transitionDelay: isMobileMenuOpen ? `${index * 45}ms` : '0ms' }}
+                >
                   <button
-                    className="group w-full flex items-center justify-between rounded-lg px-3 py-3 text-left text-gray-800 font-medium text-sm hover:bg-[#1d3c5d] hover:text-[#00e5ff] transition-colors duration-200"
+                    className="group relative flex w-full items-center justify-center rounded-full px-10 py-3 text-center text-lg font-light tracking-wide text-white/90 transition-all duration-300 hover:bg-white/10 hover:text-[#00e5ff] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/70"
                     onClick={() => handleMobileItemClick(item)}
+                    aria-expanded={item.hasDropdown ? openMobileDropdown === item.label : undefined}
                   >
                     <span>{item.label}</span>
                     {item.hasDropdown && (
                       <svg
-                        className={`w-5 h-5 text-gray-400 group-hover:text-[#00e5ff] transition-transform duration-200 ${openMobileDropdown === item.label ? 'rotate-180' : ''
-                          }`}
+                        className={`absolute right-4 h-5 w-5 text-white/60 transition-transform duration-300 group-hover:text-[#00e5ff] ${
+                          openMobileDropdown === item.label ? 'rotate-180' : ''
+                        }`}
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
@@ -492,13 +558,13 @@ const Header = () => {
 
                   {/* Submenú móvil */}
                   {item.hasDropdown && openMobileDropdown === item.label && (
-                    <div className="bg-gray-50 border-t border-gray-200">
+                    <div className="mx-2 mt-2 rounded-2xl border border-white/15 bg-[#10273b]/35 py-2 backdrop-blur-md">
                       {item.label === t('procedures') ? (
-                        <div className="py-2">
+                        <div>
                           {item.subItems?.map((category, catIndex) => (
-                            <div key={catIndex} className="mb-4">
-                              <div className="px-6 py-2 border-b border-gray-200 bg-gray-100">
-                                <h3 className="font-semibold text-xs uppercase tracking-wide" style={{ color: '#1d3c5d' }}>
+                            <div key={catIndex} className="mb-2 last:mb-0">
+                              <div className="border-b border-white/10 bg-white/5 px-6 py-2">
+                                <h3 className="text-xs font-semibold uppercase tracking-wide text-white/75">
                                   {category.label}
                                 </h3>
                               </div>
@@ -508,15 +574,15 @@ const Header = () => {
                                   <div key={subIndex}>
                                     {'isSubcategory' in subItem && subItem.isSubcategory ? (
                                       <div>
-                                        <div className="px-6 py-2 bg-gray-200">
-                                          <span className="text-xs font-semibold" style={{ color: '#1d3c5d' }}>{subItem.label}</span>
+                                        <div className="bg-white/5 px-6 py-2">
+                                          <span className="text-xs font-semibold text-white/70">{subItem.label}</span>
                                         </div>
                                         <div className="pl-4">
                                           {subItem.items?.map((subSubItem, subSubIndex) => (
                                             <Link
                                               key={subSubIndex}
                                               href={subSubItem.href}
-                                              className="block px-6 py-3 text-gray-600 text-sm hover:bg-gray-100 hover:text-gray-800 transition-colors"
+                                              className="block px-6 py-3 text-sm text-white/75 transition-colors hover:bg-white/10 hover:text-white"
                                               onClick={closeMobileMenu}
                                             >
                                               {subSubItem.label}
@@ -528,7 +594,7 @@ const Header = () => {
                                       'href' in subItem ? (
                                         <Link
                                           href={subItem.href}
-                                          className="block px-6 py-3 text-gray-600 text-sm hover:bg-gray-100 hover:text-gray-800 transition-colors"
+                                          className="block px-6 py-3 text-sm text-white/75 transition-colors hover:bg-white/10 hover:text-white"
                                           onClick={closeMobileMenu}
                                         >
                                           {subItem.label}
@@ -548,7 +614,7 @@ const Header = () => {
                               <Link
                                 key={subIndex}
                                 href={subItem.href}
-                                className="block px-8 py-3 text-gray-600 text-sm hover:bg-gray-100 hover:text-gray-800 transition-colors border-l-2 border-transparent hover:border-blue-500"
+                                className="block border-l-2 border-transparent px-8 py-3 text-sm text-white/75 transition-colors hover:border-[#00e5ff] hover:bg-white/10 hover:text-white"
                                 onClick={closeMobileMenu}
                               >
                                 {subItem.label}
@@ -564,11 +630,10 @@ const Header = () => {
             </nav>
 
             {/* Footer del menú móvil */}
-            <div className="mt-auto p-6 border-t border-gray-200 bg-gray-50">
+            <div className="mt-auto border-t border-white/15 px-5 py-5">
               <Link
                 href="/contacto"
-                className="block w-full text-center py-3 px-4 rounded-lg font-medium text-white transition-all duration-200 hover:shadow-lg"
-                style={{ backgroundColor: '#1d3c5d' }}
+                className="block w-full rounded-full border border-white/25 bg-white/10 px-4 py-3 text-center font-medium text-white transition-all duration-300 hover:bg-white/15 hover:text-[#00e5ff] hover:shadow-[0_0_20px_rgba(0,229,255,0.18)]"
                 onClick={closeMobileMenu}
               >
                 {t('contact_us')}
@@ -579,10 +644,10 @@ const Header = () => {
               </div>
 
               <div className="mt-4 text-center">
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-white/65">
                   {t('doctor_name')}
                 </p>
-                <p className="text-xs text-gray-400">
+                <p className="text-xs text-white/45">
                   {t('specialty_description')}
                 </p>
               </div>
