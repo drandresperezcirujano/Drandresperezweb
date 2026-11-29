@@ -61,7 +61,7 @@ export default function ProcedimientosCorporalesClientContent() {
             {/* Breadcrumb */}
             <div className="bg-gray-100 py-4 px-6">
                 <div className="max-w-7xl mx-auto flex items-center">
-                    <Link href="/galeria" className="flex items-center text-gray-600 hover:text-gray-800 text-sm transition-colors">
+                    <Link href="/galeria" className="relative z-50 flex items-center bg-gray-100 text-gray-600 hover:text-gray-800 text-sm transition-colors">
                         <ArrowLeft size={16} className="mr-2" />
                         {t('back_to_gallery')}
                     </Link>

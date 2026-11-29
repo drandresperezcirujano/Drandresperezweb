@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import { localizeGalleryText } from '@/lib/localize-gallery-text';
+import { localizeGalleryNode, localizeGalleryText } from '@/lib/localize-gallery-text';
 import { useLocale } from 'next-intl';
 import { ArrowLeft } from 'lucide-react';
 import { useRouter } from '@/navigation';
@@ -97,7 +97,7 @@ export default function ClientContent() {
         <>
             <div className="bg-gray-100 py-3 px-6">
                 <div className="max-w-7xl mx-auto flex items-center justify-between">
-                    <button onClick={goBack} className="flex items-center text-gray-600 hover:text-gray-800 text-sm">
+                    <button onClick={goBack} className="relative z-50 flex items-center bg-gray-100 text-gray-600 hover:text-gray-800 text-sm">
                         <ArrowLeft size={16} className="mr-2" />
                         {localizeGalleryText('Volver a Procedimientos Corporales', locale)}
                     </button>
@@ -126,7 +126,7 @@ export default function ClientContent() {
                         <div className="mt-6">
                             <h1 className="text-3xl font-bold text-gray-800 mb-3">{localizeGalleryText('Mamoplastia de Reducción', locale)}</h1>
                             <p className="text-xl text-gray-600 mb-3">{localizeGalleryText(currentImagePair.patient, locale)}</p>
-                            <div className="text-gray-700 text-lg mb-3">{currentImagePair.description}</div>
+                            <div className="text-gray-700 text-lg mb-3">{localizeGalleryNode(currentImagePair.description, locale)}</div>
                             <p className="text-sm text-gray-500 italic">{localizeGalleryText('Los resultados individuales pueden variar.', locale)}</p>
                         </div>
                     </div>

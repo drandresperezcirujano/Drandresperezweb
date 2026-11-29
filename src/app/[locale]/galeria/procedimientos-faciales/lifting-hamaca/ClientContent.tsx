@@ -73,7 +73,7 @@ export default function ClientContent() {
         <>
             <div className="bg-gray-100 py-3 px-6">
                 <div className="max-w-7xl mx-auto flex items-center justify-between">
-                    <button onClick={goBack} className="flex items-center text-gray-600 hover:text-gray-800 text-sm">
+                    <button onClick={goBack} className="relative z-50 flex items-center bg-gray-100 text-gray-600 hover:text-gray-800 text-sm">
                         <ArrowLeft size={16} className="mr-2" />
                         Volver a Galería
                     </button>

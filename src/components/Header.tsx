@@ -18,12 +18,21 @@ const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
   const [isMounted, setIsMounted] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const mobileMenuRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
 
   useEffect(() => {
     setIsMounted(true);
+  }, []);
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 24);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   // Cerrar menú móvil al hacer scroll
@@ -233,21 +242,33 @@ const Header = () => {
     };
   }, []);
 
+  const logoBadgeClass = isScrolled
+    ? 'top-0 h-12 w-12'
+    : 'top-[-3rem] h-32 w-32 xl:top-[-4.5rem] xl:h-52 xl:w-52 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:top-[-3.25rem] [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-40 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:w-40';
+  const logoSignatureClass = isScrolled
+    ? 'top-0 h-12 w-12'
+    : 'top-[-1.5rem] h-32 w-32 xl:top-[-2.25rem] xl:h-52 xl:w-52 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:top-[-1.75rem] [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-40 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:w-40';
+
   return (
     <>
-      <header className="text-white sticky top-0 z-50" style={{ backgroundColor: '#1d3c5d' }}>
+      <header className="text-white sticky top-0 z-40" style={{ backgroundColor: '#1d3c5d' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-0">
           <div className="relative flex items-center justify-between">
 
             {/* Logo */}
             <div className="flex items-center">
-              <div className="text-white">
+              <div className="relative h-12 w-32 shrink-0 text-white xl:ml-36 xl:w-52 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:ml-0 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:w-40">
+                <div
+                  aria-hidden="true"
+                  className={`absolute left-0 z-0 rounded-full border border-white/35 bg-[#10273b]/70 shadow-[0_8px_24px_rgba(0,0,0,0.2)] backdrop-blur-[2px] transition-all duration-300 ${logoBadgeClass}`}
+                />
                 <Image
-                  src="/images/firma-2.png"
+                  src="/images/firma-animada.gif"
                   alt={t_ui('logo_alt')}
-                  width={200}
-                  height={128}
-                  className="h-11 w-auto xl:h-12 [@media(orientation:landscape)_and_(min-width:1024px)_and_(max-width:1279px)]:h-12"
+                  width={320}
+                  height={320}
+                  className={`absolute left-0 z-10 object-contain transition-all duration-300 ${logoSignatureClass}`}
+                  unoptimized
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
                     const nextSibling = (e.target as HTMLImageElement).nextElementSibling as HTMLElement | null;
