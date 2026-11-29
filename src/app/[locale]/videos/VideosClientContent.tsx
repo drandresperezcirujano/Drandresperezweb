@@ -78,6 +78,8 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
         aria-label={
           locale === 'pt-BR'
             ? 'Filtrar vídeos por procedimento'
+            : locale === 'de'
+              ? 'Videos nach Behandlung filtern'
             : locale === 'fr'
               ? 'Filtrer les vidéos par intervention'
             : locale === 'es'

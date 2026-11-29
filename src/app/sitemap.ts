@@ -64,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
                     'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
                     fr: `${BASE_URL}/fr${urlSuffix}`,
                     de: `${BASE_URL}/de${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
                 }
             }
         })
@@ -80,6 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
                     en: `${BASE_URL}/en${urlSuffix}`,
                     'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
                     fr: `${BASE_URL}/fr${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
                 }
             }
         })
@@ -96,6 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
                     en: `${BASE_URL}/en${urlSuffix}`,
                     'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
                     fr: `${BASE_URL}/fr${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
                 }
             }
         })
@@ -112,6 +115,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
                     en: `${BASE_URL}/en${urlSuffix}`,
                     'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
                     fr: `${BASE_URL}/fr${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
+                }
+            }
+        })
+
+        // German
+        sitemapEntries.push({
+            url: `${BASE_URL}/de${urlSuffix}`,
+            lastModified: new Date(),
+            changeFrequency: isProcedure ? 'monthly' : 'weekly',
+            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
+            alternates: {
+                languages: {
+                    es: `${BASE_URL}/es${urlSuffix}`,
+                    en: `${BASE_URL}/en${urlSuffix}`,
+                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                    fr: `${BASE_URL}/fr${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
                 }
             }
         })

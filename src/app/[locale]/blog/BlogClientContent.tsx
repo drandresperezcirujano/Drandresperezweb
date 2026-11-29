@@ -13,7 +13,7 @@ interface BlogClientContentProps {
 export default function BlogClientContent({ locale }: BlogClientContentProps) {
   const t = useTranslations('blog');
   const posts = getPostsByLocale(locale);
-  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : 'All';
+  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : locale === 'de' ? 'Alle' : 'All';
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState(allCategoriesLabel);
@@ -52,7 +52,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
   }, [posts, searchQuery, selectedCategory, sortOrder]);
 
   const formatDate = (dateString: string) => {
-    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : 'en-US';
+    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : 'en-US';
     return new Date(dateString).toLocaleDateString(dateLocale, {
       year: 'numeric',
       month: 'long',

@@ -13,6 +13,8 @@ interface ProcedureImage {
     view: string;
     patient: string;
     description?: string;
+    fallbackBefore?: string;
+    fallbackAfter?: string;
     originalIndex?: number;
 }
 
@@ -28,13 +30,12 @@ export default function ClientContent() {
     const [currentPatientImages, setCurrentPatientImages] = useState([]);
 
     const procedureImages = [
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente1Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente1Despues.webp", view: "Paciente 1 - Frontal", patient: "Paciente 1" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente2Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente2Despues.webp", view: "Paciente 2 - Frontal", patient: "Paciente 2" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente3Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente3Despues.webp", view: "Paciente 3 - Frontal", patient: "Paciente 3" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Despues.webp", view: "Paciente 4 - Frontal", patient: "Paciente 4" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Despues.webp", view: "Paciente 5 - Frontal", patient: "Paciente 5" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente5FrenteAntes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente5FrenteDespues.webp", view: "Paciente 5 - Frontal", patient: "Paciente 5" },
-        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente6Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente6Despues.webp", view: "Paciente 6 - Frontal", patient: "Paciente 6" }
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente1Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente1Despues.webp", view: "Paciente 1 - Frontal", patient: "Paciente 1", fallbackBefore: "/images/todos/Pexia/PACIENTE 3. pexia de senos , mamoplastia de reduccion/Paciente 3 Antes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 3. pexia de senos , mamoplastia de reduccion/Paciente 3 Después.png" },
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente2Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente2Despues.webp", view: "Paciente 2 - Frontal", patient: "Paciente 2", fallbackBefore: "/images/todos/Pexia/PACIENTE 4. pexia de senos, mamoplastia de reduccion/Paciente 4 ANtes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 4. pexia de senos, mamoplastia de reduccion/Paciente 4 Después.png" },
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente3Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente3Despues.webp", view: "Paciente 3 - Frontal", patient: "Paciente 3", fallbackBefore: "/images/todos/Pexia/PACIENTE 3. pexia de senos , mamoplastia de reduccion/Paciente 3 Antes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 3. pexia de senos , mamoplastia de reduccion/Paciente 3 Después.png" },
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente4Despues.webp", view: "Paciente 4 - Frontal", patient: "Paciente 4", fallbackBefore: "/images/todos/Pexia/PACIENTE 4. pexia de senos, mamoplastia de reduccion/Paciente 4 ANtes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 4. pexia de senos, mamoplastia de reduccion/Paciente 4 Después.png" },
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente5FrenteAntes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente5FrenteDespues.webp", view: "Paciente 5 - Frontal", patient: "Paciente 5", fallbackBefore: "/images/todos/Pexia/PACIENTE 5. pexia de senos, mamoplastia de reduccion/Paciente 5 Antes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 5. pexia de senos, mamoplastia de reduccion/Paciente 5 Después.png" },
+        { before: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente6Antes.webp", after: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/Paciente6Despues.webp", view: "Paciente 6 - Frontal", patient: "Paciente 6", fallbackBefore: "/images/todos/Pexia/PACIENTE 6. pexia de senos , mamoplastia de reduccion/Paciente 6 Antes.png", fallbackAfter: "/images/todos/Pexia/PACIENTE 6. pexia de senos , mamoplastia de reduccion/Paciente 6 Después.png" }
     ];
 
     const groupedByPatient = procedureImages.reduce((acc, image, index) => {
@@ -81,6 +82,17 @@ export default function ClientContent() {
         }
     };
 
+    const handleImageError = (
+        event: React.SyntheticEvent<HTMLImageElement>,
+        fallback?: string
+    ) => {
+        if (!fallback) return;
+        const image = event.currentTarget;
+        if (image.dataset.fallbackUsed === 'true') return;
+        image.dataset.fallbackUsed = 'true';
+        image.src = fallback;
+    };
+
     return (
         <>
             <div className="bg-gray-100 py-3 px-6">
@@ -100,12 +112,12 @@ export default function ClientContent() {
                         <div className="rounded-lg overflow-hidden border">
                             <div className="grid grid-cols-2">
                                 <div className="relative">
-                                    <img src={currentImagePair.before} alt={localizeGalleryText(`${currentImagePair.patient} - Antes`, locale)} className="w-full h-[500px] object-cover" />
+                                    <img src={currentImagePair.before} onError={(event) => handleImageError(event, currentImagePair.fallbackBefore)} alt={localizeGalleryText(`${currentImagePair.patient} - Antes`, locale)} className="w-full h-[500px] object-cover" />
                                     <div className="absolute top-4 left-4"><div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">{localizeGalleryText('ANTES', locale)}</div></div>
                                     <div className="absolute bottom-0 left-0 right-0"><div className="text-white p-4 rounded-b-lg" style={{ background: 'linear-gradient(to top, rgba(22, 163, 74, 0.85) 0%, rgba(34, 197, 94, 0.6) 40%, rgba(74, 222, 128, 0.3) 70%, rgba(0, 0, 0, 0) 100%)' }}><p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p><p className="text-sm opacity-90">{localizeGalleryText(currentImagePair.patient, locale)}</p></div></div>
                                 </div>
                                 <div className="relative">
-                                    <img src={currentImagePair.after} alt={localizeGalleryText(`${currentImagePair.patient} - Después`, locale)} className="w-full h-[500px] object-cover" />
+                                    <img src={currentImagePair.after} onError={(event) => handleImageError(event, currentImagePair.fallbackAfter)} alt={localizeGalleryText(`${currentImagePair.patient} - Después`, locale)} className="w-full h-[500px] object-cover" />
                                     <div className="absolute top-4 left-4"><div className="bg-lime-600 text-white px-3 py-1 rounded-full text-sm font-bold">{localizeGalleryText('DESPUÉS', locale)}</div></div>
                                     <div className="absolute bottom-0 left-0 right-0"><div className="text-white p-4 rounded-b-lg" style={{ background: 'linear-gradient(to top, rgba(132, 204, 22, 0.85) 0%, rgba(163, 230, 53, 0.6) 40%, rgba(190, 242, 100, 0.3) 70%, rgba(0, 0, 0, 0) 100%)' }}><p className="font-medium text-lg">{localizeGalleryText(currentImagePair.view, locale)}</p><p className="text-sm opacity-90">{localizeGalleryText('Resultado', locale)}</p></div></div>
                                 </div>
@@ -127,8 +139,8 @@ export default function ClientContent() {
                                     {currentPatientImages.map((image, index) => (
                                         <button key={index} onClick={() => setSelectedImage(index)} className={`w-full bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-200 border-2 ${selectedImage === index ? 'border-green-500 ring-1 ring-green-200' : 'border-gray-200 hover:border-gray-300'}`}>
                                             <div className="grid grid-cols-2 gap-0.5">
-                                                <div className="w-full h-24 relative"><img src={image.before} alt={localizeGalleryText(`${image.view} - Antes`, locale)} className="w-full h-full object-cover rounded-tl-lg" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-green-600 bg-opacity-90 px-1 py-0.5 rounded">A</span></div></div>
-                                                <div className="w-full h-24 relative"><img src={image.after} alt={localizeGalleryText(`${image.view} - Después`, locale)} className="w-full h-full object-cover rounded-tr-lg" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-lime-600 bg-opacity-90 px-1 py-0.5 rounded">D</span></div></div>
+                                                <div className="w-full h-24 relative"><img src={image.before} onError={(event) => handleImageError(event, image.fallbackBefore)} alt={localizeGalleryText(`${image.view} - Antes`, locale)} className="w-full h-full object-cover rounded-tl-lg" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-green-600 bg-opacity-90 px-1 py-0.5 rounded">A</span></div></div>
+                                                <div className="w-full h-24 relative"><img src={image.after} onError={(event) => handleImageError(event, image.fallbackAfter)} alt={localizeGalleryText(`${image.view} - Después`, locale)} className="w-full h-full object-cover rounded-tr-lg" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-lime-600 bg-opacity-90 px-1 py-0.5 rounded">D</span></div></div>
                                             </div>
                                         </button>
                                     ))}
@@ -155,8 +167,8 @@ export default function ClientContent() {
                                         <div className={`cursor-pointer transition-all duration-200 ${selectedPatient === patientName ? 'transform scale-105' : 'hover:scale-102'}`} onClick={() => selectPatient(patientName)}>
                                             <div className={`bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all border-2 w-32 ${selectedPatient === patientName ? 'border-green-500 ring-2 ring-green-200' : 'border-gray-200'}`}>
                                                 <div className="grid grid-cols-2">
-                                                    <div className="w-full h-40 relative"><img src={firstImage.before} alt={localizeGalleryText('Antes', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-green-600 px-2 py-1 rounded">A</span></div></div>
-                                                    <div className="w-full h-40 relative"><img src={firstImage.after} alt={localizeGalleryText('Después', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-lime-600 px-2 py-1 rounded">D</span></div></div>
+                                                    <div className="w-full h-40 relative"><img src={firstImage.before} onError={(event) => handleImageError(event, firstImage.fallbackBefore)} alt={localizeGalleryText('Antes', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 left-1"><span className="text-white text-xs font-bold bg-green-600 px-2 py-1 rounded">A</span></div></div>
+                                                    <div className="w-full h-40 relative"><img src={firstImage.after} onError={(event) => handleImageError(event, firstImage.fallbackAfter)} alt={localizeGalleryText('Después', locale)} className="w-full h-full object-cover" /><div className="absolute top-1 right-1"><span className="text-white text-xs font-bold bg-lime-600 px-2 py-1 rounded">D</span></div></div>
                                                 </div>
                                                 <div className="p-3 text-center"><div className="text-sm font-medium text-gray-700 mb-1 truncate">{localizeGalleryText(patientName, locale)}</div></div>
                                             </div>

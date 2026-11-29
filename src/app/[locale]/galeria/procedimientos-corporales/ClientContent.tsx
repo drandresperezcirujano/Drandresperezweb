@@ -36,13 +36,15 @@ export default function ProcedimientosCorporalesClientContent() {
             description: t('mamoplastia_reduccion_desc'),
             casos: 15,
             image: "https://media.drandrespereznieto.com/images/todos/Mamoplastiareduccion/fotoinicial.webp",
+            fallbackImage: "/images/procedure-loaders/mamoplastia-reduccion.jpeg",
             href: '/galeria/procedimientos-corporales/mamoplastia-reduccion'
         },
         {
             title: t('explantacion_mamaria_title'),
             description: t('explantacion_mamaria_desc'),
             casos: 15,
-            image: "https://media.drandrespereznieto.com/images/todos/Pexia/fotoinicial.webp",
+            image: "https://media.drandrespereznieto.com/images/todos/mamaria/fotoinicial.webp",
+            fallbackImage: "/images/procedure-loaders/explantacion-mamaria.jpeg",
             href: '/galeria/procedimientos-corporales/explantacion-mamaria'
         },
         {
@@ -88,6 +90,11 @@ export default function ProcedimientosCorporalesClientContent() {
                                     {/* Imagen principal */}
                                     <Image
                                         src={procedimiento.image}
+                                        onError={(event) => {
+                                            if ('fallbackImage' in procedimiento && procedimiento.fallbackImage) {
+                                                event.currentTarget.src = procedimiento.fallbackImage;
+                                            }
+                                        }}
                                         alt={`Procedimiento de ${procedimiento.title} - Dr. Andrés Pérez`}
                                         fill
                                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, (max-width: 1536px) 33vw, 25vw"

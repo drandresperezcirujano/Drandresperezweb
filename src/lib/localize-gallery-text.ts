@@ -1,4 +1,44 @@
 export function localizeGalleryText(text: string, locale: string): string {
+  if (locale === 'de') {
+    return text
+      .replace(/Volver a Procedimientos Corporales/g, 'Zurück zu Körperbehandlungen')
+      .replace(/Volver a Galería/g, 'Zurück zur Galerie')
+      .replace(/Todos los Pacientes de |Todas las Pacientes de /g, 'Alle Patienten für ')
+      .replace(/Otras Vistas/g, 'Weitere Ansichten')
+      .replace(/Vista (\d+) de (\d+) -/g, 'Ansicht $1 von $2 -')
+      .replace(/Vistas de /g, 'Ansichten von ')
+      .replace(/Vistas/g, 'Ansichten')
+      .replace(/Vista/g, 'Ansicht')
+      .replace(/Selecciona un paciente del slider inferior para ver sus vistas/g, 'Wählen Sie einen Patienten in der Galerie unten aus')
+      .replace(/Anterior/g, 'Zurück')
+      .replace(/Siguiente/g, 'Weiter')
+      .replace(/Imagen/g, 'Bild')
+      .replace(/Paciente a quien se le realizaron los siguientes procedimientos:/g, 'Patient, der sich den folgenden Eingriffen unterzogen hat:')
+      .replace(/Los resultados individuales pueden variar\./g, 'Die individuellen Ergebnisse können variieren.')
+      .replace(/Pacientes/g, 'Patienten')
+      .replace(/Paciente/g, 'Patient')
+      .replace(/Antes/g, 'Vorher')
+      .replace(/Después/g, 'Nachher')
+      .replace(/ANTES/g, 'VORHER')
+      .replace(/DESPUÉS/g, 'NACHHER')
+      .replace(/Resultado/g, 'Ergebnis')
+      .replace(/Frontal/g, 'Frontal')
+      .replace(/Perfil/g, 'Profil')
+      .replace(/Abdominoplastia/g, 'Abdominoplastik')
+      .replace(/Pexia - Elevación de Senos/g, 'Bruststraffung')
+      .replace(/Elevación de Senos/g, 'Bruststraffung')
+      .replace(/Explantación Mamaria/g, 'Implantatentfernung')
+      .replace(/Mamoplastia de Aumento/g, 'Brustvergrößerung')
+      .replace(/Mamoplastia de Reducción/g, 'Brustverkleinerung')
+      .replace(/Otoplastia/g, 'Otoplastik')
+      .replace(/Mentoplastia/g, 'Kinnplastik')
+      .replace(/Rinoplastia/g, 'Nasenkorrektur')
+      .replace(/Blefaroplastia/g, 'Blepharoplastik')
+      .replace(/Elevación de Cejas/g, 'Brauenlift')
+      .replace(/Lifting Facial en Hamaca/g, 'Hamaca-Facelifting')
+      .replace(/Lifting Hamaca/g, 'Hamaca-Facelifting');
+  }
+
   if (locale === 'fr') {
     return text
       .replace(/Volver a Procedimientos Corporales/g, 'Retour aux interventions corporelles')

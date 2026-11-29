@@ -5,7 +5,7 @@ export interface FAQ {
 
 export interface BlogPostMetadata {
   slug: string;
-  locale: 'es' | 'en' | 'pt-BR';
+  locale: 'es' | 'en' | 'pt-BR' | 'de';
   title: string;
   subtitle: string;
   metaDescription: string;

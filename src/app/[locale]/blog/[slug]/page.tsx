@@ -8,7 +8,7 @@ import { routing } from '@/routing';
 import { ptBRBlogComponentMap } from '@/components/blog/pt-BR/registry';
 
 function getLanguageTag(locale: string) {
-  return locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : 'en-US';
+  return locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : 'en-US';
 }
 
 // es components

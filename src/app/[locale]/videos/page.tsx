@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const isSpanish = locale === 'es';
   const isPortuguese = locale === 'pt-BR';
   const isFrench = locale === 'fr';
+  const isGerman = locale === 'de';
 
   return {
     title: isSpanish
@@ -23,6 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ? 'Vídeos de Cirurgia Plástica em Bogotá | Dr. Andrés Pérez'
         : isFrench
           ? 'Vidéos de chirurgie plastique à Bogotá | Dr Andrés Pérez'
+        : isGerman
+          ? 'Videos zur Plastischen Chirurgie in Bogotá | Dr. Andrés Pérez'
         : 'Plastic Surgery Video Library in Bogota | Dr. Andres Perez',
     description: isSpanish
       ? 'Aprende sobre lifting facial, explantación mamaria y cirugía plástica en videos cortos explicados por el Dr. Andrés Pérez Nieto.'
@@ -30,6 +33,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ? 'Aprenda sobre lifting facial, explante mamário e cirurgia plástica em vídeos curtos explicados pelo Dr. Andrés Pérez Nieto.'
         : isFrench
           ? 'Découvrez le lifting facial, le retrait d’implants mammaires et la chirurgie plastique dans de courtes vidéos expliquées par le Dr Andrés Pérez Nieto.'
+        : isGerman
+          ? 'Erfahren Sie in kurzen Videos vom Dr. Andrés Pérez Nieto mehr über Facelifting, Implantatentfernung und Plastische Chirurgie.'
         : 'Learn about facelifts, breast explants, and plastic surgery in short videos explained by Dr. Andres Perez.',
     alternates: {
       canonical: `https://www.drandrespereznieto.com/${locale}/videos/`,
@@ -38,6 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         'en-US': `https://www.drandrespereznieto.com/en/videos/`,
         'pt-BR': `https://www.drandrespereznieto.com/pt-BR/videos/`,
         'fr-FR': `https://www.drandrespereznieto.com/fr/videos/`,
+        'de-DE': `https://www.drandrespereznieto.com/de/videos/`,
         'x-default': `https://www.drandrespereznieto.com/es/videos/`
       }
     }

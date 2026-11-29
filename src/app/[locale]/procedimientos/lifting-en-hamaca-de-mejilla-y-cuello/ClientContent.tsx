@@ -8,7 +8,7 @@ import { faceliftFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
   const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
-  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' ? 'en' : 'es';
   const t = useTranslations('lifting_hamaca_mejilla_cuello');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -235,7 +235,7 @@ export default function ClientContent() {
           <div className="grid lg:grid-cols-2 gap-16 items-center w-full">
             <div className="space-y-6">
               <h1 className="font-prototype font-normal text-5xl lg:text-6xl mb-8" style={{ color: '#1d3c5d' }}>
-                {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
+                {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' ? 'in Bogotá' : 'in Colombia'}
               </h1>
               <div className="w-72 h-1 mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
 
@@ -247,11 +247,11 @@ export default function ClientContent() {
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
             </div>
@@ -748,7 +748,7 @@ export default function ClientContent() {
               >
                 <source src="https://media.drandrespereznieto.com/images/videos/hamaca cuello/TESTIMONIAL María Helena.mp4" type="video/mp4" />
                 <source src="https://media.drandrespereznieto.com/images/videos/hamaca cuello/testimonio-Maria-Helena.webm" type="video/webm" />
-                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
+                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'de' ? 'Ihr Browser unterstützt dieses Video nicht.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
               </video>
 
               <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -758,7 +758,7 @@ export default function ClientContent() {
                       <path d="M8 5v14l11-7z" />
                     </svg>
                   </div>
-                  <div className="font-sansation font-normal text-white text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
+                  <div className="font-sansation font-normal text-white text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'de' ? 'Patientenstimme' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
                 </div>
               </div>
             </div>

@@ -1,0 +1,2079 @@
+{
+  "home": {
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "Internationaler Plastischer Chirurg",
+    "description": "Die Erfahrung, die den Unterschied macht",
+    "knowDoctor": "Treffen Sie den Arzt",
+    "virtualConsult": "Virtuelle Beratung",
+    "schedule": "Termin vereinbaren",
+    "gallery": "Galerie",
+    "drFaceTitle": "Dr. Face",
+    "drFaceSubtitle": "Von seinen Patienten als Künstler der Gesichtschirurgie betrachtet",
+    "drFaceButton": "Treffen Sie Dr. Face",
+    "welcome_title": "Willkommen",
+    "welcome_p1": "Vielen Dank für den Besuch meiner Website. Als Spezialist für plastische Chirurgie bin ich bestrebt, höchste Pflegestandards und außergewöhnliche Ergebnisse zu bieten.",
+    "welcome_p2": "Ich lade Sie ein, mehr über meine Dienstleistungen und Arbeitsphilosophie zu erfahren.",
+    "schedule_appointment": "Vereinbaren Sie Ihren Termin",
+    "virtual_consultation_btn": "Virtuelle Beratung",
+    "video_unsupported": "Ihr Browser unterstützt das Videoelement nicht.",
+    "video_description": "Erfahren Sie mehr über meine Arbeitsphilosophie und Engagement für Exzellenz",
+    "whatsapp_message_welcome": "Hallo! Ich möchte einen Termin vereinbaren.",
+    "philosophy_title": "Jeder wird es bemerken, aber niemand wird es wissen",
+    "philosophy_p1_part1": "Es ist ein Konzept, das Dr. Andrés Pérez durch seine große Erfahrung in seine Art und Weise der Konzeption und Praxis der plastischen Chirurgie integriert hat. Sein Engagement für jeden Patienten ist es, seine natürliche Schönheit zu verbessern und die Essenz zu bewahren, die ihn einzigartig macht. Chirurgische Expertise und ein tiefer künstlerischer Sinn verschmelzen zu Ergebnissen, die über Exzellenz hinausgehen. Mit seinen eigenen chirurgischen Techniken und modernster Technologie werden Sie",
+    "philosophy_p1_part2": "IN DEN BESTEN HÄNDEN",
+    "philosophy_p1_part3": ".",
+    "more_information_btn": "Weitere Informationen",
+    "philosophy_bg_desktop_alt": "Philosophie Hintergrund Desktop",
+    "philosophy_bg_mobile_alt": "Philosophie Hintergrund Mobile",
+    "philosophy_bg_desktop_fallback": "Desktop-Hintergrundbild",
+    "philosophy_bg_mobile_fallback": "Mobiles Hintergrundbild",
+    "treatments_main_title": "Sieh so jung aus, wie du dich fühlst",
+    "cellular_regeneration_title": "Zellregeneration",
+    "cellular_regeneration_alt": "Zelluläre Regeneration - Blonde Frau",
+    "cellular_regeneration_fallback": "Blondes Frauenbild",
+    "lipofilling_subtitle": "Lipofilling mit Stammzellen",
+    "lipofilling_description": "Die Injektion mit Stammzellen aus Ihrem eigenen Fett ist eine ausgezeichnete und zuverlässige Alternative, um das Volumen Ihres Gesichts wiederherzustellen und Ihre Haut zu revitalisieren. Die Nützlichkeit dieses Verfahrens hat sich erweitert und wird durchgeführt, um den Handrücken zu verjüngen und Falten in bestimmten Bereichen des Gesichts zu reduzieren.",
+    "more_info_btn": "Mehr Informationen",
+    "facial_rejuvenation_title": "Gesichtsverjüngung",
+    "facial_rejuvenation_alt": "Gesichtsverjüngung - Brunette Frau",
+    "facial_rejuvenation_fallback": "Brunette Frau Bild",
+    "hammock_facelift_subtitle": "Hammock Facelift",
+    "hammock_facelift_description_p1": "Es bietet Ihnen die Möglichkeit, Ihr Gesicht auf völlig natürliche und dauerhafte Weise zu verjüngen.",
+    "hammock_facelift_description_p2": "Im Wesentlichen ist es eine Kombination von chirurgischen Verfahren, die es schaffen, die Zeichen der Gesichtsalterung umzukehren und so die Frische und Jugendlichkeit wiederherzustellen, die Sie jung und schön aussehen lassen.",
+    "dr_perez_nieto": "Dr. Andrés Pérez Nieto",
+    "international_plastic_surgeon": "Internationaler Plastischer Chirurg",
+    "experience_makes_difference": "Die Erfahrung, die den Unterschied macht.",
+    "meet_the_doctor_btn": "Treffen Sie den Arzt",
+    "doctor_icon_alt": "Symbol für den Arzt",
+    "virtual_consultation_btn_drface": "Virtuelle Beratung",
+    "virtual_consultation_icon_alt": "Virtuelles Beratungs-Icon",
+    "whatsapp_chat_title": "WhatsApp",
+    "whatsapp_chat_description": "Direkter Chat",
+    "website_page_title": "Webseite",
+    "more_information_description": "Weitere Informationen",
+    "schedule_appointment_btn_drface": "Termin vereinbaren",
+    "schedule_appointment_icon_alt": "Icon für Termin vereinbaren",
+    "gallery_btn": "Galerie",
+    "gallery_icon_alt": "Galerie Icon",
+    "whatsapp_virtual_consultation_message": "Hallo, ich bin an einer virtuellen Beratung interessiert",
+    "whatsapp_schedule_appointment_message": "Hallo, ich möchte einen Termin vereinbaren.",
+    "dr_face_title": "Dr. Face",
+    "dr_face_subtitle": "Von seinen Patienten als Künstler der Gesichtschirurgie betrachtet.",
+    "meet_dr_face_btn": "Treffen Sie Dr. Face",
+    "slide3_title": "Bestätige dein Vertrauen, behalte deine Essenz",
+    "slide3_subtitle": "Hammock Facelift: Natürliche Ergebnisse nach 1 Monat",
+    "slide3_description": "Sehen Sie Angelas wahres Zeugnis 4 Wochen nach der OP. Keine gezogenen Gesichter oder veränderte Merkmale. Jeder wird es bemerken, aber niemand wird dein Geheimnis kennen.",
+    "slide3_cta": "Termin zur Beratung vereinbaren",
+    "slide4_title": "Eine frische und harmonische Gesichtsverjüngung",
+    "slide4_subtitle": "Cervical Definition & Rejuvenated Jawline",
+    "slide4_description": "Angela teilt ihre Verwandlung nach einer tiefen Gesichtsverjüngung. Stellen Sie Halsfestigkeit und Helligkeit für Ihre Augen wieder her.",
+    "slide4_cta": "Termin zur Beratung vereinbaren",
+    "slide5_title": "Internationale Sicherheit und Seelenfrieden",
+    "slide5_subtitle": "Lucy & ihre Tochter: Von der anfänglichen Angst zur vollen Freude",
+    "slide5_description": "Dr. Andres Perez Nietos Expertise und Board-Zertifizierungen bieten Patienten und ihren Familien absolute Sicherheit. Ihr Gesicht in Expertenhand.",
+    "slide5_cta": "Termin zur Beratung vereinbaren"
+  },
+  "instalaciones": {
+    "title": "Einrichtungen und Personal",
+    "subtitle": "Lernen Sie unsere modernen Einrichtungen und unser professionelles Team kennen",
+    "consultorio_title": "Beratungsraum",
+    "consultorio_p1": "Die Praxis von Dr. Pérez befindet sich im <strong>Santa Ana Medical Center</strong> Gebäude in Bogotá. Dies ist einer der Bereiche der Stadt mit der größten Projektion und Entwicklung im medizinischen Sektor, mit wichtigen Krankenhauszentren wie der Fundación Santa Fe de Bogotá unter anderem.",
+    "consultorio_p2": "Darüber hinaus ist dieses Gebiet der Stadt von großer touristischer Bedeutung, da es eine große Auswahl an Hotels, eine große Auswahl an Restaurants und ausgezeichnete Einkaufszentren hat.",
+    "surgery_rooms_title": "Operationsräume",
+    "surgery_rooms_p1": "Die chirurgischen Zentren, in denen Dr. Perez seine Operationen durchführt, sind auf den Bereich der plastischen Chirurgie spezialisiert und setzen somit auf modernste Technologie und eine multidisziplinäre Gruppe von Anästhesisten und Krankenschwestern, die alle Sicherheit und das Vertrauen bieten, die seine Patienten benötigen.",
+    "surgery_rooms_p2": "Es ist bemerkenswert, dass chirurgische Zentren, in denen ausschließlich plastische Chirurgie Verfahren durchgeführt werden, die Exposition gegenüber Krankenhaus-erworbenen Infektionen ist extrem gering. Darüber hinaus sind sie ordnungsgemäß ausgestattet und qualifiziert und entsprechen internationalen Protokollen.",
+    "surgery_rooms_p3": "Wir bemühen uns, unseren Patienten eine Umgebung des Komforts und der personalisierten Behandlung zu bieten, die den Unterschied macht."
+  },
+  "guias": {
+    "title": "Pre und Post Operative Guides",
+    "description": "Bildungsressourcen für Ihren chirurgischen Prozess",
+    "intro_p1": "Für Dr. Pérez ist es mehr als ein Zweck, Ihnen zu helfen, so jung und schön auszusehen, wie Sie sich im Inneren fühlen: Es ist unser größtes Engagement. Sehr bald werdet ihr eine transformative Erfahrung beginnen, und wir fühlen uns zutiefst geehrt, euch auf diesem Weg zu einer besseren Version von euch selbst zu begleiten.",
+    "intro_p2": "Als plastischer Chirurg ist es ein Privileg, ausgewählt worden zu sein, um dieses Verfahren durchzuführen, das Sie mit solcher Begeisterung gewünscht haben. Mein Engagement - und das meines gesamten Teams - ist total: Wir werden mit Professionalität, Präzision und Hingabe arbeiten, um harmonische und natürliche Ergebnisse zu erzielen. Wir möchten, dass Sie wissen, dass wir jederzeit für Sie da sind ... aber niemand sonst weiß. In jeder Phase Ihrer Behandlung können Sie auf unsere Begleitung und persönliche Beratung zählen. Wir sind für Sie da.",
+    "general_considerations_title": "Allgemeine Überlegungen",
+    "general_considerations_p1": "Gute Vorbereitung ist der Schlüssel, um hervorragende Ergebnisse zu erzielen und eine optimale Erholung zu gewährleisten. Daher ist es wichtig, dass Sie wissen, was vor der Operation zu tun ist und was Sie danach erwarten können. Dies wird es Ihnen ermöglichen, jede Phase des Prozesses mit Seelenfrieden und Vertrauen zu begegnen.",
+    "general_considerations_p2": "Es ist wichtig zu verstehen, dass jeder Körper anders reagiert. Entzündung, Narbenbildung und das Tempo der Genesung variieren zwischen den Patienten, daher empfehlen wir Ihnen, Ihren Prozess nicht mit dem anderer zu vergleichen. Geduld und medizinische Anweisungen werden Ihre besten Verbündeten sein.",
+    "general_considerations_p3": "Mit mehr als 30 Jahren Erfahrung und Tausenden von Verfahren kann ich Ihnen versichern, dass die überwiegende Mehrheit unserer Patienten eine ruhige Genesung ohne Komplikationen erfährt. Dies liegt daran, dass wir minimal-invasive chirurgische Techniken verwenden, die in hohem Maße vorhersehbar sind und von modernster Technologie unterstützt werden.",
+    "recovery_phases_title": "Erholungsphasen",
+    "phase_early_title": "1. Frühphase (0 bis 14 Tage):",
+    "phase_early_desc": "Diese Phase umfasst die ersten Tage nach der Operation. Während der ersten 48 bis 72 Stunden ist es normal, eine größere Entzündung zu präsentieren. Ab dem dritten Tag beginnt jedoch in der Regel eine schnelle Besserung. In der zweiten Woche fühlen sich viele Patienten bereit, zu ihren täglichen und beruflichen Aktivitäten zurückzukehren, obwohl der Genesungsprozess noch im Gange ist. Zu den häufigsten Anzeichen, die darauf hindeuten können, dass eine Person ein Kandidat für dieses Verfahren ist, gehören:",
+    "phase_late_title": "2. Spätphase (bis zu 6 Monate oder mehr):",
+    "phase_late_desc_1": "In dieser Phase heilt der Körper innerlich weiter. Narben werden allmählich weicher und die endgültigen Ergebnisse beginnen sich zu konsolidieren. Es ist in dieser Zeit, wenn das Aussehen seine maximale Natürlichkeit erreicht.",
+    "phase_late_desc_2": "Um Ihnen zu helfen, diesen Prozess zu visualisieren, haben wir ein Video erstellt, das wir \"Die Achterbahn der Erholung\" nennen, in dem wir klar und rechtlich erklären, wie sich der Körper Tag für Tag nach der Operation entwickelt.",
+    "with_you_title": "Wir sind mit Ihnen jeden Schritt des Weges",
+    "with_you_p1": "Denken Sie daran: Plastische Chirurgie ist eine transformative und positive Erfahrung, vorausgesetzt, sie wird von realistischen Erwartungen, angemessener Pflege und einem medizinischen Team begleitet, das sich Ihrem Wohlbefinden verschrieben hat.",
+    "with_you_p2": "Wir sind stolz darauf, Sie in diesem wichtigen Prozess zu begleiten. Vielen Dank für Ihr Vertrauen.",
+    "preop_instructions_title": "Präoperative Anweisungen",
+    "preop_instructions_p1": "Vor jeder Art von chirurgischem Eingriff muss eine Reihe von Anweisungen berücksichtigt werden, die sowohl für den Erfolg der Operation als auch für die Vorbeugung möglicher Komplikationen von grundlegender Bedeutung sind. Aus diesem Grund empfehlen wir unseren Patienten, jede der Anweisungen, die Sie unten im Video finden, sorgfältig zu befolgen:",
+    "timeline_title": "Pre und Postoperative Timeline",
+    "what_to_expect_title": "Was kann nach der Operation erwartet werden?",
+    "what_to_expect_p1": "Es ist wichtig, dass Sie verstehen, dass nach einem chirurgischen Eingriff bestimmte Nebensymptome auftreten können. Die meisten dieser Manifestationen sind normal, vorübergehend und variieren je nach Patient. Obwohl ernsthafte Komplikationen selten sind, ist es wichtig, in ständiger Kommunikation mit uns zu sein, um alle Zweifel zu lösen, die Sie an Ihrer Entwicklung haben könnten.",
+    "what_to_expect_p2": "Im Folgenden erklären wir die häufigsten und erwarteten Reaktionen in der postoperativen Phase:",
+    "reminder_text": "<strong>Denken:</strong> Angesichts eines Symptoms, das Sie betrifft, oder wenn Sie unerwartete Veränderungen bemerken, zögern Sie nicht, mit unserem Team zu kommunizieren. Wir sind hier, um Sie in jeder Phase Ihrer Genesung zu begleiten.",
+    "postop_care_title": "Der Schlüssel zum Erfolg: Gute postoperative Pflege",
+    "postop_care_p1": "Der Erfolg einer Operation hängt nicht nur vom Eingriff selbst ab, sondern auch vom Engagement des Patienten für seinen Genesungsprozess. Die richtige Einhaltung medizinischer Anweisungen und die Aufrechterhaltung eines verantwortungsvollen Engagements für die Indikationen unseres Teams sind von grundlegender Bedeutung, um die besten Ergebnisse zu erzielen und eine zufriedenstellende Erfahrung zu machen.",
+    "postop_care_p2": "Daher haben wir eine Reihe von Bildungsvideos vorbereitet, die die postoperative Versorgung der chirurgischen Verfahren abdecken, die wir am häufigsten durchführen. Diese Materialien wurden sorgfältig so gestaltet, dass Sie jederzeit Zugang haben und dass es für Sie einfach und zugänglich ist, jede der Anweisungen zu befolgen, die Ihnen helfen, sich bestmöglich zu erholen.",
+    "postop_care_rec_1": "Wir empfehlen, diese Videos vor dem Eingriff anzusehen.",
+    "postop_care_rec_2": "Sie werden ihnen helfen, jede phase der genesung besser zu verstehen und ihnen zu ermöglichen, sich dem prozess mit größerer ruhe und vertrauen zu stellen.",
+    "video_lifting_title": "Facial Lift Postoperative Pflege",
+    "video_blefaro_title": "Blepharoplastik Postoperative Pflege",
+    "video_rino_title": "Rinoplastik Postoperative Pflege",
+    "maintenance_title": "Erhaltung der postoperativen Ergebnisse",
+    "maintenance_p1": "Wie bei vielen wichtigen Aspekten unseres Lebens, müssen die Ergebnisse der kosmetischen Chirurgie auch Wartung. Es ist wichtig, die im Laufe der Zeit erzielten ästhetischen Verbesserungen zu schützen.",
+    "maintenance_p2": "Ein chirurgischer Eingriff kann Ihnen helfen, Ihr Aussehen zu verjüngen oder bestimmte Bereiche Ihres Körpers oder Gesichts zu verbessern. Es ist jedoch wichtig zu verstehen, dass der Lauf der Zeit weitergeht und dass bestimmte Gewohnheiten und nicht-chirurgische Behandlungen erheblich zur Aufrechterhaltung dieser dauerhaften Ergebnisse beitragen können. Was getan werden kann, ist, diese Ergebnisse zu pflegen und zu verbessern, um sie im Laufe der Zeit in ihrer besten Version zu halten.",
+    "maintenance_p3": "Im Folgenden teilen wir einige Empfehlungen, um die Auswirkungen Ihrer Operation sowohl bei Gesichts- als auch bei Körperverfahren zu erhalten:",
+    "facial_procedures_title": "Gesichtsbehandlungen",
+    "corporal_procedures_title": "Körperverfahren",
+    "symptoms": {
+      "inflammation": {
+        "title": "Entzündung und \"Bruising\"",
+        "description": "Es ist üblich, dass sie in den Tagen nach der Operation erscheinen. Ihre Intensität kann je nach Art des durchgeführten Verfahrens variieren. Prellungen ändern ihre Farbe während ihres Auflösungsprozesses und gehen durch grüne und gelbe Töne, bevor sie vollständig verschwinden."
+      },
+      "pain": {
+        "title": "Milde bis moderate Schmerzen",
+        "description": "Abhängig von der Art der Operation und der individuellen Empfindlichkeit ist es möglich, Unbehagen oder leichte Schmerzen zu empfinden. Dies ist in der Regel mit den angegebenen Medikamenten kontrollierbar. Wenn der Schmerz progressiv zunimmt oder intensiv wird, ist es wichtig, sofort das medizinische Team zu kontaktieren."
+      },
+      "bleeding": {
+        "title": "Milde Blutungen",
+        "description": "Knappe Blutungen durch Einschnitte oder chirurgische Abflüsse können in den ersten Tagen als normal angesehen werden. Wenn die Blutung jedoch signifikant oder hartnäckig ist, muss das medizinische Team sofort informiert werden."
+      },
+      "numbness": {
+        "title": "Taubheit oder Verlust der Empfindlichkeit",
+        "description": "Es ist üblich, Taubheit in den Bereichen in der Nähe der Einschnitte zu fühlen. Diese Empfindung kann vorübergehend sein und sich allmählich verbessern, wobei die Zeit, die der Körper in Wochen oder Monaten benötigt, respektiert wird."
+      },
+      "nausea": {
+        "title": "Übelkeit oder Erbrechen",
+        "description": "Sie können als Nebenwirkung der Anästhesie oder einige Medikamente während der Operation verwendet auftreten. Wenn Sie eine Vorgeschichte von Empfindlichkeit gegenüber diesen Medikamenten haben, teilen Sie es bitte vor dem Eingriff mit, um die notwendigen vorbeugenden Maßnahmen zu ergreifen."
+      },
+      "redness": {
+        "title": "Rötung oder Juckreiz in Wunden",
+        "description": "Während des Heilungsprozesses können Wunden ihre Farbe ändern (von rosa nach rötlich) und etwas Juckreiz erzeugen. Nach der richtigen Pflege verbessern sie sich normalerweise schnell. Wenn Rötung übermäßig ist, gibt es Entlastung mit einem schlechten Geruch, oder Fieber auftritt, sollte es zu einem Konto sofort für längere Verwendung angezeigt werden, wie angemessen."
+      }
+    },
+    "maintenance": {
+      "facial": {
+        "skincare": {
+          "title": "Tägliche Hautpflege",
+          "items": [
+            "Etablierung einer medizinischen Routine wie Ascorbinsäure, Vitamin C, insbesondere Breitspektrum-Sonnenschutz. Seine Ergebnisse helfen, eine gesunde, feste und leuchtende Haut länger zu erhalten.",
+            "Komplementäre kosmetische Behandlungen: Die Anwendung von Verfahren, die einen natürlichen Kollagenschutz in der Haut ermöglichen: Hifu, plättchenreiches Plasma, Biostimulatoren, Microneedling mit plasmahaltigen Blutplättchen und andere Wartungsbehandlungen."
+          ]
+        },
+        "lipofilling": {
+          "title": "Facial Lipofilling mit Stammzellen",
+          "items": [
+            "Laut der Erfahrung von Dr. Pérez hilft dieses Verfahren alle 2 bis 3 Jahre, die Hautqualität und das Gesichtsvolumen zu erhalten. Es ist eine ausgezeichnete Strategie, um vorzeitiges Altern zu verhindern und Ergebnisse auf natürliche Weise zu erhalten."
+          ]
+        },
+        "botox": {
+          "title": "Anwendung von Botulinumtoxin (Botox)",
+          "items": [
+            "Die Durchführung dieser Neuanwendung etwa jedes Jahr hilft, das Auftreten von feinen Gesichtsausdruckslinien zu verhindern und ein junges und ausgeruhtes Aussehen zu erhalten."
+          ]
+        }
+      },
+      "corporal": {
+        "nutrition": {
+          "title": "Ausgewogene und personalisierte Ernährung",
+          "items": [
+            "Ein Ernährungsplan, der nahrhafte Lebensmittel enthält, die nicht nur zur Aufrechterhaltung ästhetischer Ergebnisse, sondern auch zum allgemeinen Wohlbefinden beitragen."
+          ]
+        },
+        "exercise": {
+          "title": "Regelmäßige körperliche Aktivität",
+          "items": [
+            "Training 3 bis 4 Mal pro Woche begünstigt Muskeltonus, verbessert die Durchblutung und stärkt Ihr allgemeines Wohlbefinden und hilft, die Ergebnisse von Verfahren wie Fettabsaugung oder Bauchchirurgie erfolgreich zu erhalten."
+          ]
+        }
+      }
+    }
+  },
+  "paso_a_paso": {
+    "title": "Ihre Schritte zu einem unvergesslichen Erlebnis",
+    "steps": {
+      "1": "Ihr Kontakt",
+      "2": "Dein erster Termin",
+      "3": "Ihr Assistent",
+      "4": "Dein Pass",
+      "5": "Deine Chirurgie",
+      "6": "Ihr Follow-up",
+      "7": "Rückkehr zum Normalen"
+    },
+    "content": {
+      "1": {
+        "title": "Deine Erfahrung macht den Unterschied",
+        "subtitle": "Kontaktieren Sie uns",
+        "p1": "Wenn Sie bereits die Entscheidung getroffen haben oder darüber nachdenken, sich einem Verfahren zu unterziehen, um Ihr Aussehen zu verbessern und zu beleuchten, zögern Sie nicht, uns zu kontaktieren.",
+        "p2": "Unser Team ist immer bereit, Ihnen zu helfen und wir haben verschiedene Möglichkeiten:",
+        "list": [
+          "<span class=\"font-sansation font-bold\">Sie können uns unter einem unserer Telefone anrufen:</span>Z<br/>3164953755 – 6299551",
+          "<span class=\"font-sansation font-bold\">Kontaktieren Sie uns auf WhatsApp:</span> +573164953755",
+          "<span class=\"font-sansation font-bold\">Füllen Sie das Formular aus, das Sie auf dieser Website finden:</span><br/>https://drandrespereznieto.com/contactenos/",
+          "<span class=\"font-sansation font-bold\">Schicken Sie uns eine E-Mail an:</span> info@drandrespereznieto.com",
+          "<span class=\"font-sansation font-bold\">Schreiben Sie uns in einem unserer sozialen Netzwerke:</span><br/>ZFacebook oder Instagram"
+        ]
+      },
+      "2": {
+        "title": "Es wird eine Freude sein, Ihnen zu helfen",
+        "subtitle": "Dein erster Termin",
+        "sub1_title": "Persönliche Ernennung",
+        "sub1_text": "Für alle Patienten, die den Termin direkt im Büro von Dr. Pérez besuchen können.",
+        "sub2_title": "Virtuelle Ernennung",
+        "sub2_text1": "Für alle Patienten, die außerhalb von Bogotá leben, ob in Colombia oder im Ausland. Es wird über das Internet durchgeführt, dank der Tatsache, dass wir moderne Online-Plattformen haben, um diese virtuellen Termine mit der notwendigen Sicherheit und Privatsphäre durchzuführen.",
+        "sub2_text2": "Für die Realisierung des virtuellen Termins fordert Dr. Pérez im Voraus die Zusendung von Fotos und in einigen Fällen Videos der Bereiche Ihres Körpers an, die Sie verbessern möchten, um eine angemessene Beurteilung des jeweiligen Falls durchführen zu können."
+      },
+      "3": {
+        "title": "Wir begleiten Sie bei jedem Schritt Ihres Prozesses",
+        "subtitle": "Ihr Assistent",
+        "p1": "Um Ihnen alle Anleitungen und Ratschläge während des Prozesses vor und nach Ihrer Operation zu geben, ist einer unserer Assistenten bereit, Ihnen alle Informationen zu folgenden Themen zur Verfügung zu stellen:",
+        "list": [
+          "Was sind die Anforderungen vor der Operation",
+          "Planen Sie das Datum und die Uhrzeit sowohl der Operation als auch des Pre-Anästhesie-Termins.",
+          "Die verschiedenen Zahlungsarten"
+        ],
+        "p2": "Für Patienten, die aus dem Ausland kommen, haben wir einen zweisprachigen Koordinator, der Sie direkt kontaktieren wird, um Sie unter anderem über alle Details zu Reisedaten, Unterkunftsmöglichkeiten und Transport zu beraten."
+      },
+      "4": {
+        "title": "Ihre Sicherheit ist unsere Priorität",
+        "subtitle": "Pass für Ihre Operation",
+        "p1": "Für Dr. Pérez und sein gesamtes Arbeitsteam ist Ihre Sicherheit und Ihr Wohlbefinden eine unserer höchsten Prioritäten, aus diesem Grund haben wir diesen Pass erstellt, der es Ihnen ermöglicht, vollständig vorbereitet und sicher zu Ihrer Operation zu gelangen. Sie müssen sich keine Sorgen machen, denn jedes Detail Ihrer Vorbereitung wird überwacht, und wenn Sie Zweifel oder Bedenken haben, sind wir bereit, sie zu lösen.",
+        "p2": "Dieser Operationspass beinhaltet die Genehmigung jeder der folgenden Anforderungen:",
+        "list": [
+          "<span class=\"font-sansation font-bold\">Laboratorien und andere paraklinische Untersuchungen, bestellt von Dr. Pérez.</span>",
+          "<span class=\"font-sansation font-bold\">Preanesthesia Termin,</span>, die in der Klinik persönlich mit einem der Anästhesisten stattfindet und ein bis zwei Tage vor dem Eingriff stattfindet.",
+          "<span class=\"font-sansation font-bold\">Genehmigung und Unterschrift des Patienten der informierten Zustimmungen für jedes der durchzuführenden Verfahren. </span>"
+        ]
+      },
+      "5": {
+        "title": "Der Tag, nach dem du dich gesehnt hast, ist gekommen, wir werden es ganz besonders machen",
+        "subtitle": "Ihre Operation",
+        "p1": "Wenn dieser lang erwartete Tag kommt, wird alles vom Team von Dr. Pérez vorbereitet, um Ihnen die bestmögliche Erfahrung zu bieten.",
+        "p2": "Vor Beginn der Operation führt Dr. Pérez mehrere wichtige Schritte durch:",
+        "list1": [
+          "Präoperative Fotos werden gemäß den durchzuführenden Verfahren aufgenommen.",
+          "Dr. Pérez führt die Abgrenzung der erforderlichen Einschnitte und anderer relevanter Details für die ordnungsgemäße verbesserte Realisierung der Operation durch. Dies zielt darauf ab, die präoperative Planung jedes der Verfahren zu erfassen und klarzustellen."
+        ],
+        "p3": "<span class=\"font-sansation font-bold\"> Sobald die Operation abgeschlossen ist:</span>",
+        "list2": [
+          "Der Patient bleibt so lange wie nötig unter ständiger Aufsicht und Überwachung des verantwortlichen medizinischen und pflegerischen Personals im Genesungsbereich.",
+          "Sobald bestätigt ist, dass sich der Patient in einem optimalen Zustand befindet, wird sein Ausscheiden aus der Klinik genehmigt und die notwendigen Empfehlungen für das Heimmanagement werden gegeben."
+        ]
+      },
+      "6": {
+        "title": "Jeder Schritt Ihrer Genesung wird von uns überwacht",
+        "subtitle": "Wiederherstellung und postoperative Kontrollen",
+        "p1": "Für Dr. Pérez ist sowohl die Durchführung eines hervorragenden chirurgischen Eingriffs als auch die Überwachung eines angemessenen postoperativen Prozesses gleichermaßen wichtig.",
+        "p2": "Aus diesem Grund wird jemand aus seinem Arbeitsteam Sie am Morgen nach der Operation kontaktieren und im Allgemeinen werden Sie gebeten, ein Video oder einige Fotos zu senden, um Ihren Status und Ihre richtige Entwicklung zu bewerten. Im Arbeitsteam von Dr. Pérez haben wir spezialisierte Krankenschwestern, die, wenn Sie einverstanden sind, einen Besuch oder die notwendige Heimbegleitung machen können.",
+        "p3": "Abhängig von der Art der durchgeführten Verfahren werden Ihre postoperativen Kontrollen mit Dr. Pérez koordiniert, bei denen die Entfernung der erforderlichen Nähte und Bandagen durchgeführt wird, ebenso wie alle Anweisungen, die eine ordnungsgemäße Entwicklung garantieren.",
+        "p4": "Im Bewusstsein, dass eine der häufigsten Ängste von Patienten vor einem chirurgischen Eingriff postoperative Schmerzen und Entzündungen sind, hat Dr. Pérez seit Jahren an all jenen Alternativen gearbeitet, die glattere Genesungen und mit sehr minimalen Entzündungsprozessen ermöglichen. Aus diesem Grund hat er verschiedene therapeutische Alternativen der Naturmedizin für Ihre präoperative Vorbereitung implementiert, zusätzlich zu atraumatischen und minimalinvasiven Operationstechniken."
+      },
+      "7": {
+        "title": "Genießen Sie eine natürliche Veränderung gemacht, um zu messen",
+        "subtitle": "Rückkehr zum Normalen",
+        "p1": "Einer der Aspekte, die bei den Patienten von Dr. die größte Zufriedenheit erzeugen, ist die Möglichkeit, früher und sicher zu ihren normalen Aktivitäten zurückkehren zu können. Dies ist auf alle Maßnahmen zurückzuführen, die er sowohl in Ihrer vorherigen Vorbereitung als auch in Ihrer Operation durchführt, um den postoperativen Entzündungsprozess zu minimieren.",
+        "p2": "Während Ihres Genesungsprozesses und entsprechend der von Ihnen dargestellten Entwicklung erhalten Sie alle Informationen, die Sie wissen lassen, welche Aktivitäten Sie wieder aufnehmen können, ohne Ihre Genesung zu gefährden. Es ist wichtig, dass Sie verstehen, dass die Ergebnisse Ihrer Operation in dem Maße allmählich offensichtlich werden, dass der Entzündungsprozess verschwindet und dies für jede Art von Verfahren unterschiedlich ist."
+      }
+    },
+    "nav": {
+      "prev": "← Previous",
+      "next": "Nächste →"
+    }
+  },
+  "nav": {
+    "home": "Startseite",
+    "procedures": "Behandlungen",
+    "gallery": "Galerie",
+    "testimonials": "Testimonials",
+    "contact": "Kontakt"
+  },
+  "procedures": {
+    "facial": "Gesichtsbehandlungen",
+    "body": "Körperverfahren",
+    "rhinoplasty": "Rhinoplastik",
+    "blepharoplasty": "Blepharoplastik",
+    "facelift": "Facelift",
+    "lipofilling": "Facial Fat Grafting mit Stammzellen"
+  },
+  "header_nav": {
+    "home": "STARTSEITE",
+    "dr_perez": "DR. PÉREZ",
+    "meet_the_doctor": "DR. PÉREZ",
+    "facilities_and_staff": "EINRICHTUNGEN UND PERSONAL",
+    "procedures": "BEHANDLUNGEN",
+    "facials": "GESICHT",
+    "eyebrow_lift": "BRAUENLIFT",
+    "blepharoplasty": "BLEPHAROPLASTIK",
+    "cheek_and_neck_hammock_lift": "HAMACA-LIFTING FÜR WANGEN UND HALS",
+    "facial_hammock_lift": "HAMACA-GESICHTSLIFT",
+    "lipofilling_stem_cells": "LIPOFILLING MIT STAMMZELLEN",
+    "lip_lift": "LIPPENLIFT",
+    "rhinoplasty": "RHINOPLASTIE",
+    "mentoplasty": "KINNPLASTIK",
+    "otoplasty": "OTOPLASTIK",
+    "bichectomy": "BICHEKTOMIE",
+    "body_procedures": "KÖRPERBEHANDLUNGEN",
+    "breasts": "BRUST",
+    "breast_augmentation": "BRUSTVERGRÖSSERUNG",
+    "breast_reduction": "BRUSTVERKLEINERUNG",
+    "breast_explantation": "BRUSTIMPLANTATENTFERNUNG",
+    "mastopexy": "MASTOPEXIE - BRUSTSTRAFFUNG",
+    "body_subcategory": "KÖRPER",
+    "abdominoplasty_hd": "HD-ABDOMINOPLASTIK",
+    "liposuction": "LIPOSUKTION",
+    "non_surgical": "NICHTCHIRURGISCHE BEHANDLUNGEN",
+    "botox": "BOTOX",
+    "hyaluronic_acid": "HYALURONSÄURE",
+    "gallery": "GALERIE",
+    "before_after_photos": "VORHER-NACHHER-FOTOS",
+    "testimonials": "PATIENTENSTIMMEN",
+    "foreign_patients": "AUSSENPATIENTEN",
+    "foreigners": "AUSLANDSPATIENTEN",
+    "virtual_consultation": "VIRTUELLE BERATUNG",
+    "blog": "DR. FACE ACADEMY",
+    "resources": "RESSOURCEN",
+    "your_step_by_step": "SCHRITT FÜR SCHRITT",
+    "guides": "VOR- UND NACHBEHANDLUNGSHINWEISE",
+    "videoteca": "VIDEOTHEK",
+    "need_help": "Brauchen Sie Hilfe?",
+    "contact_us": "Kontaktieren Sie uns",
+    "explore_details": "Entdecken Sie weitere Details",
+    "menu": "Menü",
+    "doctor_name": "Dr. Andrés Pérez Nieto",
+    "specialty_description": "Spezialisierte Plastische Chirurgie",
+    "whatsapp_message": "Hallo! Ich möchte um Informationen zu den Verfahren bitten.",
+    "my_techniques": "MEINE TECHNIKEN"
+  },
+  "footer": {
+    "contact_us_title": "KONTAKT UNS:",
+    "whatsapp_title": "WhatsApp",
+    "facebook_title": "Facebook",
+    "instagram_title": "Instagram",
+    "email_title": "E-Mail",
+    "call_title": "Anruf",
+    "location_title": "Standort",
+    "youtube_title": "YouTube",
+    "address": "Calle 119 # 7 – 14 Bogotá, Colombia",
+    "copyright": "Copyright 2025 Andrés Pérez Nieto | Alle Rechte vorbehalten.",
+    "floating_button_tooltip": "Anruf oder Text über WhatsApp",
+    "floating_button_tooltip_short": "Kontaktieren Sie uns"
+  },
+  "accreditations": {
+    "main_title": "Akkreditierungen",
+    "isaps_name": "ISAPS",
+    "isaps_full_name": "Internationale Gesellschaft für Ästhetische Plastische Chirurgie",
+    "asps_name": "ASPS",
+    "asps_full_name": "Amerikanische Gesellschaft für Plastische Chirurgen",
+    "sccp_name": "SCCP",
+    "sccp_full_name": "Colombian Gesellschaft für Plastische Chirurgie",
+    "filacp_name": "FILACP",
+    "filacp_full_name": "Ibero-lateinamerikanische Föderation für Plastische Chirurgie"
+  },
+  "four_cards_section": {
+    "card1_title": "Dr. Face",
+    "card1_description": "Anerkannt als solche von seinen Patienten und Kollegen, aufgrund seiner Expertise und Talent in der Gesichtschirurgie.",
+    "card2_title": "Innovation",
+    "card2_description": "Er ist der Schöpfer der Hängematten-Facelift-Technik für die Gesichtsverjüngung.",
+    "card3_title": "Erfahrung",
+    "card3_description": "30 Jahre als plastischer Chirurg und Tausende von Verfahren durchgeführt, so dass er ein Maßstab vor allem in der Gesichtschirurgie",
+    "card4_title": "International Trajection",
+    "card4_description": "Er wird ständig von Patienten aus mehreren Ländern der Welt besucht."
+  },
+  "results_gallery": {
+    "main_title_p1": "Mehr als 5k",
+    "main_title_p2": "Natürliche Ergebnisse",
+    "sandra_name": "Sandra",
+    "sandra_procedure": "Rhinoplastik",
+    "sandra_description": "Nasale Verfeinerung, die perfekte Harmonie mit ihren natürlichen Eigenschaften erreichte und ihre einzigartige Essenz beibehielt.",
+    "nubia_name": "Nubia",
+    "nubia_procedure": "Facelift",
+    "nubia_description": "Umfassende Gesichtsverjüngung, die die Festigkeit und natürliche Leuchtkraft ihrer Haut wiederherstellte.",
+    "angelica_name": "Engel",
+    "angelica_procedure": "Botox und Füllstoffe",
+    "angelica_description": "Kombinierte Behandlung, die die Ausdruckslinien geglättet und das Gesichtsvolumen auf natürliche Weise wiederhergestellt hat.",
+    "liliana_name": "Liliana",
+    "liliana_procedure": "Blepharoplastik",
+    "liliana_description": "Augenlidverjüngung, die überschüssige Haut beseitigte und ein jüngeres und ausgeruhteres Aussehen erreichte.",
+    "result_of_patient": "Ergebnis von {patientName}",
+    "photo_of_patient": "Foto von {patientName}",
+    "view_result_btn": "Sichtergebnis",
+    "view_gallery_btn": "Ergebnisgalerie ansehen",
+    "modal_title": "Ergebnis von {patientName}",
+    "before_label": "Vorher",
+    "after_label": "Nach",
+    "before_alt": "Vorherige - {patientName}",
+    "after_alt": "Nachher - {patientName}",
+    "before_photo_fallback": "VOR dem Foto",
+    "after_photo_fallback": "NACH DEM Foto",
+    "go_to_procedure_gallery_btn": "Gehen Sie zur Prozedurgalerie"
+  },
+  "surgical_procedures": {
+    "title_part1": "Chirurgisch",
+    "title_part2": "Verfahren",
+    "description_p1": "Dr. Pérez kombiniert Präzision und Kunst, um Ergebnisse zu erzielen, die nicht nur unglaublich aussehen, sondern sich sogar noch besser anfühlen.",
+    "description_p2": "Erkunden und erleben Sie aus erster Hand die fortschrittlichen Techniken und medizinischen Lösungen, die er entwickelt hat, um außergewöhnliche Ergebnisse zu bieten.",
+    "main_title_p1": "Chirurgisch",
+    "main_title_p2": "Verfahren",
+    "subtitle": "Entdecken Sie die Kunst hinter harmonischen und natürlichen Ergebnissen.",
+    "p1_part1": "Dr. Pérez verbindet Präzision und Kunst zu erreichen",
+    "p1_part2": "Ergebnisse, die nicht nur unglaublich aussehen, sondern auch",
+    "p1_part3": "Fühlen Sie sich noch besser.",
+    "p2_part1": "Entdecken und lernen Sie aus erster Hand über die fortgeschrittenen Techniken",
+    "p2_part2": "und medizinische Lösungen, die er entwickelt hat",
+    "p2_part3": "um außergewöhnliche Ergebnisse zu liefern.",
+    "mobile_hint": "* Tippen Sie auf die Punkte auf dem Bild, um mehr Details zu erfahren.",
+    "desktop_hint": "*Erfahren Sie mehr, indem Sie über die Punkte auf dem Bild schweben.",
+    "image_alt": "Chirurgische Verfahren",
+    "more_information_btn": "Weitere Informationen",
+    "blepharoplasty_title": "Blepharoplastik",
+    "blepharoplasty_description": "Die Blepharoplastik wird mit Laser- oder Radiofrequenztechnologie durchgeführt, was eine minimale postoperative Entzündung und damit einen kürzeren Genesungsprozess ermöglicht.",
+    "eyebrow_lift_title": "Augenbrauen Lift",
+    "eyebrow_lift_description": "Augenbrauen durchlaufen wie andere Gesichtsbereiche einen allmählichen Abstieg mit dem normalen Alterungsprozess, der ihr normales Aussehen und ihre normale Position verändert.",
+    "otoplasty_title": "Otoplastik",
+    "otoplasty_description": "Otoplastik ist ein chirurgisches Verfahren, mit dem bestimmte Veränderungen in der Form und Größe der Ohren korrigiert werden können.",
+    "rhinoplasty_title": "Rhinoplastik",
+    "rhinoplasty_description": "Eine ausgezeichnete Nasenoperation ist keine, die eine dramatische Veränderung des Aussehens bewirkt und kein ästhetisches Gleichgewicht mit dem Rest des Gesichts aufrechterhält.",
+    "bichectomy_title": "Bichektomie",
+    "bichectomy_description": "Bichektomie ist ein chirurgisches Verfahren, das die Extraktion von Bichats Fettpolstern ermöglicht, um dünnere Gesichter zu erreichen.",
+    "lip_lift_title": "Lift Lift",
+    "lip_lift_description": "Es besteht aus der Injektion von gereinigten Stammfettzellen in die Dicke der Lippen.",
+    "facelift_title": "Hammock Facelift für Wangen und Hals",
+    "facelift_description": "Die Struktur der Weichteile der Wangen und des Halses hat eine Verteilung, die eine Hängematte simuliert.",
+    "lipofilling_title": "Stammzelllipofilling",
+    "lipofilling_description": "In Bezug auf Stammzellen ist es heute möglich, Stammzellen aus dem Fett unseres eigenen Körpers zu erhalten.",
+    "mentoplasty_title": "Mentoplastik",
+    "mentoplasty_description": "Dr. Pérez behandelt häufig Patienten mit kleinen und zurückgezogenen Kinn."
+  },
+  "blog": {
+    "title": "Dr. Face Akademie",
+    "subtitle": "Das Gesicht altert nicht, weil die Haut Falten hat. Es altert, weil es seine tiefe strukturelle Unterstützung verliert.",
+    "read_more": "Lesen Sie mehr",
+    "meta_title": "Dr. Face Akademie | Wissensdatenbank zur Gesichtsverjüngung",
+    "meta_description": "Erfahren Sie mehr über die Wissenschaft der natürlichen Gesichtsverjüngung, den Hammock Lift und die Tiefenoperation mit Dr. Andrés Pérez Nieto.",
+    "search_placeholder": "Artikel suchen...",
+    "category_label": "Kategorien",
+    "sort_label": "Sortieren nach",
+    "sort_recent": "Letzter Erster",
+    "sort_oldest": "Ältester Erster",
+    "no_results": "Keine Artikel gefunden passend zu Ihrer Suche.",
+    "clear_filters": "Klarfilter",
+    "posts": {
+      "p1_title": "Wie wählt man seinen plastischen Chirurgen aus?",
+      "p1_content": "Die Wahl eines plastischen Chirurgen ist eine entscheidende Entscheidung, die auf Vertrauen, Erfahrung und Ergebnissen basiert.",
+      "p2_title": "Facial Trends 2024",
+      "p2_content": "Entdecken Sie die neuesten Trends in der Gesichtsverjüngung, die in diesem Jahr den Standard setzen.",
+      "p3_title": "Alles, was Sie über Rhinoplastik wissen müssen",
+      "p3_content": "Rhinoplastik ist eines der am häufigsten nachgefragten Verfahren zur Verbesserung der Gesichtsharmonie.",
+      "p4_title": "Facelift: Moderne Techniken",
+      "p4_content": "Erfahren Sie mehr über fortschrittliche Facelift-Techniken wie Deep Plane und Hammock Lift.",
+      "p5_title": "Verjüngen Sie Ihren Blick: Blepharoplasty",
+      "p5_content": "Augenlidchirurgie kann Ihr Aussehen erfrischen, indem Sie überschüssige Haut und Beutel entfernen.",
+      "p6_title": "Natürliche Füllstoffe: Hyaluronsäure und mehr",
+      "p6_content": "Gesichtsfüller sind eine ausgezeichnete nicht-chirurgische Option, um Volumen und Jugend wiederherzustellen."
+    }
+  },
+  "structured_data": {
+    "physician_name": "Dr. Andrés Pérez Nieto",
+    "physician_image": "https://drandrespereznieto.com/images/dr-perez.webp",
+    "physician_telephone": "+573164953755",
+    "street_address": "Edificio Santa Ana Medical Center, Cl 119 #7-14, Büro 814",
+    "address_locality": "Bogotá",
+    "address_region": "Cundinamarca",
+    "address_country": "CO2",
+    "postal_code": "110121",
+    "neighborhood": "Usaquén",
+    "geo_latitude": "4.6946",
+    "geo_longitude": "-74.0324",
+    "medical_specialty_plastic": "Plastische Chirurgie",
+    "medical_specialty_cosmetic": "Kosmetische Chirurgie",
+    "organization_name": "Dr. Andrés Pérez Nieto - Plastische Chirurgie in Bogotá",
+    "organization_description": "Plastische und ästhetische Chirurgie Klinik in Bogotá, Colombia. Spezialisten für Deep-Plane-Facelift, Rhinoplastik, Blepharoplastik und Körperverfahren. Über 30 Jahre Erfahrung.",
+    "facebook_url": "https://www.facebook.com/drandresperezcirujano",
+    "instagram_url": "https://www.instagram.com/drandresperezcirujano/",
+    "youtube_url": "https://www.youtube.com/@DrAndresPerezNieto/shorts"
+  },
+  "botox": {
+    "meta_title": "Botox in Bogotá | Nicht-chirurgische Gesichtsverjüngung",
+    "meta_description": "Botox-Behandlung zur Beseitigung von Falten und Expressionslinien. Natürliche und sichere Ergebnisse. Vereinbaren Sie Ihren Termin mit Dr. Andrés Pérez.",
+    "title": "Botox",
+    "main_description_1": "Seit seiner FDA-Zulassung im Jahr 2002 hat sich Botox® zu einer der gefragtesten ästhetischen Behandlungen weltweit entwickelt. Seine Fähigkeit,",
+    "main_description_highlight": "Weichen Sie Expressionslinien schnell, sicher und ohne Operation",
+    "main_description_2": "hat die ästhetische Medizin revolutioniert.",
+    "main_description_3": "Dr. Pérez verfügt über umfangreiche Erfahrung in der Botox®-Anwendung und konzentriert sich auf natürliche, harmonische Ergebnisse, die an die Gesichtsmerkmale jedes Patienten angepasst sind.",
+    "what_is_it_title": "Was ist Botox und wie funktioniert es?",
+    "what_is_it_p1": "Botox® ist ein gereinigtes Protein aus Botulinumtoxin Typ A. Seine Anwendung in minimalen Dosen direkt auf bestimmte Gesichtsmuskeln verursacht eine vorübergehende und kontrollierte Entspannung, die übermäßige Kontraktion verringert, die Falten und Ausdruckslinien verursacht.",
+    "application_areas_title": "Hauptanwendungsgebiete:",
+    "application_zones": {
+      "forehead": "Stirn",
+      "forehead_desc": "(horizontale Linien)",
+      "glabellar": "Zwischen den Augenbrauen",
+      "glabellar_desc": "(glabellar lines oder \"frown lines\")",
+      "crows_feet": "Krähenfüße",
+      "crows_feet_desc": "(Linien um die Augen)",
+      "perioral": "Periorallinien",
+      "perioral_desc": "(Strichcodezeilen)",
+      "neck": "Hals",
+      "neck_desc": "(Platysmalbänder)",
+      "brow_lift": "Subtile Augenbraue oder Lippeneckenlift",
+      "brow_lift_desc": "(mehr offener Blick)"
+    },
+    "result_description": "Das Ergebnis ist ein Gesicht mit einem ausgeruhten, frischen und verjüngten Aussehen, ohne den natürlichen Ausdruck zu verlieren.",
+    "medical_uses_title": "Andere medizinische Anwendungen von Botox",
+    "medical_uses_p1": "Neben der ästhetischen Verwendung wird Botox auch in klinischen Behandlungen verwendet, um verschiedene Bedingungen zu verbessern:",
+    "medical_uses": {
+      "migraine": "Chronische Migräne:",
+      "migraine_desc": "verringert die Häufigkeit und Intensität von Episoden.",
+      "hyperhidrosis": "Hyperhidrose (übermäßiges Schwitzen):",
+      "hyperhidrosis_desc": "reduziert die Schweißproduktion in Achselhöhlen, Handflächen und Sohlen.",
+      "bruxism": "Bruxismus und Kieferschmerzen:",
+      "bruxism_desc": "durch Entspannung der Kaumuskeln.",
+      "blepharospasm": "Blepharospasmus:",
+      "blepharospasm_desc": "unfreiwillige Augenlidkrämpfe.",
+      "facial_asymmetry": "Gesichtsasymmetrien nach Lähmung:",
+      "facial_asymmetry_desc": "verbessert das ästhetische Gleichgewicht der Muskulatur."
+    },
+    "technique_title": "Dr. Pérez Anwendungstechnik",
+    "technique_p1": "Dr. Pérez führt vor jeder Anwendung eine sorgfältige Gesichtsauswertung durch, um die für die Expressionslinien verantwortlichen Muskeln zu identifizieren und genaue Injektionspunkte zu definieren.",
+    "technique_features_title": "Merkmale seiner Technik:",
+    "technique_features": {
+      "needles": "Verwendet ultrafeine Nadeln, um Beschwerden zu minimieren und Quetschungen zu vermeiden.",
+      "anesthesia": "Lokalisierte Anästhesie mit Kälte für mehr Patienten Komfort",
+      "natural_effect": "Wendet Produkt an strategischen Punkten an und erzielt eine natürliche und ausdrucksvolle Wirkung, ohne \"gefrorene Gesichter\".",
+      "custom_dose": "Passt Dosis und Technik entsprechend der individuellen Anatomie und den Bedürfnissen des Patienten an."
+    },
+    "duration_title": "Wie lange dauert der Botox-Effekt?",
+    "duration_p1": "Der Botox-Effekt ist nicht sofort. Es beginnt, zwischen dem 3. und 5. Tag nach der Anwendung bemerkt zu werden, maximale Wirkung in ungefähr 7 bis 10 Tagen erreichend.",
+    "duration_result": "Ergebnisdauer:",
+    "duration_result_time": "Im Durchschnitt zwischen 4 und 6 Monaten.",
+    "duration_varies_p1": "Die Dauer kann variieren in Abhängigkeit von:",
+    "duration_factors": {
+      "metabolism": "Stoffwechsel des Patienten",
+      "technique": "Verwendete Technik und Dosen",
+      "quality": "Produktqualität",
+      "frequency": "Häufigkeit früherer Behandlungen"
+    },
+    "duration_recommendation": "Um die Ergebnisse zu erhalten, wird empfohlen, die Behandlung zweimal im Jahr zu wiederholen.",
+    "side_effects_title": "Gibt es Nebenwirkungen?",
+    "side_effects_p1": "Botox ist eine sichere Behandlung, wenn sie von einem Fachmann mit Erfahrung und tiefen Kenntnissen der Gesichtsanatomie angewendet wird.",
+    "side_effects": {
+      "discomfort": "Minimale Beschwerden während der Anwendung",
+      "discomfort_desc": "Gefühl ähnlich wie eine leichte Prise",
+      "redness": "Mögliche vorübergehende Rötung",
+      "redness_desc": "Verschwindet in wenigen Stunden",
+      "swelling": "Leichte Entzündung",
+      "swelling_desc": "Sehr temporär und lokalisiert",
+      "downtime": "Keine Ausfallzeiten",
+      "downtime_desc": "Sofortige Rückkehr zu Aktivitäten"
+    },
+    "side_effects_recommendation": "Deshalb besteht Dr. Pérez darauf, dass diese Behandlung ausschließlich von einem zertifizierten und ausgebildeten Arzt durchgeführt wird.",
+    "faq_title": "Häufig gestellte Fragen",
+    "faqs": {
+      "q1": {
+        "question": "Verändert Botox meinen Gesichtsausdruck?",
+        "answer": "Nein, wenn richtig angewendet. Das Ziel ist es, Linien aufzuweichen, ohne Ihre Natürlichkeit oder Ausdrucksfähigkeit zu verändern. Dr. Pérez priorisiert subtile und elegante Ergebnisse."
+      },
+      "q2": {
+        "question": "Ab welchem Alter kann es angewendet werden?",
+        "answer": "Es gibt kein bestimmtes Alter. Es beginnt in der Regel zwischen 25 und 35 Jahren, entweder als Prävention oder Behandlung von bereits sichtbaren dynamischen Falten."
+      },
+      "q3": {
+        "question": "Wie lange dauert die Sitzung?",
+        "answer": "Das Verfahren dauert zwischen 15 und 30 Minuten und erfordert keine Erholungszeit. Sie können Ihre Aktivitäten sofort wieder aufnehmen."
+      },
+      "q4": {
+        "question": "Kann es mit anderen Behandlungen kombiniert werden?",
+        "answer": "Ja. Botox kann mit anderen Verfahren wie Gesichtsfüllern (Hyaluronsäure), chemischem Peeling, Gesichtslaser oder Kollagen-Biostimulatoren kombiniert werden, um die Verjüngungsergebnisse zu verbessern."
+      }
+    }
+  },
+  "dr_face": {
+    "title": "Dr. Face",
+    "subtitle": "Von seinen Patienten als Künstler der Gesichtschirurgie betrachtet.",
+    "section1_title": "Erleuchten und drücken Sie Ihre natürliche Schönheit aus",
+    "section1_p1": "Dr. <strong>Perez</strong> hat die Kunst perfektioniert, völlig natürliche Ergebnisse zu erzielen und seinen Patienten die Möglichkeit zu geben, ihre Erwartungen zu erfüllen und so jung und frisch auszusehen, wie sie sich fühlen.",
+    "section1_p2": "Ein definitives NEIN zu Gesichtern, die angespannt und ausdruckslos aussehen, zu umgedrehten Nasen und im Allgemeinen zu all jenen Ergebnissen, die das inhärente Wesen und die Schönheit eines jeden Menschen nicht erhalten und erhöhen, sondern im Gegenteil verzerren.",
+    "section1_p3": "Dr. <strong>Perez</strong> ist fest davon überzeugt, dass durch die Durchführung ausreichend präziser und empfindlicher chirurgischer Techniken subtile Veränderungen erreicht werden können, die einen großen Unterschied machen. Er versteht auch, dass die besten Ergebnisse erzielt werden, indem die Erwartungen und Bedürfnisse jedes Patienten priorisiert und gleichzeitig fortschrittliche Techniken verwendet werden.",
+    "mission_title": "Unsere Mission",
+    "mission_p1": "Eine der Prioritäten von Dr. Pérez ist es, das Selbstwertgefühl, die Schönheit und Frische jedes seiner Patienten wiederherzustellen, indem sie ihre ästhetischen Ziele erreichen. Aus diesem Grund widmet er immer die nötige Zeit, um all ihren Wünschen und Erwartungen zuzuhören und gleichzeitig realistische Lösungen vorzuschlagen.",
+    "commitment_title": "Unser Engagement",
+    "commitment_subtitle": "An Sie und Ihre Ergebnisse",
+    "commitment_intro": "Um diese Ziele zu erreichen, hat Dr. Perez eine Reihe von Verpflichtungen mit seinen Patienten eingegangen:",
+    "commitments": {
+      "c1": "Erreichen Sie das beste ästhetische Ergebnis, während Sie die Natürlichkeit und das eigene Wesen bewahren.",
+      "c2": "Bieten Sie verschiedene Optionen an, mit denen jeder Patient denjenigen auswählen kann, der seinen Bedürfnissen am besten entspricht.",
+      "c3": "Verwenden Sie sichere und fortschrittliche chirurgische Techniken, unterstützt durch modernste Technologie.",
+      "c4": "Geben Sie klare und präzise Informationen über jedes der geplanten Verfahren.",
+      "c5": "Pflegen Sie alle möglichen Pflege und permanente Überwachung während jeder der prä- und postoperativen Phasen."
+    },
+    "planning_title": "Ein maßgeschneiderter Plan für Sie",
+    "planning_p1": "Dr. Perez hat eine breite Palette von Verfahren und chirurgischen Techniken, die er in den Dienst seiner Patienten stellt, um das bestmögliche Ergebnis zu erzielen und die Erwartungen und Wünsche jedes von ihnen vollständig zu erfüllen. Es gibt vier Säulen, auf die er seine chirurgische Praxis stützt:",
+    "pillars": {
+      "security_title": "Sicherheit",
+      "security_alt": "Sicherheits-Icon",
+      "security_desc": "Es ist eine unserer höchsten Prioritäten, weshalb Dr. Pérez ein multidisziplinäres Team von sehr erfahrenen Anästhesisten und Krankenschwestern hat, die jede Phase Ihrer Erfahrung sowohl vor als auch nach Ihrer Operation überwachen werden.",
+      "natural_results_title": "Natürliche Ergebnisse",
+      "natural_results_alt": "Natürliche Ergebnisse Icon",
+      "natural_results_desc": "Dies ist einer der Gründe, warum Dr. Pérez sich als eine der großen Referenzen in der Gesichtschirurgie etabliert hat und von Patienten aus mehreren Ländern auf der ganzen Welt konsultiert wird.",
+      "lasting_changes_title": "Dauerhafte Veränderungen",
+      "lasting_changes_alt": "Dauerhafte Änderungen Icon",
+      "lasting_changes_desc": "Unser Ziel ist es, Ergebnisse zu erzielen, die im Laufe der Zeit erhalten bleiben, weshalb Dr. Pérez chirurgische Techniken durchführt, bei denen sowohl die Mobilisierung als auch die Verankerung von abgestiegenem Gewebe an Fixpunkten durchgeführt werden.",
+      "support_title": "Unterstützung",
+      "support_alt": "Support Icon",
+      "support_desc": "Es gibt nichts, worüber Sie sich Sorgen machen müssen, denn während Ihres gesamten Prozesses, sowohl vor als auch nach Ihrer Operation, stehen Sie unter der Aufsicht von Dr. Pérez und seinem Arbeitspersonal, um Ihnen eine sichere und sehr angenehme Erfahrung zu bieten."
+    }
+  },
+  "blefaroplastia": {
+    "meta_title": "Blepharoplastik in Bogotá | Augenlidchirurgie | Dr. Andrés Pérez",
+    "meta_description": "Verjüngen Sie Ihren Blick mit Blepharoplastik. Entfernen Sie Beutel und überschüssige Haut auf den Augenlidern. Natürliche Ergebnisse mit Dr. Andrés Pérez.",
+    "title": "Blepharoplastik",
+    "subtitle": "Lidverjüngung",
+    "p1": "Der Blick spiegelt unsere Emotionen, Persönlichkeit und Vitalität wider. Aus diesem Grund stellt Dr. Pérez seine gesamte Erfahrung, Technik und ästhetische Sensibilität jedem Patienten zur Verfügung, mit dem Ziel, Frische, Jugend und Natürlichkeit im Ausdruck der Augenlider wiederherzustellen.",
+    "p2": "Durch einen personalisierten Ansatz und eine umfassende Beurteilung des periorbitalen Bereichs erzielt Dr. Pérez Ergebnisse, die nicht nur den Blick verjüngen, sondern auch die Identität und das Wesen des Gesichts bewahren.",
+    "gallery_before": "Vorher",
+    "gallery_after": "Nach",
+    "gallery_procedure": "Blepharoplastik",
+    "rejuvenation_title": "Verjüngung des Blickes",
+    "rejuvenation_p1": "Das Hammock Facelift ist eine sichere, effektive Operationstechnik, die durch Ergebnisse unterstützt wird, die Schönheit, Natürlichkeit und Beständigkeit im Laufe der Zeit widerspiegeln.",
+    "rejuvenation_p2": "Der Erfolg dieser chirurgischen Technik liegt in der umfassenden und personalisierten Vision von Dr. Andrés Pérez. Dr. Pérez entwickelt für jeden Patienten einen einzigartigen Operationsplan, der genau die drei Hauptursachen für die Gesichtsalterung anspricht: Absacken des Gewebes, Volumenverlust und Veränderungen der Hautqualität.",
+    "video_unsupported": "Ihr Browser unterstützt das Videoelement nicht.",
+    "superior_bleph_title": "Obere Blepharoplastik",
+    "superior_bleph_subtitle": "Vorhangeffekt: Wie Sie Ihrem Blick die Frische wiedergeben",
+    "superior_bleph_p1": "Korrigiert schlaffe obere Augenlidhaut, die ein müdes Aussehen erzeugt.",
+    "inferior_bleph_title": "Untere Blepharoplastik",
+    "inferior_bleph_subtitle": "Dark Circles Effekt: fortschrittliche Lösung mit natürlichen Ergebnissen",
+    "inferior_bleph_p1": "Behandelt Taschen und dunkle Ringe unter den Augen für einen ausgeruhten Look.",
+    "fat_sliding_title": "Fat Slide Technik:",
+    "fat_sliding_subtitle": "Neudefinition der Behandlung von dunklen Kreisen",
+    "fat_sliding_p1": "Eine Technik, um Fett neu zu positionieren und den Übergang zwischen dem Augenlid und der Wange zu glätten.",
+    "why_different_title": "Warum ist es anders?",
+    "why_different_c1": "Personalisierter Ansatz, der Ihre natürlichen Eigenschaften respektiert.",
+    "why_different_c2": "Fortgeschrittene Techniken für minimale Narbenbildung und schnellere Erholung.",
+    "why_different_c3": "Umfassende Betreuung vor, während und nach der Operation.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr Blepharoplastik Fälle ansehen",
+    "testimonials_title": "Testimonials",
+    "view_more_button": "Mehr ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Im Allgemeinen wird das Verfahren unter lokaler Anästhesie und intravenöser Sedierung durchgeführt. Die Operationszeit beträgt etwa anderthalb Stunden."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "Während der ersten zwei Tage ist eine moderate Schwellung der Augenlider normal. Dies nimmt progressiv ab und ist in den meisten Fällen ab dem vierten Tag wenig bemerkbar. Nähte werden zwischen dem postoperativen Tag 5 und 6 entfernt. Sobald die Wunden vollständig verheilt sind, wird Dr. Pérez auf die Verwendung einer speziellen Heilcreme hinweisen, um die Genesung zu optimieren und das ästhetische Ergebnis zu verbessern."
+      },
+      "q3": {
+        "question": "Ist es normal, verschwommenes Sehen zu haben?",
+        "answer": "Ja, in einigen Fällen leicht verschwommenes Sehen kann während der ersten paar Tage auftreten. Dies kann auf die Verwendung von ophthalmischen Schmiertropfen oder eine leichte Entzündung der Bindehaut zurückzuführen sein. Es ist ein vorübergehender Effekt, der sich spontan auflöst, ohne dass eine zusätzliche Behandlung erforderlich ist."
+      },
+      "q4": {
+        "question": "Wann kann ich Make-up auftragen?",
+        "answer": "Make-up auf der Augenpartie kann angewendet werden, sobald die Nähte entfernt wurden, dh ab dem fünften Tag nach der Operation, sofern die Haut in gutem Zustand ist."
+      },
+      "q5": {
+        "question": "Kann ich Bildschirme nach der Operation ansehen?",
+        "answer": "Während der ersten zwei Tage wird empfohlen, einen längeren Gebrauch von Bildschirmen (Computer, Handy oder Fernseher) zu vermeiden, da Entzündungen Trockenheit, Brennen oder Augenmüdigkeit erzeugen können. Ab dem dritten Tag ist es möglich, ihre Verwendung wieder aufzunehmen, vorzugsweise in kurzen Zeiträumen und mit häufigen Pausen, um die Augen nicht zu belasten."
+      }
+    }
+  },
+  "lifting_facial_hamaca": {
+    "title": "Hammock Facelift",
+    "p1": "Der Prozess des Gesichtsalterns ist unvermeidlich, wird aber oft in den alltäglichen Momenten deutlich: in den Spiegel schauen, ein Foto machen oder mit anderen Menschen interagieren. Diese Veränderungen können, obwohl natürlich, unsere Sicherheit und unser Selbstwertgefühl beeinflussen, indem sie nicht widerspiegeln, wie wir uns wirklich im Inneren fühlen.",
+    "p2": "Glücklicherweise ist das Hammock Facelift-Verfahren von Dr. Pérez die ideale Lösung, die Sie suchen.",
+    "gallery_before": "VOR",
+    "gallery_after": "NACH",
+    "gallery_procedure": "Hammock Facelift",
+    "section2_title": "Entdecken Sie Ihre beste Version mit dem Hammock Facelift",
+    "section2_p1": "Gesichtsalterung ist ein unvermeidlicher Prozess, wird aber oft in den alltäglichen Momenten deutlich: in den Spiegel schauen, ein Foto machen oder mit anderen Menschen interagieren. Diese Veränderungen können, obwohl natürlich, unsere Sicherheit und unser Selbstwertgefühl beeinflussen, indem sie nicht widerspiegeln, wie wir uns wirklich im Inneren fühlen.",
+    "section2_p2": "Im Bewusstsein dieser Realität hat Dr. Andrés Pérez jahrelange Erfahrung, Studium und Verfeinerung gewidmet, um seine exklusive Hammock Facelift-Technik zu entwickeln.",
+    "section2_p3": "Dieses Verfahren wurde sorgfältig entwickelt, um sich an die Besonderheiten jedes Patienten anzupassen und Ergebnisse zu erzielen, die nicht nur das Gesicht verjüngen, sondern dies auf subtile, harmonische und dauerhafte Weise tun.",
+    "video1_title": "Hängematteneffekt",
+    "video1_subtitle": "Hängematteneffekt",
+    "section3_title": "Garantie für hervorragende Ergebnisse",
+    "section3_p1": "Das Hammock Facelift ist eine sichere, effektive Operationstechnik, die durch Ergebnisse unterstützt wird, die Schönheit, Natürlichkeit und Beständigkeit im Laufe der Zeit widerspiegeln.",
+    "section3_p2": "Der Erfolg dieser chirurgischen Technik liegt in der umfassenden und personalisierten Vision von Dr. Andrés Pérez. Dr. Pérez entwickelt für jeden Patienten einen einzigartigen Operationsplan, der genau die drei Hauptursachen für die Gesichtsalterung anspricht: Absacken des Gewebes, Volumenverlust und Veränderungen der Hautqualität.",
+    "causes": {
+      "c1": "Abhängen von Weichteilen",
+      "c2": "Hautlaxität",
+      "c3": "Verlust von Gesichtsvolumen"
+    },
+    "section4_title": "Heben von Weichteilen",
+    "section4_p1": "Eine der offensichtlichsten und transformativsten Veränderungen des Gesichtsalterns ist der fortschreitende Abstieg von Weichgeweben. Diese Verschiebung erfolgt vertikal, beginnend im oberen Teil des Gesichts und in Richtung des unteren Bereichs voranschreitend, was zu einem Verlust der Festigkeit und Definition führt.",
+    "section4_p2": "Wenn wir jung sind, neigt die Gesichtskontur dazu, eine dreieckige Form oder ein \"umgedrehtes Dreieck\" zu haben, wobei die breiteste Basis im oberen Bereich des Gesichts (Wangeknochen) und der Scheitelpunkt zum Kinn zeigt.",
+    "section4_p3": "Im Laufe der Zeit und des natürlichen Alterungsprozesses beginnen die Gesichtsgewebe jedoch, Kollagen, Elastin und Volumen zu verlieren. Die Haut wird lockerer und die Fettfächer sinken ab, was zu einem Definitionsverlust in den Wangenknochen und einer Volumenansammlung im unteren Teil des Gesichts wie Kiefer und Hals führt. Diese progressive Veränderung verwandelt die Gesichtsform von einem umgekehrten Dreieck in eine quadratischere oder rechteckigere Figur.",
+    "section5_title": "Hammock Facelift",
+    "section5_subtitle": "„DEEP PLANE",
+    "section5_p1": "Das Hammock Facelift ist eine fortschrittliche Verjüngungstechnik, die von Dr. Andrés Pérez entwickelt wurde und eine innovative und effektive Lösung zur Behandlung von Gesichtsschlaffen bietet. Im Gegensatz zu traditionellen Methoden, die nur auf die oberflächlichen Schichten wirken, arbeitet diese Technik in der Tiefe \"Deep Plane\", strategisch die inneren Gewebe des Gesichts durch eine Suspension in Form einer \"Hängematte\" neu zu positionieren. Dadurch können die Strukturen des mittleren und unteren Drittels des Gesichts auf natürliche Weise angehoben werden, wodurch eine harmonische Wiederherstellung der Gesichtskonturen erreicht wird.",
+    "section5_p2": "Das Ergebnis ist eine umfassende Verjüngung, ohne übermäßige Spannung oder Verlust des Ausdrucks, die Erhaltung der Natürlichkeit des Gesichts. Das Hammock Facelift ist besonders für diejenigen geeignet, die dauerhafte Ergebnisse und ein revitalisiertes Aussehen wünschen und die Authentizität ihrer Merkmale respektieren.",
+    "video2_title": "Deep Plane Video",
+    "section6_title": "Verfahren für eine umfassende Gesichtsverjüngung",
+    "section6_p1": "Um das Absacken von Weichteilen effektiv umzukehren und eine harmonische Gesichtsverjüngung zu erreichen, kombiniert Dr. Andrés Pérez sorgfältig verschiedene chirurgische Verfahren, die nach den individuellen Bedürfnissen jedes Patienten ausgewählt werden.",
+    "section6_p2": "Zu den am häufigsten verwendeten gehören:",
+    "procedures": {
+      "p1": "Blepharoplastik",
+      "p2": "Hebebühne",
+      "p3": "Cheek und Neck Hammock Lift",
+      "p4": "Lift Lift"
+    },
+    "section7_title": "Gesichtsvolumen wiederherstellen",
+    "section7_p1": "Im Laufe der Zeit verliert das Gesicht Volumen und Festigkeit aufgrund der Abnahme des Gesichtsfettgewebes, wodurch ein dünneres und versunkenes Aussehen entsteht.",
+    "section7_p2": "Um diese Zeichen des Alterns umzukehren, führt Dr. Andrés Pérez Lipofilling mit Stammzellen durch: eine fortschrittliche Technik, die autologes Fett extrahiert, reinigt und in Bereiche überträgt, die es erfordern.",
+    "section7_p3": "Diese Behandlung stellt nicht nur das Volumen auf natürliche und dauerhafte Weise wieder her, sondern verbessert auch die Hautqualität dank der regenerativen Eigenschaften von Stammzellen.",
+    "section8_title": "Frische und Vitalität für die Haut wiederherstellen",
+    "section8_p1": "Wenn wir älter werden, erfährt die Gesichtshaut erhebliche strukturelle Veränderungen: Sie dünnert, verliert an Elastizität und Ton und zeigt sichtbare Anzeichen wie Absacken und Falten.",
+    "section8_p2": "Um diesen Effekten entgegenzuwirken, verwendet Dr. Andrés Pérez die Nano Fat-Technik, eine fortschrittliche Behandlung, die aus der Injektion von ultragereinigtem Fett in die oberflächlichsten Schichten der Haut besteht. Dieses Fett, reich an regenerativen Faktoren und Stammzellen, wirkt, indem es die Zellerneuerung stimuliert und die Textur, Helligkeit und allgemeine Qualität der Haut sichtbar verbessert.",
+    "section9_vs_title1": "Hammock Facelift",
+    "section9_vs_title2": "Gesichtsausdehnung",
+    "section9_title": "Natürlichkeit und Präzision: der Schlüssel zum Hammock Facelift",
+    "section9_p1": "Viele der traditionellen Gesichtsverjüngungstechniken, die allgemein als \"Facelifts\" bezeichnet werden, konzentrieren sich ausschließlich darauf, die Haut horizontal zu ziehen, im Allgemeinen in Richtung der Ohren. Dieser oberflächliche Ansatz kann unnatürliche Ergebnisse mit übermäßig angespannten und disharmonischen Gesichtern erzeugen.",
+    "section9_p2": "Im Gegensatz dazu vermeidet das von Dr. Andrés Pérez entwickelte Hammock Facelift diese Nachteile dank eines viel tieferen und anatomisch präzisen chirurgischen Ansatzes vollständig. Diese Technik konzentriert sich auf die Mobilisierung und vertikale Neupositionierung von tiefen Weichteilen, insbesondere des Oberflächlichen Muskelaponeurotiksystems (SMAS), das die wahre strukturelle Unterstützung des Gesichts darstellt.",
+    "section9_result_title": "Das Ergebnis:",
+    "section9_result_p1": "Ein auf Sie zugeschnittenes Verfahren",
+    "section10_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases_btn": "Mehr anzeigen Hammock Lift Cases",
+    "view_more_cases_btn_mobile": "Mehr Fälle ansehen",
+    "testimonials_title": "Testimonials",
+    "video3_title": "Patient Testimonium 1",
+    "video1_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
+    "video2_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
+    "video3_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
+    "video4_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
+    "view_more_btn": "Mehr ansehen",
+    "recovery_title": "Ihre Erholung",
+    "recovery_p1": "Die Erholung nach der Gesichtsverjüngung mit Dr. Andrés Pérez ähnelt einer Achterbahn: mit einigen Höhen und Tiefen am Anfang, aber immer auf ein tolles Ergebnis zu.",
+    "recovery_p2": "Dank seiner präzisen und niedrigtraumatischen Techniken sind Prellungen selten und Entzündungen, obwohl sie in den ersten 24 Stunden bemerkenswert sind, beginnen ständig zu sinken. Am vierten oder fünften Tag nehmen viele Patienten ihre täglichen Aktivitäten wieder auf.",
+    "recovery_p3": "In den folgenden Wochen lässt die Restentzündung nach und nach nach, und das Gesicht zeigt ein frischeres, harmonischeres und verjüngtes Aussehen.",
+    "recovery_p4": "Obwohl die Reise Höhen und Tiefen haben kann, ist das Ziel ein natürlich revitalisiertes Gesicht.",
+    "video4_title": "Video",
+    "video4_subtitle": "Rückgewinnung",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Hammock Facelift in Bogotá | Deep-Plane-Facelift | Dr. Andrés Pérez Nieto",
+    "meta_description": "Exklusive Hammock Facelift Technik (Deep Plane) in Bogotá, Colombia. Natürliche und dauerhafte Gesichtsverjüngung. Dr. Andrés Pérez Nieto, 30+ Jahre Erfahrung in der Gesichtschirurgie.",
+    "faqs": {
+      "q1": {
+        "question": "Was ist das Hammock Facelift?",
+        "answer": "Es ist eine fortschrittliche Technik zur Gesichtsverjüngung, die die Deep Plane-Methode verwendet, um natürliche und dauerhafte Ergebnisse zu erzielen und das Gewebe umfassend zu heben."
+      },
+      "q2": {
+        "question": "Wie lange dauert die Erholung?",
+        "answer": "Die anfängliche Erholung beträgt 7-10 Tage, mit sofortigen sichtbaren Ergebnissen. Die vollständige Genesung dauert etwa 3-4 Wochen."
+      },
+      "q3": {
+        "question": "Sind die Ergebnisse dauerhaft?",
+        "answer": "Die Ergebnisse dauern zwischen 8 und 12 Jahren, abhängig von individuellen Faktoren wie Alter, Hautpflege und Lebensstil."
+      },
+      "q4": {
+        "question": "Ist das Verfahren schmerzhaft?",
+        "answer": "Es wird unter Vollnarkose durchgeführt, so dass während des Verfahrens keine Schmerzen auftreten. Postoperative Pflege wird mit wirksamen Analgetika verwaltet."
+      },
+      "q5": {
+        "question": "Was unterscheidet Dr. Pérez in dieser Technik?",
+        "answer": "Dr. Pérez ist ein Spezialist in der Deep Plane Technik mit über 15 Jahren Erfahrung, die natürliche und sichere Ergebnisse garantiert."
+      }
+    }
+  },
+  "testimonials_section": {
+    "main_title": "Testimonials",
+    "rating_label": "EXZELLENT",
+    "based_on_reviews": "Basierend auf {count} Bewertungen",
+    "read_more": "Lesen Sie mehr",
+    "verified": "Geprüft",
+    "patient_videos_title": "Videos von unseren Patienten",
+    "view_more_testimonials": "Mehr Testimonials ansehen",
+    "pagination_of": "von",
+    "testimonials": [
+      {
+        "name": "Martha Lozano",
+        "date": "2024-03-17",
+        "text": "Die Erfahrung mit Dr. Pérez und seinem Team ist unbeschreiblich, weil ich nicht die Worte habe, um meine große Zufriedenheit und Dankbarkeit für das erzielte Ergebnis auszudrücken."
+      },
+      {
+        "name": "Svetlana Lajan",
+        "date": "2024-03-15",
+        "text": "Ich hatte die Blepharoplastik und Face Lifting vor weniger als 4 Wochen. Ich bin immer noch in Genesung, aber die Ergebnisse sind erstaunlich. Dr. Andrés Pérez ist ein hervorragender Fachmann."
+      },
+      {
+        "name": "Carmen Rodriguez",
+        "date": "2024-03-14",
+        "text": "Ausgezeichnet professionell, sehr engagiert und mit außergewöhnlichen Ergebnissen. Dr. Pérez hat alle meine Erwartungen übertroffen. 100% empfohlen."
+      },
+      {
+        "name": "Ana María Silva",
+        "date": "2024-03-12",
+        "text": "Meine Erfahrung mit Dr. Pérez war außergewöhnlich. Von der ersten Konsultation bis zum Endergebnis war alles perfekt. Sehr professionell."
+      },
+      {
+        "name": "Isabella Torres",
+        "date": "2024-03-10",
+        "text": "Die Ergebnisse meiner Rhinoplastik übertrafen meine Erwartungen. Dr. Pérez ist ein Künstler, er hat genau das erreicht, was ich wollte."
+      },
+      {
+        "name": "Lucía Mendoza",
+        "date": "2024-03-08",
+        "text": "Unglaubliche Aufmerksamkeit vom ersten Moment an. Dr. Pérez erklärte alles im Detail und die Ergebnisse sind fantastisch."
+      },
+      {
+        "name": "Patricia Gómez",
+        "date": "2024-03-05",
+        "text": "Die beste Entscheidung, die ich treffen konnte. Dr. Pérez und sein gesamtes Team sind hervorragend. Sehr empfehlenswert für jedes Verfahren."
+      },
+      {
+        "name": "Victoria Herrera",
+        "date": "2024-03-03",
+        "text": "Erstklassige Professionalität. Dr. Pérez hat magische Hände. Ich bin super glücklich mit meiner Transformation."
+      },
+      {
+        "name": "Alejandra Ruiz",
+        "date": "2024-03-01",
+        "text": "Ausgezeichneter plastischer Chirurg. Die Ergebnisse meiner Abdominoplastik sind unglaublich. Absolut zu empfehlen."
+      },
+      {
+        "name": "Daniela Castro",
+        "date": "2024-02-28",
+        "text": "Dr. Pérez ist ein außergewöhnlicher Fachmann. Mein Facelift war perfekt, es sieht sehr natürlich aus."
+      },
+      {
+        "name": "Sofía Vargas",
+        "date": "2024-02-26",
+        "text": "Super glücklich mit den Ergebnissen meiner Blepharoplastik. Dr. Pérez ist sehr detailorientiert und sorgfältig."
+      },
+      {
+        "name": "Valentina López",
+        "date": "2024-02-24",
+        "text": "Außergewöhnliche Aufmerksamkeit und perfekte Ergebnisse. Dr. Pérez weiß wirklich, was er tut. Sehr dankbar."
+      },
+      {
+        "name": "Mónica Jiménez",
+        "date": "2024-02-22",
+        "text": "Die komplette Erfahrung war hervorragend. Von der Beratung bis zur postoperativen Nachsorge. Sehr professionell."
+      },
+      {
+        "name": "Gabriela Moreno",
+        "date": "2024-02-20",
+        "text": "Unglaubliche Ergebnisse bei meiner Rhinoplastik. Dr. Pérez verstand perfekt, was ich wollte."
+      },
+      {
+        "name": "Carolina Díaz",
+        "date": "2024-02-18",
+        "text": "Ausgezeichneter Chirurg, sehr einfühlsam und professionell. Die Ergebnisse haben meine Erwartungen völlig übertroffen."
+      },
+      {
+        "name": "Andrea Fernández",
+        "date": "2024-02-16",
+        "text": "Dr. Pérez ist einfach das Beste. Meine Brustvergrößerung erwies sich als perfekt, sehr natürlich und gut proportioniert."
+      },
+      {
+        "name": "Natalia Romero",
+        "date": "2024-02-14",
+        "text": "Erstklassiger Profi. Der gesamte Prozess war hervorragend und die Ergebnisse sind fantastisch."
+      },
+      {
+        "name": "Camila Ortega",
+        "date": "2024-02-12",
+        "text": "Sehr zu empfehlen. Dr. Pérez gab mir mein Selbstvertrauen zurück. Hervorragende Arbeit."
+      },
+      {
+        "name": "Paola Sánchez",
+        "date": "2024-02-10",
+        "text": "Die beste Entscheidung, die ich getroffen habe. Dr. Pérez ist ein Künstler, die Ergebnisse sind tadellos."
+      },
+      {
+        "name": "Laura González",
+        "date": "2024-02-08",
+        "text": "Ausgezeichnete Aufmerksamkeit und perfekte Ergebnisse. Dr. Pérez und sein Team sind außergewöhnlich."
+      },
+      {
+        "name": "Mariana Peña",
+        "date": "2024-02-06",
+        "text": "Unglaublich professionell. Die Ergebnisse meiner Fettabsaugung sind genau das, was ich erwartet habe."
+      },
+      {
+        "name": "Juliana Ramírez",
+        "date": "2024-02-04",
+        "text": "Dr. Pérez ist außergewöhnlich. Meine Erfahrung war von Anfang bis Ende perfekt."
+      },
+      {
+        "name": "Adriana Mejía",
+        "date": "2024-02-02",
+        "text": "Super glücklich mit meiner Gluteoplastik. Dr. Pérez erreichte genau das Ergebnis, das ich wollte."
+      },
+      {
+        "name": "Diana Aguilar",
+        "date": "2024-01-31",
+        "text": "Ausgezeichneter plastischer Chirurg. Die Ergebnisse sind natürlich und schön. Sehr zu empfehlen."
+      },
+      {
+        "name": "Estefanía Cruz",
+        "date": "2024-01-29",
+        "text": "Dr. Pérez Aufmerksamkeit ist erstklassig. Perfekte Ergebnisse und ausgezeichnete Erholung."
+      },
+      {
+        "name": "Fernanda Vega",
+        "date": "2024-01-27",
+        "text": "Unglaubliche Erfahrung. Dr. Pérez ist sehr professionell und die Ergebnisse sind spektakulär."
+      },
+      {
+        "name": "Helena Campos",
+        "date": "2024-01-25",
+        "text": "Der beste plastische Chirurg. Meine Rhinoplastik erwies sich als perfekt, genau so, wie ich es mir vorgestellt hatte."
+      },
+      {
+        "name": "Isabel Restrepo",
+        "date": "2024-01-23",
+        "text": "Ausgezeichnet professionell und person. Die Ergebnisse meiner Abdominoplastik sind unglaublich."
+      },
+      {
+        "name": "Karina Molina",
+        "date": "2024-01-21",
+        "text": "Sehr zu empfehlen. Dr. Pérez hat viel Erfahrung und die Ergebnisse zeigen es."
+      },
+      {
+        "name": "Lorena Paredes",
+        "date": "2024-01-19",
+        "text": "Die beste Erfahrung. Dr. Pérez ist sehr sorgfältig und detailorientiert. Perfekte Ergebnisse."
+      },
+      {
+        "name": "Mercedes Salazar",
+        "date": "2024-01-17",
+        "text": "Ausgezeichneter Chirurg. Mein Facelift sieht sehr natürlich aus. Ich bin super zufrieden mit dem Ergebnis."
+      },
+      {
+        "name": "Nicole Guerrero",
+        "date": "2024-01-15",
+        "text": "Unglaubliche Aufmerksamkeit und spektakuläre Ergebnisse. Dr. Pérez ist ein echter Profi."
+      },
+      {
+        "name": "Olga Ramos",
+        "date": "2024-01-13",
+        "text": "Die komplette Erfahrung war hervorragend. Von der Beratung bis zur postoperativen Nachsorge."
+      },
+      {
+        "name": "Rocío Medina",
+        "date": "2024-01-11",
+        "text": "Dr. Pérez ist außergewöhnlich. Die Ergebnisse meiner Blepharoplastik sind perfekt."
+      },
+      {
+        "name": "Sandra Delgado",
+        "date": "2024-01-09",
+        "text": "Super glücklich mit meiner Brustvergrößerung. Dr. Pérez hat genau das erreicht, was ich wollte."
+      },
+      {
+        "name": "Teresa Navarro",
+        "date": "2024-01-07",
+        "text": "Ausgezeichnet professionell. Die Ergebnisse sind natürlich und schön. Sehr zu empfehlen."
+      },
+      {
+        "name": "Úrsula Pineda",
+        "date": "2024-01-05",
+        "text": "Die beste Entscheidung, die ich treffen konnte. Dr. Pérez ist ein Künstler der plastischen Chirurgie."
+      },
+      {
+        "name": "Viviana Cortés",
+        "date": "2024-01-03",
+        "text": "Unglaubliche Erfahrung. Dr. Pérez ist sehr professionell und die Ergebnisse sind spektakulär."
+      },
+      {
+        "name": "Ximena Flores",
+        "date": "2024-01-01",
+        "text": "Ausgezeichnete Aufmerksamkeit und perfekte Ergebnisse. Dr. Pérez übertraf meine Erwartungen."
+      },
+      {
+        "name": "Yolanda Serrano",
+        "date": "2023-12-30",
+        "text": "Dr. Pérez ist einfach das Beste. Meine Erfahrung war in jeder Hinsicht perfekt."
+      },
+      {
+        "name": "Zulema Ibarra",
+        "date": "2023-12-28",
+        "text": "Sehr zu empfehlen. Die Ergebnisse meiner Fettabsaugung sind genau das, was ich erwartet habe."
+      },
+      {
+        "name": "Beatriz Ochoa",
+        "date": "2023-12-26",
+        "text": "Ausgezeichneter plastischer Chirurg. Meine Rhinoplastik erwies sich als perfekt, sehr natürlich."
+      },
+      {
+        "name": "Claudia Espinoza",
+        "date": "2023-12-24",
+        "text": "Dr. Pérez Aufmerksamkeit ist außergewöhnlich. Unglaubliche Ergebnisse und ausgezeichnete Erholung."
+      },
+      {
+        "name": "Elena Márquez",
+        "date": "2023-12-22",
+        "text": "Unglaublich professionell. Die Ergebnisse meiner Abdominoplastik sind spektakulär."
+      },
+      {
+        "name": "Fátima Rojas",
+        "date": "2023-12-20",
+        "text": "Dr. Pérez ist ein wahrer Künstler. Meine Transformation ist genau das, wovon ich geträumt habe."
+      }
+    ]
+  },
+  "doctor_page": {
+    "meta_title": "Treffen Sie Dr. Andrés Pérez Nieto | Gesichtsplastischer Chirurg",
+    "meta_description": "Fachkundiger plastischer Chirurg für Gesichtsverjüngung und ästhetische Chirurgie in Colombia. Über 30 Jahre Erfahrung und internationale Ausbildung.",
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "Internationaler Plastischer Chirurg",
+    "passion_section_title": "Geführt durch seine Leidenschaft",
+    "passion_p1": "Dr. <strong>PérezZ</strong> absolvierte sein Grundstudium Medizin an der <strong>Universidad del Rosario</strong> in Bogotá. Dort wurde sein unermüdliches Interesse an der plastischen Chirurgie nach dem Besuch verschiedener Gesichtsrekonstruktionsverfahren als Student geweckt.",
+    "passion_p2": "Nach Abschluss seines Medizinstudiums hatte er die Ehre, ein postgraduales Studium am renommierten Programm für plastische Chirurgie der <strong>Universidad Nacional de Colombia</strong> zu absolvieren. Dort bildete er sich als umfassender plastischer Chirurg aus, sowohl im rekonstruktiven als auch im ästhetischen Bereich, und hatte die Ehre, aufgrund seiner akademischen Verdienste und chirurgischen Leistungen zum Hauptwohnsitz des plastischen Chirurgiedienstes gewählt zu werden.",
+    "passion_p3": "Anschließend reiste er in die Vereinigten Staaten, wo er einen Fellow-Beobachter in der Gesichtschirurgie an zwei der renommiertesten Institutionen auf dem Gebiet, wie <strong>The University of Illinois</strong> und <strong>The Manhattan Eye and Ear Hospital in New York</strong> absolvierte.",
+    "passion_p4": "Vor 30 Jahren hat Dr. Pérez seine Praxis in der Stadt Bogotá gegründet und seitdem ist er ständig bestrebt, Innovationen zu entwickeln und sich über die modernsten chirurgischen Techniken und Technologien zu informieren. Dies hat ihn dazu gebracht, wichtige Zentren für plastische Chirurgie in verschiedenen Teilen der Welt zu besuchen und viele seiner Ideen mit plastischen Chirurgen auf höchstem Niveau zu teilen und zu entwickeln.",
+    "education_title": "Bildung und Erfahrung",
+    "philosophy_title": "Ein tiefer ästhetischer Sinn und angeborene chirurgische Fähigkeiten verschmelzen zu einer auf jeden Patienten zugeschnittenen Praxis",
+    "philosophy_p1": "Mit fast 30 Jahren Erfahrung hat Dr. Pérez die Balance zwischen Ästhetik und Wissenschaft perfektioniert und seinen großen künstlerischen Sinn mit hochkarätigen chirurgischen Fähigkeiten kombiniert. Seine Leidenschaft für Kunst in all ihren Ausdrucksformen hat es ihm ermöglicht, einen einzigartigen Ansatz für die plastische Gesichtschirurgie zu entwickeln, bei dem jedes Verfahren ein Meisterwerk ist, um die natürliche Schönheit seiner Patienten hervorzuheben.",
+    "philosophy_p2": "Sein Engagement für Exzellenz und Gesichtsharmonie hat ihn zu einem Maßstab für",
+    "philosophy_p3": "sein Fachgebiet und liefert Ergebnisse, die Natürlichkeit, Eleganz und Präzision widerspiegeln.",
+    "social_commitment_title": "Sein soziales Engagement",
+    "social_commitment_p1": "Dr. Pérez ist nicht nur ein renommierter plastischer Gesichtschirurg, sondern engagiert sich auch für Sozialarbeit. Als Mitglied der Milwaukee Medical Mission, einer Organisation des Medical College of Wisconsin, nimmt er aktiv an chirurgischen Missionen in Colombia teil, wo sie zusammen mit einem Team von Spitzenspezialisten rekonstruktive plastische Operationen für einkommensschwache Patienten durchführen.",
+    "social_commitment_p2": "Diese Initiative ermöglicht es Menschen mit angeborenen Fehlbildungen, Verbrennungsfolgen und anderen Erkrankungen, auf chirurgische Behandlungen zuzugreifen, die ihre Lebensqualität erheblich verbessern. Für Dr. Pérez ist plastische Chirurgie nicht nur eine Kunst, sondern auch ein Werkzeug, um Vertrauen, Funktionalität und Hoffnung für diejenigen wiederherzustellen, die es am meisten brauchen."
+  },
+  "international_patients": {
+    "meta_title": "Internationale Patienten | Plastische Chirurgie in Colombia",
+    "meta_description": "Umfassende Betreuung ausländischer Patienten: Transport, Unterbringung und Pflege. Planen Sie Ihre plastische Chirurgie in Bogotá mit Dr. Andrés Pérez.",
+    "title": "Internationale und Out-of-Town Patienten",
+    "comprehensive_care_title": "Umfassende Betreuung ausländischer Patienten",
+    "comprehensive_care_p1": "Ein hoher Prozentsatz unserer Patienten kommt aus dem Ausland oder anderen Städten in Colombia. Daher haben wir ein spezialisiertes und hoch organisiertes Programm entwickelt, um Ihnen ein komfortables, sicheres und unvergessliches Erlebnis während Ihres gesamten Prozesses bei uns zu bieten.",
+    "comprehensive_care_p2": "Vom ersten Kontakt bis zu Ihrer Rückkehr nach Hause begleitet Sie unser Team mit ständiger Beratung und erleichtert jeden Schritt auf dem Weg. Wir umfassen Dienstleistungen von:",
+    "service_accommodation": "Unterkunft",
+    "service_transport": "Transport",
+    "service_nursing": "Krankenpflege",
+    "service_bilingual": "Bilinguale Hilfe für nicht spanischsprachige Patienten",
+    "virtual_consultation_title": "Virtuelle Beratung mit Dr. Andrés Pérez",
+    "virtual_consultation_desc": "Für Patienten, die nicht in Bogotá wohnen, bieten wir virtuelle Konsultationen mit Dr. Andrés Pérez an. Über eine sichere Plattform erhalten Sie eine klare und personalisierte Bewertung Ihres Falls.",
+    "patient_role": "Patient",
+    "doctor_role": "ZZKEEP 19ZZ ZZKEEP 15ZZ",
+    "step_payment": "Terminzahlung über: Paypal, Zelle, Nequi, Bancolombia",
+    "step_photos": "Senden von Fotos nach dem Verfahren.",
+    "step_data_title": "Übermittlung von Daten:",
+    "step_data_age": "Alter",
+    "step_data_procedure": "Gewünschtes Verfahren",
+    "step_data_email": "E-Mail",
+    "step_review": "Überprüfung von fotos und senden von videoanalysen an e-mail.",
+    "step_confirmation": "Virtuelle Terminbestätigung.",
+    "step_budget": "Senden Chirurgie Budget",
+    "step_scheduling": "Planungschirurgie.",
+    "video_process_title": "Erfahren Sie den Schritt-für-Schritt-Prozess in diesem Video:",
+    "video_consultation_label": "Konsultationsprozess",
+    "video_photos_label": "Fotos<br />Virtuelle Beratung",
+    "after_consultation_title": "Nach Ihrer virtuellen Beratung",
+    "after_consultation_intro": "Sobald Sie Ihre Verfahren mit Dr. Pérez definiert haben, erhalten Sie:",
+    "after_consultation_list1": "• Ein detailliertes Budget und Zahlungsoptionen.",
+    "after_consultation_list2": "• Gemeinsame Planung des Operationstermins unter Berücksichtigung Ihrer Verfügbarkeit und Dr. Pérez.",
+    "pre_surgical_exams_title": "Vorchirurgische Untersuchungen",
+    "pre_surgical_exams_desc": "- Sie können sie in Ihrem Herkunftsland (wir senden Ihnen die Bestellung) oder in Bogotá, mit Hausabholung am Tag nach Ihrer Ankunft.",
+    "travel_logistics_title": "Reiselogistik",
+    "travel_logistics_subtitle": "Unser Team hilft Ihnen bei allen Details",
+    "logistics_transport_desc": "Transport zum und vom Flughafen sowie während Ihres Aufenthalts.",
+    "logistics_accommodation_desc": "Unterkunftsbuchung mit sorgfältig ausgewählten Optionen.",
+    "logistics_nursing_desc": "Spezialisierte postoperative Pflege, angepasst an Ihre Bedürfnisse.",
+    "face_to_face_title": "Persönliche Beratung mit Dr. Andrés Pérez",
+    "face_to_face_subtitle": "Normalerweise fand der Tag nach Ihrer Ankunft in Bogotá. Während dieser Ernennung:",
+    "face_to_face_list1": "• Sie werden die Details Ihrer Operation direkt mit Dr. Pérez abschließen.",
+    "face_to_face_list2": "• Ihre präoperativen Fotos werden aufgenommen.",
+    "face_to_face_list3": "• Sie erhalten medizinische Rezepte für die postoperative Zeit.",
+    "face_to_face_list4": "• Sie erhalten prä- und postoperative Anweisungen über WhatsApp, klar und zugänglich.",
+    "pre_anesthesia_title": "Beratung vor Anästhesie",
+    "pre_anesthesia_desc": "Diese medizinische Untersuchung findet am Tag vor der Operation direkt in der Klinik statt. Einer unserer Anästhesisten wird den Betäubungsprozess und die notwendige Vorbereitung im Detail erklären."
+  },
+  "mamoplastia_aumento": {
+    "meta_title": "Brustvergrößerung in Bogotá | Brustimplantate",
+    "meta_description": "Erhöhen Sie das Volumen und verbessern Sie die Form Ihrer Büste. Sichere Brustimplantatchirurgie mit harmonischen Ergebnissen. Dr. Andrés Pérez.",
+    "title": "Brustvergrößerung:",
+    "subtitle": "Verbesserung des Volumens und der Form der Büste",
+    "description": "Brustvergrößerung ist eines der am meisten durchgeführten plastischen Chirurgieverfahren weltweit. Es wird bei Frauen angezeigt, die die Größe, Form und Projektion ihrer Brüste verbessern möchten, sei es aus ästhetischen Gründen, Veränderungen nach der Schwangerschaft oder bestimmten anatomischen Bedingungen.",
+    "candidates_title": "Wer konsultiert normalerweise eine Brustvergrößerung?",
+    "candidates_group1_title": "Frauen in ihren 30ern, viele mit einer Geschichte von Schwangerschaft und Stillen:",
+    "candidates_group1_desc": "Dies ist die häufigste Gruppe. Sie sind Patienten, die einen Verlust des Brustvolumens, besonders im oberen Teil der Büste, sowie eine Abnahme der Festigkeit und des Hauttons erfahren haben.",
+    "candidates_group2_title": "Junge Frauen, in der Regel in ihren 20ern:",
+    "candidates_group2_desc": "Sie suchen eine Größensteigerung, die es ihnen ermöglicht, einen harmonischeren und ausgeglicheneren Körper zu erreichen und ihre Körperprojektion und ihr Selbstvertrauen zu verbessern.",
+    "candidates_group3_title": "Patienten mit Brustasymmetrien oder -deformitäten:",
+    "candidates_group3_desc": "Einige Frauen zeigen spürbare Unterschiede zwischen beiden Brüsten oder angeborenen Deformitäten. In dieser Gruppe können diese Asymmetrien korrigiert werden, was zu einem natürlichen und ausgewogenen Ergebnis führt.",
+    "important_note_title": "Wichtig zu beachten: Was ist, wenn die Brüste durchhängen?",
+    "important_note_desc": "Es ist von grundlegender Bedeutung zu klären, dass Brustvergrößerung Brustschlaffen oder Ptosis nicht von selbst korrigiert. Wenn Brüste abgestiegen sind, ist das ideale Verfahren eine kombinierte Bruststraffung (Mastopexie) mit Implantation, um sowohl die Form als auch die Position der Brust wiederherzustellen.",
+    "video_title": "Brustvergrößerung",
+    "video_subtitle": "ZZKEEP2Z",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_desc": "Der Ansatz von Dr. Pérez zur Brustvergrößerung basiert auf einem ästhetischen Ergebnis, das nicht nur die Erwartungen des Patienten erfüllt, sondern auch natürlich und harmonisch mit dem Rest des Körpers aussieht. Jede Operation wird sorgfältig individuell geplant, wobei mehrere anatomische und persönliche Faktoren berücksichtigt werden.",
+    "planning_title": "Personalisierte Planung:",
+    "planning_desc": "Während der Erstberatung führt Dr. Pérez eine umfassende Bewertung durch, die Aspekte wie Höhe, Brustbreite, Hautqualität und Benutzerbiotyp umfasst. Mit diesen Informationen sind folgende genau definiert:",
+    "planning_list": "• Das passende Implantatvolumen.<br />• Die Art des Implantats (Textur, Form, Projektion). <br /> Der ideale Ort, um das beste ästhetische Ergebnis zu erzielen.",
+    "incision_title": "Schnittart",
+    "incision_desc": "In den meisten Fällen verwendet Dr. Pérez den periareolaren Schnitt, der diskret um die untere Hälfte der Areola durchgeführt wird. Diese Lage ermöglicht einen effektiven Zugang zum Platzieren des Implantats und gleichzeitig eine praktisch unmerkliche endgültige Narbe.",
+    "dual_plane_title": "Zweiebenentechnik",
+    "dual_plane_desc": "Die von Dr. Pérez bevorzugte Technik ist die Doppelebene, bei der das Implantat teilweise hinter dem Hauptmuskel des Brustmuskels platziert wird. Diese Technik bietet mehrere Vorteile:",
+    "dual_plane_list": "• Ergebnis mit einem natürlicheren Aussehen. <br /> Besserer Übergang zwischen Brust und Implantat. <br /> Geringeres Risiko, dass das Implantat im Laufe der Zeit sichtbar oder spürbar ist. <br />• Verringerung des Risikos einer Kapselkontraktur.",
+    "closure_title": "Ästhetisch-chirurgischer Verschluss",
+    "closure_desc": "Um das Verfahren zu beenden, führt Dr. Pérez Wundverschluss mit resorbierbaren Nähten durch, was die Notwendigkeit vermeidet, Stiche später zu entfernen und eine ästhetischere Narbenbildung begünstigt.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Weitere Fälle von Brustvergrößerung ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Die Intervention wird unter Vollnarkose durchgeführt und dauert ca. 1 Stunde."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "Es ist normal, während der ersten postoperativen Woche eine moderate Entzündung zu erleben. Während dieser Zeit können Brüste größer erscheinen, als sie sein werden, sobald die Entzündung nachlässt. <br /><br />Es ist auch üblich, vorübergehende Steifigkeit im Brustbereich zu erfahren, die sich im Laufe der Tage erheblich verbessert. <br /><br />Anfangs sehen die Brüste ein wenig \"getrennt\" aus, aber dies ändert sich während des Entzündungsprozesses, und sobald sich die Entzündung verbessert hat, wird alles in etwa 15 Tagen wieder normal."
+      },
+      "q3": {
+        "question": "Postoperative Empfehlungen",
+        "answer": "• Pflegen Sie eine angemessene Hygiene nach den Anweisungen von Dr. Pérez während der ersten Tage, um die Entzündungsdrainage zu erleichtern.<br />• Vermeiden Sie es, Gewicht über den Brüsten während der ersten 10 Stunden zu heben, um Entzündungen zu reduzieren. <br /> Verwenden Sie den permanenten Gürtel für die empfohlene Zeit, sowohl Tag als auch Nacht (nach Verfahrensangaben)."
+      },
+      "q4": {
+        "question": "Welche Arten von Implantaten gibt es?",
+        "answer": "Silikonimplantate nach Hauptmerkmalen: <br />• <br />• Profil (High profile, moderate, low profile) Standard hängt von anatomischen Faktoren und Körper (Messungen). <br />• Projektion hängt auch von Brustmaßen (Breite Höhe). <br />• Form: anatomisch und rund.<br />ZDr. Pérez hilft Ihnen, die geeigneten Optionen basierend auf der spezifischen verfügbaren Anatomie zu überprüfen und bietet die am besten geeigneten Funktionen für jeden Fall. Auch Aspekte wie ästhetische Ziele und spezifische Patienteneigenschaften."
+      },
+      "q5": {
+        "question": "Was ist Kapselkontraktur?",
+        "answer": "Als natürliche Körperreaktion bildet sich nach der Platzierung eine dünne Kapsel (Membran) um das Implantat herum. Danach bleibt die gebildete Kapsel normalerweise flexibel und weich und ermöglicht eine natürliche Brustbewegung. Bei einem kleinen Prozentsatz der Patienten kann sich die Kapsel in unterschiedlichem Maße verhärten und zusammenziehen."
+      }
+    }
+  },
+  "rinoplastia": {
+    "title": "Rhinoplastik",
+    "subtitle": "Gesichtsharmonie mit natürlichen und funktionellen Ergebnissen",
+    "description_p1": "Die Nase ist eine der wichtigsten Strukturen des Gesichts. Seine Form, Proportion und Position beeinflussen die Wahrnehmung der Gesichtsharmonie erheblich.",
+    "description_p2": "Seit seiner Spezialisierung auf plastische Chirurgie hat Dr. Pérez eine tiefe Leidenschaft für die Rhinoplastik entwickelt. Diese Berufung führte ihn dazu, seine Technikausbildung in den Vereinigten Staaten mit zwei Weltführern in der Nasenchirurgie zu perfektionieren: Dr. Eugene Tardy und Dr. Dean Toriumi an der Universität von Illinois. Mit über 25 Jahren Erfahrung und mehr als 2.000 durchgeführten Rhinoplastiken hat Dr. Pérez einen umfassenden chirurgischen Ansatz entwickelt, der sich auf ästhetische Harmonie, Funktionalität und Natürlichkeit konzentriert.",
+    "video_label": "Rhinoplastik",
+    "video_sublabel": "ZZKEEP2Z",
+    "integral_focus_title": "Umfassender Fokus",
+    "integral_focus_subtitle": "Jenseits der Nase: vollständige Gesichtsharmonie",
+    "integral_focus_desc": "Die Gesichtsanalyse beschränkt sich nicht nur auf die Nase. Dr. Pérez führt eine umfassende Gesichtsanalyse durch, die wichtige Bereiche wie Kinn und Lippen umfasst, da diese Zonen eine entscheidende Rolle für das ästhetische Gleichgewicht spielen. Diese detaillierte Bewertung ermöglicht die Gestaltung eines personalisierten Operationsplans, der die Gesichtsharmonie verbessert.",
+    "respiratory_function_title": "Atmungsfunktion",
+    "respiratory_function_subtitle": "Schönheit, die Gesundheit atmet.",
+    "respiratory_function_desc": "Die Hauptfunktion der Nase besteht darin, einen ausreichenden Luftdurchgang in die Lunge zu ermöglichen. Viele Patienten, die Dr. Pérez konsultieren, weisen Atembeschwerden auf, die durch Septumabweichungen, Turbinathypertrophie oder andere anatomische Veränderungen verursacht werden. Seine chirurgische Technik ermöglicht nicht nur die Verbesserung der Nasenästhetik, sondern auch die Korrektur dieser funktionellen Probleme, wodurch eine optimale Atmung gewährleistet wird.",
+    "naturalness_title": "Natürlichkeit",
+    "naturalness_subtitle": "Ergebnisse, die sich verbessern, verwandeln sich nicht.",
+    "naturalness_desc": "Für Dr. Pérez versucht eine gute Rhinoplastik nicht, das Aussehen des Patienten vollständig zu verändern, sondern seine natürliche Schönheit zu verbessern. Sein Ziel ist es, ein harmonisches, ausgewogenes und dauerhaftes Ergebnis zu erzielen, das keine sichtbaren Spuren hinterlässt oder die Nasenfunktion beeinträchtigt. Jede Intervention konzentriert sich darauf, Merkmale auf natürliche Weise und ohne Übertreibungen hervorzuheben.",
+    "technique_title": "Dr. Pérez Technik - Konservierung offen <br /> Rhinoplastik",
+    "technique_desc": "Die meisten seiner Patienten werden mit offener Rhinoplastik behandelt, einem modernen und fortschrittlichen Ansatz, der gegenüber traditionellen Techniken mehrere Vorteile bietet.",
+    "technique_list_1": "<strong>• Anatomische Erhaltung:</strong> Originale Nasenstrukturen werden respektiert, indem sie ihre Form oder Position verändern, ohne sie zu beseitigen, was das Risiko langfristiger ästhetischer oder funktioneller Komplikationen reduziert.",
+    "technique_list_2": "<strong>• Präzise Visualisierung:</strong> Die offene Technik ermöglicht eine direkte und detaillierte Sicht des Nasendorsums, der Spitze, des Septums und anderer interner Strukturen, was eine höhere chirurgische Präzision garantiert.",
+    "technique_list_3": "<strong>• Größere Symmetrie und Haltbarkeit:</strong> Die Ergebnisse sind im Laufe der Zeit stabiler und harmonischer.",
+    "technique_list_4": "<strong>• Vollständige Funktionskorrektur: </strong> Diese Technik erleichtert die Behandlung von Atmungsveränderungen wie Turbinatprobleme, Septumabweichungen oder Nasenklappenfunktionsstörungen.",
+    "technique_conclusion": "Die von Dr. Pérez entwickelte Technik entspricht den höchsten internationalen Standards der modernen Rhinoplastik und priorisiert die strukturelle Erhaltung, um sichere, natürliche und funktionelle Ergebnisse zu erzielen.",
+    "video_open_rhinoplasty_label": "Offene Rhinoplastik",
+    "video_preservation_label": "Erhaltung",
+    "candidates_title": "Ideale Kandidaten für die Rhinoplastik",
+    "candidates_intro": "Dieses Verfahren ist angegeben für:",
+    "candidate_1": "Menschen, die die Form, Größe oder den Anteil ihrer Nase verbessern möchten, um eine bessere Gesichtsharmonie zu erreichen.",
+    "candidate_2": "Patienten mit nasaler Obstruktion, verursacht durch strukturelle Veränderungen wie Septumabweichungen oder Turbinathypertrophie.",
+    "candidate_3": "Diejenigen mit funktionellen oder ästhetischen Folgeerkrankungen, die aus Traumata oder früheren Nasenoperationen stammen.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr Rhinoplastik Fälle ansehen",
+    "testimonials_title": "Testimonials",
+    "view_more_testimonials": "Mehr ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Rhinoplastik in Bogotá | Nose Job | Dr. Andrés Pérez",
+    "meta_description": "Spezialist für Ultraschall und funktionelle Rhinoplastik. Natürliche Ergebnisse, die Ihr Gesicht harmonisieren. Verbessern Sie Ihre Atmung und nasale Ästhetik.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Die Rhinoplastik wird unter Vollnarkose durchgeführt und sorgt für mehr Komfort und Sicherheit für den Patienten. Die Prozedurdauer kann je nach Komplexität des Falls zwischen 1 und 3 Stunden variieren."
+      },
+      "q2": {
+        "question": "Was sollten Sie vor der Operation tun?",
+        "answer": "Nach dem Eingriff ist es üblich, eine Entzündung in den Wangen und unteren Augenlidern zu präsentieren. Um dies zu mildern, wird empfohlen: • Schlafen Sie in den ersten Tagen nur mit erhöhtem Kopf • Verwenden Sie leichtes Eis für die Anwendung • Vermeiden Sie schweres Training oder Exposition und 7 Tage des Verfahrens • Seien Sie geduldig mit dem Genesungsprozess."
+      },
+      "q3": {
+        "question": "In welchem Alter wird empfohlen, es durchzuführen?",
+        "answer": "Rhinoplastik kann durchgeführt werden, sobald die grundlegende Gesichtsentwicklung abgeschlossen ist, die normalerweise etwa 16-17 Jahre bei Frauen und 17-18 Jahre bei Männern auftritt. Es gibt jedoch keine maximale Altersgrenze, sofern der Patient einen guten allgemeinen Gesundheitszustand und realistische Verfahrenserwartungen hat."
+      },
+      "q4": {
+        "question": "Wie lange dauert eine Entzündung?",
+        "answer": "Die meisten Entzündungen verschwinden in einer Woche bis 10 Tagen, aber eine kleine Menge kann monatelang bestehen bleiben. Diese Restentzündung ist für andere praktisch unsichtbar, kann aber vom Patienten bemerkt werden. Um den Entzündungsprozess zu erleichtern, ist es wichtig, die Anweisungen des Chirurgen während der postoperativen Periode sorgfältig zu befolgen."
+      },
+      "q5": {
+        "question": "Wie unterscheidet sich Nasenchirurgie?",
+        "answer": "Jeder Fall ist einzigartig und jede Art von Rhinoplastik kann verschiedene Verfahren verwenden. Beispielsweise kann eine offene Technik (externer Einschnitt) oder geschlossen (interne Einschnitte) durchgeführt werden. Die Wahl der Methode hängt hauptsächlich von der spezifischen nasalen Anatomie jedes Patienten sowie von seinen ästhetischen Zielen ab."
+      },
+      "q6": {
+        "question": "Welche Ergebnisse kann ich erwarten?",
+        "answer": "Die allgemeinen Ergebnisse der Rhinoplastik sind dauerhaft und verbessern sich im Laufe der Zeit, bis sie nach 12-18 Monaten nach der Operation vollständig abgeschlossen sind. Es ist wichtig, realistische Erwartungen aufrechtzuerhalten, denn obwohl die endgültigen Ergebnisse der Rhinoplastik signifikant sind, besteht das Ziel darin, eine Nase zu schaffen, die harmonisch mit den Gesichtszügen aussieht und ein natürliches und ausgewogenes Aussehen erzeugt."
+      },
+      "q7": {
+        "question": "Postoperative Empfehlungen",
+        "answer": "• Halten Sie den Kopf erhöht, vor allem in den ersten Tagen nach der Operation. • Vermeiden Sie intensive körperliche Aktivitäten während der ersten Woche. • Befolgen Sie alle medizinischen Indikationen, um optimale Ergebnisse zu erzielen. • Nehmen Sie an allen geplanten Folgeterminen teil."
+      },
+      "q8": {
+        "question": "Welche Ergebnisse bietet die komplette Rhinoplastik?",
+        "answer": "In den meisten Fällen führt Dr. Pérez eine funktionelle Rhinoplastik durch die postoperative Periode, dank der wir nicht nur eine harmonischere Ästhetik erreichen, sondern auch die Atmungsfunktion verbessern, ohne die Atemwege zu beeinträchtigen, im Gegenteil, weil das Verfahren die Nasenfunktion respektiert."
+      }
+    }
+  },
+  "otoplastia": {
+    "title": "Otoplastik:",
+    "subtitle": "Kosmetische Ohrchirurgie",
+    "description_p1": "Otoplastik ist ein chirurgisches Verfahren entwickelt, um Veränderungen in der Form, Größe oder Position der Ohren zu korrigieren, ob angeboren oder erworben. Die häufigste dieser Veränderungen ist als \"prominente Ohren\" bekannt, in denen die Ohrmuscheln mehr als üblich hervorstehen und ein unverhältnismäßiges Aussehen mit dem Rest des Gesichts erzeugen.",
+    "description_p2": "Neben der Ästhetik erfüllt die Otoplastik vor allem bei Kindern eine wichtige emotionale Funktion, da sie dazu beiträgt, Selbstwertgefühlsprobleme oder Schulhänseleien zu verhindern. Aus diesem Grund wird empfohlen, es zwischen 8 und 10 Jahren durchzuführen, sobald die aurikulare Entwicklung praktisch abgeschlossen ist.",
+    "technique_title": "Dr. Pérez chirurgische Technik",
+    "technique_intro": "Dr. Pérez verwendet eine hoch raffinierte, sichere und effektive Technik mit natürlichen und dauerhaften Ergebnissen: Der Eingriff wird durch einen in der Rückseite des Ohrs versteckten Schnitt durchgeführt, um eine unsichtbare Narbe zu gewährleisten.",
+    "technique_step1": "Ohrknorpel wird umgestaltet, um übermäßige Projektion zu korrigieren, und dauerhafte Nähte werden platziert, um das Ohr näher an den Schädel zu bringen und eine harmonische Position wiederherzustellen.",
+    "technique_step2": "Das Ergebnis respektiert die natürlichen Krümmungen des Ohres, so dass das endgültige Aussehen völlig natürlich und ästhetisch ist.",
+    "technique_step3": "Der Verschluss wird mit absorbierbaren Nähten durchgeführt, so dass eine Entfernung nicht erforderlich ist.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr anzeigen Otoplastik Fälle",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Otoplastik in Bogotá | Ohrchirurgie | Dr. Andrés Pérez",
+    "meta_description": "Korrektur von prominenten Ohren mit Otoplastik. Sicheres Verfahren für Kinder und Erwachsene. Verbessere dein Selbstwertgefühl und deine Gesichtsharmonie.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Bei Patienten unter 12 Jahren wird empfohlen, für mehr Komfort und Sicherheit eine Operation unter Vollnarkose durchzuführen. <br />Bei Jugendlichen und Erwachsenen kann es mit lokaler Anästhesie und Sedierung durchgeführt werden."
+      },
+      "q2": {
+        "question": "Postoperative Phase und Genesung",
+        "answer": "Nach dem Eingriff wird eine weiche Bandage um den Kopf gelegt, um die Ohren zu schützen und Entzündungen zu kontrollieren. Diese Bandage wird zwischen 2 und 3 Tagen nach der Operation entfernt. <br /><strong>Postoperative Empfehlungen:</strong><br />• Schlafen Sie in einer halbsitzenden Position (30°), um die Entzündungsdrainage zu erleichtern. <br /> Vermeiden Sie Kontakt körperliche Aktivitäten während der ersten 15 Tage. <br /> Befolgen Sie sorgfältig die Anweisungen von Dr. Pérez, um eine optimale Erholung zu gewährleisten."
+      },
+      "q3": {
+        "question": "Wann kann ich meine Aktivitäten wieder aufnehmen?",
+        "answer": "Die meisten Patienten können ab dem dritten oder vierten postoperativen Tag zu ihren üblichen Routinen zurückkehren."
+      }
+    }
+  },
+  "mentoplastia": {
+    "title": "Mentoplastik",
+    "description": "Eine ausgewogene Unterkieferkontur ist der Schlüssel zu einem ästhetisch harmonischen Gesicht, sowohl bei Männern als auch bei Frauen. Mentoplastik ist ein chirurgisches Verfahren, das die Projektion und Definition des Kinns ermöglicht und eine signifikante Verbesserung nicht nur im Gesichtsprofil, sondern auch im Nackenbild erreicht.",
+    "technique_title": "Dr. Pérez Technik",
+    "technique_intro": "Dr. Pérez führt dieses Verfahren durch das Einfügen eines silastischen Implantats (weiches Silikon) durch, das speziell für die Anpassung an die Anatomie jedes Patienten entwickelt wurde. Sein Fokus liegt auf der Schaffung eines natürlichen, sicheren und dauerhaften Ergebnisses.",
+    "technique_step1": "<strong>Discreet externer Schnitt:</strong> Bevorzugt die Durchführung eines Eingriffs durch einen kleinen Schnitt in der natürlichen Hautfalte unter dem Kinn, genau dort, wo er auf den Hals trifft. Diese Lage ermöglicht eine ausgezeichnete Narbenbildung und minimiert Komplikationsrisiken.",
+    "technique_step2": "<strong>Personalisierte anatomische Implantate: </strong> Dr. Pérez verwendet Implantate mit seitlichen Verlängerungen, die eine perfekte Integration in die Unterkieferkontur gewährleisten und die Sichtbarkeit oder Tastbarkeit des Implantats im Laufe der Zeit verhindern.",
+    "technique_step3": "<strong>Avoids intraorale Route,</strong>, da dies das Infektionsrisiko durch Kontakt mit Speichel erhöhen kann.",
+    "candidates_title": "Ideale Kandidaten für Mentoplastik",
+    "candidates_desc": "Mentoplastik ist für Patienten mit einem kleinen oder zurückgezogenen Kinn indiziert, das das Gesichtsgleichgewicht verändern kann, insbesondere in seiner Beziehung zur Nase. Dieser Zustand ist in der Regel erblich und kann korrigiert werden, sobald die Gesichtsentwicklung abgeschlossen ist, in der Regel am Ende der Adoleszenz.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr Mentoplastik Fälle ansehen",
+    "view_more_cases_short": "Mehr Fälle ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Mentoplastik in Bogotá | Chin Surgery | Dr. Andrés Pérez",
+    "meta_description": "Verbessern Sie Ihr Profil und definieren Sie Ihre Unterkieferkontur mit einem Kinnimplantat. Natürliche und harmonische Ergebnisse. Planen Sie Ihre Einschätzung.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie und kombinierte Verfahren",
+        "answer": "• Bei isolierter Durchführung kann die Mentoplastik unter örtlicher Betäubung mit Sedierung durchgeführt werden. • Es wird häufig mit Rhinoplastik kombiniert, da es eine umfassende ästhetische Verbesserung des Gesichtsprofils in einem einzigen Verfahren ermöglicht."
+      },
+      "q2": {
+        "question": "Wie lange hält ein Kinnimplantat?",
+        "answer": "Silastische Implantate, die heute verwendet werden, sind in hohem Maße biokompatibel und stabil, so dass sie im Laufe der Zeit keinen Ersatz benötigen, außer in Ausnahmefällen."
+      },
+      "q3": {
+        "question": "Gibt es andere chirurgische Optionen?",
+        "answer": "Ja. Bei Patienten mit extrem zurückgezogenem Kinn kann es notwendig sein, auf eine Technik zurückzugreifen, die als gleitende Genioplastie bezeichnet wird und darin besteht, einen kontrollierten Knochenschnitt (Osteotomie) durchzuführen und ihn vorwärts zu bewegen, indem man ihn mit Titan-Mikroplatten fixiert."
+      }
+    }
+  },
+  "bichectomia": {
+    "title": "Bichektomie <br /> Bukkale Fettentfernung",
+    "subtitle": "Mehr definierte und harmonische Gesichtskontur",
+    "description_p1": "Bichats taschen sind ansammlungen von fett, die sich in den wangen befinden und je nach größe diesem gesichtsbereich volumen verleihen. Bei bestimmten Patienten kann dieses Volumen ein abgerundetes oder schlecht definiertes Gesichtsbild erzeugen.",
+    "description_p2": "Bichektomie ist ein minimal-invasives chirurgisches Verfahren, das versucht, einen Teil dieser Fettbeutel streng zu entfernen, um ein dünneres, stilisierteres Gesicht mit größerer Definition im Wangenbeinbereich zu erreichen.",
+    "technique_title": "Dr. Pérez personalisierte Technik",
+    "technique_intro": "Mit über 25 Jahren Erfahrung führt Dr. Pérez diese Operation mit einem konservativen und hoch ästhetischen Ansatz durch, wobei immer auf langfristige Gesichtsharmonie geachtet wird. Seine Technik ist gekennzeichnet durch:",
+    "technique_step1": "Durchführen eines kleinen intraoralen Einschnitts, dh im Mund, der das Fehlen sichtbarer Narben garantiert.",
+    "technique_step2": "Durchführung einer teilweisen und kontrollierten resektion von bichats taschen, um ein übermäßiges ergebnis zu vermeiden, das im laufe der zeit ein sinken oder ein gealtertes aussehen erzeugen könnte.",
+    "technique_step3": "Verwendung resorbierbarer Nähte, die die Erholung erleichtern und die Notwendigkeit, Stiche zu entfernen, vermeiden.",
+    "candidates_title": "Ideale Kandidaten für eine Bichektomie",
+    "candidates_intro": "Dieses Verfahren ist angegeben für:",
+    "candidate_1": "Patienten mit abgerundeten Gesichtern oder prominenten Wangen, die ein geschnitzteres Aussehen wünschen.",
+    "candidate_2": "Menschen, die versuchen, ihre Wangenknochen hervorzuheben und ihre Gesichtskontur zu profilieren.",
+    "candidate_3": "Über 18 Jahre alt, sobald die Gesichtsknochenentwicklung abgeschlossen ist.",
+    "decision_title": "Eine Entscheidung basierend auf Kriterien und Erfahrung",
+    "decision_desc": "Dr. Pérez unterstreicht die Bedeutung einer vorherigen professionellen Beurteilung, um festzustellen, ob eine Bichektomie wirklich notwendig ist. Viele Patienten verlangen dieses Verfahren, ohne ideale Kandidaten zu sein, so dass eine ehrliche und detaillierte Bewertung der Schlüssel zum Erhalt natürlicher und harmonischer Ergebnisse ist.",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Bichektomie in Bogotá | Gesichtsverdünnung | Dr. Andrés Pérez",
+    "meta_description": "Definieren Sie Ihre Wangenknochen und stilisieren Sie Ihr Gesicht mit Bichectomy. Schnelles, sicheres Verfahren ohne sichtbare Narben. Natürliche Ergebnisse.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie und Dauer",
+        "answer": "Dieses Verfahren wird im Allgemeinen mit lokaler Anästhesie und Sedierung durchgeführt und dauert etwa 30 bis 45 Minuten pro Sitzung, was eine schnelle Genesung ohne Krankenhausaufenthalt ermöglicht."
+      },
+      "q2": {
+        "question": "Nach der Operation und Erholung",
+        "answer": "Es ist üblich, in den ersten Tagen eine moderate Entzündung in den Wangen zu zeigen, die progressiv abnimmt. <br /><strong>ZDr.ZZZZZZZZZZZZZZZZZ Pérezs Empfehlungen für eine optimale Genesung:</strong>Z<br />• Halten Sie eine halbsitzende Position (30 Grad), insbesondere während der Ruhe, um Entzündungen zu reduzieren. <br /> Tragen Sie lokale Kälte auf die Wangen während der ersten 48 Stunden. <br />• Führen Sie in den ersten 5 Tagen eine Mundspülung mit Antiseptikum durch, um die Hygiene zu erhalten und Infektionen zu vermeiden."
+      }
+    }
+  },
+  "lifting_hamaca_mejilla_cuello": {
+    "title": "Cheek und Neck Hammock Lift",
+    "subtitle": "Die Gesichtshängematte: Verständnis von Wange und Hals Altern",
+    "description_p1": "Die Struktur der Weichteile des Gesichts, insbesondere in den Wangen und dem Hals, kann mit einer natürlichen Hängematte verglichen werden, die sich von einer Seite des Gesichts zur anderen erstreckt und von anatomischen Ankerpunkten aufgehängt wird. Diese \"Gesichtshängematte\" ist in medizinischer Hinsicht das, was wir als SMAS (oberflächliches musculoaponeurotisches System) kennen, das aus Fett, Gesichtsmuskeln und Faserblättern besteht, die alle von der Haut bedeckt sind.",
+    "description_p2": "Im Laufe der Zeit beginnt dieses Gesichtsunterstützungssystem als Teil des natürlichen Alterungsprozesses zu schwächen. Die Haut verliert an Elastizität, auch die Fettfächer verschieben sich und die Bänder entspannen sich. Infolgedessen beginnt diese Hängematte zu durchhängen und abzusinken, was zu einem fortschreitenden Absinken des Gewebes führt.",
+    "description_p3": "Diese Veränderungen verändern nicht nur das Aussehen, sondern auch das ästhetische Gleichgewicht des Gesichts, wodurch die Winkel und die Festigkeit, die eine junge Physiognomie charakterisieren, verloren gehen.",
+    "description_p4": "Das Verständnis dieser anatomischen Dynamik ist der Schlüssel zum Angebot effektiver Verjüngungslösungen. Fortgeschrittene chirurgische Techniken, wie das von Dr. Andrés Pérez entwickelte Hammock Facelift der Wangen und des Halses, wurden speziell entwickelt, um dieses Netzwerk von Geweben von seiner tiefen Basis aus neu zu positionieren und zu straffen und die Gesichtsspannung und Harmonie auf natürliche und dauerhafte Weise wiederherzustellen.",
+    "video_hammock_effect": "Hängematteneffekt",
+    "technique_title": "Unsere Cheek und Neck Hammock Lift Technik",
+    "technique_question": "Wann sollte man einen Cheek and Neck Hammock Lift in Betracht ziehen?",
+    "technique_intro": "Anzeichen von Gesichtsalterung treten progressiv auf, und ihr Beginn hängt nicht nur vom chronologischen Alter ab. Erbliche Faktoren, Lebensstil, Sonneneinstrahlung, Ernährung, Stress und Gewohnheiten wie Rauchen beeinflussen die Geschwindigkeit und die Art und Weise, wie das Gesicht altert.",
+    "technique_desc": "Der Cheek und Neck Hammock Lift, entwickelt von Dr. Andrés Pérez, ist besonders für Patienten geeignet, die sichtbare Veränderungen in der Gesichts- und Halsdefinition aufweisen, die mit dem Absacken und Schwächen tiefer Weichteile verbunden sind.",
+    "technique_signs": "Zu den häufigsten Anzeichen, die darauf hindeuten können, dass eine Person ein Kandidat für dieses Verfahren ist, gehören:",
+    "sign_1": "Verlust der Gesichtskontur, ein Produkt von Wangenabstieg und Verlust der Unterstützung in der Mitte des Gesichts. Dies erzeugt ein müdes Aussehen, mit größerer Bedeutung von Nasolabialfalten und Verlust der Unterkieferkontur (allgemein bekannt als \"Bocken\").",
+    "sign_2": "Hals mit schlechter Definition und wenig Angulation, aufgrund von überschüssiger Haut und Absacken des Schnabelmuskels, was zu einem weniger stilisierten Profil und der Bildung von sichtbaren Bändern oder Falten führt.",
+    "versatile_technique_title": "Hammock Lift - Eine vielseitige Technik",
+    "versatile_technique_p1": "Sowohl der Mini Hammock Lift als auch der Extended Hammock Lift, entwickelt von Dr. Andrés Pérez, basieren auf der renommierten Deep Plane-Technik, die als eine der fortschrittlichsten und effektivsten in der Gesichtsverjüngungschirurgie gilt.",
+    "versatile_technique_p2": "Im Gegensatz zu herkömmlichen Facelifts, die nur die Haut straffen, wirkt der Deep Plane-Ansatz auf die tieferen Schichten des Gesichts. Es repositioniert zugrunde liegende Muskeln und Gewebe und löst Bänder, die ihre Beweglichkeit einschränken, ohne Oberflächenspannung zu erzeugen, was länger anhaltende Ergebnisse und ein völlig natürliches Aussehen ermöglicht.",
+    "variant_title": "Welche Variante ist die richtige für Sie?",
+    "mini_lifting_title": "Mini Hängemattenlift (Deep Plane)",
+    "mini_lifting_desc": "Indiziert für junge Patienten oder solche mit leichtem bis mäßigem Gesichts- und Gebärmutterhalsabsacken.",
+    "mini_lifting_list_1": "✓ Kurzer Schnitt, diskret vor den Ohren gelegen.",
+    "mini_lifting_list_2": "Tiefengeweberepositionierung mit minimaler Invasion.",
+    "mini_lifting_list_3": "Schnellere Erholung und praktisch unsichtbare Narben.",
+    "mini_lifting_list_4": "Ideal für diejenigen, die eine subtile, aber signifikante Verbesserung suchen und ein natürliches Aussehen bewahren.",
+    "mini_lifting_footer": "Dieses Verfahren ist perfekt für diejenigen, die eine fortgeschrittenere Alterung verhindern oder die Gesichtsfrische ohne drastische Veränderungen wiederherstellen möchten.",
+    "extended_lifting_title": "Erweiterter Hängemattenlift (Deep Plane)",
+    "extended_lifting_desc": "Entwickelt für Patienten mit einem höheren Alterungsgrad und ausgeprägtem Absacken.",
+    "extended_lifting_list_1": "Einschnitte vor und hinter den Ohren für einen breiteren Zugang.",
+    "extended_lifting_list_2": "Ermöglicht eine vollständige Neupositionierung von Wangen, Kiefer und Nacken.",
+    "extended_lifting_list_3": "Kann einen submentalen Einschnitt (unter dem Kinn) einschließen, um lokalisiertes Fett zu entfernen, Muskelbänder zu korrigieren und den zervikalen Winkel neu zu definieren.",
+    "extended_lifting_list_4": "Bietet transformativere Ergebnisse und bewahrt immer den natürlichen Ausdruck des Gesichts.",
+    "extended_lifting_footer": "Dieser Lift bietet eine umfassende und effektive Lösung für diejenigen, die die Gesichtsarchitektur tief und harmonisch wiederherstellen möchten.",
+    "why_deep_plane_title": "Warum eine Deep Plane Technik wählen?",
+    "why_deep_plane_desc": "Beide Varianten bieten bemerkenswerte Vorteile gegenüber traditionellen Facelifts:",
+    "benefit_1": "Langlebige und natürliche Ergebnisse",
+    "benefit_2": "Kein \"enges\" Aussehen oder Gesichtssteifigkeit",
+    "benefit_3": "Aufrechterhaltung der Identität und des Ausdrucks des Patienten",
+    "benefit_4": "Geringes Risiko einer Verzerrung der Gesichtszüge",
+    "why_deep_plane_footer": "Diese Techniken stellen eine fortschrittliche, sichere und personalisierte Alternative für diejenigen dar, die eine hochrangige Gesichtsverjüngung mit sichtbaren, aber diskreten Ergebnissen wünschen.",
+    "invisible_incisions_title": "Unmerkliche Einschnitte",
+    "invisible_incisions_desc": "Dr. Pérez plant und führt die für die Durchführung des Hängemattenlifts erforderlichen Einschnitte so aus, dass er sie vollständig in den Rillen und Kurven der Ohren tarnt und für das menschliche Auge nur sehr wenig sichtbar macht. Normalerweise sind diese Einschnitte nach 2 Monaten praktisch nicht wahrnehmbar.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_results": "Weitere Ergebnisse von Cheek and Neck Hammock Lift",
+    "testimonials_title": "Testimonials",
+    "faq_title": "Häufig gestellte Fragen",
+    "postop_recommendations_btn": "Postoperative Empfehlungen",
+    "meta_title": "Cheek und Neck Hammock Lift | Dr. Andrés Pérez",
+    "meta_description": "Advanced Deep Flugzeugtechnik zur Gesichtsverjüngung. Natürliche und dauerhafte Ergebnisse. Stellen Sie die Definition von Gesicht und Hals wieder her.",
+    "faqs": {
+      "q1": {
+        "question": "Was unterscheidet den Hammock Lift von anderen Gesichtsverjüngungstechniken?",
+        "answer": "Der Hammock Lift basiert auf der Deep Plane Technik, einer der fortschrittlichsten in der Gesichtschirurgie. Im Gegensatz zu herkömmlichen Aufzügen, die nur die Haut straffen, wirkt diese Technik auf die tiefen Schichten und positioniert die darunter liegenden Muskeln und Gewebe. Dies ermöglicht eine vollständige, natürliche und dauerhafte Verjüngung, ohne Oberflächenspannung oder ein künstliches Aussehen zu erzeugen."
+      },
+      "q2": {
+        "question": "Woher weiß ich, ob ich ein Kandidat für den Mini Lift oder den Extended Hammock Lift bin?",
+        "answer": "Die Wahl hängt vom Alterungsgrad des Gesichts und der individuellen Struktur des Gesichts ab: • Der Mini Hammock Lift ist für junge Patienten oder solche mit leichtem bis mäßigem Durchhang indiziert. • Der Extended Hammock Lift ist ideal für diejenigen, die fortgeschrittenere Zeichen des Alterns zeigen, mit sichtbarem Durchhängen in den Wangen, Kiefer und Nacken. Dr. Pérez führt eine personalisierte Bewertung durch, um die für Sie am besten geeignete Technik zu ermitteln."
+      },
+      "q3": {
+        "question": "Welche Vorteile hat die Deep Plane Technik gegenüber anderen Techniken?",
+        "answer": "Die Deep-Plane-Technik bietet gegenüber herkömmlichen Methoden mehrere Vorteile: • Außergewöhnliche Haltbarkeit von ihrer tiefen Basis aus. • Vermeidet den \"gezogenen Gesicht\" -Effekt. • Bewahrt natürlichen Gesichtsausdruck. • Bietet dauerhaftere und harmonischere Ergebnisse. • Reduziert das Risiko von Verzerrungen der Gesichtszüge."
+      },
+      "q4": {
+        "question": "Wo werden die Einschnitte gemacht und wie sichtbar sind die Narben?",
+        "answer": "Einschnitte sind strategisch platziert, um ihre Sicht zu minimieren: • Im Mini Lift befinden sie sich vor den Ohren. • Beim Extended Lift werden Schnitte hinter den Ohren und in einigen Fällen ein kleiner Schnitt unter dem Kinn hinzugefügt. • Diese werden nach den natürlichen Falten der Haut oder Haarlinien hergestellt, so dass Narben normalerweise sehr diskret sind und im Laufe der Zeit fast unmerklich werden."
+      },
+      "q5": {
+        "question": "Wie lange dauern die Ergebnisse des Hammock Lift?",
+        "answer": "Dank der Tiefe und Präzision der Deep-Plane-Technik können die Ergebnisse von Hammock Lift zwischen 10 und 15 Jahren aufrechterhalten werden, abhängig von Faktoren wie: • Genetik • Hauttyp und -qualität • Lebensstil (Diät, Pflege, Sonneneinstrahlung usw.) Es ist eine der langlebigsten und stabilsten Verjüngungstechniken in der ästhetischen Gesichtschirurgie."
+      },
+      "q6": {
+        "question": "Was kann ich nach der Operation erwarten?",
+        "answer": "Es ist normal, in den ersten Tagen leichte bis mittelschwere Beschwerden zu haben, wie: • Schwellung in behandelten Bereichen • Auftreten leichter Blutergüsse, insbesondere am Nacken und in den Schnitten • Temporäres Gefühl der Enge Dr. Pérez und sein Team werden Ihnen klare und personalisierte postoperative Anweisungen sowie eine kontinuierliche Nachsorge zur Verfügung stellen, um eine sichere, komfortable und effektive Genesung zu gewährleisten."
+      }
+    }
+  },
+  "contact_page": {
+    "meta_title": "Kontakt | Dr. Andrés Pérez Nieto",
+    "meta_description": "Kontaktieren Sie uns, um Ihre Beratung zu planen. Gesichts- und Körperchirurgie in Bogotá, Colombia.",
+    "hero_title": "Wir sind für Sie da",
+    "hero_subtitle": "Planen Sie Ihre persönliche Beratung und erfahren Sie, wie wir Ihnen helfen können, Ihre Ziele zu erreichen",
+    "form_title": "Senden Sie uns eine Nachricht",
+    "form_subtitle": "Wir kommen in weniger als 24 Stunden zu Ihnen zurück",
+    "form_name": "Vollständiger Name",
+    "form_name_placeholder": "Z.B.: John Smith",
+    "form_email": "E-Mail-Adresse",
+    "form_email_placeholder": "your@email.com",
+    "form_phone": "Telefon (optional)",
+    "form_phone_placeholder": "+1 555 123 4567",
+    "form_subject": "Thema",
+    "form_subject_placeholder": "Wählen Sie einen Grund",
+    "form_message": "Nachricht",
+    "form_message_placeholder": "Sagen Sie uns, wie wir Ihnen helfen können...",
+    "subject_consultation": "Verfahren zur Konsultation",
+    "subject_appointment": "Termin vereinbaren",
+    "subject_followup": "Postoperatives Follow-up",
+    "subject_international": "Internationale Patientin",
+    "subject_other": "andere",
+    "submit_button": "Sendenachricht",
+    "submitting": "Senden...",
+    "success_title": "Nachricht gesendet!",
+    "success_message": "Vielen Dank, dass Sie uns kontaktiert haben. Wir werden bald antworten.",
+    "error_title": "Fehlermeldung",
+    "error_message": "Bitte versuchen Sie es erneut oder kontaktieren Sie uns über WhatsApp.",
+    "info_title": "Kontaktinformationen",
+    "office_hours": "Bürozeiten",
+    "hours_weekdays": "Montag bis Freitag: 8:00 Uhr - 18:00 Uhr",
+    "hours_saturday": "Samstag: 9:00 Uhr - 13:00 Uhr",
+    "hours_sunday": "Sonntag: Geschlossen",
+    "phone_label": "Telefone",
+    "email_label": "E-Mail",
+    "address_label": "Anschrift",
+    "whatsapp_label": "WhatsApp",
+    "social_title": "Folgen Sie uns",
+    "map_title": "Finden Sie uns",
+    "cta_title": "Lieber direkt reden?",
+    "cta_subtitle": "Chatten Sie mit uns auf WhatsApp jetzt",
+    "cta_button": "WhatsApp",
+    "validation_name_required": "Name ist erforderlich",
+    "validation_email_required": "E-Mail ist erforderlich",
+    "validation_email_invalid": "Bitte geben Sie eine gültige E-Mail ein",
+    "validation_message_required": "Nachricht ist erforderlich",
+    "validation_message_min": "Nachricht muss mindestens 10 Zeichen sein"
+  },
+  "ui": {
+    "loading": "Wird geladen...",
+    "loading_procedures": "Behandlungen werden geladen...",
+    "loading_gallery": "Galerie wird geladen...",
+    "loading_testimonials": "Patientenstimmen werden geladen...",
+    "loading_accreditations": "Akkreditierungen werden geladen...",
+    "loading_services": "Leistungen werden geladen...",
+    "menu_title": "Menü",
+    "logo_alt": "Dr. Andrés Pérez Nieto - Plastische Chirurgen"
+  },
+  "metadata": {
+    "title": "Dr. Andrés Pérez Nieto | Plastischer Chirurg in Bogotá, Colombia | Deep-Plane-Facelift",
+    "description": "Vom Fachverband zertifizierter Plastischer Chirurg in Bogotá, Colombia. Spezialist für Hammock Facelift (Deep Plane), Rhinoplastik und Gesichtsverjüngung. 30+ Jahre Erfahrung. Natürliche Ergebnisse. Vereinbaren Sie Ihren Termin."
+  },
+  "lipofilling_celulas_madre": {
+    "title_part1": "Lipofilling",
+    "title_part2": "von Stammzellen",
+    "intro_p1": "Wenn Sie die Zeichen der Gesichtsalterung umkehren möchten, um das Volumen und die Frische Ihres Gesichts wiederherzustellen, ist die Stammzelleninjektion eine ausgezeichnete und zuverlässige Alternative, die Dr. Pérez Ihnen zur Verfügung stellt.",
+    "intro_p2": "Wenn man sich auf Stammzellen bezieht, werden viele Menschen sofort an diese Zellen denken, die aus der Nabelschnur oder dem Knochenmark kommen. Heutzutage ist es möglich, Stammzellen aus dem Fett unseres eigenen Körpers zu erhalten.",
+    "intro_p3": "Aus diesem Grund hat Dr. Pérez im Rahmen seiner Gesichtsverjüngungstechniken das Stammzell-Lipofilling implementiert, ein Verfahren, bei dem Stammzellen verwendet werden, die nach der Ultrareinigung des Fettes gewonnen wurden.",
+    "intro_p4": "Für Dr. Pérez ist es sehr wichtig, zusätzlich zum Anheben und Aufhängen der abgestiegenen Gesichtsweichteile ein angemessenes Gesichtsvolumen wiederherzustellen, das ein jüngeres und attraktiveres Aussehen bietet.",
+    "video_title": "Lipofilling",
+    "video_subtitle": "ZZKEEP2Z",
+    "types_title_1": "Verwendete Lipofillingarten",
+    "types_title_2": "von Dr. Pérez",
+    "types_intro": "Gesichtsfetttransplantate haben sich dank fortschrittlicher Techniken, die eine Anpassung der Behandlung an die spezifischen Bedürfnisse jedes Patienten ermöglichen, erheblich weiterentwickelt. Dr. Andrés Pérez verwendet zwei hochspezialisierte Modalitäten: MicroFat und NanoFat, die beide durch Ultrareinigungsprozesse erhalten werden, um Sicherheit, Wirksamkeit und natürliche Ergebnisse zu gewährleisten.",
+    "microfat_title": "Mikrofett",
+    "microfat_desc": "Die MicroFat-Technik besteht aus der Injektion von gereinigtem Fett, das durch feine Mikrokanülen gewonnen wird.",
+    "microfat_point_1": "Es ist besonders angezeigt, das Volumen in Bereichen des Gesichts wiederherzustellen, die es mit dem Altern verloren haben, wie Wangenknochen, Wangen oder Kieferregion.",
+    "microfat_point_2": "Es wird auch verwendet, um tiefe Furchen und Ausdruckslinien wie Nasolabialfalten und zwischen den Augenbrauen zu füllen.",
+    "microfat_point_3": "Bietet eine langanhaltende Korrektur mit einem weichen und natürlichen Aussehen.",
+    "nanofat_title": "Nanofett",
+    "nanofat_desc": "Die NanoFat-Technik ermöglicht die Injektion einer flüssigen Fettfraktion in die Haut, die reich an Stammzellen und Wachstumsfaktoren ist, mit starken regenerativen Effekten.",
+    "nanofat_point_1": "Es wird mit ultrafeinen Nadeln aufgetragen und ermöglicht die Behandlung empfindlicher und oberflächlicher Zonen.",
+    "nanofat_point_2": "Es ist ideal zur Verbesserung der Hautqualität, zur Behandlung von feinen Ausdruckslinien, Aknenarben und Bereichen mit sichtbaren Zeichen des Alterns.",
+    "nanofat_point_3": "Es funktioniert auch als Hautrevitalisator und bietet Leuchtkraft, Elastizität und eine gleichmäßigere Textur.",
+    "types_conclusion": "Beide Techniken können im gleichen Verfahren kombiniert werden, um eine umfassende Gesichtsverjüngung sowohl in Bezug auf Volumen und Hautqualität mit natürlichen und dauerhaften Ergebnissen zu erzielen.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_intro": "Das Gesichtsfetttransplantationsverfahren ist eine fortschrittliche und natürliche Verjüngungstechnik mit dem eigenen Fett des Patienten, um das Volumen wiederherzustellen und die Hautqualität zu verbessern. Dr. Andrés Pérez verwendet ein sorgfältiges und hochspezialisiertes Protokoll, um sichere, dauerhafte und ästhetisch harmonische Ergebnisse zu gewährleisten. Der Prozess findet in drei Hauptphasen statt:",
+    "step_1_title": "1. Fettextraktion",
+    "step_1_desc": "Fett wird sorgfältig aus Spenderbereichen gewonnen, in denen ein natürlicher Überschuss vorhanden ist, wie Bauch oder innere Oberschenkel. Dieser Prozess wird mit sehr dünnen Mikrokanülen durchgeführt, die eine sanfte und präzise Sammlung ermöglichen, ohne das Gewebe unnötig zu traumatisieren.",
+    "step_2_title": "2. Fortgeschrittene Fettreinigung",
+    "step_2_desc": "Einmal extrahiert, durchläuft das Fett einen strengen Reinigungsprozess, um seine maximale Qualität und Lebensfähigkeit zu gewährleisten. Dr. Pérez wendet Techniken wie Zentrifugation, Filtration und Dekantation an, um Verunreinigungen, überschüssige Flüssigkeiten und ölige Rückstände zu beseitigen. Je nach Behandlungsziel können MicroFat (um das Volumen wiederherzustellen) oder NanoFat (ideal zur Verbesserung der Hauttextur und -qualität) zubereitet werden, wobei zusätzliche Emulgierungs- und Verfeinerungsverfahren angewendet werden.",
+    "step_3_title": "3. Präzise Injektion ins Gesicht",
+    "step_3_desc": "Schließlich wird das gereinigte Fett in bestimmte Bereiche des Gesichts injiziert, die zuvor bewertet wurden, wie Wangenknochen, Nasolabialfalten, dunkle Kreise oder Unterkieferregion. Diese Phase wird mit Mikrokanülen oder ultrafeinen Nadeln durchgeführt, die eine kontrollierte und gleichmäßige Verteilung ermöglichen und ein natürliches Finish ohne Unregelmäßigkeiten garantieren. Dieses Verfahren gibt nicht nur das im Laufe der Zeit verlorene Volumen zurück, sondern verbessert auch die Hautqualität dank der regenerativen Eigenschaften der im Fett enthaltenen Stammzellen.",
+    "candidates_title": "Kandidaten für Stammzelllipofilling",
+    "candidate_1": "Diejenigen Patienten, die infolge des Gesichtsalterungsprozesses an Volumen in einigen Bereichen des Gesichts verloren haben und ein gealtertes und unattraktives Aussehen erzeugen.",
+    "candidate_2": "Einige junge Patienten im Allgemeinen zwischen 20 und 40 Jahren können aus erblichen Gründen Volumenverluste in bestimmten Bereichen wie dem Tränentrog aufweisen.",
+    "candidate_3": "Junge Patienten, die aus ästhetischen Gründen mehr Volumen in einigen Bereichen des Gesichts wie Wangenknochen, Lippen oder Kinn erhalten möchten.",
+    "candidate_4": "Es ist eine ausgezeichnete Option bei Patienten, die Deformitäten oder Volumenverluste nach Unfällen oder früheren schlecht durchgeführten Operationen aufweisen.",
+    "advantages_title": "Vorteile der Lipofilling",
+    "advantage_1": "Dieses Verfahren mit ultragereinigten Fettzellen, die vom gleichen Patienten erhalten wurden, eliminiert die Möglichkeit der Abstoßung oder allergische Reaktionen, die mit synthetischen Füllstoffen auftreten können.",
+    "advantage_2": "Die benötigte Menge an Fettzellen kann je nach Einzelfall verwendet werden, da sie aus den eigenen Fettdepots des Patienten gewonnen werden.",
+    "advantage_3": "Da Lipofilling eine gute Menge an Stammzellen injiziert, sind die Ergebnisse des Verfahrens stabiler und dauerhafter als bei synthetischen Füllstoffen.",
+    "advantage_4": "Zusätzlich zur Bereitstellung von Fettzellen und Stammzellen trägt Lipofilling Wachstumsfaktoren, die Substanzen sind, die die Kollagen- und Elastinproduktion in der Haut induzieren.",
+    "comparison_lipofilling_title": "Stammzelllipofilling",
+    "comparison_fillers_title": "Synthetische Füllstoffe",
+    "comparison_vs": "VS",
+    "comparison_items": {
+      "item_1_lipo": "Eigenfett des Patienten (natürlich)",
+      "item_1_criteria": "Herkunft des Materials",
+      "item_1_filler": "Synthetische oder absorbierbare Stoffe",
+      "item_2_lipo": "Ja, mit hohem Regenerationspotenzial",
+      "item_2_criteria": "Vorhandensein von Stammzellen",
+      "item_2_filler": "Nein, nur Fülleffekt",
+      "item_3_lipo": "Lange Dauer (mehrere Jahre oder in einigen Fällen dauerhaft)",
+      "item_3_criteria": "Dauer der Ergebnisse",
+      "item_3_filler": "Vorübergehend (6 bis 18 Monate im Durchschnitt)",
+      "item_4_lipo": "Verbessert Textur, Elastizität und Leuchtkraft",
+      "item_4_criteria": "Auswirkungen auf die Hautqualität",
+      "item_4_filler": "Keine regenerative Wirkung auf die Haut",
+      "item_5_lipo": "Volles Gesicht, Hals, Hände, Narben, etc.",
+      "item_5_criteria": "Behandelte Gebiete",
+      "item_5_filler": "Hauptsächlich Gesicht (spezifische Zonen)",
+      "item_6_lipo": "Sehr niedrig (körpereigenes Material)",
+      "item_6_criteria": "Risiko der Ablehnung",
+      "item_6_filler": "Mögliche Entzündung oder Reaktion auf synthetische Komponenten",
+      "item_7_lipo": "Kostengünstiger, da es keine häufigen Anwendungen erfordert",
+      "item_7_criteria": "Langfristige Kosten",
+      "item_7_filler": "Langfristig teuer aufgrund der Notwendigkeit mehrerer Sitzungen",
+      "item_8_lipo": "Benötigt Fettabsaugung und Verfahren im Operationssaal",
+      "item_8_criteria": "Chirurgische Technik",
+      "item_8_filler": "Anwendung im Büro, minimal-invasiv",
+      "item_9_lipo": "Völlig natürliches und harmonisches Aussehen",
+      "item_9_criteria": "Ästhetisches Ergebnis",
+      "item_9_filler": "Kann in einigen Fällen künstlich aussehen"
+    },
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr Fälle von Lipofilling mit Stammzellen anzeigen",
+    "testimonials_title": "Testimonials",
+    "view_more_testimonials": "Mehr ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Facial Lipofilling in Bogotá | Stammzellen | Dr. Andrés Pérez",
+    "meta_description": "Verjüngen Sie Ihr Gesicht mit Ihrem eigenen Fett. Lipofilling mit Stammzellen für natürliches Volumen und Hautverbesserung. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Im Allgemeinen wird das Verfahren unter lokaler Anästhesie mit Sedierung ergänzt durchgeführt."
+      },
+      "q2": {
+        "question": "Wie lange dauern die Ergebnisse der Gesichtsfetttransplantation?",
+        "answer": "Lipofilling-Ergebnisse können sehr langlebig und sogar dauerhaft sein, dank fortschrittlicher Extraktions- und Reinigungstechniken, die von Dr. Andrés Pérez verwendet werden. Das übertragene Fett, reich an Stammzellen, füllt sich nicht nur, sondern integriert sich und verbessert die Hautqualität im Laufe der Zeit schrittweise."
+      },
+      "q3": {
+        "question": "Kann das Verfahren wiederholt werden?",
+        "answer": "Ja. Das Verfahren ist sicher und wiederholbar. Idealerweise warten Sie mindestens 12 Monate, um eine neue Sitzung durchzuführen, da Stammzellen in diesem Zeitraum bereits eine neue Mikrovaskularisierung erzeugt haben, die die Umgebung für eine neue Anwendung optimiert und die globalen Ergebnisse verbessert."
+      },
+      "q4": {
+        "question": "Wie lange dauert es, um das Endergebnis zu sehen?",
+        "answer": "Der Fetttransplantateffekt ist allmählich. Obwohl in den ersten Wochen eine erste Verbesserung festgestellt wird, wird das vollständige Ergebnis in den folgenden Monaten beobachtet, da Stammzellen die Geweberegeneration stimulieren, die Hauttextur verbessern und die natürliche Kollagenproduktion fördern."
+      },
+      "q5": {
+        "question": "Welche Bereiche können mit Gesichtslipofilling behandelt werden?",
+        "answer": "Fetttransplantation kann in mehreren Bereichen des Gesichts angewendet werden: Wangenknochen, Nasolabialfalten, Tränentäler, Kinn, Kieferlinie und Lippen, unter anderem. Darüber hinaus ist die NanoFat-Version ideal, um feine Linien, Aknenarben und die allgemeine Hautqualität zu verbessern."
+      },
+      "q6": {
+        "question": "Ersetzt Lipofilling synthetische Füllstoffe?",
+        "answer": "In vielen Fällen ja. Lipofilling bietet ein natürlicheres und dauerhafteres Ergebnis, ohne Abstoßungsrisiken, die bei synthetischen Substanzen auftreten können. Darüber hinaus bietet es mit Stammzellen einen regenerativen Vorteil, den herkömmliche Füllstoffe nicht bieten."
+      }
+    }
+  },
+  "galeria_faciales": {
+    "title": "Gesichtsbehandlungen",
+    "subtitle": "Natürliche Transformationen, die Ihre Schönheit verbessern",
+    "back_to_gallery": "Zurück zur Galerie",
+    "available_cases": "verfügbare Fälle",
+    "view_clinical_cases": "Klinische Fälle ansehen",
+    "blefaroplastia_title": "Blepharoplastik",
+    "blefaroplastia_desc": "Lidverjüngung",
+    "rinoplastia_title": "Rhinoplastik",
+    "rinoplastia_desc": "Nasale Harmonisierung",
+    "lifting_hamaca_title": "Hängemattenlift",
+    "lifting_hamaca_desc": "Umfassende Gesichtsverjüngung",
+    "lipofilling_title": "Stammzelllipofilling",
+    "lipofilling_desc": "Natürliche Verjüngung",
+    "lip_lift_title": "Lift Lift",
+    "lip_lift_desc": "Lippenhöhe",
+    "elevacion_cejas_title": "Brow Lift",
+    "elevacion_cejas_desc": "Augenbrauenverjüngung",
+    "mentoplastia_title": "Mentoplastik",
+    "mentoplastia_desc": "Chin Rejuvenation",
+    "otoplastia_title": "Otoplastik",
+    "otoplastia_desc": "Korrektur von prominenten Ohren",
+    "meta_title": "Gesichtsgalerie | Dr. Andrés Pérez",
+    "meta_description": "Gesichtsbehandlung Ergebnisse: Rhinoplastik, Blepharoplastik, Lifting und mehr."
+  },
+  "galeria_corporales": {
+    "title": "Körperverfahren",
+    "subtitle": "Körpertransformationen mit außergewöhnlichen Ergebnissen",
+    "back_to_gallery": "Zurück zur Galerie",
+    "cases_label": "Fälle",
+    "results_label": "Ergebnisse",
+    "view_clinical_cases": "Klinische Fälle ansehen",
+    "abdominoplastia_title": "Abdominoplastik",
+    "abdominoplastia_desc": "High Definition Bauchkontur",
+    "lipoescultura_title": "Liposculptur",
+    "lipoescultura_desc": "Umfassender Body Remodeling",
+    "mamoplastia_aumento_title": "Brustvergrößerung",
+    "mamoplastia_aumento_desc": "Brustvergrößerung mit Implantaten",
+    "mamoplastia_reduccion_title": "Brustverminderung",
+    "mamoplastia_reduccion_desc": "Brustverkleinerung für mehr Komfort",
+    "explantacion_mamaria_title": "Brustexplantation",
+    "explantacion_mamaria_desc": "Entfernung von Brustimplantaten mit oder ohne Geweberekonstruktion",
+    "pexia_title": "Pexy — Breast Lift",
+    "pexia_desc": "Bruststraffung ohne Implantate",
+    "meta_title": "Body Gallery | Dr. Andrés Pérez",
+    "meta_description": "Körperverfahren Ergebnisse: Liposculpture, Abdominoplastik, Mammoplastik und mehr."
+  },
+  "lip_lift": {
+    "title": "Lift Lift",
+    "subtitle": "Obere Lippe Lift",
+    "description": "Verjüngen Sie Ihren Ausdruck mit harmonischeren <br className=\"hidden sm:block\" /> und attraktiven Lippen",
+    "intro_text": "Wenn man von Gesichtsverjüngung spricht, werden Bereiche wie Lippen, Augenlider oder sogar Kinn häufig vergessen. Die Lippen und ihre periorale Region sind jedoch Schlüsselelemente in der Gesichtsästhetik. Für Dr. Pérez sind Lippen der Rahmen unserer wichtigsten Ausdrücke: Lächeln, Sprechen und Küssen. Seine Arbeit basiert auf der Suche nach Harmonie und Natürlichkeit und versteht, dass jeder Patient einzigartige anatomische Eigenschaften hat, die Maßnahmen und Techniken erfordern, die seine Anwesenheit verfeinern.",
+    "why_changes_title": "Warum ändert sich die Lippe mit <br /> Zeit?",
+    "why_changes_intro": "Im Laufe der Jahre - sei es aufgrund genetischer Ursachen oder natürlicher Alterung - werden Lippen sichtbar verändert:",
+    "change_1": "Die Oberlippe neigt dazu, abzusteigen, den Abstand zwischen der Nasenbasis und der Lippenkante zu verlängern, ein gealtertes Aussehen zu erzeugen und einen stumpfen Gesichtsausdruck zu erzeugen.",
+    "change_2": "Ein Verlust der Projektion und des Volumens tritt besonders in der Oberlippe auf, wodurch die Lippen dünner und weniger definiert aussehen.",
+    "change_3": "Die untere Lippe kann auch Festigkeit und Projektion verlieren und das natürliche Gleichgewicht des Mundes ausgleichen.",
+    "changes_conclusion": "Diese Veränderungen beeinflussen nicht nur die Harmonie des Lächelns, sondern auch die allgemeine Wahrnehmung der Jugend und die Vitalität des Gesichts.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_subtitle": "Präzision, Natürlichkeit und Harmonie in jedem Verfahren",
+    "technique_intro": "Dr. Pérez führt den Lip Lift mit einer sorgfältigen und personalisierten Technik durch, die natürliche und dauerhafte Ergebnisse bietet, ohne sichtbare Spuren zu hinterlassen.",
+    "technique_point_1": "• Der Eingriff beginnt mit einem Einschnitt, der sich perfekt in der natürlichen Falte zwischen Nasenflügeln und Nasenbasis befindet und eine vollständige Narbenverschleierung ermöglicht.",
+    "technique_point_2": "• Das Design der Hautresektion ist wie ein dünner, langgestreckter \"Mustache\" geformt, der sorgfältig auf die Proportionen jedes Patienten abgestimmt ist.",
+    "technique_point_3": "• Die Lippenerhebung wird symmetrisch und präzise durchgeführt und garantiert eine perfekte ästhetische Balance mit dem Rest des Gesichts.",
+    "technique_point_4": "• Die Menge der entfernten Haut wird speziell berechnet, basierend auf den anatomischen Eigenschaften jedes Patienten, um ein harmonisches, jugendliches und natürliches Ergebnis zu gewährleisten.",
+    "lipofilling_title": "Stammzell-Lipofilling in Lippen",
+    "lipofilling_subtitle_bold": "Volumen und Jugend mit körpereigenen Ressourcen wiederherstellen",
+    "lipofilling_subtitle": "Als ideale Ergänzung zum Lip Lift führt Dr. Pérez routinemäßig eine Stammzell-Lipofilling durch, eine fortschrittliche Technik, die natürliches Volumen an die Lippe zurückgibt und Alterungszeichen glättet.",
+    "lipofilling_point_1": "Dieses Verfahren besteht darin, gereinigtes Fett, das reich an Stammzellen ist, dem Patienten selbst entnommen, in die Lippendicke zu injizieren.",
+    "lipofilling_point_2": "Durch die Verwendung von autologem Gewebe besteht keine Gefahr von Abstoßung oder Nebenwirkungen.",
+    "lipofilling_point_3": "Stammzellen helfen nicht nur, das Volumen wiederherzustellen, sondern auch die Hautqualität und die natürliche Lippenhydratation zu verbessern.",
+    "lipofilling_point_4": "Die Ergebnisse sind im Vergleich zu herkömmlichen Füllstoffen natürlicher und dauerhafter.",
+    "lipofilling_conclusion": "Eine präzise Technik und ein umfassender perioraler Verjüngungsansatz können den Gesichtsausdruck verändern. Der Lip Lift ermöglicht zusammen mit dem Lip Lipofilling die Wiederherstellung eines jüngeren, frischeren und ausgewogenen Aussehens, ohne die Natürlichkeit zu verlieren.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Weitere Lip Lift Cases ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Lip Lift in Bogotá | Lip Elevation | Dr. Andrés Pérez",
+    "meta_description": "Verjüngen Sie Ihr Lächeln mit einem Lip Lift. Definitives Verfahren zur Verkürzung der Oberlippe und Volumenerhöhung. Natürliche Ergebnisse.",
+    "faqs": {
+      "q1": {
+        "question": "Woraus besteht der Lip Lift oder Lip Elevation?",
+        "answer": "Der Lip Lift verändert die Lippenform und verlängert speziell dauerhaft die Lippe und zeigt mehr Zahnfleisch, wodurch weniger Platz zwischen der Nasenbasis und der oberen Lippenkante entsteht, was ein jugendlicheres Aussehen erzeugt."
+      },
+      "q2": {
+        "question": "Welche Vorteile hat das Verfahren?",
+        "answer": "Erholungszeit ist kurz; die meisten Patienten können normale soziale Aktivitäten nach 1-2 Wochen wieder aufnehmen. Die Ergebnisse sind dauerhaft und sehr natürlich, wenn ein ordnungsgemäßes Verfahren durchgeführt wird."
+      },
+      "q3": {
+        "question": "Ist das Verfahren schmerzhaft?",
+        "answer": "Es wird unter örtlicher Betäubung durchgeführt. Unbehagen während der postoperativen ist minimal und grundlegende tägliche Lebensaktivitäten werden nicht verändert. Es kann leicht mit grundlegenden Analgetika verwaltet werden, wenn nötig."
+      },
+      "q4": {
+        "question": "In welchem Alter kann ein Lip Lift durchgeführt werden?",
+        "answer": "Es kann ab 18 Jahren durchgeführt werden. Junge Patienten mit einem großen Abstand zwischen Oberlippe und Nasenbasis sind ideale Kandidaten, unabhängig vom Alter. Patienten mittleren Alters, die Lippenvolumen verloren haben, können auch vom Lip Lift profitieren."
+      },
+      "q5": {
+        "question": "Was unterscheidet Lip Lift von Gesichtsfüllern?",
+        "answer": "Der Lip Lift verändert die Lippenform und -position dauerhaft und verkürzt den Abstand zwischen Nase und Oberlippe. Füller geben einfach einen vorübergehenden Effekt und fügen nur Volumen hinzu."
+      },
+      "q6": {
+        "question": "Welche Vorteile hat Stammzelllipofilling gegenüber kommerziellen Füllstoffen?",
+        "answer": "Lipofilling bietet ein natürlicheres und dauerhafteres Ergebnis, indem es das eigene Fett des Patienten verwendet. Darüber hinaus verbessern Fettstammzellen die Hautqualität und bieten Hydratation und natürliche Stimulation für ein jüngeres Aussehen."
+      },
+      "q7": {
+        "question": "Wie lange dauern Lip Lift und Lipofilling Ergebnisse?",
+        "answer": "Der Lip Lift ist eine permanente Modifikation. Lipofilling-Änderungen sind auch dauerhaft, aber eine kleine zusätzliche Menge kann abhängig von den ersten Wochen erforderlich sein, aber es wird dringend empfohlen, dass Änderungen respektiert werden, insbesondere wenn Ergebnisse in der Vorderebene entschlüsselt werden."
+      }
+    }
+  },
+  "abdominoplastia": {
+    "title": "High Definition Abdominoplastik",
+    "subtitle": "Gestalten Sie Ihren Bauch, erholen Sie Ihr Vertrauen",
+    "description": "Viele Frauen erleben bemerkenswerte Veränderungen in Form und Aussehen des Abdomens aufgrund einer Vielzahl von Faktoren, zu den häufigsten gehören:",
+    "cause_1": "Schwangerschaften und die Veränderungen, die sie in der Haut und Bauchmuskulatur mit sich bringen.",
+    "cause_2": "Frühere Bauchoperationen, die sichtbare Narben hinterlassen oder die Ästhetik verändern.",
+    "cause_3": "Signifikante Gewichtsschwankungen, die überschüssige Haut und Festigkeitsverlust erzeugen.",
+    "intro_p2": "Trotz strenger Diäten, Übungsroutinen oder nicht-invasiver ästhetischer Behandlungen ist es in vielen Fällen nicht möglich, die Bauchfestigkeit und -kontur wiederherzustellen, ohne auf eine endgültige chirurgische Lösung zurückzugreifen.",
+    "candidates_title": "Wer sind Kandidaten für eine Abdominoplastik?",
+    "candidates_intro": "Viele Frauen erleben bemerkenswerte Veränderungen in Form und Aussehen des Abdomens aufgrund einer Vielzahl von Faktoren, zu den häufigsten gehören:",
+    "candidate_1_title": "Überschüssige Bauchhaut",
+    "candidate_1_desc": "Vorhandensein von redundanter Haut, insbesondere im Unterbauch, die sich mit Diät oder Bewegung nicht verbessert.",
+    "candidate_2_title": "Muskelschlaffheit",
+    "candidate_2_desc": "Schwächung oder Trennung der Bauchmuskulatur (Diastasen), die ein wölbendes Aussehen oder einen Mangel an Ton erzeugt.",
+    "candidate_3_title": "Narben oder ästhetische Deformitäten",
+    "candidate_3_desc": "Sichtbare und unschöne Markierungen, die aus Kaiserschnitten, früheren Operationen oder ausgedehnten Dehnungsstreifen resultieren, die die natürliche Form des Abdomens verzerren.",
+    "technique_title": "Dr. Pérez HD-Technik",
+    "technique_subtitle": "Abdominoplastik mit hohen Präzisionsergebnissen",
+    "technique_intro": "Dr. Pérez hat eine High Definition (HD) Abdominoplastiktechnik perfektioniert, die die Ergebnisse der konventionellen Bauchfettabsaugung weit übertrifft, indem sie nicht nur eine ästhetische Verbesserung der Haut, sondern auch eine speziellere Definition und Kontur des Bauches und der Taille bietet.",
+    "technique_advantages_title": "Vorteile der HD-Technik von Dr. Pérez",
+    "advantage_1_title": "• Präzise Formgebung von Bauch und Taille",
+    "advantage_1_desc": "Im Gegensatz zu der traditionellen Technik, die nur überschüssige Haut entfernt, umfasst die HD Abdominoplastik eine umfassende Lipomodellierung, die unerwünschte Fettablagerungen aus dem Bauch und den Flanken beseitigt. Dies ermöglicht eine bessere Definition der Körperkontur und ein viel harmonischeres und natürlicheres Ergebnis.",
+    "advantage_2_title": "• Einschnitt vom Typ Bikini, diskret und ästhetisch",
+    "advantage_2_desc": "Dank der Reduktion der Hautdicke durch Lipomodellierung kann Dr. Pérez die letzte Narbe in einer sehr niedrigen Position lokalisieren, direkt über dem Scham, wo sie leicht durch Unterwäsche oder Badeanzüge versteckt wird.",
+    "advantage_3_title": "• Personalisierte Narbenplanung",
+    "advantage_3_desc": "Jeder Schnitt wird sorgfältig vor der Operation unter Berücksichtigung der anatomischen Proportionen des Patienten entworfen, um eine symmetrische Narbe ohne überschüssige Haut an den Seiten zu gewährleisten.",
+    "advantage_4_title": "• Natürlicher Nabel ohne sichtbare Narben",
+    "advantage_4_desc": "Einer der großen Vorteile der Technik von Dr. Pérez ist die ästhetische Rekonstruktion des Nabels. Die neue Form ist so konzipiert, dass Narben vollständig darin verborgen bleiben und künstliche oder deformierte Nabel vermieden werden.",
+    "advantage_5_title": "• Muskelverstärkung mit \"Abdominal Corset\"-Technik",
+    "advantage_5_desc": "Als Teil des Verfahrens führt Dr. Pérez eine Replikation oder Rekonstruktion der Bauchmuskelwand durch und verbindet die Muskeln des Rectus abdominis, die normalerweise durch Schwangerschaften oder Gewichtszunahme getrennt sind. Dies flacht nicht nur den Bauch, sondern hilft auch, die Taille zu akzentuieren und bietet eine schlankere und definiertere Silhouette.",
+    "other_techniques_title": "Welche anderen abdominoplastischen Techniken führt Dr. Pérez durch?",
+    "other_techniques_intro": "Da nicht alle Patienten die gleiche Art von Verfahren benötigen, wählt Dr. Pérez nach einer detaillierten Bewertung die am besten geeignete Operationstechnik aus, wobei immer die Sicherheit und das personalisierte ästhetische Ergebnis priorisiert werden.",
+    "mini_tummy_tuck_title": "Mini Abdominoplastik oder Mini Tummy Tuck",
+    "mini_tummy_tuck_desc": "Indiziert für Patienten mit mäßigem Hautüberschuss und Schläfrigkeit, die ausschließlich auf den Unterbauch beschränkt sind.",
+    "mini_tummy_tuck_point_1": "Erfordert einen viel kürzeren Schnitt als die herkömmliche Technik.",
+    "mini_tummy_tuck_point_2": "Nabelrepositionierung wird nicht durchgeführt, was die Erholungszeit reduziert.",
+    "mini_tummy_tuck_point_3": "Ideal für dünne Menschen mit einer kleinen \"Rolle\" im unteren Bauch, die mit Diät und Bewegung schwer zu beseitigen ist.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr Abdominoplastik Fälle ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Abdominoplastik in Bogotá | Tummy Tuck | Dr. Andrés Pérez",
+    "meta_description": "Holen Sie sich einen flachen und definierten Bauch mit Abdominoplastik. Entfernen Sie überschüssige Haut und Fett. Natürliche und sichere Ergebnisse.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Die Intervention wird unter Vollnarkose durchgeführt und dauert ca. 3 Stunden."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "Es ist normal, während der ersten postoperativen Woche eine moderate Entzündung zu erleben. Während dieser Zeit kann der Bauch geschwollener erscheinen, als wenn die Entzündung nachlässt."
+      },
+      "q3": {
+        "question": "Postoperative Empfehlungen",
+        "answer": "• Pflegen Sie eine angemessene Hygiene nach den Anweisungen von Dr. Pérez während der ersten Tage, um die Entzündungsdrainage zu erleichtern.<br />• Vermeiden Sie es, in den ersten Wochen Gewicht zu heben. <br /> Verwenden Sie den permanenten Gürtel für die empfohlene Zeit, sowohl Tag als auch Nacht."
+      }
+    }
+  },
+  "elevacion_cola_cejas": {
+    "title": "Augenbrauen Tail Lift",
+    "subtitle": "Wiederherstellung der natürlichen und attraktiven Form des oberen Gesichtsrahmens",
+    "description_p1": "Genau wie andere Bereiche des Gesichts erleiden auch die Augenbrauen einen progressiven Abstieg als Teil des natürlichen Alterungsprozesses. Diese Veränderung verändert ihre ursprüngliche Position und beeinflusst den Gesichtsausdruck erheblich.",
+    "description_p2": "Bei Frauen ist eine der auffälligsten Transformationen der Verlust der länglichen Krümmung, die dem Gesicht Weiblichkeit und Jugend verleiht. Im Laufe der Zeit neigen Augenbrauen dazu, horizontaler zu werden und sich in schweren Fällen sogar nach unten zu neigen, was zu einem müden oder traurigen Aussehen führt.",
+    "vision_title": "Dr. Pérez Ästhetische Vision",
+    "vision_p1": "Dr. Pérez ist der Ansicht, dass die Position und Form der Augenbrauen Schlüsselelemente bei jedem Gesichtsverjüngungsverfahren sind. Im Laufe seiner Karriere hat er die Merkmale, die Augenbrauen visuell attraktiv machen, sorgfältig untersucht und dieses Wissen in seine chirurgischen Techniken integriert, um raffinierte und natürliche Ergebnisse zu erzielen.",
+    "vision_p2": "Im Gegensatz zu herkömmlichen Techniken, die die Augenbrauen im Allgemeinen heben - insbesondere solche, die Suspensionen aus der Mitte der Stirn ausführen - vermeidet Dr. Pérez Ansätze, die einen künstlichen Ausdruck oder einen permanenten Überraschungsblick erzeugen können.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_subtitle": "Eine subtile Technik für einen harmonischeren und verjüngten Look",
+    "technique_desc": "Dr. Pérez ist der Ansicht, dass das selektive Anheben des Augenbrauenschwanzes eine der effektivsten und ästhetisch ansprechendsten Interventionen zur Verbesserung des Gesichtsausdrucks ist. Im Gegensatz zu Techniken, die die gesamte Augenbraue heben, liegt sein Fokus darauf, nur den äußeren Teil neu zu positionieren, die Natürlichkeit des Gesichts zu bewahren und künstliche oder übertriebene Ausdrücke zu vermeiden.",
+    "benefits_title": "Vorteile von Eyebrow Tail Lift:",
+    "benefit_1": "Wiederherstellt die natürliche und harmonische Form der Augenbraue und positioniert den Schwanz etwas höher als den Kopf, was den Blick weich macht und stilisiert.",
+    "benefit_2": "Reduziert überschüssige Haut auf den oberen Augenlidern und bietet ein ausgeruhteres und jugendlicheres Aussehen.",
+    "benefit_3": "Bemerkenswert und nachhaltig verbessert Ausdruckslinien im seitlichen Augenbereich, bekannt als \"Krähenfüße\".",
+    "custom_techniques_title": "Maßgeschneiderte Techniken für jeden Fall",
+    "custom_techniques_intro": "Dr. Pérez verwendet chirurgische Varianten zum Anheben des Augenbrauenschwanzes und wählt die am besten geeignete nach Anatomie und Erwartungen des Patienten aus. Eine der am häufigsten verwendeten ist:",
+    "short_temporal_title": "Short Temporal<br />Lift",
+    "short_temporal_desc": "Diese Technik wird durch einen kleinen Schnitt innerhalb der Kopfhaut in der Tempelregion durchgeführt, so dass die Narbe vollständig verborgen wird. Durch diese Öffnung wird eine sorgfältige Ablösung der Gewebe um die Augenbrauen durchgeführt, gefolgt von ihrem Anheben und Fixieren mit hochpräzisen chirurgischen Nähten.",
+    "short_temporal_point_1": "Unsichtbare Narbe, da sie vollständig im Haar verbleibt.",
+    "short_temporal_point_2": "Schnelle und minimal-invasive Erholung.",
+    "short_temporal_point_3": "Natürliches und harmonisches Ergebnis, ohne den Gesichtsausdruck zu verändern.",
+    "extended_temporal_title": "Erweiterte Temporal<br />Lift",
+    "extended_temporal_desc": "Der Eingriff erfolgt durch einen diskret im Haaransatz befindlichen Schnitt knapp über den Koteletten. Diese strategische Lage ermöglicht es, die Narbe nach der Genesung vollständig und ohne sichtbare Beweise zu verbergen.",
+    "extended_temporal_point_1": "Präzise Resektion überschüssiger Haut im lateralen Augenbereich, insbesondere Verbesserung der Expressionslinien oder Krähenfüße.",
+    "extended_temporal_point_2": "Natürliches Heben des Orbicularis-Muskels (um die Augenlider) und Augenbrauen, um ein offeneres, harmonischeres und jugendlicheres Aussehen zu erreichen.",
+    "extended_temporal_point_3": "Verbessert gleichzeitig die Kontur des oberen Drittels des Gesichts.",
+    "extended_temporal_point_4": "Technik kombiniert mit anderen Verfahren wie Facelift oder Blepharoplastik.",
+    "extended_temporal_point_5": "Schnelle Genesung und ohne künstliche Veränderungen im Gesichtsausdruck.",
+    "candidates_title": "Kandidaten für Eyebrow Tail Lift",
+    "candidate_1": "Patienten mit Abstieg und Verlust der normalen Form und Position der Augenbrauen.",
+    "candidate_2": "Patienten, die sich auf Blepharoplastik beraten, für die Dr. Pérez gleichzeitiges Augenbrauen-Schwanzheben empfiehlt, um eine bessere Definition der oberen Augenlider zu erreichen.",
+    "candidate_3": "Patienten mit ausgeprägten Expressionslinien im Bereich der Krähenfüße.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Siehe mehr Eyebrow Lift Cases",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Augenbrauen-Schwanzlift in Bogotá | Brow Lift | Dr. Andrés Pérez",
+    "meta_description": "Verjüngen Sie Ihren Blick mit dem Augenbrauen-Schwanzlift. Minimal invasives Verfahren für einen frischeren und jugendlicheren Ausdruck.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Das Augenbrauen-Schwanzlift-Verfahren wird normalerweise gleichzeitig mit der Blepharoplastik durchgeführt, weshalb seine Anästhesie lokal mit Sedierung ist."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "Es ist normal, eine leichte Entzündung mit dem Tempelbereich zu haben. Blutergüsse treten sehr selten auf, in einigen Fällen jedoch aufgrund von Entzündungen können die Augenbereiche etwas höher als normal gesehen werden, was in wenigen Tagen vollständig verschwindet."
+      },
+      "q3": {
+        "question": "Postoperative Empfehlungen",
+        "answer": "Es wird empfohlen, eine halbsitzende Position bei 45 Grad beizubehalten, um eine bessere Entwässerung der Entzündung und Heilung der operierten Stelle zu erleichtern, und eine Kompresse anzuwenden, um zu verhindern, dass sich Schorf bildet und an den Haaren haftet."
+      },
+      "q4": {
+        "question": "Kann das Verfahren durchgeführt werden, wenn Botox zuvor angewendet wurde?",
+        "answer": "Ja, es kann durchgeführt werden, und selbst wenn Sie zuvor Botox angewendet haben, sind die Muskeln entspannter und daher einfacher zu arbeiten."
+      }
+    }
+  },
+  "galeria": {
+    "title": "Galeriekategorien",
+    "subtitle": "Entdecken Sie unsere Ergebnisse",
+    "facial_procedures": "Gesichtsbehandlungen",
+    "body_procedures": "Körperverfahren",
+    "testimonials": "Testimonials",
+    "meta_title": "Ergebnisse Galerie | Dr. Andrés Pérez",
+    "meta_description": "Sehen Sie vor und nach den Ergebnissen unserer Verfahren. Gesichts- und Körperplastische Chirurgie in Bogotá."
+  },
+  "explantacion_mamaria": {
+    "title": "Brustexplantation",
+    "subtitle": "Entfernung von Brustimplantaten mit oder ohne Geweberekonstruktion",
+    "intro_p1": "Immer mehr Frauen auf der ganzen Welt erwägen die Brustexplantation als Alternative zur Wiederherstellung des körperlichen, emotionalen und ästhetischen Wohlbefindens, sei es aus persönlichen, medizinischen Gründen oder einfach weil sie das Gefühl haben, dass ihre Implantate nicht mehr Teil ihrer Identität sind.",
+    "intro_p2": "Dr. Pérez verfügt über umfangreiche Erfahrung in der Brustimplantatentfernungschirurgie und bietet einen individuellen Ansatz, der die Sicherheit, Ästhetik und Erwartungen jedes Patienten priorisiert.",
+    "when_to_consider_title": "Wann sollte man eine Brustexplantation in Betracht ziehen?",
+    "when_to_consider_intro": "Es gibt mehrere Gründe, warum eine Patientin ihre Brustimplantate entfernen kann:",
+    "reason_1": "Veränderungen der ästhetischen Prioritäten oder des Lebensstils",
+    "reason_2": "Komplikationen wie Kapselkontraktur, Bruch oder Implantatverschiebung",
+    "reason_3": "Symptome im Zusammenhang mit ASIA-Syndrom oder körperliche Beschwerden im Zusammenhang mit Implantaten",
+    "reason_4": "Unbehagen oder Schweregefühl in der Brust",
+    "reason_5": "Wunsch, ein natürlicheres Körperbild wiederherzustellen",
+    "types_title": "Arten der Explantation durchgeführt von Dr. Pérez",
+    "types_intro": "Je nach Fall kann sich Dr. Pérez für verschiedene chirurgische Techniken entscheiden:",
+    "simple_explantation_title": "Einfache Explantation",
+    "simple_explantation_desc": "Entfernung von Brustimplantaten durch den gleichen Schnitt, wo sie platziert wurden. Es wird angezeigt, wenn es keine Kapselkontraktur oder umgebende Gewebeveränderungen gibt.",
+    "capsulectomy_title": "Explantation mit partieller oder totaler Kapselktomie",
+    "capsulectomy_desc": "Bei Patienten, die eine Kapselkontraktur oder andere Symptome aufweisen, wird die vollständige oder teilweise Entfernung der Kapsel, die sich um das Implantat herum gebildet hat, zusätzlich zur Extraktion der Prothese durchgeführt.",
+    "pexia_title": "Explantation mit Pexy (Brustlift)",
+    "pexia_desc": "Wenn das Brustgewebe an Festigkeit verloren hat oder ein signifikantes Abhängen aufweist, wird gleichzeitig eine Pexy durchgeführt, um die Brust ästhetisch und harmonisch zu heben und neu zu definieren.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_point_1": "• Jede Intervention wird sorgfältig in Absprache unter Berücksichtigung der Brustanatomie, der Restgewebemenge und der Patientenziele geplant.",
+    "technique_point_2": "• Im Falle einer Kapselkontraktur oder eines vermuteten Bruchs wird eine vollständige en-bloc-Kapsektomie durchgeführt, wobei das Implantat und die Kapsel in einem einzigen Stück entfernt werden.",
+    "technique_point_3": "• Bei Bedarf werden natürliche Brustrekonstruktionstechniken mit dem eigenen Brustgewebe des Patienten kombiniert, um eine angenehme und proportionale Form zu erreichen.",
+    "technique_point_4": "• Narben werden nach ästhetischen Kriterien entworfen, um kaum sichtbar und leicht zu verbergen zu sein.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Weitere Fälle von Brustexplantation ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Brustexplantation in Bogotá | Implantatentfernung | Dr. Andrés Pérez",
+    "meta_description": "Sichere Operation zur Entfernung von Brustimplantaten (Explantation). Wiederherstellen Sie Ihr Wohlbefinden und Ihre natürliche Ästhetik mit Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie und Dauer des Verfahrens",
+        "answer": "Brustexplantation wird unter Vollnarkose durchgeführt.<br />Die Dauer der Operation hängt von der Art des Verfahrens ab und reicht von 1,5 bis 3 Stunden."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "• Entzündung und Empfindlichkeit: Es ist normal, in den ersten Tagen Schwellungen und ein Druckgefühl zu erleben. <br /> Ruhe und postoperative Pflege: Relative Ruhe und dauerhafte Verwendung des postoperativen BH werden empfohlen, um das Gewebe zu unterstützen. <br />• Chirurgische Abflüsse: In einigen Fällen dienen Abflüsse für 2 bis 5 Tage, um Flüssigkeitsansammlung zu vermeiden. <br />• Behinderung: Die meisten Patienten können leichte Aktivitäten nach dem 4. oder 5. Tag wieder aufnehmen. <br /> Endergebnis: Die Brustform stabilisiert sich allmählich und erreicht ihr endgültiges Aussehen zwischen 4 und 6 Wochen nach der Operation."
+      },
+      "q3": {
+        "question": "Werden meine Brüste zu der Form zurückkehren, die sie vor der Augmentation hatten?",
+        "answer": "Nicht genau. Die endgültige Form hängt vom natürlichen Volumen des Brustgewebes, der Hautelastizität und den getragenen Zeitimplantaten ab. Dr. Pérez erklärt deutlich mögliche Ergebnisse während der Konsultation."
+      },
+      "q4": {
+        "question": "Ist ein Lift immer notwendig?",
+        "answer": "Nein. In einigen Fällen, wenn es einen guten Hautton und ein ausreichendes Volumen gibt, passt sich das Gewebe natürlich an, ohne dass Pexy erforderlich ist. Wenn jedoch ein ausgeprägtes Herunterhängen auftritt, wird empfohlen, den Lift im selben chirurgischen Akt durchzuführen, um ein ästhetischeres Ergebnis zu erzielen."
+      },
+      "q5": {
+        "question": "Was passiert mit der Narbe?",
+        "answer": "Die Narben variieren je nach verwendeter Technik. Dr. Pérez verwendet Verschlussmethoden und strategische Lage, so dass sie so wenig wie möglich sichtbar sind. Bei guter Pflege neigen diese Narben dazu, im Laufe der Zeit zu verblassen."
+      },
+      "q6": {
+        "question": "Kann ich in Zukunft neue Implantate bekommen?",
+        "answer": "Ja. Wenn der Patient später wünscht, ist es möglich, einen Implantatersatz durchzuführen und die Technik an die neuen Bedingungen des Brustgewebes anzupassen."
+      }
+    }
+  },
+  "liposuccion": {
+    "title": "Fettabsaugung",
+    "subtitle": "Körperfettskulptur",
+    "description": "Die Körperliposkulptur hat sich als eines der beliebtesten und gefragtesten chirurgischen Verfahren weltweit etabliert, sowohl bei Frauen als auch bei Männern. Im Laufe des Lebens ist es üblich, Fettansammlungen in verschiedenen Bereichen des Körpers zu entwickeln, beeinflusst durch Faktoren wie:",
+    "factor_1": "Gewichtsänderungen",
+    "factor_2": "Schwangerschaften",
+    "factor_3": "Alterung",
+    "factor_4": "Sitzender Lebensstil",
+    "intro_conclusion": "Viele Patienten, die Dr. Pérez konsultieren, haben bereits nicht-chirurgische Lösungen wie Diäten, Bewegung oder ästhetische Behandlungen ausprobiert, ohne eine nennenswerte Verbesserung ihrer Körperkontur zu erzielen. Hier bietet die Fettabsaugung eine definitive und effektive Lösung.",
+    "types_title": "Arten der Fettabsaugung verwendet von Dr. Pérez",
+    "types_intro": "Derzeit gibt es verschiedene Technologien, die die Fettextraktion erleichtern und die Verfahrensergebnisse optimieren. Zu den prominentesten gehören:",
+    "type_1_title": "Traditionelle tumeszierende Fettabsaugung",
+    "type_1_desc": "Es ist die am häufigsten verwendete Technik. Es besteht darin, eine Lösung mit Lokalanästhetika, Adrenalin und Salzserum in die Zielgebiete zu infiltrieren. Dies ermöglicht das Anschwellen des Gewebes, erleichtert die Fettextraktion und minimiert Blutungen.",
+    "video_1_title": "Traditionelle Fettabsaugung",
+    "type_2_title": "VASER-Technik",
+    "type_2_desc": "Verwendet Ultraschall, um Fett abzubauen und in einen flüssigen Zustand umzuwandeln, bevor es extrahiert wird. Diese Technologie ist besonders nützlich für Patienten, die vorherige Fettabsaugungen durchlaufen haben und mehr Fasergewebe präsentieren.",
+    "video_2_title": "Vasenlipolyse",
+    "type_3_title": "Lasertechnik",
+    "type_3_desc": "Ähnlich wie bei der VASER-Technik, verwendet aber Laserenergie anstelle von Ultraschall, um Fett zu verflüssigen und in einigen Bereichen bessere Ergebnisse in Bezug auf die Retraktion der Haut zu erzielen.",
+    "technique_title": "Dr. Pérez Personalisierte Technik",
+    "technique_desc": "Dr. Andrés Pérez verwendet fortschrittliche Fettabsaugungstechniken, die auf der persönlichen Planung des Patienten und seiner Erwartungen basieren. Unter den technischen Zielen sticht folgendes hervor:",
+    "technique_point_1": "• Effektive Präzision durch Begrenzung von Fett in 3 oder mehr Ebenen, so dass eine präzisere und harmonische Formgebung.",
+    "technique_point_2": "• Überlegene Technologie und einzigartige Wartung, die spezifische Eigenschaften der Laser-Liposuktion und Ultraschall-Mischung kombiniert, die eine Änderung der Sicherheitsverfahren ermöglicht.",
+    "technique_point_3": "• Vorsicht mit der Haut, hochpräzise Verfahren, die sich auf physikalische Prinzipien konzentrieren, die für die Sicherheit der effektivsten natürlichen Gesichtskontur im Vergleich zu funktionellen Großserien notwendig sind.",
+    "hd_title": "Hochauflösende Fettabsaugung (HD)",
+    "hd_desc_1": "Diese fortschrittliche Technik zielt darauf ab, die Muskulatur hervorzuheben und bestimmte Körperbereiche zu definieren, indem die Wirkung einer Hybrid-Liposuktion mit Übung verwendet wird. Die Muskeldefinition ist signifikant verbessert, insbesondere im Abdomen.",
+    "hd_desc_2": "Dr. Pérez verwendet diese Technik bei einem hohen Prozentsatz seiner Patienten und erzielt dynamische, ästhetische und hochfunktionelle Ergebnisse.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Mehr anzeigen Liposculpture Cases",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Fettabsaugung in Bogotá | Fettabsaugung | Dr. Andrés Pérez",
+    "meta_description": "Formen Sie Ihren Körper mit Fettabsaugung. Beseitigen Sie lokalisiertes Fett und definieren Sie Ihre Silhouette. VASER und Lasertechniken verfügbar.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie und Dauer",
+        "answer": "Die Fettabsaugung kann unter Vollnarkose durchgeführt werden, und ihre übliche Dauer beträgt 2 bis 3 Stunden, abhängig von der Anzahl der behandelten Bereiche und in Kombination mit anderen Verfahren wie Abdominoplastik oder Fettübertragung."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "Es ist wichtig, dass Sie in den ersten Wochen gesunde körperliche Aktivitäten beibehalten und jede Art von anstrengenden Übungen vermeiden. Eine frühzeitige Entzündungsreduktion ab dem ersten postoperativen Tag ist von grundlegender Bedeutung, um bessere Ergebnisse zu erzielen."
+      },
+      "q3": {
+        "question": "Postoperative Bedürfnisse?",
+        "answer": "Es ist wichtig, einfache Maßnahmen zu verwenden, die von Dr. Pérez in 3 bis 4 kombinierte Techniken eingeteilt werden:<br />Um Entzündungen zu reduzieren. Geräte basierend auf individueller Zuordnung. Patienten können während zusätzlich empfohlen werden, um Begriff zu bestimmen, zwischen dem Weg zu folgen. <br />Grundsätzlich kontinuierlich verwenden, um zu passen, wenn mindestens für 6 Wochen, um Entzündung zu kontrollieren und die Figur zu beschleunigen und die Ergebnisse zu optimieren."
+      },
+      "q4": {
+        "question": "Werden die Ergebnisse im Laufe der Zeit aufrechterhalten?",
+        "answer": "Ja, solange der Patient ein Körpergewicht und eine gesunde Routine beibehält. Fettabsaugung beseitigt richtig wie:<br />• Ausgewogene Diät<br />• Regelmäßige körperliche Aktivität<br />• Stabiles Gewicht<br />Ohne diese Gewohnheiten ist es möglich, dass sich Fettdepots im Laufe der Zeit ansammeln."
+      }
+    }
+  },
+  "mamoplastia_reduccion": {
+    "title": "Brustverkleinerung:",
+    "subtitle": "Große und schlaffe Brüste: ein Zustand, der die Lebensqualität beeinflusst",
+    "description_p1": "Für viele Frauen stellt eine große und schlaffe Brust (Brustptose) nicht nur ein ästhetisches Problem dar, sondern auch ein Problem, das ihre Lebensqualität erheblich beeinträchtigt. Dieser Zustand kann körperliche Aktivitäten erschweren, die Verwendung bestimmter Kleidungsstücke einschränken und Beschwerden im täglichen Leben verursachen.",
+    "description_p2": "Zusätzlich zu funktionellen Beschwerden kann übermäßiges Büstegewicht eine Reihe von Gesundheitsproblemen verursachen, darunter:",
+    "problem_1": "Chronische Rücken-, Nacken- und Kopfschmerzen.",
+    "problem_2": "• Progressive spinale Abweichungen.",
+    "problem_3": "• Hautreizungen und Infektionen unter den Brüsten, aufgrund von Reibung und konstanter Feuchtigkeit.",
+    "description_p3": "Angesichts dieser Situation betrachten viele Patienten medizinische oder chirurgische Verfahren, die es ihnen ermöglichen, Komfort, Mobilität und Wohlbefinden wiederherzustellen.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_intro": "Es gibt verschiedene chirurgische Techniken, um eine Brustverkleinerung durchzuführen, und ihre Wahl hängt von mehreren individuellen Faktoren ab, die Dr. Pérez bei jedem Patienten sorgfältig bewertet. Zu diesen Faktoren gehören Brustgröße und -form, Hautqualität, Grad des Abhängens (Ptose) und ästhetische Erwartungen des Patienten. Im Allgemeinen werden diese Techniken nach der Art der Einschnitte klassifiziert, die verwendet werden, um sie durchzuführen.",
+    "technique_subtitle": "Vertikaltechnik: die am häufigsten verwendete von Dr. Pérez",
+    "technique_desc": "Bietet wichtige ästhetische und funktionale Vorteile:",
+    "vertical_tech_title": "Diskrete und minimalinvasive Inzision:",
+    "vertical_tech_desc": "Die Technik wird durch einen vertikalen Schnitt durchgeführt, der sich vom Boden der Areola bis zur submammären Falte erstreckt. Dieser Schnitt wird so kurz wie möglich gehalten und heilt im Laufe der Zeit meist sehr gut ab. Nur bei extrem großen Brüsten kann es notwendig sein, einen kurzen horizontalen Einschnitt in die inframammäre Nut hinzuzufügen, um ein besseres Ergebnis zu erzielen.",
+    "aesthetic_results_title": "Überragende ästhetische Ergebnisse:",
+    "aesthetic_results_desc": "Diese Technik ermöglicht die Umgestaltung des Brustgewebes und erreicht eine natürliche, harmonische Form mit guter Projektion. Im Gegensatz zu anderen Techniken, die ein flacheres Ergebnis oder ohne definierte Kontur hinterlassen können, begünstigt die vertikale Technik ein festes und jugendliches Ergebnis.",
+    "candidates_title": "Wer sind Kandidaten für eine Brustverkleinerung?",
+    "candidates_intro_1": "Brustverkleinerung ist für Frauen angezeigt, die körperliche Beschwerden oder ästhetische Beschwerden aufgrund übermäßiger Brustgröße aufweisen. Dieses Verfahren soll nicht nur das Auftreten von Büsten verbessern, sondern auch die damit verbundenen Symptome lindern und die Lebensqualität verbessern.",
+    "candidates_intro_2": "Ideale Kandidaten sind Patienten, die eines oder mehrere der folgenden Anzeichen oder Symptome aufweisen:",
+    "candidate_1": "• Große und schlaffe Brüste, unverhältnismäßig im Verhältnis zum Rest des Körpers.",
+    "candidate_2": "• Chronische Nacken-, Schulter- oder Rückenschmerzen, die durch übermäßiges Büstegewicht verursacht werden.",
+    "candidate_3": "• Häufige Kopfschmerzen im Zusammenhang mit Muskelverspannungen, die durch Brustbelastung erzeugt werden.",
+    "candidate_4": "• Einschränkungen für körperliche oder sportliche Aktivitäten aufgrund von Beschwerden oder Schmerzen.",
+    "candidate_5": "• Reizungen, Hautausschläge oder Infektionen auf der Haut unter den Brüsten.",
+    "candidate_6": "• Schwierigkeiten, geeignete Kleidung oder BHs zu finden, die Unterstützung und Komfort bieten.",
+    "video_title": "Wer sind Kandidaten?",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Weitere Fälle von Brustverkleinerung ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Brustreduktion in Bogotá | Brustchirurgie | Dr. Andrés Pérez",
+    "meta_description": "Lindern Sie Rückenschmerzen und verbessern Sie Ihre Figur mit einer Brustverkleinerung. Sicheres und effektives Verfahren. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Die Brustverkleinerung wird unter Vollnarkose durchgeführt und das Verfahren dauert zwischen 2 und 3 Stunden."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "• Es ist normal, dass eine moderate Entzündung in den ersten 7 Tagen nach dem Eingriff auftritt. <br /> Die ständige Verwendung eines postoperativen BH ist grundlegend und soll Unterstützung und Komfort bieten und eine angemessene Erholung begünstigen. <br /> Es wird empfohlen, sportliche Aktivitäten und intensive körperliche Anstrengungen für mindestens die ersten 10 Tage zu vermeiden, immer nach personalisierten medizinischen Indikationen."
+      },
+      "q3": {
+        "question": "Können Brüste wieder an Größe zunehmen?",
+        "answer": "Nach einer Brustverkleinerung bleibt die Brustgröße in der Regel langfristig stabil. Es ist jedoch wichtig zu bedenken, dass Faktoren wie signifikante Gewichtszunahmen oder nachfolgende Schwangerschaften das Volumen und die Form der Brust verändern können."
+      },
+      "q4": {
+        "question": "Ist Nippelempfindlichkeit erhalten?",
+        "answer": "Die von Dr. Pérez verwendeten chirurgischen Techniken sind so konzipiert, dass die Nippelempfindlichkeit erhalten bleibt. Während des Verfahrens wird die Integrität der Nerven, die für die Brustempfindlichkeit verantwortlich sind, maximal respektiert, so dass das Risiko eines dauerhaften Verlustes gering ist."
+      },
+      "q5": {
+        "question": "Ist es möglich, nach einer Brustverkleinerung zu stillen?",
+        "answer": "Ja. In den meisten Fällen bleibt die Fähigkeit zum Stillen erhalten, da die angewandten Techniken laktiferöse Kanäle bewahren (diejenigen, die Milch von der Brustdrüse zur Brustwarze transportieren). Jeder Fall ist jedoch einzigartig und wird während der Konsultation individuell bewertet."
+      }
+    }
+  },
+  "pexia": {
+    "title": "Brust Pexy:",
+    "subtitle": "Brust Lift und Firming",
+    "description_p1": "Im Laufe der Zeit können Faktoren wie Schwangerschaft, Stillen, Gewichtsänderungen und Schwerkraft dazu führen, dass Brüste ihre Festigkeit verlieren und absteigen. Brust Pexy, oder Bruststraffung, ist der chirurgische Eingriff, der entwickelt wurde, um dieses Herunterhängen (Ptosis) zu korrigieren und Brustgewebe in eine höhere und ästhetischere Position zu verlagern.",
+    "description_p2": "Dieses Verfahren verbessert nicht nur die Höhe der Büste, sondern ermöglicht auch die Umgestaltung ihrer Kontur und die Rückkehr zu einem jugendlicheren und festeren Aussehen.",
+    "when_to_consider_title": "Wann eine Brust Pexy zu betrachten?",
+    "when_to_consider_intro": "Brust Pexy ist für Frauen indiziert, die präsentieren:",
+    "candidate_1": "Abhängende oder schlaffe Brüste, bei denen sich die Brustwarze unterhalb der inframammären Falte befindet.",
+    "candidate_2": "Verlust von Volumen und Festigkeit, was zu einem Auftreten von \"leeren\" Brüsten im oberen Teil führt.",
+    "candidate_3": "Gedehnte Haut und vergrößerte Areolas aufgrund des Brustgewebegewichts.",
+    "candidate_4": "Brustasymmetrie, bei der eine Brust niedriger ist als die andere.",
+    "types_title": "Arten von Brust Pexy",
+    "types_intro": "Abhängig von den Bedürfnissen jedes Patienten kann Dr. Pérez verschiedene Arten von Pexy durchführen:",
+    "pexia_with_implants_title": "Pexy mit Implantaten",
+    "pexia_with_implants_desc": "Ideal für Patienten, die zusätzlich zum Anheben der Büste ihre Größe erhöhen oder verlorenes Volumen wiederherstellen möchten.",
+    "pexia_without_implants_title": "Pexy ohne Implantate",
+    "pexia_without_implants_desc": "Verwendet das Brustgewebe selbst, um die Brust umzugestalten und anzuheben, wodurch ein natürliches Ergebnis ohne Prothesen erzielt wird.",
+    "technique_title": "Details der Dr. Pérez Technik",
+    "technique_intro": "Dr. Pérez verwendet fortschrittliche Techniken, die Narben minimieren und dauerhafte Ergebnisse gewährleisten. Einschnitte werden sorgfältig nach dem Grad des Abhängens geplant:",
+    "technique_point_1": "• Periareolar: Um die Areola, für mildes Absacken.",
+    "technique_point_2": "• Vertikal: Um die Areola und vertikal nach unten, für mäßiges Durchhängen.",
+    "technique_point_3": "• Invertiertes T: Für starkes Absacken oder wenn eine signifikante Hautentfernung erforderlich ist.",
+    "results_title": "Unsere hervorragenden Ergebnisse",
+    "view_more_cases": "Weitere Fälle von Breast Pexy ansehen",
+    "faq_title": "Häufig gestellte Fragen",
+    "meta_title": "Brust Pexy in Bogotá | Brustlift | Dr. Andrés Pérez",
+    "meta_description": "Stellen Sie die Festigkeit und Position Ihrer Brüste mit einer Brust Pexy wieder her. Sicheres Verfahren mit oder ohne Implantate. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "Anästhesie",
+        "answer": "Brust Pexy wird unter Vollnarkose durchgeführt und dauert etwa 2 bis 3 Stunden."
+      },
+      "q2": {
+        "question": "Was ist nach der Operation zu erwarten?",
+        "answer": "• Es ist normal, Entzündungen und Empfindlichkeit während der ersten Tage zu erleben. <br /> Ein postoperativer BH muss Tag und Nacht während des ersten Monats verwendet werden. <br /> Die meisten Patienten können ihre täglichen Aktivitäten (ohne körperliche Anstrengung) nach 5 bis 7 Tagen wieder aufnehmen."
+      },
+      "q3": {
+        "question": "Sind Narben sichtbar?",
+        "answer": "Narben sind ein unvermeidlicher Teil der Operation, aber Dr. Pérez verwendet intradermale Nahttechniken, so dass sie so fein und diskret wie möglich sind. Im Laufe der Zeit neigen sie dazu, deutlich zu verblassen."
+      },
+      "q4": {
+        "question": "Beeinflusst es das zukünftige Stillen?",
+        "answer": "In den meisten Fällen bleibt die Stillfähigkeit erhalten, da die Laktifergänge erhalten bleiben. Dies kann jedoch je nach verwendeter Technik variieren."
+      }
+    }
+  },
+  "acido_hialuronico": {
+    "title": "Hyaluronsäure",
+    "intro_p1": "Hyaluronsäure ist eine der am weitesten verbreiteten und sichersten Behandlungen in der modernen ästhetischen Medizin. Seine Fähigkeit,",
+    "intro_highlight": "Hydrat, Füllung und Verjüngung",
+    "intro_p2": "macht es zu einem hochwirksamen Werkzeug zur Wiederherstellung der Gesichtsharmonie ohne Operation.",
+    "intro_p3": "Es ist eine Substanz, die natürlich im menschlichen Körper vor allem in der Haut vorkommt, deren Hauptfunktion darin besteht, Wasser zu speichern, um die Haut hydratisiert, fest und voluminös zu halten. Im Laufe der Zeit nimmt seine Produktion ab, was zu Falten, Elastizitätsverlust und Absacken führt.",
+    "what_is_title": "Was ist Hyaluronsäure und wie wirkt sie?",
+    "what_is_desc": "Die Hyaluronsäure, die in der Ästhetik verwendet wird, ist eine biokompatible und resorbierbare Form, die sich auf natürliche Weise in Gewebe integrieren kann, ohne Nebenwirkungen zu verursachen.",
+    "mechanism_title": "Wirkungsmechanismus:",
+    "mechanism_desc": "Im Gegensatz zu Botox, das die Muskeln entspannt, wirkt Hyaluronsäure als Hautfüller, was bedeutet, dass es Linien, Falten und Furchen durch direkte Injektion in die Haut füllt. Es wird auch verwendet, um verlorene Gesichtsvolumina wiederherzustellen oder bestimmte Bereiche wie Lippen oder Wangenknochen zu verbessern.",
+    "types_title": "Arten von Hyaluronsäure und ihre Verwendung",
+    "types_intro": "Es gibt verschiedene Formulierungen von Hyaluronsäure, die in Dichte und Viskosität variieren. Dadurch kann Dr. Pérez je nach zu behandelndem Bereich den am besten geeigneten Typ auswählen.",
+    "type_low_title": "Hyaluronsäure niedriger Dichte:",
+    "type_low_desc": "Ideal für feine Linien und Lippenkontur.",
+    "type_medium_title": "Mitteldichte Hyaluronsäure:",
+    "type_medium_desc": "für Nasolabialfalten, Marionettenlinien und dunkle Kreise verwendet.",
+    "type_high_title": "Hyaluronsäure hoher Dichte:",
+    "type_high_desc": "Volumen in Wangen, Wangenknochen, Kinn oder Kieferlinie zu erholen.",
+    "zones_title": "In welchen Zonen wird sie angewendet?",
+    "zones_intro": "Die häufigsten Anwendungen von Hyaluronsäure sind:",
+    "zone_nasolabial": "Nasolabialfalten",
+    "zone_nasolabial_desc": "(Linien zwischen Nase und Mund)",
+    "zone_marionette": "Marionettenlinien",
+    "zone_marionette_desc": "(von den Mundwinkeln bis zum Kinn)",
+    "zone_lips": "Lippen",
+    "zone_lips_desc": "(Volumenzunahme, Konturdefinition, Hydratation)",
+    "zone_dark_circles": "Dunkle Kreise",
+    "zone_dark_circles_desc": "(Verbesserung der Hohlheit und Pigmentierung)",
+    "zone_cheekbones": "Knochen und Wangen",
+    "zone_cheekbones_desc": "(Volumen und Definition)",
+    "zone_chin": "Chin und jawline",
+    "zone_chin_desc": "(Gesichtsprofilharmonisierung)",
+    "zone_rhinomodeling": "Nicht-chirurgische Rhinomodellierung",
+    "zone_rhinomodeling_desc": "(Verbesserung der Nasenform ohne Operation)",
+    "zone_perioral": "Periorallinien",
+    "zone_perioral_desc": "(Strichcodezeilen)",
+    "technique_title": "Dr. Pérez Anwendungstechnik",
+    "technique_intro": "Dr. Pérez führt eine umfassende Gesichtsanalyse durch, um den besten Behandlungsplan nach den Bedürfnissen jedes Patienten zu definieren. Sein Ansatz basiert auf subtilen, harmonischen und natürlichen Ergebnissen und bewahrt den Gesichtsausdruck.",
+    "technique_features_title": "Merkmale seiner Technik:",
+    "technique_feature_1": "Verwendet hochwertige und international renommierte Produkte",
+    "technique_feature_2": "Wendet topische Lokalanästhesie für mehr Komfort an",
+    "technique_feature_3": "Verwendet Mikrokanülen oder feine Nadeln, abhängig vom zu behandelnden Bereich",
+    "technique_feature_4": "Planen Sie jede Sitzung individuell und konzentrieren Sie sich auf Gesichtssymmetrie und Natürlichkeit",
+    "duration_title": "Wie lange dauern die Effekte?",
+    "duration_intro": "Die Wirkung von Hyaluronsäure ist vorübergehend, aber verlängert und kann zwischen 8 und 18 Monaten dauern, abhängig von:",
+    "duration_factor_1": "Art des verwendeten Produkts",
+    "duration_factor_2": "Die behandelte Fläche",
+    "duration_factor_3": "Der Stoffwechsel des Patienten",
+    "duration_factor_4": "Gewohnheiten und Lebensstil (Sonneneinstrahlung, Rauchen, intensive Bewegung)",
+    "duration_conclusion": "Nach dieser Zeit wird das Produkt auf natürliche Weise resorbiert und die Behandlung kann ohne Probleme wiederholt werden.",
+    "side_effects_title": "Gibt es Nebenwirkungen?",
+    "side_effects_intro": "Nebenwirkungen sind minimal und vorübergehend, wie:",
+    "side_effect_1": "Leichte Rötung oder Schwellung an der Applikationsstelle",
+    "side_effect_2": "Zärtlichkeit oder kleine Prellungen, die in wenigen Tagen verschwinden",
+    "side_effects_conclusion": "In Expertenhand ist Hyaluronsäure eine sehr sichere und wirksame Behandlung.",
+    "meta_title": "Hyaluronsäure in Bogotá | Gesichtsfüller | Dr. Andrés Pérez",
+    "meta_description": "Nicht chirurgische Gesichtsverjüngung mit Hyaluronsäure. Faltenfüllung, Lippenvergrößerung und Rhinomodellierung. Sofortige Ergebnisse."
+  },
+  "testimonios_page": {
+    "title": "Testimonials",
+    "description": "Hören Sie sich die realen Erfahrungen unserer Patienten an und entdecken Sie, wie Dr. Pérez ihr Leben mit natürlichen und außergewöhnlichen Ergebnissen verändert hat.",
+    "procedures_title": "Verfahren",
+    "facial_procedures_title": "Gesichtsbehandlungen",
+    "real_testimonials_subtitle": "Echte Testimonials von Dr. Pérez Patienten",
+    "patient_verified": "Verifizierter Patient",
+    "watch_on_youtube": "Sehen Sie auf YouTube",
+    "testimonio_label": "Testimonium",
+    "categories": {
+      "rinoplastia": "Rhinoplastik",
+      "lipofilling": "Facial Lipofilling mit Stammzellen",
+      "lifting": "Hammock Facelift",
+      "blefaroplastia": "Blepharoplastik"
+    }
+  },
+  "videoteca": {
+    "header_tag": "Videobibliothek von Dr. Andrés Pérez Nieto",
+    "title_main": "Erfahren Sie mehr über plastische Chirurgie,",
+    "title_accent": "in einer Minute",
+    "subtitle": "Die Videos Dr. Andrés veröffentlicht auf Instagram, organisiert nach Verfahren. Tippen Sie auf eine Karte, um das Video anzusehen, ohne die Seite zu verlassen.",
+    "view_on_instagram": "Sehen Sie auf Instagram",
+    "load_video": "Instagram Video laden",
+    "close_video": "Schlussvideo",
+    "placeholder_note": "(In der Demo ist die ID ein Platzhalter; mit der echten Rollen-ID wird das Video hier abgespielt)",
+    "transcription_note": "In der endgültigen Version geht hier die Videotranskription: echter Text, den Google und KI-Suchmaschinen lesen und zitieren können, im Gegensatz zum eingebetteten Video.",
+    "know_more_procedure": "Erfahren Sie mehr über",
+    "book_appointment": "Planen Sie Ihre Beratung mit Dr. Andrés",
+    "categories": {
+      "all": "alle",
+      "lifting": "Facelift",
+      "explantacion": "Brustexplantat",
+      "parpados": "Augenlidchirurgie",
+      "rinoplastia": "Rhinoplastik",
+      "celulas": "Stammzellen",
+      "consejos": "Ratschläge von Dr."
+    }
+  }
+}

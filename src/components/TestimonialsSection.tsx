@@ -29,7 +29,16 @@ interface VideoTestimonial {
 const TestimonialsSection = () => {
   const locale = useLocale();
   const t = useTranslations('testimonials_section');
-  const controlCopy = locale === 'fr'
+  const controlCopy = locale === 'de'
+    ? {
+        fullscreen: 'Vollbild',
+        close: 'Schließen',
+        restart: 'Neu starten',
+        unmute: 'Ton einschalten',
+        mute: 'Ton ausschalten',
+        videoUnsupported: 'Ihr Browser unterstützt das Videoelement nicht.',
+      }
+    : locale === 'fr'
     ? {
         fullscreen: 'Plein écran',
         close: 'Fermer',
@@ -98,6 +107,8 @@ const TestimonialsSection = () => {
     ? 'Lifting facial Hamaca'
     : locale === 'fr'
       ? 'Lifting facial Hamaca'
+    : locale === 'de'
+      ? 'Hamaca-Facelifting'
     : locale === 'en'
       ? 'Hammock Facelift'
       : 'Lifting Facial en Hamaca';

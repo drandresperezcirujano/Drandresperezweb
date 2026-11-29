@@ -9,7 +9,7 @@ import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
   const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
-  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' ? 'en' : 'es';
   const t = useTranslations('lipofilling_celulas_madre');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -157,7 +157,7 @@ export default function ClientContent() {
                   {t('title_part1')}
                 </h1>
                 <h2 className="font-prototype font-normal text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6" style={{ color: '#1d3c5d' }}>
-                  {t('title_part2')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
+                  {t('title_part2')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : locale === 'de' ? 'in Bogotá' : 'in Colombia'}
                 </h2>
                 <div className="w-48 md:w-60 h-1 mb-6 md:mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
 
@@ -165,11 +165,11 @@ export default function ClientContent() {
                 <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl mb-6 md:mb-8">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : locale === 'de' ? 'Über 30 Jahre Erfahrung | Mitglied der SCCP und ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
+                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : locale === 'de' ? '⚠️ Begrenzte OP-Termine' : '⚠️ Limited Surgical Slots'}
                   </span>
                 </div>
               </div>
@@ -213,7 +213,7 @@ export default function ClientContent() {
                 >
                   <source src="https://media.drandrespereznieto.com/images/videos/Lipofilling Subtitulado en inglés - Detalles de la técnica LIPOFILLING DE CÉLULAS MADRE.mp4" type="video/mp4" />
                   <source src="https://media.drandrespereznieto.com/images/videos/lipofillingdetallestecnicacelulasmadre.webm" type="video/webm" />
-                  {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
+                  {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'de' ? 'Ihr Browser unterstützt dieses Video nicht.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
                 </video>
 
                 <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -678,7 +678,7 @@ export default function ClientContent() {
               >
                 <source src="https://media.drandrespereznieto.com/images/videos/Lipofilling facial con células madre.mp4" type="video/mp4" />
                 <source src="https://media.drandrespereznieto.com/images/videos/video-lipofilling-facial-celulas-madre.webm" type="video/webm" />
-                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
+                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'de' ? 'Ihr Browser unterstützt dieses Video nicht.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
               </video>
 
               <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -688,7 +688,7 @@ export default function ClientContent() {
                       <path d="M8 5v14l11-7z" />
                     </svg>
                   </div>
-                  <div className="font-sansation font-normal text-white text-xs md:text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
+                  <div className="font-sansation font-normal text-white text-xs md:text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'de' ? 'Patientenstimme' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
                 </div>
               </div>
             </div>

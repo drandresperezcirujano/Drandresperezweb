@@ -32,24 +32,24 @@ const PROCEDURE_BY_ROUTE: Record<string, LoadingSilhouetteProcedure> = {
 };
 
 const PROCEDURE_NAMES: Record<LoadingSilhouetteProcedure, { es: string; en: string; 'pt-BR': string; fr: string; de: string }> = {
-  abdominoplastia: { es: 'Abdominoplastia', en: 'Abdominoplasty', 'pt-BR': 'Abdominoplastia', fr: 'Abdominoplastie' },
-  'bbl-elevacion-senos': { es: 'Pexia - Elevación de senos', en: 'Breast lift', 'pt-BR': 'Mastopexia (elevação das mamas)', fr: 'Lifting mammaire' },
-  blefaroplastia: { es: 'Blefaroplastia', en: 'Blepharoplasty', 'pt-BR': 'Blefaroplastia', fr: 'Blépharoplastie' },
-  'elevacion-cejas': { es: 'Elevación de cejas', en: 'Brow lift', 'pt-BR': 'Lifting de sobrancelhas', fr: 'Lifting des sourcils' },
-  'explantacion-mamaria': { es: 'Explantación mamaria', en: 'Breast implant removal', 'pt-BR': 'Explante de próteses mamárias', fr: 'Retrait des implants mammaires' },
-  'lifting-hamaca': { es: 'Lifting hamaca', en: 'Hammock facelift', 'pt-BR': 'Lifting facial Hamaca', fr: 'Lifting Hamaca' },
-  'lip-lift': { es: 'Lip lift', en: 'Lip lift', 'pt-BR': 'Lip lift', fr: 'Lip lift' },
-  lipofilling: { es: 'Lipofilling', en: 'Lipofilling', 'pt-BR': 'Lipofilling', fr: 'Lipofilling' },
-  lipoescultura: { es: 'Lipoescultura', en: 'Liposculpture', 'pt-BR': 'Lipoescultura', fr: 'Liposculpture' },
-  mentoplastia: { es: 'Mentoplastia', en: 'Mentoplasty', 'pt-BR': 'Mentoplastia', fr: 'Génioplastie' },
-  'mamoplastia-aumento': { es: 'Mamoplastia de aumento', en: 'Breast augmentation', 'pt-BR': 'Mamoplastia de aumento', fr: 'Augmentation mammaire' },
-  'mamoplastia-reduccion': { es: 'Mamoplastia de reducción', en: 'Breast reduction', 'pt-BR': 'Mamoplastia redutora', fr: 'Réduction mammaire' },
-  otoplastia: { es: 'Otoplastia', en: 'Otoplasty', 'pt-BR': 'Otoplastia', fr: 'Otoplastie' },
-  rinoplastia: { es: 'Rinoplastia', en: 'Rhinoplasty', 'pt-BR': 'Rinoplastia', fr: 'Rhinoplastie' },
+  abdominoplastia: { es: 'Abdominoplastia', en: 'Abdominoplasty', 'pt-BR': 'Abdominoplastia', fr: 'Abdominoplastie', de: 'Abdominoplastik' },
+  'bbl-elevacion-senos': { es: 'Pexia - Elevación de senos', en: 'Breast lift', 'pt-BR': 'Mastopexia (elevação das mamas)', fr: 'Lifting mammaire', de: 'Bruststraffung' },
+  blefaroplastia: { es: 'Blefaroplastia', en: 'Blepharoplasty', 'pt-BR': 'Blefaroplastia', fr: 'Blépharoplastie', de: 'Blepharoplastik' },
+  'elevacion-cejas': { es: 'Elevación de cejas', en: 'Brow lift', 'pt-BR': 'Lifting de sobrancelhas', fr: 'Lifting des sourcils', de: 'Brauenlift' },
+  'explantacion-mamaria': { es: 'Explantación mamaria', en: 'Breast implant removal', 'pt-BR': 'Explante de próteses mamárias', fr: 'Retrait des implants mammaires', de: 'Brustimplantatentfernung' },
+  'lifting-hamaca': { es: 'Lifting hamaca', en: 'Hammock facelift', 'pt-BR': 'Lifting facial Hamaca', fr: 'Lifting Hamaca', de: 'Hamaca-Facelifting' },
+  'lip-lift': { es: 'Lip lift', en: 'Lip lift', 'pt-BR': 'Lip lift', fr: 'Lip lift', de: 'Lippenlift' },
+  lipofilling: { es: 'Lipofilling', en: 'Lipofilling', 'pt-BR': 'Lipofilling', fr: 'Lipofilling', de: 'Lipofilling' },
+  lipoescultura: { es: 'Lipoescultura', en: 'Liposculpture', 'pt-BR': 'Lipoescultura', fr: 'Liposculpture', de: 'Liposkulptur' },
+  mentoplastia: { es: 'Mentoplastia', en: 'Mentoplasty', 'pt-BR': 'Mentoplastia', fr: 'Génioplastie', de: 'Kinnplastik' },
+  'mamoplastia-aumento': { es: 'Mamoplastia de aumento', en: 'Breast augmentation', 'pt-BR': 'Mamoplastia de aumento', fr: 'Augmentation mammaire', de: 'Brustvergrößerung' },
+  'mamoplastia-reduccion': { es: 'Mamoplastia de reducción', en: 'Breast reduction', 'pt-BR': 'Mamoplastia redutora', fr: 'Réduction mammaire', de: 'Brustverkleinerung' },
+  otoplastia: { es: 'Otoplastia', en: 'Otoplasty', 'pt-BR': 'Otoplastia', fr: 'Otoplastie', de: 'Otoplastik' },
+  rinoplastia: { es: 'Rinoplastia', en: 'Rhinoplasty', 'pt-BR': 'Rinoplastia', fr: 'Rhinoplastie', de: 'Nasenkorrektur' },
 };
 
-function getIntroLocale(locale: string): 'es' | 'en' | 'pt-BR' | 'fr' {
-  if (locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr') return locale;
+function getIntroLocale(locale: string): 'es' | 'en' | 'pt-BR' | 'fr' | 'de' {
+  if (locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de') return locale;
   throw new Error(`Unsupported locale in signature intro: ${locale}`);
 }
 
@@ -68,7 +68,9 @@ export default function SignatureIntro() {
         ? 'Preparando sua experiência'
         : language === 'fr'
           ? 'Préparation de votre expérience'
-          : 'Preparing your experience';
+          : language === 'de'
+            ? 'Ihre Erfahrung wird vorbereitet'
+            : 'Preparing your experience';
 
   useEffect(() => {
     setIsVisible(true);
@@ -93,7 +95,7 @@ export default function SignatureIntro() {
         className="signature-intro__skip"
         onClick={() => setIsVisible(false)}
       >
-        {language === 'es' ? 'Omitir' : language === 'pt-BR' ? 'Pular' : language === 'fr' ? 'Passer' : 'Skip'}
+        {language === 'es' ? 'Omitir' : language === 'pt-BR' ? 'Pular' : language === 'fr' ? 'Passer' : language === 'de' ? 'Überspringen' : 'Skip'}
       </button>
     </div>
   );
