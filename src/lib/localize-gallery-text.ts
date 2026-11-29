@@ -7,6 +7,7 @@ const galleryCounterTranslations: Record<string, { view: string; image: string; 
   fr: { view: 'Vue', image: 'Image', of: 'sur' },
   it: { view: 'Vista', image: 'Immagine', of: 'di' },
   ja: { view: 'ビュー', image: '画像', of: '/' },
+  ko: { view: '보기', image: '사진', of: '/' },
   'pt-BR': { view: 'Vista', image: 'Imagem', of: 'de' },
   'zh-CN': { view: '视图', image: '图片', of: '/' },
 };
@@ -333,6 +334,56 @@ function localizeGalleryPhrases(text: string, locale: string): string {
 export function localizeGalleryText(text: string, locale: string): string {
   text = localizeGalleryCounts(text, locale);
   text = localizeGalleryPhrases(text, locale);
+
+  if (locale === 'ko') {
+    return text
+      .replace(/Vista lateral del resultado:/g, '수술 결과 측면 사진:')
+      .replace(/Vista detallada del resultado quirúrgico:/g, '수술 결과 상세 사진:')
+      .replace(/Lifting facial con técnica de precisión:/g, '정밀 기법을 이용한 안면거상술:')
+      .replace(/Lifting en hamaca de las mejillas y cuello|Lifting en hamaca de mejillas y cuello|Lifting facial en hamaca de mejillas y cuello/g, '해먹 방식의 볼·목 안면거상술')
+      .replace(/lipofilling facial con células madre/gi, '줄기세포 얼굴 지방이식')
+      .replace(/lipofilling con células madre/gi, '줄기세포 지방이식')
+      .replace(/Elevación del labio Lip lift|Elevación de labio lip lift/gi, '인중축소술')
+      .replace(/Blefaroplastía superior e inferior|Blefaroplastía inferior e inferior|blefaroplastia superior e inferior/gi, '상·하안검 성형술')
+      .replace(/Volver a Procedimientos Corporales/g, '신체 시술 목록으로 돌아가기')
+      .replace(/Volver a Galería/g, '갤러리로 돌아가기')
+      .replace(/Todos los Pacientes de |Todas las Pacientes de /g, '환자: ')
+      .replace(/Otras Vistas/g, '다른 보기')
+      .replace(/Vistas de /g, '사진: ')
+      .replace(/Vistas/g, '사진')
+      .replace(/Vista/g, '보기')
+      .replace(/Selecciona un paciente del slider inferior para ver sus vistas/g, '아래 슬라이더에서 환자를 선택해 사진을 확인하세요.')
+      .replace(/Anterior/g, '이전')
+      .replace(/Siguiente/g, '다음')
+      .replace(/Imagen/g, '사진')
+      .replace(/Paciente a quien se le realizaron los siguientes procedimientos:/gi, '다음 시술을 받은 환자:')
+      .replace(/Los resultados individuales pueden variar\./g, '개인별 결과는 다를 수 있습니다.')
+      .replace(/Pacientes/gi, '환자')
+      .replace(/Paciente/gi, '환자')
+      .replace(/Antes/g, '수술 전')
+      .replace(/Después/g, '수술 후')
+      .replace(/ANTES/g, '수술 전')
+      .replace(/DESPUÉS/g, '수술 후')
+      .replace(/Resultado/g, '결과')
+      .replace(/Frontal/g, '정면')
+      .replace(/Perfil/g, '측면')
+      .replace(/Lateral|Lado/g, '측면')
+      .replace(/Abdominoplastia HD/gi, 'HD 복부성형술')
+      .replace(/Abdominoplastia/gi, '복부성형술')
+      .replace(/Pexia - Elevación de Senos|Elevación de Senos|Elevación de los senos|Pexia/gi, '유방거상술')
+      .replace(/Explantación Mamaria/gi, '유방 보형물 제거')
+      .replace(/Mamoplastia de Aumento/gi, '유방확대술')
+      .replace(/Mamoplastia de Reducción/gi, '유방축소술')
+      .replace(/Lipoescultura/gi, '지방흡입 및 체형성형')
+      .replace(/Otoplastia/gi, '귀성형술')
+      .replace(/Mentoplastia/gi, '턱성형술')
+      .replace(/Rinoplastia/gi, '코성형술')
+      .replace(/Blefaroplastía|Blefaroplastia/gi, '눈꺼풀성형술')
+      .replace(/Elevación de Cola de Cejas|Elevación cola de cejas|Elevacion cola de cejas/gi, '눈썹꼬리거상술')
+      .replace(/Elevación de Cejas/gi, '눈썹거상술')
+      .replace(/Lifting Facial Hamaca|Lifting Facial en Hamaca|Lifting Hamaca/gi, '해먹 안면거상술')
+      .replace(/Lipofilling/gi, '지방이식');
+  }
 
   if (locale === 'ar') {
     return text

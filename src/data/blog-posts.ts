@@ -3863,9 +3863,13 @@ export const blogPosts: BlogPostMetadata[] = [
 
 
 export function getPostBySlug(slug: string, locale: string): BlogPostMetadata | undefined {
-  return blogPosts.find(post => post.slug === slug && post.locale === locale);
+  return blogPosts.find(post => post.slug === slug && post.locale === locale)
+    ?? (locale === 'ko' ? blogPosts.find(post => post.slug === slug && post.locale === 'en') : undefined);
 }
 
 export function getPostsByLocale(locale: string): BlogPostMetadata[] {
-  return blogPosts.filter(post => post.locale === locale);
+  const localizedPosts = blogPosts.filter(post => post.locale === locale);
+  return locale === 'ko' && localizedPosts.length === 0
+    ? blogPosts.filter(post => post.locale === 'en')
+    : localizedPosts;
 }

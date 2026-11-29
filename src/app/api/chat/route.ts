@@ -165,6 +165,23 @@ const CHAT_COPY: Record<string, ChatCopy> = {
     general: 'يمكنني شرح دواعي الاستخدام والمخاطر العامة والتعافي والتحضير وخيارات الجراحة. لاختيار الإجراء المناسب، أخبرني بهدفك وعمرك التقريبي وتاريخك الطبي وأي عمليات سابقة.',
     closing: 'ما هو الإجراء أو الأعراض التي تودّ الاستفسار عنها؟',
   },
+  ko: {
+    greeting: '안녕하세요! Andrés Pérez 박사의 가상 상담 도우미입니다.',
+    lifting: '해먹/딥플레인 안면거상술은 깊은 얼굴 조직과 SMAS를 재배치해 피부를 과도하게 당기지 않고 자연스러운 개선을 목표로 합니다. 적합성은 얼굴 구조, 처짐 정도와 전반적인 건강 상태를 바탕으로 판단합니다.',
+    blepharoplasty: '눈꺼풀성형술은 눈꺼풀의 여분 피부나 지방 주머니를 개선하는 수술입니다. 자연스러운 윤곽을 유지하기 위해 지방 재배치를 함께 시행할 수 있습니다.',
+    explant: '유방 보형물 제거술은 보형물을 제거하는 수술이며, 해부학적 상태와 증상에 따라 피막절제술을 일부 또는 전체적으로 시행할 수 있습니다. 모양과 볼륨 회복을 위해 유방거상술이나 지방이식이 필요할 수도 있습니다.',
+    breastReduction: '유방축소술은 큰 가슴으로 인한 목·등 통증이나 피부 자극을 완화하고 신체 비율을 개선하는 데 도움이 될 수 있습니다. 수술 방법은 크기, 처짐 정도와 피부 상태에 따라 달라집니다.',
+    breastAugmentation: '유방확대술은 보형물을 사용해 유방의 볼륨을 늘리거나 회복하는 수술입니다. 보형물 선택은 체형, 원하는 결과, 피부와 유방 조직을 고려해 결정합니다.',
+    rhinoplasty: '코성형술은 코의 균형을 개선하고 필요한 경우 호흡 기능을 함께 다룰 수 있습니다. 구체적인 방법은 코의 구조와 이전 수술 여부에 따라 결정합니다.',
+    lipLift: '인중축소술은 코와 윗입술 사이의 거리를 줄여 윗입술의 붉은 부분이 더 보이게 하는 수술입니다. 적합성은 얼굴 비율과 원하는 결과에 따라 판단합니다.',
+    lipofilling: '지방이식은 본인의 지방을 사용해 볼륨을 보완하거나 윤곽을 개선하는 방법입니다. 일부 지방은 흡수될 수 있으며 최종 결과는 수개월 후 평가합니다.',
+    abdomen: '복부성형술은 여분의 피부를 제거하고 필요한 경우 복근 분리를 교정합니다. 수술 방법은 피부 처짐, 지방과 원하는 윤곽에 따라 달라집니다.',
+    recovery: '회복 기간은 수술 종류에 따라 다릅니다. 일반적으로 무리하지 않고 쉬며, 얼굴 수술 후에는 머리를 높이고, 통증과 부기를 관리하고, 의료진이 허가할 때까지 격한 운동을 피하도록 안내합니다.',
+    international: '해외 환자는 먼저 온라인 상담을 받고 보고타의 Santa Ana Medical Center에서 대면 진료와 수술 후 관리를 받을 수 있습니다. 거주 국가, 여행 일정과 관심 있는 시술을 알려 주세요.',
+    cost: '대략적인 참고 비용은 눈꺼풀성형술 COP 400만~750만, 해먹/딥플레인 안면거상술 COP 2,000만~3,200만, 인중축소술 COP 400만~600만, 유방 보형물 제거술 COP 1,400만~2,400만입니다. 최종 비용은 상담 후 결정됩니다.',
+    general: '수술의 적응증, 일반적인 위험, 회복과 준비 과정, 시술 선택에 관한 정보를 안내할 수 있습니다. 적절한 상담을 위해 원하는 목표, 대략적인 나이, 병력과 이전 수술 여부를 알려 주세요.',
+    closing: '어떤 수술이나 증상에 대해 상담하고 싶으신가요?',
+  },
 };
 
 function getChatCopy(locale: string): ChatCopy {
@@ -192,24 +209,24 @@ function createLocalAnswer(userText: string, locale: string): string {
   const copy = getChatCopy(locale);
   const text = userText.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-  if (!text || /^(hola|hello|hi|ciao|buongiorno|bonjour|olá|ola|hallo|guten tag|buenas|你好|您好|こんにちは|مرحبا|مرحبًا|اهلا|أهلا|السلام)/.test(text)) {
+  if (!text || /^(hola|hello|hi|ciao|buongiorno|bonjour|olá|ola|hallo|guten tag|buenas|你好|您好|こんにちは|안녕|반갑|여보세요|مرحبا|مرحبًا|اهلا|أهلا|السلام)/.test(text)) {
     return `${copy.greeting || 'Puedo ayudarte con cirugías y tratamientos del Dr. Andrés Pérez.'}\n\n${copy.general}\n\n${copy.closing}`;
   }
 
   let answer = copy.general;
-  if (/lifting|facelift|facial|hamaca|hamac|deep plane|flacidez|flaccid|erschlaff|lassita|提升|拉皮|面部|フェイスリフト|たるみ|شد الوجه|الوجه|ترهل|الأرجوحة/.test(text)) answer = copy.lifting;
-  else if (/blefaro|parpado|paupiere|lid|augede|eyelid|palpebra|palpebre|眼睑|眼袋|眼瞼|まぶた|جفن|جفون|الجفون/.test(text)) answer = copy.blepharoplasty;
-  else if (/explant|implante|prosthe|asia|bii|breast implant|假体|取出|抜去|インプラント|إزالة الحشو|استخراج الحشو|حشوات|حشوة/.test(text)) answer = copy.explant;
-  else if (/reduccion|reduction|verkleiner|réduction|mamoplastik|mamoplastia redutora|riduzione|senos grandes|brust|乳房缩小|缩胸|乳房縮小|تصغير الثدي|تصغير الصدر/.test(text)) answer = copy.breastReduction;
-  else if (/aumento|augmentation|vergroesser|agrand|implantes mamarios|breast implant|ingrandimento|隆胸|丰胸|豊胸|تكبير الثدي|تكبير الصدر/.test(text)) answer = copy.breastAugmentation;
-  else if (/rinoplast|nariz|nose|nasal|rhinoplast|鼻|الأنف|أنف/.test(text)) answer = copy.rhinoplasty;
-  else if (/lip lift|labio|lippen|levre|labbro|唇|リップリフト|الشفة|شفة|الشفاه/.test(text)) answer = copy.lipLift;
-  else if (/lipofilling|celulas madre|stammzellen|stem cell|células|脂肪填充|干细胞|脂肪注入|الحقن الدهني|خلايا جذعية|الخلايا الجذعية|نقل الدهون/.test(text)) answer = copy.lipofilling;
-  else if (/abdomen|abdomin|barriga|bauch|addomin|腹部|البطن|بطن/.test(text)) answer = copy.abdomen;
+  if (/lifting|facelift|facial|hamaca|hamac|deep plane|flacidez|flaccid|erschlaff|lassita|提升|拉皮|面部|フェイスリフト|たるみ|안면거상|리프팅|해먹|딥플레인|처짐|شد الوجه|الوجه|ترهل|الأرجوحة/.test(text)) answer = copy.lifting;
+  else if (/blefaro|parpado|paupiere|lid|augede|eyelid|palpebra|palpebre|眼睑|眼袋|眼瞼|まぶた|눈꺼풀|안검|눈밑|جفن|جفون|الجفون/.test(text)) answer = copy.blepharoplasty;
+  else if (/explant|implante|prosthe|asia|bii|breast implant|假体|取出|抜去|インプラント|보형물|유방.*제거|إزالة الحشو|استخراج الحشو|حشوات|حشوة/.test(text)) answer = copy.explant;
+  else if (/reduccion|reduction|verkleiner|réduction|mamoplastik|mamoplastia redutora|riduzione|senos grandes|brust|乳房缩小|缩胸|乳房縮小|유방축소|가슴축소|تصغير الثدي|تصغير الصدر/.test(text)) answer = copy.breastReduction;
+  else if (/aumento|augmentation|vergroesser|agrand|implantes mamarios|breast implant|ingrandimento|隆胸|丰胸|豊胸|유방확대|가슴확대|تكبير الثدي|تكبير الصدر/.test(text)) answer = copy.breastAugmentation;
+  else if (/rinoplast|nariz|nose|nasal|rhinoplast|鼻|코성형|코 수술|الأنف|أنف/.test(text)) answer = copy.rhinoplasty;
+  else if (/lip lift|labio|lippen|levre|labbro|唇|リップリフト|인중|입술|الشفة|شفة|الشفاه/.test(text)) answer = copy.lipLift;
+  else if (/lipofilling|celulas madre|stammzellen|stem cell|células|脂肪填充|干细胞|脂肪注入|지방이식|줄기세포|الحقن الدهني|خلايا جذعية|الخلايا الجذعية|نقل الدهون/.test(text)) answer = copy.lipofilling;
+  else if (/abdomen|abdomin|barriga|bauch|addomin|腹部|복부성형|복부|البطن|بطن/.test(text)) answer = copy.abdomen;
 
-  if (/cuanto|costo|precio|cost|preis|prix|quanto|tarif|valor|多少钱|费用|价格|いくら|費用|価格|كم تكلف|كم سعر|كم ثمن|تكلفة|تكاليف|سعر|أسعار|الأسعار/.test(text)) answer += `\n\n${copy.cost}`;
-  if (/recuper|postoperator|heilung|guérison|pos operatorio|after surgery|恢复|康复|回復|術後|تعافي|التعافي|نقاهة|بعد العملية/.test(text)) answer += `\n\n${copy.recovery}`;
-  if (/extranjero|internacional|international|viaj|viagem|voyage|ausland|abroad|国际|外国|海外|دولي|أجنبي|سفر|خارج كولومبيا/.test(text)) answer += `\n\n${copy.international}`;
+  if (/cuanto|costo|precio|cost|preis|prix|quanto|tarif|valor|多少钱|费用|价格|いくら|費用|価格|가격|비용|얼마|كم تكلف|كم سعر|كم ثمن|تكلفة|تكاليف|سعر|أسعار|الأسعار/.test(text)) answer += `\n\n${copy.cost}`;
+  if (/recuper|postoperator|heilung|guérison|pos operatorio|after surgery|恢复|康复|回復|術後|회복|수술 후|수술후|붓기|تعافي|التعافي|نقاهة|بعد العملية/.test(text)) answer += `\n\n${copy.recovery}`;
+  if (/extranjero|internacional|international|viaj|viagem|voyage|ausland|abroad|国际|外国|海外|해외|여행|콜롬비아|دولي|أجنبي|سفر|خارج كولومبيا/.test(text)) answer += `\n\n${copy.international}`;
 
   return `${answer}\n\n${copy.closing}`;
 }

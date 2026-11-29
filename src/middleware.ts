@@ -23,6 +23,9 @@ const chineseCountries = new Set([
 const japaneseCountries = new Set([
   'JP'
 ]);
+const koreanCountries = new Set([
+  'KR'
+]);
 const arabicCountries = new Set([
   'SA', 'AE', 'QA', 'KW', 'BH', 'OM', 'JO', 'LB', 'IQ', 'EG', 'LY', 'TN', 'YE', 'SY', 'PS', 'SD'
 ]);
@@ -47,6 +50,7 @@ function browserPrefersSupportedLocale(acceptLanguage: string | null) {
     tag === 'zh' || tag === 'zh-cn' || tag.startsWith('zh-cn') ||
     tag === 'zh-sg' || tag.startsWith('zh-sg') ||
     tag === 'ja' || tag.startsWith('ja-') ||
+    tag === 'ko' || tag.startsWith('ko-') ||
     tag === 'ar' || tag.startsWith('ar-') ||
       tag === 'pt' || tag === 'pt-br' || tag.startsWith('pt-br-');
   }) ?? false;
@@ -75,7 +79,9 @@ export default function middleware(request: NextRequest) {
                 ? 'zh-CN'
                 : japaneseCountries.has(country)
                   ? 'ja'
-                  : arabicCountries.has(country) ? 'ar' : 'en';
+                  : koreanCountries.has(country)
+                    ? 'ko'
+                    : arabicCountries.has(country) ? 'ar' : 'en';
     const destination = request.nextUrl.clone();
     destination.pathname = `/${locale}/`;
 
@@ -89,5 +95,5 @@ export default function middleware(request: NextRequest) {
 
 export const config = {
   // Match only internationalized pathnames
-  matcher: ['/', '/(es|en|pt-BR|fr|de|it|zh-CN|ja|ar)/:path*']
+  matcher: ['/', '/(es|en|pt-BR|fr|de|it|zh-CN|ja|ar|ko)/:path*']
 };

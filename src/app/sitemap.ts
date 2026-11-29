@@ -60,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             { locale: 'zh-CN', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
             { locale: 'ja', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
             { locale: 'ar', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
+            { locale: 'ko', priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5, priority2: isProcedure ? 'monthly' : 'weekly' },
         ]
 
         localeConfig.forEach(({ locale, priority, priority2 }) => {
@@ -79,6 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
                         'zh-CN': `${BASE_URL}/zh-CN${urlSuffix}`,
                         ja: `${BASE_URL}/ja${urlSuffix}`,
                         ar: `${BASE_URL}/ar${urlSuffix}`,
+                        ko: `${BASE_URL}/ko${urlSuffix}`,
                     }
                 }
             })

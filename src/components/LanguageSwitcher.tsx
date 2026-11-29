@@ -3,7 +3,7 @@
 import { useLocale } from 'next-intl';
 import { usePathname } from 'next/navigation';
 
-type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de' | 'it' | 'zh-CN' | 'ja' | 'ar';
+type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de' | 'it' | 'zh-CN' | 'ja' | 'ar' | 'ko';
 
 type Language = {
     locale: Locale;
@@ -21,6 +21,7 @@ const languageLabels: Record<Locale, string> = {
     'zh-CN': '语言',
     ja: '言語',
     ar: 'اللغة',
+    ko: '언어',
 };
 
 const SpainFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
@@ -114,8 +115,14 @@ const ArabicFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
     </svg>
 );
 
+const KoreanFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <span className={`${className} flex items-center justify-center bg-white text-lg leading-none`} aria-hidden="true">
+        🇰🇷
+    </span>
+);
+
 function isLocale(locale: string): locale is Locale {
-    return locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar';
+    return locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' || locale === 'ko';
 }
 
 function LanguageFlag({ locale }: { locale: Locale }) {
@@ -127,6 +134,7 @@ function LanguageFlag({ locale }: { locale: Locale }) {
     if (locale === 'zh-CN') return <ChinaFlag className="h-5 w-7 rounded-sm object-cover" />;
     if (locale === 'ja') return <JapanFlag className="h-5 w-7 rounded-sm object-cover" />;
     if (locale === 'ar') return <ArabicFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'ko') return <KoreanFlag className="h-5 w-7 rounded-sm object-cover" />;
     return <BrazilFlag className="h-5 w-7 rounded-sm object-cover" />;
 }
 
@@ -162,6 +170,7 @@ export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'd
         { locale: 'zh-CN', name: '中文（简体）', href: getLocalizedPath('zh-CN') },
         { locale: 'ja', name: '日本語', href: getLocalizedPath('ja') },
         { locale: 'ar', name: 'العربية', href: getLocalizedPath('ar') },
+        { locale: 'ko', name: '한국어', href: getLocalizedPath('ko') },
     ];
 
     const isMobileSurface = variant === 'mobile';

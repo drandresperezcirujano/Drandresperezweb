@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const isItalian = locale === 'it';
   const isChinese = locale === 'zh-CN';
   const isJapanese = locale === 'ja';
+  const isKorean = locale === 'ko';
 
   return {
     title: isSpanish
@@ -37,6 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           ? 'ボゴタの形成外科動画 | Andrés Pérez 医師'
         : locale === 'ar'
           ? 'مكتبة فيديوهات الجراحة التجميلية في بوغوتا | Dr. Andrés Pérez'
+        : isKorean
+          ? '보고타 성형외과 동영상 | Andrés Pérez 박사'
         : 'Plastic Surgery Video Library in Bogota | Dr. Andres Perez',
     description: isSpanish
       ? 'Aprende sobre lifting facial, explantación mamaria y cirugía plástica en videos cortos explicados por el Dr. Andrés Pérez Nieto.'
@@ -54,6 +57,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           ? 'Andrés Pérez Nieto 医師の短い動画で、フェイスリフト、豊胸バッグ抜去術、形成外科について学べます。'
         : locale === 'ar'
           ? 'تعرّف على شد الوجه وإزالة حشوات الثدي والجراحة التجميلية من خلال مقاطع فيديو قصيرة يشرحها Dr. Andrés Pérez Nieto.'
+        : isKorean
+          ? 'Andrés Pérez Nieto 박사가 설명하는 짧은 영상으로 안면거상술, 유방 보형물 제거와 성형외과에 대해 알아보세요.'
         : 'Learn about facelifts, breast explants, and plastic surgery in short videos explained by Dr. Andres Perez.',
     alternates: {
       canonical: `https://www.drandrespereznieto.com/${locale}/videos/`,
@@ -67,6 +72,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         'zh-CN': `https://www.drandrespereznieto.com/zh-CN/videos/`,
         'ja-JP': `https://www.drandrespereznieto.com/ja/videos/`,
         'ar': `https://www.drandrespereznieto.com/ar/videos/`,
+        'ko-KR': `https://www.drandrespereznieto.com/ko/videos/`,
         'x-default': `https://www.drandrespereznieto.com/es/videos/`
       }
     }

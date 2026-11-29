@@ -1,0 +1,2079 @@
+{
+  "home": {
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "국제 성형외과 전문의",
+    "description": "차이를 만드는 경험",
+    "knowDoctor": "의사 소개",
+    "virtualConsult": "비대면 상담",
+    "schedule": "예약하기",
+    "gallery": "갤러리",
+    "drFaceTitle": "Dr Face",
+    "drFaceSubtitle": "환자들이 안면 성형의 예술가로 평가하는",
+    "drFaceButton": "Dr Face 소개",
+    "welcome_title": "환영합니다",
+    "welcome_p1": "웹사이트를 방문해 주셔서 감사합니다. 성형외과 전문의로서 최상의 진료와 탁월한 결과를 제공하기 위해 최선을 다하고 있습니다.",
+    "welcome_p2": "저의 진료 서비스와 진료 철학을 자세히 살펴보시기 바랍니다.",
+    "schedule_appointment": "예약하기",
+    "virtual_consultation_btn": "비대면 상담",
+    "video_unsupported": "브라우저에서 동영상 요소를 지원하지 않습니다.",
+    "video_description": "저의 진료 철학과 탁월함을 향한 노력을 확인해 보세요.",
+    "whatsapp_message_welcome": "안녕하세요! 진료 예약을 하고 싶습니다.",
+    "philosophy_title": "누구나 알아보지만, 아무도 그 비밀은 모릅니다",
+    "philosophy_p1_part1": "이 철학은 Dr. Andrés Pérez가 오랜 경험을 바탕으로 성형외과라는 예술을 바라보고 실천하는 방식에 녹여 온 개념입니다. 환자 한 분 한 분을 위한 그의 목표는 각자의 고유한 매력을 지키면서 자연스러운 아름다움을 더욱 돋보이게 하는 것입니다. 숙련된 수술 기법과 깊은 예술적 감각을 결합해 탁월함을 넘어서는 결과를 추구합니다. 독자적인 수술 기법과 최첨단 기술로 여러분은 ",
+    "philosophy_p1_part2": "최고의 의료진에게 맡기실 수 있습니다",
+    "philosophy_p1_part3": ".",
+    "more_information_btn": "더 알아보기",
+    "philosophy_bg_desktop_alt": "철학 섹션 배경 이미지(데스크톱)",
+    "philosophy_bg_mobile_alt": "철학 섹션 배경 이미지(모바일)",
+    "philosophy_bg_desktop_fallback": "데스크톱 배경 이미지",
+    "philosophy_bg_mobile_fallback": "모바일 배경 이미지",
+    "treatments_main_title": "느끼는 만큼 젊어 보이세요",
+    "cellular_regeneration_title": "세포 재생",
+    "cellular_regeneration_alt": "세포 재생 - 금발 여성",
+    "cellular_regeneration_fallback": "금발 여성 이미지",
+    "lipofilling_subtitle": "줄기세포 지방이식",
+    "lipofilling_description": "자신의 지방에서 추출한 줄기세포를 주입하는 방법은 얼굴 볼륨을 회복하고 피부에 생기를 더하는 효과적이고 신뢰할 수 있는 대안입니다. 이 시술은 활용 범위가 넓어져 손등을 젊어 보이게 하고 얼굴의 특정 부위에 생긴 주름을 완화하는 데에도 사용됩니다.",
+    "more_info_btn": "자세히 보기",
+    "facial_rejuvenation_title": "안면 회춘",
+    "facial_rejuvenation_alt": "안면 회춘 - 갈색 머리 여성",
+    "facial_rejuvenation_fallback": "갈색 머리 여성 이미지",
+    "hammock_facelift_subtitle": "해먹 안면거상술",
+    "hammock_facelift_description_p1": "얼굴을 매우 자연스럽고 오래 지속되는 방식으로 젊어 보이게 할 수 있습니다.",
+    "hammock_facelift_description_p2": "본질적으로 얼굴 노화의 징후를 되돌려 신선함과 젊음을 되찾고, 더 젊고 아름다운 인상을 주는 여러 수술을 결합한 방법입니다.",
+    "dr_perez_nieto": "Dr. Andrés Pérez Nieto",
+    "international_plastic_surgeon": "국제 성형외과 전문의",
+    "experience_makes_difference": "차이를 만드는 경험.",
+    "meet_the_doctor_btn": "의사 소개",
+    "doctor_icon_alt": "의사 아이콘",
+    "virtual_consultation_btn_drface": "비대면 상담",
+    "virtual_consultation_icon_alt": "비대면 상담 아이콘",
+    "whatsapp_chat_title": "WhatsApp",
+    "whatsapp_chat_description": "직접 채팅",
+    "website_page_title": "웹페이지",
+    "more_information_description": "자세히 보기",
+    "schedule_appointment_btn_drface": "예약하기",
+    "schedule_appointment_icon_alt": "예약 아이콘",
+    "gallery_btn": "갤러리",
+    "gallery_icon_alt": "갤러리 아이콘",
+    "whatsapp_virtual_consultation_message": "안녕하세요, 비대면 상담을 받고 싶습니다.",
+    "whatsapp_schedule_appointment_message": "안녕하세요, 진료 예약을 하고 싶습니다.",
+    "dr_face_title": "Dr Face",
+    "dr_face_subtitle": "환자들이 안면 성형의 예술가로 평가하는 의사입니다.",
+    "meet_dr_face_btn": "Dr Face 소개",
+    "slide3_title": "자신감을 되찾고, 나만의 아름다움을 지키세요",
+    "slide3_subtitle": "해먹 안면거상술: 수술 후 1개월의 자연스러운 결과",
+    "slide3_description": "수술 후 4주가 지난 Angela의 실제 후기를 확인해 보세요. 얼굴이 당겨 보이거나 이목구비가 달라지지 않습니다. 누구나 변화를 알아보지만, 그 비밀은 당신만 간직할 수 있습니다.",
+    "slide3_cta": "진료 상담 예약하기",
+    "slide4_title": "생기 있고 조화로운 안면 회춘",
+    "slide4_subtitle": "또렷해진 목선과 젊어진 턱선",
+    "slide4_description": "Angela가 딥 플레인 안면 회춘 후 경험한 변화를 소개합니다. 목의 탄력과 눈가의 생기를 되찾아 보세요.",
+    "slide4_cta": "진료 상담 예약하기",
+    "slide5_title": "해외 환자도 안심할 수 있는 안전과 평온",
+    "slide5_subtitle": "Lucy와 딸: 처음의 두려움에서 온전한 기쁨까지",
+    "slide5_description": "Dr. Andres Perez Nieto의 전문성과 전문의 자격은 환자와 가족 모두에게 큰 안심을 드립니다. 당신의 얼굴을 숙련된 전문가에게 맡기세요.",
+    "slide5_cta": "진료 상담 예약하기"
+  },
+  "instalaciones": {
+    "title": "시설 및 의료진",
+    "subtitle": "최신 시설과 전문 의료진을 만나보세요",
+    "consultorio_title": "진료실",
+    "consultorio_p1": "Dr. Pérez 진료실은 Bogotá에 있는 <strong>Santa Ana Medical Center</strong> 건물에 있습니다. 이 지역은 의료 분야의 성장과 발전이 두드러지는 곳으로, Fundación Santa Fe de Bogotá를 비롯한 주요 병원이 자리하고 있습니다.",
+    "consultorio_p2": "또한 이 지역에는 다양한 호텔과 레스토랑, 우수한 쇼핑센터가 있어 관광 측면에서도 큰 장점이 있습니다.",
+    "surgery_rooms_title": "수술실",
+    "surgery_rooms_p1": "Dr. Pérez가 수술을 집도하는 수술센터는 성형외과를 전문으로 하며, 최첨단 기술과 다학제 마취과·간호팀을 갖추어 환자에게 필요한 안전과 신뢰를 제공합니다.",
+    "surgery_rooms_p2": "성형외과 시술만 시행하는 수술센터이므로 병원 내 감염에 노출될 위험이 매우 낮습니다. 또한 국제 기준에 맞는 장비와 자격을 갖추고 있습니다.",
+    "surgery_rooms_p3": "환자분들이 편안하게 진료받고 개인별로 세심한 관리를 받을 수 있는 환경을 제공하기 위해 노력합니다."
+  },
+  "guias": {
+    "title": "수술 전·후 안내",
+    "description": "수술 과정을 위한 교육 자료",
+    "intro_p1": "Pérez 박사에게 환자분이 내면에서 느끼는 만큼 젊고 아름답게 보이도록 돕는 일은 단순한 목표가 아니라 가장 큰 약속입니다. 머지않아 변화의 여정을 시작하실 여러분과 함께하게 되어 진심으로 영광입니다.",
+    "intro_p2": "성형외과 전문의로서 오랫동안 바라 오신 시술을 맡겨 주신 것은 큰 영광입니다. 저와 전 의료진은 전적으로 책임을 다하겠습니다. 전문성과 정확성, 헌신을 바탕으로 조화롭고 자연스러운 결과를 위해 노력하겠습니다. 언제나 곁에 있다는 점을 기억해 주세요. 다만, 그 사실은 다른 사람은 알지 못할 것입니다. 치료의 모든 단계에서 세심한 관리와 맞춤형 안내를 받으실 수 있습니다. 저희가 함께하겠습니다.",
+    "general_considerations_title": "일반 안내",
+    "general_considerations_p1": "철저한 준비는 좋은 결과와 원활한 회복의 핵심입니다. 따라서 수술 전 준비 사항과 수술 후 예상되는 과정에 대해 정확히 알아두는 것이 중요합니다. 이를 통해 각 단계를 안심하고 자신 있게 맞이하실 수 있습니다.",
+    "general_considerations_p2": "사람마다 신체 반응은 다릅니다. 부기, 흉터 회복, 회복 속도는 환자마다 다르므로 다른 사람의 회복 과정과 비교하지 않으시기를 권합니다. 충분한 시간과 의료진의 안내 준수가 가장 큰 도움이 됩니다.",
+    "general_considerations_p3": "30년 이상의 경험과 수천 건의 시술을 바탕으로, 대다수 환자분이 합병증 없이 순조롭게 회복한다고 말씀드릴 수 있습니다. 이는 최소 침습 수술 기법과 높은 예측 가능성을 갖춘 최첨단 기술을 활용하기 때문입니다.",
+    "recovery_phases_title": "회복 단계",
+    "phase_early_title": "1. 초기 단계(0~14일):",
+    "phase_early_desc": "이 시기는 수술 후 첫 며칠을 말합니다. 첫 48~72시간에는 부기가 더 심할 수 있으며, 일반적으로 셋째 날부터 빠르게 호전되기 시작합니다. 둘째 주가 되면 일상생활과 업무에 복귀할 준비가 되었다고 느끼는 환자가 많지만, 회복 과정은 계속됩니다. 이 시술이 적합할 수 있는 사람에게 흔히 나타나는 징후는 다음과 같습니다:",
+    "phase_late_title": "2. 후기 단계(최대 6개월 이상):",
+    "phase_late_desc_1": "이 단계에서는 신체 내부의 회복이 계속됩니다. 흉터는 점차 부드러워지고 최종 결과가 자리 잡기 시작합니다. 이 시기에 외관이 가장 자연스러워집니다.",
+    "phase_late_desc_2": "회복 과정을 이해하는 데 도움을 드리기 위해 ‘회복의 롤러코스터’라는 영상을 제작했습니다. 이 영상에서는 수술 후 신체가 날마다 어떻게 변화하는지 명확하고 알기 쉽게 설명합니다.",
+    "with_you_title": "회복의 모든 단계에서 함께합니다",
+    "with_you_p1": "기억하세요. 현실적인 기대, 적절한 관리, 환자의 건강을 우선하는 의료진과 함께한다면 성형수술은 긍정적인 변화를 가져오는 경험이 될 수 있습니다.",
+    "with_you_p2": "이 중요한 과정을 함께할 수 있어 기쁩니다. 믿고 맡겨 주셔서 감사합니다.",
+    "preop_instructions_title": "수술 전 안내",
+    "preop_instructions_p1": "모든 수술 전에는 수술의 성공과 잠재적인 합병증 예방을 위해 여러 안내 사항을 확인해야 합니다. 따라서 아래 영상에서 안내하는 내용을 주의 깊게 따라 주시기 바랍니다.",
+    "timeline_title": "수술 전·후 일정",
+    "what_to_expect_title": "수술 후에는 어떤 과정을 겪게 되나요?",
+    "what_to_expect_p1": "수술 후에는 일부 증상이 나타날 수 있다는 점을 이해하는 것이 중요합니다. 대부분은 정상적이고 일시적이며 환자마다 다르게 나타납니다. 심각한 합병증은 드물지만, 회복 상태와 관련해 궁금한 점을 해결할 수 있도록 의료진과 계속 소통해 주세요.",
+    "what_to_expect_p2": "수술 후 흔히 나타나는 반응과 예상 가능한 증상은 다음과 같습니다:",
+    "reminder_text": "<strong>기억하세요:</strong> 걱정되는 증상이 있거나 예상치 못한 변화를 발견하면 주저하지 말고 의료진에게 연락해 주세요. 회복의 모든 단계에서 함께하겠습니다.",
+    "postop_care_title": "성공의 핵심: 올바른 수술 후 관리",
+    "postop_care_p1": "수술의 성공은 시술 자체뿐 아니라 회복 과정에 임하는 환자의 노력에도 달려 있습니다. 의료진의 지침을 정확히 따르고 책임감 있게 관리하는 것이 최상의 결과와 만족스러운 경험을 얻는 데 매우 중요합니다.",
+    "postop_care_p2": "따라서 저희가 자주 시행하는 수술의 수술 후 관리 방법을 안내하는 교육 영상을 준비했습니다. 언제든 시청할 수 있도록 세심하게 제작했으며, 최상의 회복을 돕는 안내 사항을 쉽고 편리하게 따라 하실 수 있습니다.",
+    "postop_care_rec_1": "시술 전에 이 영상들을 시청하시기를 권합니다.",
+    "postop_care_rec_2": "회복의 각 단계를 더 잘 이해하고, 한결 안심하고 자신 있게 과정을 맞이하는 데 도움이 됩니다.",
+    "video_lifting_title": "안면거상술 수술 후 관리",
+    "video_blefaro_title": "안검성형술 수술 후 관리",
+    "video_rino_title": "코성형술 수술 후 관리",
+    "maintenance_title": "수술 후 결과 유지",
+    "maintenance_p1": "삶의 여러 중요한 측면과 마찬가지로 미용 성형 수술의 결과도 꾸준한 관리가 필요합니다. 시간이 지나도 얻은 아름다움을 유지하는 것이 중요합니다.",
+    "maintenance_p2": "수술은 외모를 젊어 보이게 하거나 신체 또는 얼굴의 특정 부위를 개선하는 데 도움이 될 수 있습니다. 그러나 세월은 계속 흐르며, 일부 생활 습관과 비수술적 치료가 장기적인 결과를 유지하는 데 큰 도움이 될 수 있음을 이해해야 합니다. 수술 결과를 가장 좋은 상태로 오래 유지할 수 있도록 관리하고 더욱 돋보이게 할 수 있습니다.",
+    "maintenance_p3": "얼굴 및 신체 수술의 효과를 오래 유지하는 데 도움이 되는 몇 가지 권장 사항을 소개합니다:",
+    "facial_procedures_title": "얼굴 시술",
+    "corporal_procedures_title": "신체 시술",
+    "symptoms": {
+      "inflammation": {
+        "title": "부기와 멍",
+        "description": "수술 후 며칠 동안 부기와 멍이 나타나는 것은 흔합니다. 정도는 시행한 시술의 종류에 따라 다를 수 있습니다. 멍은 회복되는 동안 초록색과 노란색으로 색이 변한 뒤 완전히 사라집니다."
+      },
+      "pain": {
+        "title": "경미하거나 중등도의 통증",
+        "description": "수술 종류와 개인의 민감도에 따라 불편감이나 가벼운 통증이 느껴질 수 있습니다. 대개 처방된 약으로 조절할 수 있습니다. 통증이 점차 심해지거나 강도가 높아지면 즉시 의료진에게 연락해야 합니다."
+      },
+      "bleeding": {
+        "title": "경미한 출혈",
+        "description": "수술 후 첫 며칠 동안 절개 부위나 수술 배액관에서 소량의 출혈이 나타나는 것은 정상일 수 있습니다. 그러나 출혈량이 많거나 계속되면 즉시 의료진에게 알려야 합니다."
+      },
+      "numbness": {
+        "title": "저림 또는 감각 저하",
+        "description": "절개 부위 주변이 저린 것은 흔한 증상입니다. 일시적으로 나타날 수 있으며, 신체가 회복에 필요한 시간을 거치면서 수주 또는 수개월에 걸쳐 점차 나아질 수 있습니다."
+      },
+      "nausea": {
+        "title": "메스꺼움 또는 구토",
+        "description": "마취나 수술 중 사용한 일부 약물의 부작용으로 나타날 수 있습니다. 해당 약물에 민감했던 경험이 있다면 필요한 예방 조치를 취할 수 있도록 시술 전에 알려 주세요."
+      },
+      "redness": {
+        "title": "상처 부위의 발적 또는 가려움",
+        "description": "상처가 아물면서 색이 분홍색에서 붉은색으로 변하거나 약간 가려울 수 있습니다. 적절히 관리하면 대개 빠르게 호전됩니다. 발적이 심하거나 악취가 나는 분비물이 나오거나 열이 나면 즉시 의료진에게 알려야 합니다."
+      }
+    },
+    "maintenance": {
+      "facial": {
+        "skincare": {
+          "title": "매일 피부 관리",
+          "items": [
+            "아스코르브산(비타민 C) 제품과 광범위 자외선 차단제를 포함해 의료진이 권장하는 피부 관리 루틴을 마련하세요. 꾸준한 관리는 건강하고 탄력 있으며 생기 있는 피부를 더 오래 유지하는 데 도움이 됩니다.",
+            "보완적인 미용 치료: HIFU, 혈소판 풍부 혈장(PRP), 생체 자극제, 혈소판 풍부 혈장을 이용한 마이크로니들링 등 피부의 자연적인 콜라겐 생성을 돕는 시술과 기타 유지 관리 치료를 받을 수 있습니다."
+          ]
+        },
+        "lipofilling": {
+          "title": "줄기세포 안면 지방이식",
+          "items": [
+            "Pérez 박사의 경험에 따르면, 이 시술을 2~3년마다 받으면 피부 상태와 얼굴 볼륨을 유지하는 데 도움이 됩니다. 조기 노화를 예방하고 자연스러운 결과를 지키는 훌륭한 방법입니다."
+          ]
+        },
+        "botox": {
+          "title": "보툴리눔 톡신(보톡스) 시술",
+          "items": [
+            "대략 매년 재시술하면 잔주름이 생기는 것을 예방하고 젊고 편안한 인상을 유지하는 데 도움이 됩니다."
+          ]
+        }
+      },
+      "corporal": {
+        "nutrition": {
+          "title": "균형 잡힌 맞춤형 영양 관리",
+          "items": [
+            "미용 결과를 유지하는 데 그치지 않고 전반적인 건강에도 도움이 되는 영양가 높은 식품을 포함한 식단을 계획하세요."
+          ]
+        },
+        "exercise": {
+          "title": "규칙적인 신체 활동",
+          "items": [
+            "주 3~4회 운동하면 근육 긴장도를 높이고 혈액순환을 개선하며 전반적인 건강을 증진할 수 있습니다. 지방흡입이나 복부 수술 등의 결과를 꾸준히 유지하는 데도 도움이 됩니다."
+          ]
+        }
+      }
+    }
+  },
+  "paso_a_paso": {
+    "title": "잊지 못할 경험을 향한 단계",
+    "steps": {
+      "1": "문의하기",
+      "2": "첫 상담",
+      "3": "담당 코디네이터",
+      "4": "수술 준비 여권",
+      "5": "수술",
+      "6": "경과 관리",
+      "7": "일상으로 복귀"
+    },
+    "content": {
+      "1": {
+        "title": "여러분의 경험이 차이를 만듭니다",
+        "subtitle": "문의해 주세요",
+        "p1": "외모를 개선하고 더욱 빛나게 하기 위해 시술을 받기로 결정하셨거나 고민 중이라면 주저하지 말고 문의해 주세요.",
+        "p2": "저희 팀은 언제든 기꺼이 도와드리며, 다음과 같은 다양한 연락 방법을 마련해 두었습니다:",
+        "list": [
+          "<span class=\"font-sansation font-bold\">아래 전화번호로 연락하실 수 있습니다:</span><br/>3164953755 – 6299551",
+          "<span class=\"font-sansation font-bold\">WhatsApp으로 문의하세요:</span> +573164953755",
+          "<span class=\"font-sansation font-bold\">이 웹사이트의 양식을 작성해 주세요:</span><br/>https://drandrespereznieto.com/contactenos/",
+          "<span class=\"font-sansation font-bold\">이메일을 보내 주세요:</span> info@drandrespereznieto.com",
+          "<span class=\"font-sansation font-bold\">소셜 미디어로도 문의하실 수 있습니다:</span><br/>Facebook 또는 Instagram"
+        ]
+      },
+      "2": {
+        "title": "기꺼이 도와드리겠습니다",
+        "subtitle": "첫 상담",
+        "sub1_title": "대면 상담",
+        "sub1_text": "Dr. Pérez 진료실에서 직접 상담받으실 수 있는 환자를 위한 예약입니다.",
+        "sub2_title": "비대면 상담",
+        "sub2_text1": "콜롬비아 내 다른 지역이나 해외에 거주하시는 환자를 위한 상담입니다. 안전하고 개인정보가 보호되는 최신 온라인 플랫폼을 통해 진행합니다.",
+        "sub2_text2": "비대면 상담을 위해 Dr. Pérez가 사전에 사진을 요청하며, 경우에 따라 개선을 원하시는 신체 부위의 영상도 부탁드릴 수 있습니다. 이를 통해 각 사례를 정확히 평가할 수 있습니다."
+      },
+      "3": {
+        "title": "과정의 모든 단계에서 함께하겠습니다",
+        "subtitle": "담당 코디네이터",
+        "p1": "수술 전후 과정에 필요한 안내와 조언을 제공하기 위해 담당 코디네이터가 다음 사항을 안내해 드립니다:",
+        "list": [
+          "수술 전 준비 요건",
+          "수술 날짜와 시간 및 마취 전 상담 일정 예약",
+          "다양한 결제 방법"
+        ],
+        "p2": "해외에서 오시는 환자분을 위해 이중 언어 코디네이터가 직접 연락드려 여행 일정, 숙박 및 교통편 등 다양한 사항을 안내해 드립니다."
+      },
+      "4": {
+        "title": "안전은 저희의 최우선 가치입니다",
+        "subtitle": "수술 준비 여권",
+        "p1": "Dr. Pérez와 의료진에게 환자분의 안전과 건강은 무엇보다 중요합니다. 수술 준비 여권을 마련해 드려, 모든 준비를 마치고 안전하게 수술을 받으실 수 있도록 돕습니다. 준비의 모든 단계를 세심히 확인하므로 걱정하지 않으셔도 됩니다. 궁금하거나 염려되는 점이 있으면 언제든 해결해 드리겠습니다.",
+        "p2": "수술 준비 여권에는 다음 요건의 확인이 포함됩니다:",
+        "list": [
+          "<span class=\"font-sansation font-bold\">Dr. Pérez가 요청한 검사 및 기타 임상 검사의 결과.</span>",
+          "<span class=\"font-sansation font-bold\">마취 전 상담.</span> 시술 하루에서 이틀 전에 병원에서 마취과 전문의와 직접 진행합니다.",
+          "<span class=\"font-sansation font-bold\">예정된 각 시술에 대한 환자의 동의서 확인 및 서명.</span>"
+        ]
+      },
+      "5": {
+        "title": "기다리던 날이 찾아왔습니다. 특별한 하루로 만들어 드리겠습니다",
+        "subtitle": "수술",
+        "p1": "기다리던 날이 오면 Dr. Pérez의 의료진이 환자분께 최상의 경험을 제공할 수 있도록 모든 준비를 마칩니다.",
+        "p2": "수술을 시작하기 전에 Dr. Pérez는 다음과 같은 중요한 절차를 진행합니다:",
+        "list1": [
+          "예정된 시술에 따라 수술 전 사진을 촬영합니다.",
+          "Dr. Pérez가 필요한 절개 부위와 수술에 필요한 세부 사항을 표시합니다. 각 시술의 수술 전 계획을 정확히 확인하고 명확히 하기 위한 과정입니다."
+        ],
+        "p3": "<span class=\"font-sansation font-bold\">수술이 끝난 후:</span>",
+        "list2": [
+          "환자는 필요한 시간 동안 회복실에 머물며, 담당 의료진과 간호팀의 지속적인 관찰과 모니터링을 받습니다.",
+          "환자의 상태가 안정적이라고 확인되면 퇴원이 허가되고, 가정에서 지켜야 할 관리 지침을 안내해 드립니다."
+        ]
+      },
+      "6": {
+        "title": "회복의 모든 단계는 저희가 세심하게 살펴봅니다",
+        "subtitle": "회복 및 수술 후 경과 확인",
+        "p1": "Dr. Pérez에게는 훌륭한 수술을 시행하는 것만큼이나 적절한 수술 후 회복 과정을 살펴보는 것도 중요합니다.",
+        "p2": "따라서 수술 다음 날 오전에 의료진이 연락드리며, 환자분의 상태와 회복 경과를 확인하기 위해 영상이나 사진을 보내 달라고 요청드리는 경우가 많습니다. 의료진에는 전문 간호사가 있어 환자분의 동의하에 필요한 방문 간호나 가정 내 지원을 제공할 수 있습니다.",
+        "p3": "시행한 시술의 종류에 따라 Dr. Pérez와 수술 후 진료 일정을 조율합니다. 이때 필요한 봉합사와 붕대를 제거하고, 원활한 회복을 위한 모든 안내를 드립니다.",
+        "p4": "수술 전 환자분이 가장 걱정하는 문제 중 하나가 수술 후 통증과 부기라는 점을 잘 알고 있습니다. Dr. Pérez는 회복 부담과 염증 반응을 최소화할 수 있는 방법을 오랫동안 연구해 왔습니다. 수술 전 준비를 위한 다양한 자연 요법을 도입했으며, 조직 손상이 적은 최소 침습 수술 기법도 활용합니다."
+      },
+      "7": {
+        "title": "자연스럽고 나에게 꼭 맞는 변화를 누리세요",
+        "subtitle": "일상으로 복귀",
+        "p1": "환자분들이 Dr. Pérez의 진료에서 특히 만족하는 점 중 하나는 정상적인 일상으로 더 빠르고 안전하게 돌아갈 수 있다는 것입니다. 수술 전 준비와 수술 중 적용되는 여러 조치를 통해 수술 후 염증 반응을 최소화하기 때문입니다.",
+        "p2": "회복 경과에 따라 회복을 위태롭게 하지 않고 재개할 수 있는 활동을 안내해 드립니다. 염증이 가라앉으면서 수술 결과가 점차 드러나며, 회복 속도는 시술 종류에 따라 다르다는 점을 이해해 주세요."
+      }
+    },
+    "nav": {
+      "prev": "← 이전",
+      "next": "다음 →"
+    }
+  },
+  "nav": {
+    "home": "홈",
+    "procedures": "시술",
+    "gallery": "갤러리",
+    "testimonials": "환자 후기",
+    "contact": "문의"
+  },
+  "procedures": {
+    "facial": "얼굴 시술",
+    "body": "신체 시술",
+    "rhinoplasty": "코성형술",
+    "blepharoplasty": "안검성형술",
+    "facelift": "안면거상술",
+    "lipofilling": "줄기세포 안면 지방이식"
+  },
+  "header_nav": {
+    "home": "홈",
+    "dr_perez": "DR. PÉREZ",
+    "meet_the_doctor": "Dr. Pérez 소개",
+    "facilities_and_staff": "시설 및 의료진",
+    "procedures": "시술",
+    "facials": "얼굴 시술",
+    "eyebrow_lift": "눈썹꼬리 거상술",
+    "blepharoplasty": "안검성형술",
+    "cheek_and_neck_hammock_lift": "볼·목 해먹 거상술",
+    "facial_hammock_lift": "해먹 안면거상술",
+    "lipofilling_stem_cells": "줄기세포 지방이식",
+    "lip_lift": "윗입술 거상술",
+    "rhinoplasty": "코성형술",
+    "mentoplasty": "턱끝성형술",
+    "otoplasty": "귀성형술",
+    "bichectomy": "협부 지방 제거술",
+    "body_procedures": "신체",
+    "breasts": "유방",
+    "breast_augmentation": "유방확대술",
+    "breast_reduction": "유방축소술",
+    "breast_explantation": "유방 보형물 제거술",
+    "mastopexy": "유방거상술",
+    "body_subcategory": "신체",
+    "abdominoplasty_hd": "HD 복부성형술",
+    "liposuction": "지방흡입술",
+    "non_surgical": "비수술 시술",
+    "botox": "보톡스",
+    "hyaluronic_acid": "히알루론산",
+    "gallery": "갤러리",
+    "before_after_photos": "수술 전·후 사진",
+    "testimonials": "환자 후기",
+    "foreign_patients": "해외 환자",
+    "foreigners": "외국인 환자",
+    "virtual_consultation": "비대면 상담",
+    "blog": "DR. FACE ACADEMY",
+    "resources": "자료실",
+    "your_step_by_step": "단계별 안내",
+    "guides": "수술 전·후 안내",
+    "videoteca": "동영상 자료실",
+    "need_help": "도움이 필요하신가요?",
+    "contact_us": "문의하기",
+    "explore_details": "더 자세히 살펴보기",
+    "menu": "메뉴",
+    "doctor_name": "Dr. Andrés Pérez Nieto",
+    "specialty_description": "성형외과 전문 진료",
+    "whatsapp_message": "안녕하세요! 시술에 대한 정보를 문의하고 싶습니다.",
+    "my_techniques": "나의 수술 기법"
+  },
+  "footer": {
+    "contact_us_title": "문의하기:",
+    "whatsapp_title": "WhatsApp",
+    "facebook_title": "Facebook",
+    "instagram_title": "Instagram",
+    "email_title": "이메일",
+    "call_title": "전화",
+    "location_title": "위치",
+    "youtube_title": "YouTube",
+    "address": "Calle 119 # 7 – 14 Bogotá, Colombia",
+    "copyright": "저작권 2027 Andrés Pérez Nieto | 모든 권리 보유.",
+    "floating_button_tooltip": "WhatsApp 전화 또는 메시지 보내기",
+    "floating_button_tooltip_short": "문의하기"
+  },
+  "accreditations": {
+    "main_title": "학회 및 인증",
+    "isaps_name": "ISAPS",
+    "isaps_full_name": "국제미용성형외과학회",
+    "asps_name": "ASPS",
+    "asps_full_name": "미국성형외과학회",
+    "sccp_name": "SCCP",
+    "sccp_full_name": "콜롬비아 성형외과학회",
+    "filacp_name": "FILACP",
+    "filacp_full_name": "이베로·라틴아메리카 성형외과 연맹"
+  },
+  "four_cards_section": {
+    "card1_title": "Dr. Face",
+    "card1_description": "안면 수술 분야의 뛰어난 전문성과 재능으로 환자와 동료들에게 Dr. Face라는 이름으로 인정받고 있습니다.",
+    "card2_title": "혁신",
+    "card2_description": "안면 회춘을 위한 해먹 안면거상술을 개발했습니다.",
+    "card3_title": "경험",
+    "card3_description": "성형외과 전문의로 30년간 수천 건의 시술을 시행했으며, 특히 안면 수술 분야의 권위자로 자리매김했습니다.",
+    "card4_title": "국제적 활동",
+    "card4_description": "세계 여러 나라에서 환자들이 꾸준히 찾아오고 있습니다."
+  },
+  "results_gallery": {
+    "main_title_p1": "5k 건 이상",
+    "main_title_p2": "자연스러운 결과",
+    "sandra_name": "Sandra",
+    "sandra_procedure": "코성형술",
+    "sandra_description": "자연스러운 이목구비와 완벽한 조화를 이루도록 코를 섬세하게 다듬어 고유한 매력을 지켰습니다.",
+    "nubia_name": "Nubia",
+    "nubia_procedure": "안면거상술",
+    "nubia_description": "종합적인 안면 회춘으로 피부의 탄력과 자연스러운 생기를 되찾았습니다.",
+    "angelica_name": "Angelica",
+    "angelica_procedure": "보톡스 및 필러",
+    "angelica_description": "복합 시술로 표정 주름을 완화하고 얼굴 볼륨을 자연스럽게 회복했습니다.",
+    "liliana_name": "Liliana",
+    "liliana_procedure": "안검성형술",
+    "liliana_description": "눈가 회춘으로 불필요한 피부를 정리해 더 젊고 편안한 인상을 완성했습니다.",
+    "result_of_patient": "{patientName}님의 시술 결과",
+    "photo_of_patient": "{patientName}님의 사진",
+    "view_result_btn": "결과 보기",
+    "view_gallery_btn": "수술 결과 갤러리 보기",
+    "modal_title": "{patientName}님의 시술 결과",
+    "before_label": "수술 전",
+    "after_label": "수술 후",
+    "before_alt": "수술 전 - {patientName}",
+    "after_alt": "수술 후 - {patientName}",
+    "before_photo_fallback": "수술 전 사진",
+    "after_photo_fallback": "수술 후 사진",
+    "go_to_procedure_gallery_btn": "시술별 갤러리로 이동"
+  },
+  "surgical_procedures": {
+    "title_part1": "수술",
+    "title_part2": "시술",
+    "description_p1": "Dr. Pérez는 정밀함과 예술적 감각을 결합해 보기에도 아름답고 만족감까지 높은 결과를 선사합니다.",
+    "description_p2": "탁월한 결과를 위해 개발한 첨단 수술 기법과 의료 솔루션을 직접 살펴보세요.",
+    "main_title_p1": "수술",
+    "main_title_p2": "시술",
+    "subtitle": "조화롭고 자연스러운 결과에 담긴 예술을 만나보세요.",
+    "p1_part1": "Dr. Pérez는 정밀함과 예술적 감각을 결합해",
+    "p1_part2": "보기에도 놀랍고",
+    "p1_part3": "만족감까지 높은 결과를 선사합니다.",
+    "p2_part1": "첨단 수술 기법을 직접 살펴보고",
+    "p2_part2": "Dr. Pérez가 개발한 의료 솔루션을",
+    "p2_part3": "경험해 보세요.",
+    "mobile_hint": "*이미지의 점을 누르면 자세한 내용을 확인할 수 있습니다.",
+    "desktop_hint": "*이미지의 점에 마우스를 올리면 자세한 내용을 확인할 수 있습니다.",
+    "image_alt": "수술",
+    "more_information_btn": "자세히 보기",
+    "blepharoplasty_title": "안검성형술",
+    "blepharoplasty_description": "레이저 또는 고주파 기술을 이용해 안검성형술을 시행하면 수술 후 부기를 최소화하고 회복 기간을 단축할 수 있습니다.",
+    "eyebrow_lift_title": "눈썹 거상술",
+    "eyebrow_lift_description": "눈썹은 얼굴의 다른 부위와 마찬가지로 자연스러운 노화 과정에서 점차 처지며, 원래의 모양과 위치가 달라집니다.",
+    "otoplasty_title": "귀성형술",
+    "otoplasty_description": "귀성형술은 귀의 모양이나 크기에 나타난 일부 변형을 교정하는 수술입니다.",
+    "rhinoplasty_title": "코성형술",
+    "rhinoplasty_description": "훌륭한 코성형술은 외모에 극적인 변화를 주지 않으면서 얼굴의 다른 부위와 미적 균형을 이루는 수술입니다.",
+    "bichectomy_title": "협부 지방 제거술",
+    "bichectomy_description": "협부 지방 제거술은 얼굴을 더 갸름하게 만들기 위해 비샤 지방패드를 제거하는 수술입니다.",
+    "lip_lift_title": "윗입술 거상술",
+    "lip_lift_description": "입술에 정제된 줄기세포 지방을 주입하는 시술입니다.",
+    "facelift_title": "볼·목 해먹 안면거상술",
+    "facelift_description": "볼과 목의 연부 조직은 해먹과 유사한 형태로 분포합니다.",
+    "lipofilling_title": "줄기세포 지방이식",
+    "lipofilling_description": "줄기세포와 관련해, 오늘날에는 자신의 신체 지방에서 줄기세포를 얻을 수 있습니다.",
+    "mentoplasty_title": "턱끝성형술",
+    "mentoplasty_description": "Dr. Pérez는 턱이 작거나 뒤로 들어간 환자들을 자주 진료합니다."
+  },
+  "blog": {
+    "title": "Dr. Face Academy",
+    "subtitle": "얼굴은 피부에 주름이 생겨 늙는 것이 아닙니다. 깊은 층의 구조적 지지력이 약해지면서 노화가 진행됩니다.",
+    "read_more": "더 읽기",
+    "meta_title": "Dr. Face Academy | 안면 회춘 지식 자료실",
+    "meta_description": "Dr. Andrés Pérez Nieto와 함께 자연스러운 안면 회춘, 해먹 리프트, 딥 플레인 수술의 과학을 알아보세요.",
+    "search_placeholder": "게시글 검색...",
+    "category_label": "카테고리",
+    "sort_label": "정렬 기준",
+    "sort_recent": "최신순",
+    "sort_oldest": "오래된순",
+    "no_results": "검색 조건에 맞는 게시글이 없습니다.",
+    "clear_filters": "필터 지우기",
+    "posts": {
+      "p1_title": "성형외과 전문의, 어떻게 선택해야 할까요?",
+      "p1_content": "성형외과 전문의를 선택하는 일은 신뢰, 경험, 결과를 바탕으로 신중히 내려야 하는 중요한 결정입니다.",
+      "p2_title": "2024년 안면 성형 트렌드",
+      "p2_content": "올해 기준이 되고 있는 최신 안면 회춘 트렌드를 확인해 보세요.",
+      "p3_title": "코성형술에 관해 알아야 할 모든 것",
+      "p3_content": "코성형술은 얼굴의 조화를 개선하기 위해 가장 많이 찾는 시술 중 하나입니다.",
+      "p4_title": "안면거상술: 최신 수술 기법",
+      "p4_content": "딥 플레인 및 해먹 리프트와 같은 첨단 안면거상술 기법을 알아보세요.",
+      "p5_title": "눈가를 젊게: 안검성형술",
+      "p5_content": "눈꺼풀 수술은 늘어진 피부와 눈 밑 지방을 제거해 더 산뜻한 인상을 선사합니다.",
+      "p6_title": "자연스러운 필러: 히알루론산 외",
+      "p6_content": "안면 필러는 볼륨과 젊은 인상을 되찾는 데 도움이 되는 훌륭한 비수술적 방법입니다."
+    }
+  },
+  "structured_data": {
+    "physician_name": "Dr. Andrés Pérez Nieto",
+    "physician_image": "https://drandrespereznieto.com/images/dr-perez.webp",
+    "physician_telephone": "+573164953755",
+    "street_address": "Santa Ana Medical Center 건물, Cl. 119 #7-14, 사무실 814",
+    "address_locality": "Bogotá",
+    "address_region": "Cundinamarca",
+    "address_country": "CO",
+    "postal_code": "110121",
+    "neighborhood": "Usaquén",
+    "geo_latitude": "4.6946",
+    "geo_longitude": "-74.0324",
+    "medical_specialty_plastic": "성형외과",
+    "medical_specialty_cosmetic": "미용 성형외과",
+    "organization_name": "Dr. Andrés Pérez Nieto - 보고타 성형외과",
+    "organization_description": "콜롬비아 보고타의 성형·미용 수술 클리닉입니다. 딥 플레인 안면거상술, 코성형술, 안검성형술 및 체형 수술을 전문으로 합니다. 30년 이상의 경험을 보유하고 있습니다.",
+    "facebook_url": "https://www.facebook.com/drandresperezcirujano",
+    "instagram_url": "https://www.instagram.com/drandresperezcirujano/",
+    "youtube_url": "https://www.youtube.com/@DrAndresPerezNieto/shorts"
+  },
+  "botox": {
+    "meta_title": "보고타 보톡스 | 비수술 안면 회춘",
+    "meta_description": "주름과 표정선을 개선하는 보톡스 시술. 자연스럽고 안전한 결과를 경험해 보세요. Dr. Andrés Pérez와 상담을 예약하세요.",
+    "title": "보톡스",
+    "main_description_1": "2002년 FDA 승인 이후 Botox®는 전 세계에서 가장 많이 찾는 미용 시술 중 하나가 되었습니다. Botox®는",
+    "main_description_highlight": "수술 없이 빠르고 안전하게 표정 주름을 완화",
+    "main_description_2": "할 수 있어 미용의학 분야에 큰 변화를 가져왔습니다.",
+    "main_description_3": "Dr. Pérez는 Botox® 시술에 풍부한 경험을 갖추고 있으며, 환자마다 다른 얼굴 특성에 맞춰 자연스럽고 조화로운 결과를 만드는 데 중점을 둡니다.",
+    "what_is_it_title": "보톡스란 무엇이며 어떻게 작용하나요?",
+    "what_is_it_p1": "Botox®는 보툴리눔 톡신 A형에서 유래한 정제 단백질입니다. 얼굴의 특정 근육에 극소량을 직접 주입하면 일시적이고 조절된 근육 이완이 일어나 과도한 수축이 줄어들고, 그로 인한 주름과 표정선이 완화됩니다.",
+    "application_areas_title": "주요 시술 부위:",
+    "application_zones": {
+      "forehead": "이마",
+      "forehead_desc": "(가로 주름)",
+      "glabellar": "미간",
+      "glabellar_desc": "(미간 주름 또는 찡그림 주름)",
+      "crows_feet": "눈가 주름",
+      "crows_feet_desc": "(눈 주위 주름)",
+      "perioral": "입가 주름",
+      "perioral_desc": "(세로 입술 주름)",
+      "neck": "목",
+      "neck_desc": "(활경근 밴드)",
+      "brow_lift": "눈썹 또는 입꼬리를 자연스럽게 살짝 올리는 시술",
+      "brow_lift_desc": "(더 시원하고 또렷한 눈매)"
+    },
+    "result_description": "더 편안하고 산뜻하며 젊어 보이는 인상을 주면서도 자연스러운 표정은 유지할 수 있습니다.",
+    "medical_uses_title": "보톡스의 기타 의료적 활용",
+    "medical_uses_p1": "미용 목적 외에도 보톡스는 여러 질환의 임상 치료에 사용됩니다:",
+    "medical_uses": {
+      "migraine": "만성 편두통:",
+      "migraine_desc": "발작의 빈도와 강도를 줄여 줍니다.",
+      "hyperhidrosis": "다한증(과도한 땀 분비):",
+      "hyperhidrosis_desc": "겨드랑이, 손바닥, 발바닥의 땀 분비를 줄입니다.",
+      "bruxism": "이갈이 및 턱 통증:",
+      "bruxism_desc": "교근을 이완해 줍니다.",
+      "blepharospasm": "안검경련:",
+      "blepharospasm_desc": "눈꺼풀이 본인의 의지와 상관없이 떨리는 증상입니다.",
+      "facial_asymmetry": "안면마비 후 비대칭:",
+      "facial_asymmetry_desc": "얼굴 근육의 미적 균형을 개선합니다."
+    },
+    "technique_title": "Dr. Pérez의 시술 기법",
+    "technique_p1": "Dr. Pérez는 시술 전 얼굴을 꼼꼼히 평가해 표정 주름을 만드는 근육을 파악하고 정확한 주사 지점을 정합니다.",
+    "technique_features_title": "시술 기법의 주요 특징:",
+    "technique_features": {
+      "needles": "초미세 바늘을 사용해 불편감을 줄이고 멍이 생기는 것을 최소화합니다.",
+      "anesthesia": "냉각 방식의 국소 마취를 적용해 환자의 편안함을 높입니다.",
+      "natural_effect": "전략적인 지점에 제품을 주입해 자연스럽고 생기 있는 표정을 유지하며, 얼굴이 굳어 보이는 결과를 피합니다.",
+      "custom_dose": "환자마다 다른 해부학적 특성과 필요에 맞춰 용량과 시술 기법을 조정합니다."
+    },
+    "duration_title": "보톡스 효과는 얼마나 지속되나요?",
+    "duration_p1": "보톡스 효과는 즉시 나타나지 않습니다. 시술 후 셋째 날에서 다섯째 날 사이에 효과가 나타나기 시작하고, 약 7~10일 후 최대 효과에 도달합니다.",
+    "duration_result": "효과 지속 기간:",
+    "duration_result_time": "평균 4~6개월입니다.",
+    "duration_varies_p1": "지속 기간은 다음에 따라 달라질 수 있습니다:",
+    "duration_factors": {
+      "metabolism": "환자의 신진대사",
+      "technique": "사용한 시술 기법과 용량",
+      "quality": "제품의 품질",
+      "frequency": "이전 시술의 횟수"
+    },
+    "duration_recommendation": "결과를 유지하려면 매년 두 차례 시술을 반복하는 것이 좋습니다.",
+    "side_effects_title": "부작용이 있나요?",
+    "side_effects_p1": "보톡스는 얼굴 해부학에 대한 깊은 지식과 풍부한 경험을 갖춘 의료진이 시술하면 안전합니다.",
+    "side_effects": {
+      "discomfort": "시술 중 경미한 불편감",
+      "discomfort_desc": "가볍게 꼬집히는 듯한 느낌",
+      "redness": "일시적인 붉어짐이 생길 수 있습니다",
+      "redness_desc": "수 시간 내에 사라집니다",
+      "swelling": "가벼운 부기",
+      "swelling_desc": "매우 일시적이며 국소적으로 나타납니다",
+      "downtime": "회복 기간이 필요하지 않습니다",
+      "downtime_desc": "바로 일상생활로 복귀할 수 있습니다"
+    },
+    "side_effects_recommendation": "이 때문에 Dr. Pérez는 자격을 갖추고 충분한 교육을 받은 의사만 이 시술을 시행해야 한다고 강조합니다.",
+    "faq_title": "자주 묻는 질문",
+    "faqs": {
+      "q1": {
+        "question": "보톡스 시술로 표정이 달라지나요?",
+        "answer": "올바르게 시술하면 그렇지 않습니다. 자연스러운 인상이나 표정 능력을 바꾸지 않고 주름을 완화하는 것이 목표입니다. Dr. Pérez는 섬세하고 우아한 결과를 우선합니다."
+      },
+      "q2": {
+        "question": "몇 살부터 시술할 수 있나요?",
+        "answer": "정해진 연령은 없습니다. 예방 또는 이미 나타난 표정 주름의 치료 목적으로 보통 25~35세 사이에 시작합니다."
+      },
+      "q3": {
+        "question": "시술 시간은 얼마나 걸리나요?",
+        "answer": "시술은 15~30분 정도 소요되며 회복 시간이 필요하지 않습니다. 바로 일상생활을 재개할 수 있습니다."
+      },
+      "q4": {
+        "question": "다른 시술과 병행할 수 있나요?",
+        "answer": "네. 보톡스는 안면 필러(히알루론산), 화학적 필링, 안면 레이저, 콜라겐 생체 자극제 등의 시술과 병행해 회춘 효과를 높일 수 있습니다."
+      }
+    }
+  },
+  "dr_face": {
+    "title": "Dr Face",
+    "subtitle": "환자들이 안면 성형의 예술가로 평가하는 의사입니다.",
+    "section1_title": "타고난 아름다움을 밝히고 표현하세요",
+    "section1_p1": "Dr. <strong>Perez</strong>는 완전히 자연스러운 결과를 만드는 기술을 꾸준히 발전시켜 왔습니다. 이를 통해 환자들이 기대하는 모습을 실현하고, 스스로 느끼는 만큼 젊고 생기 있게 보이도록 돕습니다.",
+    "section1_p2": "긴장되고 표정이 없는 얼굴, 들린 코, 그리고 각자의 고유한 아름다움과 본질을 살리지 못하고 오히려 왜곡하는 결과는 단호히 지양합니다.",
+    "section1_p3": "Dr. <strong>Perez</strong>는 충분히 정교하고 섬세한 수술 기법을 통해 작은 변화로도 큰 차이를 만들 수 있다고 확신합니다. 또한 첨단 기법을 활용하는 동시에 환자 한 분 한 분의 기대와 필요를 우선할 때 최상의 결과를 얻을 수 있다고 믿습니다.",
+    "mission_title": "진료 철학",
+    "mission_p1": "Dr. Pérez는 환자 각자의 미적 목표를 실현해 자존감과 아름다움, 생기를 되찾아 드리는 일을 중요하게 생각합니다. 이를 위해 환자의 바람과 기대를 충분히 듣고 현실적인 해결책을 제안하는 데 필요한 시간을 늘 기꺼이 할애합니다.",
+    "commitment_title": "환자와의 약속",
+    "commitment_subtitle": "환자분과 결과를 위해",
+    "commitment_intro": "이러한 목표를 실현하기 위해 Dr. Pérez는 환자분들과 다음과 같은 약속을 지킵니다:",
+    "commitments": {
+      "c1": "자연스러움과 본연의 매력을 지키면서 최상의 미적 결과를 추구합니다.",
+      "c2": "환자마다 필요에 가장 잘 맞는 방법을 선택할 수 있도록 다양한 대안을 제시합니다.",
+      "c3": "최첨단 기술을 활용한 안전하고 발전된 수술 기법을 적용합니다.",
+      "c4": "예정된 각 시술에 대해 명확하고 정확한 정보를 제공합니다.",
+      "c5": "수술 전후 모든 단계에서 세심한 관리와 지속적인 관찰을 제공합니다."
+    },
+    "planning_title": "환자에게 꼭 맞는 계획",
+    "planning_p1": "Dr. Pérez는 환자의 기대와 바람을 충족하는 최상의 결과를 위해 다양한 시술과 수술 기법을 갖추고 있습니다. 그의 진료는 다음 네 가지 원칙을 바탕으로 합니다:",
+    "pillars": {
+      "security_title": "안전",
+      "security_alt": "안전 아이콘",
+      "security_desc": "안전은 저희의 최우선 가치 중 하나입니다. Dr. Pérez는 경험이 풍부한 마취과 전문의와 간호사로 구성된 다학제 팀과 함께 수술 전후 모든 단계를 세심하게 살핍니다.",
+      "natural_results_title": "자연스러운 결과",
+      "natural_results_alt": "자연스러운 결과 아이콘",
+      "natural_results_desc": "자연스러운 결과를 추구하기 때문에 Dr. Pérez는 안면 수술 분야의 권위자로 자리매김했으며, 세계 여러 나라의 환자들이 진료를 받기 위해 찾아옵니다.",
+      "lasting_changes_title": "오래 지속되는 변화",
+      "lasting_changes_alt": "오래 지속되는 변화 아이콘",
+      "lasting_changes_desc": "저희의 목표는 오랫동안 유지되는 결과를 만드는 것입니다. 이를 위해 Dr. Pérez는 처진 조직을 이동해 고정 지점에 단단히 고정하는 수술 기법을 사용합니다.",
+      "support_title": "지속적인 지원",
+      "support_alt": "지원 아이콘",
+      "support_desc": "수술 전후 전 과정에서 Dr. Pérez와 의료진이 함께하며 안전하고 편안한 경험을 제공하므로 걱정하지 않으셔도 됩니다."
+    }
+  },
+  "blefaroplastia": {
+    "meta_title": "보고타 안검성형술 | 눈꺼풀 수술 | Dr. Andrés Pérez",
+    "meta_description": "안검성형술로 눈가를 젊게 가꿔 보세요. 눈 밑 지방과 눈꺼풀의 늘어진 피부를 개선합니다. Dr. Andrés Pérez와 함께 자연스러운 결과를 만나보세요.",
+    "title": "안검성형술",
+    "subtitle": "눈가 회춘",
+    "p1": "눈빛은 감정과 성격, 생기를 드러냅니다. 이에 Dr. Pérez는 눈꺼풀의 신선함과 젊음, 자연스러운 표정을 되찾을 수 있도록 풍부한 경험과 기술, 미적 감각을 환자 한 분 한 분에게 쏟습니다.",
+    "p2": "Dr. Pérez는 눈둘레 부위를 종합적으로 평가하고 환자별 맞춤 계획을 세워 눈가를 젊게 만들면서도 얼굴의 정체성과 고유한 매력을 지키는 결과를 제공합니다.",
+    "gallery_before": "수술 전",
+    "gallery_after": "수술 후",
+    "gallery_procedure": "안검성형술",
+    "rejuvenation_title": "눈가 회춘",
+    "rejuvenation_p1": "해먹 안면거상술은 안전하고 효과적인 수술 기법으로, 아름답고 자연스러우며 오랫동안 지속되는 결과를 보여 줍니다.",
+    "rejuvenation_p2": "이 수술 기법의 성공은 Dr. Andrés Pérez의 종합적이고 개인별 맞춤화된 접근에 있습니다. 상담 시 Dr. Pérez는 환자마다 고유한 수술 계획을 세우고 얼굴 노화의 주요 원인인 조직 처짐, 볼륨 감소, 피부 상태 변화를 정확히 개선합니다.",
+    "video_unsupported": "브라우저에서 동영상 요소를 지원하지 않습니다.",
+    "superior_bleph_title": "상안검성형술",
+    "superior_bleph_subtitle": "눈꺼풀 처짐 개선: 눈가의 생기를 되찾는 방법",
+    "superior_bleph_p1": "피곤해 보이는 인상을 만드는 윗눈꺼풀의 늘어진 피부를 교정합니다.",
+    "inferior_bleph_title": "하안검성형술",
+    "inferior_bleph_subtitle": "다크서클 개선: 자연스러운 결과를 위한 첨단 솔루션",
+    "inferior_bleph_p1": "눈 밑 지방과 다크서클을 개선해 편안한 인상을 만들어 줍니다.",
+    "fat_sliding_title": "지방 재배치 기법:",
+    "fat_sliding_subtitle": "다크서클 치료를 새롭게 정의합니다",
+    "fat_sliding_p1": "눈 밑 지방을 재배치해 눈꺼풀과 볼 사이의 경계를 매끄럽게 다듬는 기법입니다.",
+    "why_different_title": "무엇이 다른가요?",
+    "why_different_c1": "타고난 이목구비를 존중하는 맞춤형 접근",
+    "why_different_c2": "흉터를 최소화하고 회복을 앞당기는 첨단 기법",
+    "why_different_c3": "수술 전·중·후의 세심한 통합 관리",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "안검성형술 사례 더 보기",
+    "testimonials_title": "환자 후기",
+    "view_more_button": "더 보기",
+    "faq_title": "자주 묻는 질문",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "일반적으로 국소 마취와 정맥 진정 요법을 병행합니다. 수술 시간은 약 한 시간 반입니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "수술 후 첫 이틀 동안 눈꺼풀이 중간 정도로 부을 수 있으며 이는 정상입니다. 부기는 점차 가라앉고, 대부분 넷째 날부터는 거의 눈에 띄지 않습니다. 봉합사는 수술 후 5~6일 사이에 제거합니다. 상처가 완전히 아문 후 Dr. Pérez가 회복을 돕고 미적 결과를 개선하는 전문 흉터 관리 크림의 사용을 안내합니다."
+      },
+      "q3": {
+        "question": "시야가 흐려지는 것이 정상인가요?",
+        "answer": "네. 일부 환자는 처음 며칠 동안 시야가 약간 흐려질 수 있습니다. 안과용 윤활 점안액을 사용하거나 결막에 가벼운 부기가 생겨 나타날 수 있습니다. 일시적인 현상이며 추가 치료 없이 저절로 호전됩니다."
+      },
+      "q4": {
+        "question": "언제부터 화장할 수 있나요?",
+        "answer": "피부 상태가 양호하다면 봉합사를 제거한 뒤, 즉 수술 후 닷새째부터 눈가 화장을 할 수 있습니다."
+      },
+      "q5": {
+        "question": "수술 후 화면을 봐도 되나요?",
+        "answer": "처음 이틀 동안은 컴퓨터, 휴대전화, TV 화면을 오래 보는 것을 피하는 것이 좋습니다. 부기로 인해 눈이 건조하거나 따갑고 피로해질 수 있기 때문입니다. 사흘째부터는 짧은 시간씩 이용할 수 있으며, 눈에 무리가 가지 않도록 자주 쉬어 주세요."
+      }
+    }
+  },
+  "lifting_facial_hamaca": {
+    "title": "해먹 안면거상술",
+    "p1": "얼굴 노화는 피할 수 없는 과정이지만 거울을 보거나 사진을 찍거나 다른 사람과 대화하는 일상적인 순간에 두드러지곤 합니다. 자연스러운 변화라도 내면에서 느끼는 모습과 달라 자신감과 자존감에 영향을 줄 수 있습니다.",
+    "p2": "다행히 Dr. Pérez의 해먹 안면거상술은 이러한 고민에 적합한 해결책입니다.",
+    "gallery_before": "수술 전",
+    "gallery_after": "수술 후",
+    "gallery_procedure": "해먹 안면거상술",
+    "section2_title": "해먹 안면거상술로 가장 아름다운 모습을 다시 만나세요",
+    "section2_p1": "얼굴 노화는 피할 수 없는 과정이지만 거울을 보거나 사진을 찍거나 다른 사람과 대화하는 일상적인 순간에 두드러지곤 합니다. 자연스러운 변화라도 내면에서 느끼는 모습과 달라 자신감과 자존감에 영향을 줄 수 있습니다.",
+    "section2_p2": "Dr. Andrés Pérez는 이러한 현실을 고려해 오랜 경험과 연구, 기법의 발전을 바탕으로 자신만의 해먹 안면거상술을 개발했습니다.",
+    "section2_p3": "환자마다 다른 특성에 맞춰 세심하게 설계된 시술로, 얼굴을 젊게 할 뿐 아니라 은은하고 조화로우며 오래 지속되는 결과를 제공합니다.",
+    "video1_title": "해먹 효과",
+    "video1_subtitle": "해먹 효과",
+    "section3_title": "탁월한 결과를 위한 기반",
+    "section3_p1": "해먹 안면거상술은 안전하고 효과적인 수술 기법으로, 아름답고 자연스러우며 오랫동안 지속되는 결과를 보여 줍니다.",
+    "section3_p2": "이 수술 기법의 성공은 Dr. Andrés Pérez의 종합적이고 개인별 맞춤화된 접근에 있습니다. 상담 시 Dr. Pérez는 환자마다 고유한 수술 계획을 세우고 얼굴 노화의 주요 원인인 조직 처짐, 볼륨 감소, 피부 상태 변화를 정확히 개선합니다.",
+    "causes": {
+      "c1": "연부 조직 처짐",
+      "c2": "피부 탄력 저하",
+      "c3": "얼굴 볼륨 감소"
+    },
+    "section4_title": "연부 조직 거상",
+    "section4_p1": "얼굴 노화로 나타나는 가장 뚜렷하고 변화가 큰 현상 중 하나는 연부 조직이 점차 아래로 처지는 것입니다. 이러한 이동은 얼굴 위쪽에서 시작해 아래쪽으로 이어지며 탄력과 윤곽이 흐려집니다.",
+    "section4_p2": "젊을 때 얼굴 윤곽은 삼각형 또는 ‘역삼각형’에 가깝습니다. 얼굴 위쪽(광대)이 가장 넓고 턱을 향해 좁아지는 형태입니다.",
+    "section4_p3": "그러나 시간이 흐르고 자연스러운 노화가 진행되면서 얼굴 조직은 콜라겐과 엘라스틴, 볼륨을 잃습니다. 피부가 느슨해지고 지방층이 아래로 이동하면서 광대 윤곽은 흐려지고 턱과 목 등 얼굴 아래쪽에 볼륨이 쌓입니다. 이로 인해 얼굴 형태가 역삼각형에서 더 사각형 또는 직사각형으로 변합니다.",
+    "section5_title": "해먹 안면거상술",
+    "section5_subtitle": "“DEEP PLANE”",
+    "section5_p1": "해먹 안면거상술은 Dr. Andrés Pérez가 개발한 첨단 회춘 기법으로, 얼굴 처짐을 개선하는 혁신적이고 효과적인 방법입니다. 표층에만 작용하는 기존 방식과 달리, 이 기법은 ‘Deep Plane’ 층에서 해먹 형태로 조직을 지지하고 매달아 얼굴 내부 조직을 전략적으로 재배치합니다. 이를 통해 얼굴 중간과 아래쪽 구조를 자연스럽게 끌어올려 얼굴 윤곽을 조화롭게 되살립니다.",
+    "section5_p2": "과도한 당김이나 표정 변화 없이 얼굴 전체를 젊게 하고 자연스러운 인상을 유지합니다. 오래 지속되는 결과와 생기 있는 모습을 원하면서도 본연의 이목구비를 지키고 싶은 분에게 특히 적합합니다.",
+    "video2_title": "딥 플레인 영상",
+    "section6_title": "종합적인 안면 회춘 시술",
+    "section6_p1": "연부 조직 처짐을 효과적으로 개선하고 조화로운 안면 회춘을 이루기 위해 Dr. Andrés Pérez는 환자마다 고유한 필요에 맞춰 여러 수술을 신중하게 병행합니다.",
+    "section6_p2": "주요 시술은 다음과 같습니다:",
+    "procedures": {
+      "p1": "안검성형술",
+      "p2": "눈썹 거상술",
+      "p3": "볼·목 해먹 거상술",
+      "p4": "윗입술 거상술"
+    },
+    "section7_title": "얼굴 볼륨 회복",
+    "section7_p1": "시간이 지나면서 얼굴 지방 조직이 줄어들어 볼륨과 탄력이 감소하고, 얼굴이 더 야위고 꺼져 보일 수 있습니다.",
+    "section7_p2": "이러한 노화 징후를 개선하기 위해 Dr. Andrés Pérez는 줄기세포 지방이식을 시행합니다. 지방을 채취하고 정제한 뒤 필요한 부위로 옮기는 첨단 기법입니다.",
+    "section7_p3": "이 시술은 자연스럽고 오래 지속되는 볼륨을 회복할 뿐 아니라 줄기세포의 재생 특성으로 피부 상태도 개선합니다.",
+    "section8_title": "피부의 생기와 활력 회복",
+    "section8_p1": "나이가 들면서 얼굴 피부의 구조가 크게 달라집니다. 피부가 얇아지고 탄력과 톤을 잃으며 처짐과 주름이 눈에 띄기 시작합니다.",
+    "section8_p2": "이러한 변화를 개선하기 위해 Dr. Andrés Pérez는 피부의 가장 얕은 층에 초정제 지방을 주입하는 첨단 치료인 Nano Fat 기법을 사용합니다. 재생 인자와 줄기세포가 풍부한 지방이 세포 재생을 촉진해 피부 결, 광채, 전반적인 상태를 눈에 띄게 개선합니다.",
+    "section9_vs_title1": "해먹 안면거상술",
+    "section9_vs_title2": "피부 당김술",
+    "section9_title": "자연스러움과 정밀함: 해먹 안면거상술의 핵심",
+    "section9_p1": "흔히 ‘안면거상술’이라 불리는 기존의 여러 회춘 기법은 피부를 귀 방향으로 수평으로 당기는 데에만 초점을 둡니다. 이러한 표층 중심의 접근은 지나치게 팽팽하고 조화롭지 않은 얼굴처럼 부자연스러운 결과를 낳을 수 있습니다.",
+    "section9_p2": "반면 Dr. Andrés Pérez가 개발한 해먹 안면거상술은 더욱 깊고 해부학적으로 정밀한 수술 접근법을 적용해 이러한 단점을 피합니다. 얼굴의 진정한 구조적 지지대인 표재성 근건막계(SMAS)를 포함한 심부 연부 조직을 이동해 수직으로 재배치하는 데 중점을 둡니다.",
+    "section9_result_title": "시술 결과:",
+    "section9_result_p1": "환자에게 꼭 맞춘 시술",
+    "section10_title": "탁월한 수술 결과",
+    "view_more_cases_btn": "해먹 거상술 사례 더 보기",
+    "view_more_cases_btn_mobile": "사례 더 보기",
+    "testimonials_title": "환자 후기",
+    "video3_title": "환자 후기 영상 1",
+    "video1_unsupported": "브라우저에서 동영상 태그를 지원하지 않습니다.",
+    "video2_unsupported": "브라우저에서 동영상 태그를 지원하지 않습니다.",
+    "video3_unsupported": "브라우저에서 동영상 태그를 지원하지 않습니다.",
+    "video4_unsupported": "브라우저에서 동영상 태그를 지원하지 않습니다.",
+    "view_more_btn": "더 보기",
+    "recovery_title": "회복 과정",
+    "recovery_p1": "Dr. Andrés Pérez와 함께하는 안면 회춘 후 회복은 롤러코스터와 비슷합니다. 초반에 오르내림이 있을 수 있지만, 결국 좋은 결과를 향해 나아갑니다.",
+    "recovery_p2": "정밀하고 조직 손상이 적은 기법 덕분에 멍은 흔하지 않습니다. 부기는 수술 후 첫 24시간 동안 눈에 띌 수 있지만 지속적으로 가라앉기 시작합니다. 많은 환자가 나흘째나 닷새째부터 일상생활을 재개합니다.",
+    "recovery_p3": "이후 몇 주에 걸쳐 남은 부기가 점차 가라앉으면서 얼굴이 더 산뜻하고 조화로우며 젊어 보입니다.",
+    "recovery_p4": "회복 과정에 오르내림이 있더라도, 마지막에는 자연스럽고 생기 있는 얼굴을 만나게 됩니다.",
+    "video4_title": "동영상",
+    "video4_subtitle": "회복 과정",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 해먹 안면거상술 | 딥 플레인 안면거상술 | Dr. Andrés Pérez Nieto",
+    "meta_description": "콜롬비아 보고타에서 시행하는 독자적인 해먹 안면거상술(딥 플레인 기법)입니다. 자연스럽고 오래 지속되는 안면 회춘을 만나보세요. 30년 이상의 안면 수술 경험을 갖춘 Dr. Andrés Pérez Nieto가 진료합니다.",
+    "faqs": {
+      "q1": {
+        "question": "해먹 안면거상술이란 무엇인가요?",
+        "answer": "딥 플레인 기법을 활용해 조직을 전체적으로 끌어올려 자연스럽고 오래 지속되는 결과를 만드는 첨단 안면 회춘술입니다."
+      },
+      "q2": {
+        "question": "회복은 얼마나 걸리나요?",
+        "answer": "초기 회복은 7~10일 정도이며 수술 직후부터 변화를 확인할 수 있습니다. 완전한 회복에는 약 3~4주가 걸립니다."
+      },
+      "q3": {
+        "question": "결과는 영구적인가요?",
+        "answer": "나이, 피부 관리, 생활 습관 등 개인별 요인에 따라 결과는 8~12년 지속됩니다."
+      },
+      "q4": {
+        "question": "시술 중 통증이 있나요?",
+        "answer": "전신 마취하에 시행하므로 수술 중 통증은 없습니다. 수술 후에는 효과적인 진통제로 통증을 관리합니다."
+      },
+      "q5": {
+        "question": "Dr. Pérez의 기법은 어떤 점이 다른가요?",
+        "answer": "Dr. Pérez는 15년 이상의 경험을 갖춘 딥 플레인 전문의로, 자연스럽고 안전한 결과를 제공합니다."
+      }
+    }
+  },
+  "testimonials_section": {
+    "main_title": "환자 후기",
+    "rating_label": "매우 우수",
+    "based_on_reviews": "{count}개의 리뷰를 바탕으로",
+    "read_more": "더 읽기",
+    "verified": "인증됨",
+    "patient_videos_title": "환자들의 영상 후기",
+    "view_more_testimonials": "환자 후기 더 보기",
+    "pagination_of": "중",
+    "testimonials": [
+      {
+        "name": "Martha Lozano",
+        "date": "2024-03-17",
+        "text": "Dr. Pérez와 의료진과 함께한 경험은 말로 다 표현할 수 없습니다. 얻은 결과에 정말 만족하고 감사드립니다."
+      },
+      {
+        "name": "Svetlana Lajan",
+        "date": "2024-03-15",
+        "text": "4주 전에 안검성형술과 안면거상술을 받았습니다. 아직 회복 중이지만 결과가 놀랍습니다. Doctor Andres Perez는 훌륭한 전문가입니다."
+      },
+      {
+        "name": "Carmen Rodriguez",
+        "date": "2024-03-14",
+        "text": "훌륭한 전문가이자 헌신적인 의료진이며 결과도 놀랍습니다. Dr. Pérez는 기대를 모두 뛰어넘는 결과를 만들어 주셨습니다. 100% 추천합니다."
+      },
+      {
+        "name": "Ana María Silva",
+        "date": "2024-03-12",
+        "text": "Dr. Pérez와의 경험은 처음 상담부터 최종 결과까지 모든 것이 완벽했습니다. 정말 전문적이었습니다."
+      },
+      {
+        "name": "Isabella Torres",
+        "date": "2024-03-10",
+        "text": "코성형술 결과가 기대 이상이었습니다. Dr. Pérez는 제가 원하던 모습을 정확히 구현해 주셨습니다."
+      },
+      {
+        "name": "Lucía Mendoza",
+        "date": "2024-03-08",
+        "text": "처음부터 끝까지 세심하게 진료해 주셨습니다. Dr. Pérez가 모든 것을 자세히 설명해 주셨고 결과도 훌륭합니다."
+      },
+      {
+        "name": "Patricia Gómez",
+        "date": "2024-03-05",
+        "text": "제가 내릴 수 있는 최고의 결정이었습니다. Dr. Pérez와 의료진 모두 훌륭합니다. 어떤 시술이든 적극 추천합니다."
+      },
+      {
+        "name": "Victoria Herrera",
+        "date": "2024-03-03",
+        "text": "최고 수준의 전문성이 느껴졌습니다. Dr. Pérez는 정말 손이 좋으세요. 변화에 무척 만족합니다."
+      },
+      {
+        "name": "Alejandra Ruiz",
+        "date": "2024-03-01",
+        "text": "훌륭한 성형외과 전문의입니다. 복부성형술 결과가 놀랍습니다. 정말 추천합니다."
+      },
+      {
+        "name": "Daniela Castro",
+        "date": "2024-02-28",
+        "text": "Dr. Pérez는 뛰어난 전문가입니다. 안면거상술 결과가 완벽하고 매우 자연스러워 보입니다."
+      },
+      {
+        "name": "Sofía Vargas",
+        "date": "2024-02-26",
+        "text": "안검성형술 결과에 정말 만족합니다. Dr. Pérez는 세심하고 꼼꼼하게 진료해 주십니다."
+      },
+      {
+        "name": "Valentina López",
+        "date": "2024-02-24",
+        "text": "세심한 진료와 완벽한 결과에 감사드립니다. Dr. Pérez는 정말 실력 있는 의사입니다."
+      },
+      {
+        "name": "Mónica Jiménez",
+        "date": "2024-02-22",
+        "text": "상담부터 수술 후 관리까지 모든 과정이 훌륭했고 매우 전문적이었습니다."
+      },
+      {
+        "name": "Gabriela Moreno",
+        "date": "2024-02-20",
+        "text": "코성형술 결과가 놀랍습니다. Dr. Pérez가 제가 원하던 모습을 정확히 이해해 주셨습니다."
+      },
+      {
+        "name": "Carolina Díaz",
+        "date": "2024-02-18",
+        "text": "공감 능력과 전문성을 모두 갖춘 훌륭한 의사입니다. 결과가 기대를 완전히 뛰어넘었습니다."
+      },
+      {
+        "name": "Andrea Fernández",
+        "date": "2024-02-16",
+        "text": "Dr. Pérez는 정말 최고입니다. 유방확대술 결과가 완벽하고 자연스러우며 균형 잡혀 있습니다."
+      },
+      {
+        "name": "Natalia Romero",
+        "date": "2024-02-14",
+        "text": "최고 수준의 전문가입니다. 모든 과정이 훌륭했고 결과도 정말 만족스럽습니다."
+      },
+      {
+        "name": "Camila Ortega",
+        "date": "2024-02-12",
+        "text": "적극 추천합니다. Dr. Pérez 덕분에 자신감을 되찾았습니다. 정말 훌륭한 진료였습니다."
+      },
+      {
+        "name": "Paola Sánchez",
+        "date": "2024-02-10",
+        "text": "제가 내린 최고의 결정입니다. Dr. Pérez는 정말 탁월한 실력의 의사이며 결과도 완벽합니다."
+      },
+      {
+        "name": "Laura González",
+        "date": "2024-02-08",
+        "text": "세심한 진료와 완벽한 결과에 만족합니다. Dr. Pérez와 의료진은 정말 훌륭합니다."
+      },
+      {
+        "name": "Mariana Peña",
+        "date": "2024-02-06",
+        "text": "정말 훌륭한 전문가입니다. 지방흡입술 결과가 제가 기대한 그대로입니다."
+      },
+      {
+        "name": "Juliana Ramírez",
+        "date": "2024-02-04",
+        "text": "Dr. Pérez는 훌륭합니다. 처음부터 끝까지 완벽한 경험이었습니다."
+      },
+      {
+        "name": "Adriana Mejía",
+        "date": "2024-02-02",
+        "text": "엉덩이 성형술 결과에 정말 만족합니다. Dr. Pérez가 제가 원하던 결과를 정확히 만들어 주셨습니다."
+      },
+      {
+        "name": "Diana Aguilar",
+        "date": "2024-01-31",
+        "text": "훌륭한 성형외과 전문의입니다. 결과가 자연스럽고 아름다워 적극 추천합니다."
+      },
+      {
+        "name": "Estefanía Cruz",
+        "date": "2024-01-29",
+        "text": "Dr. Pérez의 진료는 최고 수준입니다. 결과가 완벽하고 회복도 순조로웠습니다."
+      },
+      {
+        "name": "Fernanda Vega",
+        "date": "2024-01-27",
+        "text": "정말 좋은 경험이었습니다. Dr. Pérez는 매우 전문적이며 결과도 놀랍습니다."
+      },
+      {
+        "name": "Helena Campos",
+        "date": "2024-01-25",
+        "text": "최고의 성형외과 전문의입니다. 코성형술 결과가 제가 상상했던 모습 그대로 완벽했습니다."
+      },
+      {
+        "name": "Isabel Restrepo",
+        "date": "2024-01-23",
+        "text": "훌륭한 전문가이자 좋은 분입니다. 복부성형술 결과가 놀랍습니다."
+      },
+      {
+        "name": "Karina Molina",
+        "date": "2024-01-21",
+        "text": "적극 추천합니다. Dr. Pérez는 경험이 풍부하고 결과로 그 실력을 증명합니다."
+      },
+      {
+        "name": "Lorena Paredes",
+        "date": "2024-01-19",
+        "text": "최고의 경험이었습니다. Dr. Pérez는 세심하고 꼼꼼한 진료를 해 주셨습니다. 결과도 완벽합니다."
+      },
+      {
+        "name": "Mercedes Salazar",
+        "date": "2024-01-17",
+        "text": "훌륭한 전문의입니다. 안면거상술 결과가 매우 자연스럽고 만족스럽습니다."
+      },
+      {
+        "name": "Nicole Guerrero",
+        "date": "2024-01-15",
+        "text": "세심한 진료와 놀라운 결과에 감사드립니다. Dr. Pérez는 진정한 전문가입니다."
+      },
+      {
+        "name": "Olga Ramos",
+        "date": "2024-01-13",
+        "text": "상담부터 수술 후 경과 확인까지 모든 과정이 훌륭했습니다."
+      },
+      {
+        "name": "Rocío Medina",
+        "date": "2024-01-11",
+        "text": "Dr. Pérez는 탁월한 전문의입니다. 안검성형술 결과가 완벽합니다."
+      },
+      {
+        "name": "Sandra Delgado",
+        "date": "2024-01-09",
+        "text": "유방확대술 결과에 정말 만족합니다. Dr. Pérez는 제가 원하던 모습을 정확히 만들어 주셨습니다."
+      },
+      {
+        "name": "Teresa Navarro",
+        "date": "2024-01-07",
+        "text": "훌륭한 전문가입니다. 결과가 자연스럽고 아름다워 적극 추천합니다."
+      },
+      {
+        "name": "Úrsula Pineda",
+        "date": "2024-01-05",
+        "text": "제가 내릴 수 있는 최고의 결정이었습니다. Dr. Pérez는 성형외과 수술 분야의 뛰어난 전문가입니다."
+      },
+      {
+        "name": "Viviana Cortés",
+        "date": "2024-01-03",
+        "text": "정말 좋은 경험이었습니다. Dr. Pérez는 매우 전문적이며 결과도 놀랍습니다."
+      },
+      {
+        "name": "Ximena Flores",
+        "date": "2024-01-01",
+        "text": "진료가 세심했고 결과도 완벽합니다. Dr. Pérez는 기대를 뛰어넘는 결과를 만들어 주셨습니다."
+      },
+      {
+        "name": "Yolanda Serrano",
+        "date": "2023-12-30",
+        "text": "Dr. Pérez는 정말 최고입니다. 모든 면에서 완벽한 경험이었습니다."
+      },
+      {
+        "name": "Zulema Ibarra",
+        "date": "2023-12-28",
+        "text": "적극 추천합니다. 지방흡입술 결과가 제가 기대한 그대로입니다."
+      },
+      {
+        "name": "Beatriz Ochoa",
+        "date": "2023-12-26",
+        "text": "훌륭한 성형외과 전문의입니다. 코성형술 결과가 매우 자연스럽고 완벽합니다."
+      },
+      {
+        "name": "Claudia Espinoza",
+        "date": "2023-12-24",
+        "text": "Dr. Pérez의 진료는 탁월합니다. 결과가 놀랍고 회복도 순조로웠습니다."
+      },
+      {
+        "name": "Elena Márquez",
+        "date": "2023-12-22",
+        "text": "정말 훌륭한 전문가입니다. 복부성형술 결과가 놀랍습니다."
+      },
+      {
+        "name": "Fátima Rojas",
+        "date": "2023-12-20",
+        "text": "Dr. Pérez는 뛰어난 실력의 의사입니다. 제가 꿈꾸던 모습 그대로 변화했습니다."
+      }
+    ]
+  },
+  "doctor_page": {
+    "meta_title": "Dr. Andrés Pérez Nieto 소개 | 안면 성형외과 전문의",
+    "meta_description": "콜롬비아에서 안면 회춘 및 미용 수술을 전문으로 진료하는 성형외과 전문의입니다. 30년 이상의 경험과 국제 연수 경력을 갖추고 있습니다.",
+    "title": "Dr. Andrés Pérez Nieto",
+    "subtitle": "국제 성형외과 전문의",
+    "passion_section_title": "열정으로 이끌어 온 여정",
+    "passion_p1": "Dr. <strong>Pérez</strong>는 Bogotá의 <strong>Universidad del Rosario</strong>에서 의학 학부 과정을 마쳤습니다. 재학 중 여러 안면 재건 수술을 참관한 뒤 성형외과에 대한 끊임없는 관심을 키웠습니다.",
+    "passion_p2": "의학 과정을 마친 후 <strong>Universidad Nacional de Colombia</strong>의 명망 높은 성형외과 대학원 과정에 진학하는 영예를 얻었습니다. 이곳에서 재건 및 미용 분야를 아우르는 성형외과 전문의로 수련했으며, 학업 성과와 수술 역량을 인정받아 성형외과 수석 전공의로 선출되었습니다.",
+    "passion_p3": "이후 미국으로 건너가 이 분야에서 가장 명망 높은 기관인 <strong>The University of Illinois</strong>와 뉴욕의 <strong>The Manhattan Eye and Ear Hospital in New York</strong>에서 안면 미용 수술 펠로우 참관 과정을 마쳤습니다.",
+    "passion_p4": "30년 전 Bogotá에 진료실을 연 Dr. Pérez는 이후로도 가장 발전된 수술 기법과 기술을 꾸준히 연구하고 도입해 왔습니다. 세계 여러 지역의 주요 성형외과 센터를 방문하며 최고의 성형외과 전문의들과 아이디어를 나누고 발전시켰습니다.",
+    "education_title": "학력 및 경력",
+    "philosophy_title": "깊은 미적 감각과 타고난 수술 역량을 결합해 환자 한 분 한 분에게 맞춘 진료를 제공합니다",
+    "philosophy_p1": "약 30년의 경험을 바탕으로 Dr. Pérez는 미적 감각과 과학의 균형을 다듬고, 뛰어난 예술적 감각과 수준 높은 수술 역량을 결합해 왔습니다. 다양한 예술 분야에 대한 열정은 안면 성형외과에 대한 독창적인 접근법으로 이어졌습니다. 모든 수술은 환자의 자연스러운 아름다움을 돋보이게 하기 위해 세심하게 계획됩니다.",
+    "philosophy_p2": "탁월함과 안면 조화를 향한 헌신으로 그는",
+    "philosophy_p3": "자신의 분야에서 권위자로 자리매김했으며, 자연스러움과 우아함, 정밀함이 돋보이는 결과를 제공합니다.",
+    "social_commitment_title": "사회 공헌 활동",
+    "social_commitment_p1": "명망 높은 안면 성형외과 전문의인 Dr. Pérez는 사회 공헌 활동에도 깊은 책임감을 갖고 있습니다. Medical College of Wisconsin 산하 단체인 Milwaukee Medical Mission의 회원으로 콜롬비아의 의료 봉사 수술에 적극 참여합니다. 최고 수준의 전문의 팀과 함께 저소득층 환자에게 재건 성형 수술을 제공합니다.",
+    "social_commitment_p2": "이 활동을 통해 선천성 기형, 화상 후유증 및 기타 질환을 가진 분들이 삶의 질을 크게 높이는 수술 치료를 받을 수 있습니다. Dr. Pérez에게 성형외과는 예술일 뿐 아니라 도움이 필요한 사람들에게 자신감과 기능, 희망을 되찾아 주는 수단입니다."
+  },
+  "international_patients": {
+    "meta_title": "해외 환자 | 콜롬비아 성형외과",
+    "meta_description": "해외 환자를 위한 교통, 숙박 및 간호 서비스를 제공합니다. Dr. Andrés Pérez와 보고타에서 성형수술 상담을 예약하세요.",
+    "title": "해외 및 타지역 환자",
+    "comprehensive_care_title": "해외 환자를 위한 종합 케어",
+    "comprehensive_care_p1": "환자 중 상당수는 해외 또는 콜롬비아 내 다른 도시에서 오십니다. 저희는 함께하는 모든 과정에서 편안하고 안전하며 기억에 남을 경험을 제공하기 위해 전문적이고 체계적인 프로그램을 마련했습니다.",
+    "comprehensive_care_p2": "첫 문의부터 귀국하실 때까지 저희 팀이 지속적으로 안내하며 모든 단계를 도와드립니다. 다음 서비스를 제공합니다:",
+    "service_accommodation": "숙박",
+    "service_transport": "교통편",
+    "service_nursing": "간호 서비스",
+    "service_bilingual": "스페인어를 사용하지 않는 환자를 위한 이중 언어 지원",
+    "virtual_consultation_title": "Dr. Andrés Pérez와의 비대면 상담",
+    "virtual_consultation_desc": "보고타에 거주하지 않는 환자를 위해 Dr. Andrés Pérez와 비대면 상담을 제공합니다. 보안이 유지되는 플랫폼을 통해 환자분의 상태를 명확히 평가하고 맞춤형 안내를 받으실 수 있습니다.",
+    "patient_role": "환자",
+    "doctor_role": "Dr. Pérez",
+    "step_payment": "상담 비용 결제: PayPal, Zelle, Nequi, Bancolombia",
+    "step_photos": "시술에 필요한 사진 전송",
+    "step_data_title": "정보 전송:",
+    "step_data_age": "나이",
+    "step_data_procedure": "희망 시술",
+    "step_data_email": "이메일",
+    "step_review": "사진 검토 후 분석 영상을 이메일로 전송",
+    "step_confirmation": "비대면 상담 일정 확정",
+    "step_budget": "수술 비용 안내 전송",
+    "step_scheduling": "수술 일정 예약",
+    "video_process_title": "이 영상에서 단계별 진행 과정을 확인하세요:",
+    "video_consultation_label": "상담 과정",
+    "video_photos_label": "사진 촬영<br />비대면 상담",
+    "after_consultation_title": "비대면 상담 후",
+    "after_consultation_intro": "Dr. Pérez와 시술 계획을 확정하시면 다음 내용을 안내해 드립니다:",
+    "after_consultation_list1": "• 자세한 비용 안내 및 결제 방법",
+    "after_consultation_list2": "• 환자분과 Dr. Pérez의 일정을 고려해 수술 날짜를 함께 조율합니다.",
+    "pre_surgical_exams_title": "수술 전 검사",
+    "pre_surgical_exams_desc": "- 본국에서 검사를 받으실 수 있습니다(검사 의뢰서를 보내드립니다). 또는 Bogotá에서 도착 다음 날 자택 채혈 서비스를 이용하실 수 있습니다.",
+    "travel_logistics_title": "여행 준비",
+    "travel_logistics_subtitle": "저희 팀이 세부 사항을 도와드립니다",
+    "logistics_transport_desc": "공항 이동 및 체류 기간 중 필요한 교통편을 제공합니다.",
+    "logistics_accommodation_desc": "신중히 선정한 숙박 옵션을 예약해 드립니다.",
+    "logistics_nursing_desc": "환자분의 필요에 맞춘 전문 수술 후 간호를 제공합니다.",
+    "face_to_face_title": "Dr. Andrés Pérez와의 대면 상담",
+    "face_to_face_subtitle": "보통 Bogotá 도착 다음 날 진행합니다. 상담 중 다음과 같은 절차를 밟습니다:",
+    "face_to_face_list1": "• 수술 세부 사항을 Dr. Pérez와 직접 확정합니다.",
+    "face_to_face_list2": "• 수술 전 사진을 촬영합니다.",
+    "face_to_face_list3": "• 수술 후 복용할 약을 처방받습니다.",
+    "face_to_face_list4": "• 수술 전·후 안내를 WhatsApp으로 명확하고 편리하게 전달해 드립니다.",
+    "pre_anesthesia_title": "마취 전 상담",
+    "pre_anesthesia_desc": "수술 전날 병원에서 진행하는 의료 평가입니다. 마취과 전문의가 마취 과정과 필요한 준비 사항을 자세히 설명합니다."
+  },
+  "mamoplastia_aumento": {
+    "meta_title": "보고타 유방확대술 | 유방 보형물",
+    "meta_description": "가슴의 볼륨과 모양을 개선해 보세요. 조화로운 결과를 위한 안전한 유방 보형물 수술을 제공합니다. Dr. Andrés Pérez.",
+    "title": "유방확대술:",
+    "subtitle": "가슴의 볼륨과 모양을 개선합니다",
+    "description": "유방확대술은 전 세계에서 가장 많이 시행되는 성형수술 중 하나입니다. 미용 목적, 임신 후 변화 또는 개인별 해부학적 특성으로 유방의 크기와 모양, 돌출도를 개선하고자 하는 여성에게 적합합니다.",
+    "candidates_title": "유방확대술 상담을 주로 받는 환자는 누구인가요?",
+    "candidates_group1_title": "30대 여성, 특히 임신과 수유 경험이 있는 분:",
+    "candidates_group1_desc": "가장 흔한 환자군입니다. 가슴 윗부분의 볼륨 감소와 탄력 및 피부 톤 저하를 경험한 분들입니다.",
+    "candidates_group2_title": "주로 20대인 젊은 여성:",
+    "candidates_group2_desc": "보다 조화롭고 균형 잡힌 체형을 위해 가슴 크기를 키우고, 체형의 균형과 자신감을 개선하고자 합니다.",
+    "candidates_group3_title": "유방 비대칭 또는 기형이 있는 환자:",
+    "candidates_group3_desc": "일부 여성은 양쪽 유방의 크기 차이가 뚜렷하거나 선천성 기형이 있습니다. 이 경우 비대칭을 교정해 자연스럽고 균형 잡힌 결과를 얻을 수 있습니다.",
+    "important_note_title": "중요 사항: 유방이 처진 경우에는 어떻게 하나요?",
+    "important_note_desc": "유방확대술만으로 유방 처짐이나 유방하수를 교정할 수는 없습니다. 유방이 처진 경우에는 유방거상술과 보형물 삽입을 병행해 유방의 모양과 위치를 함께 개선하는 것이 적합합니다.",
+    "video_title": "유방확대술",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_desc": "Dr. Pérez의 유방확대술은 환자의 기대를 충족할 뿐 아니라 신체와 자연스럽고 조화롭게 어울리는 결과를 목표로 합니다. 해부학적 특성과 개인적 요소를 고려해 각 수술을 세심하게 계획합니다.",
+    "planning_title": "맞춤형 수술 계획:",
+    "planning_desc": "첫 상담에서 Dr. Pérez는 키, 흉곽 너비, 피부 상태, 체형 등 다양한 요소를 종합적으로 평가합니다. 이를 바탕으로 다음 사항을 정밀하게 결정합니다:",
+    "planning_list": "• 적절한 보형물 용량.<br />• 보형물의 종류(표면 질감, 모양, 돌출도).<br />• 최상의 미적 결과를 위한 이상적인 삽입 위치.",
+    "incision_title": "절개 위치",
+    "incision_desc": "대부분의 경우 Dr. Pérez는 유륜 아래쪽 가장자리를 따라 절개하는 유륜주위 절개법을 사용합니다. 이 위치는 보형물을 효과적으로 삽입할 수 있으며, 최종 흉터가 거의 보이지 않습니다.",
+    "dual_plane_title": "듀얼 플레인 기법",
+    "dual_plane_desc": "Dr. Pérez가 선호하는 기법은 보형물을 대흉근 뒤에 부분적으로 위치시키는 듀얼 플레인(Dual Plane)입니다. 이 기법은 여러 장점을 제공합니다:",
+    "dual_plane_list": "• 더욱 자연스러운 결과.<br />• 흉곽과 보형물 사이의 매끄러운 경계.<br />• 시간이 지나면서 보형물이 보이거나 만져질 위험 감소.<br />• 구형구축 위험 감소.",
+    "closure_title": "미용적 봉합",
+    "closure_desc": "시술을 마무리할 때 Dr. Pérez는 흡수성 봉합사로 상처를 봉합합니다. 나중에 실밥을 제거할 필요가 없으며 더 미적인 흉터 형성에 도움이 됩니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "유방확대술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "전신 마취하에 시행하며 수술 시간은 약 1시간입니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "수술 후 첫 주 동안 중간 정도의 부기가 나타나는 것은 정상입니다. 이 기간에는 부기가 빠진 뒤보다 유방이 더 커 보일 수 있습니다.<br /><br />또한 가슴 부위가 일시적으로 뻣뻣하게 느껴질 수 있으며, 이는 며칠에 걸쳐 상당히 좋아집니다.<br /><br />처음에는 유방이 약간 ‘벌어진’ 것처럼 보일 수 있지만 부기가 빠지는 과정에서 달라지며, 약 15일 후에는 정상적인 모습으로 돌아옵니다."
+      },
+      "q3": {
+        "question": "수술 후 권장 사항",
+        "answer": "• 수술 후 첫 며칠 동안 Dr. Pérez의 지침에 따라 위생을 관리해 부기가 잘 빠지도록 합니다.<br />• 부기를 줄이기 위해 첫 10시간 동안 유방에 무게가 실리는 행동을 피합니다.<br />• 안내받은 기간 동안 낮과 밤 모두 압박 브라를 착용합니다(수술별 지침에 따름)."
+      },
+      "q4": {
+        "question": "보형물에는 어떤 종류가 있나요?",
+        "answer": "실리콘 보형물은 주요 특성에 따라 선택합니다:<br />• 표면 질감.<br />• 프로필(높은 프로필, 중간 프로필, 낮은 프로필). 표준 선택은 해부학적 특성과 신체 치수에 따라 달라집니다.<br />• 돌출도는 흉곽 치수(너비와 높이)에 따라 달라집니다.<br />• 모양: 해부학적 형태 또는 원형.<br />Dr. Pérez는 환자의 해부학적 특성, 미적 목표 및 개인별 조건에 가장 적합한 보형물을 선택할 수 있도록 도와드립니다."
+      },
+      "q5": {
+        "question": "구형구축이란 무엇인가요?",
+        "answer": "보형물을 삽입하면 신체의 자연스러운 반응으로 보형물 주위에 얇은 막(피막)이 형성됩니다. 대부분 피막은 유연하고 부드럽게 유지되어 유방이 자연스럽게 움직입니다. 일부 환자에서는 피막이 단단해지고 다양한 정도로 수축할 수 있습니다."
+      }
+    }
+  },
+  "rinoplastia": {
+    "title": "코성형술",
+    "subtitle": "자연스럽고 기능적인 결과로 완성하는 얼굴의 조화",
+    "description_p1": "코는 얼굴에서 매우 중요한 구조입니다. 코의 모양과 비율, 위치는 얼굴 전체의 조화를 인식하는 데 큰 영향을 줍니다.",
+    "description_p2": "Dr. Pérez는 성형외과 전문의 수련 시절부터 코성형술에 깊은 열정을 가져 왔습니다. 이 열정으로 미국 University of Illinois에서 코 수술 분야의 세계적 권위자인 Dr. Eugene Tardy와 Dr. Dean Toriumi에게 수련받으며 기법을 발전시켰습니다. 25년 이상의 경험과 2,000건이 넘는 코성형술을 바탕으로 미적 조화와 기능, 자연스러움에 중점을 둔 종합적인 수술 접근법을 확립했습니다.",
+    "video_label": "코성형술",
+    "video_sublabel": "Dr. Andrés Pérez",
+    "integral_focus_title": "종합적인 접근",
+    "integral_focus_subtitle": "코를 넘어 얼굴 전체의 조화까지",
+    "integral_focus_desc": "얼굴 분석은 코에만 국한되지 않습니다. Dr. Pérez는 턱과 입술 등 미적 균형에 중요한 부위를 포함해 얼굴 전체를 평가합니다. 이러한 세심한 분석을 바탕으로 얼굴의 조화를 살리는 맞춤형 수술 계획을 세웁니다.",
+    "respiratory_function_title": "호흡 기능",
+    "respiratory_function_subtitle": "숨쉬기 편안하고 건강한 아름다움",
+    "respiratory_function_desc": "코의 주요 기능은 폐로 공기가 원활히 들어가도록 하는 것입니다. Dr. Pérez를 찾는 많은 환자가 비중격 만곡, 비갑개 비대 또는 기타 해부학적 문제로 호흡에 어려움을 겪습니다. 수술 기법을 통해 코의 미적 측면을 개선하는 동시에 기능적 문제를 교정해 원활한 호흡을 돕습니다.",
+    "naturalness_title": "자연스러움",
+    "naturalness_subtitle": "변화시키기보다 아름다움을 돋보이게 하는 결과",
+    "naturalness_desc": "Dr. Pérez에게 좋은 코성형술은 환자의 외모를 완전히 바꾸는 것이 아니라 자연스러운 아름다움을 돋보이게 하는 것입니다. 눈에 띄는 흔적을 남기거나 코의 기능을 저해하지 않으면서 조화롭고 균형 잡히며 오래 지속되는 결과를 추구합니다. 모든 수술은 이목구비를 과장 없이 자연스럽게 살리는 데 중점을 둡니다.",
+    "technique_title": "Dr. Pérez의 수술 기법 - 보존적 개방 코성형술 <br />",
+    "technique_desc": "환자 대부분에게 보존적 개방 코성형술을 시행합니다. 이는 기존 기법보다 다양한 이점을 제공하는 현대적이고 발전된 접근법입니다.",
+    "technique_list_1": "<strong>• 해부학적 구조 보존:</strong> 코의 원래 구조를 제거하지 않고 형태나 위치를 조정해 존중하며, 장기적인 미용·기능상 합병증 위험을 줄입니다.",
+    "technique_list_2": "<strong>• 정밀한 시야 확보:</strong> 개방형 기법은 코등, 코끝, 비중격 및 기타 내부 구조를 직접 자세히 볼 수 있어 수술 정밀도를 높입니다.",
+    "technique_list_3": "<strong>• 향상된 대칭성과 지속성:</strong> 시간이 지나도 더 안정적이고 조화로운 결과를 유지합니다.",
+    "technique_list_4": "<strong>• 기능 문제의 종합적 교정:</strong> 비갑개 문제, 비중격 만곡, 비밸브 기능 장애와 같은 호흡 문제를 효과적으로 치료할 수 있습니다.",
+    "technique_conclusion": "Dr. Pérez가 발전시킨 기법은 코의 구조를 보존해 안전하고 자연스러우며 기능적인 결과를 얻는다는 현대 코성형술의 최고 국제 기준을 따릅니다.",
+    "video_open_rhinoplasty_label": "개방 코성형술",
+    "video_preservation_label": "보존 기법",
+    "candidates_title": "코성형술에 적합한 환자",
+    "candidates_intro": "다음과 같은 경우 이 시술을 고려할 수 있습니다:",
+    "candidate_1": "얼굴의 조화를 높이기 위해 코의 모양이나 크기, 비율을 개선하고자 하는 분",
+    "candidate_2": "비중격 만곡이나 비갑개 비대 등 구조적 문제로 코막힘이 있는 환자",
+    "candidate_3": "외상 또는 이전 코 수술로 기능적·미적 후유증이 있는 분",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "코성형술 사례 더 보기",
+    "testimonials_title": "환자 후기",
+    "view_more_testimonials": "더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 코성형술 | 코 수술 | Dr. Andrés Pérez",
+    "meta_description": "초음파 및 기능 코성형술 전문의입니다. 얼굴에 조화를 더하는 자연스러운 결과를 제공합니다. 호흡과 코의 미적 측면을 함께 개선해 보세요.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "코성형술은 환자의 편안함과 안전을 위해 전신 마취하에 시행합니다. 수술 시간은 사례의 복잡성에 따라 1~3시간 정도 걸릴 수 있습니다."
+      },
+      "q2": {
+        "question": "수술 전에는 무엇을 해야 하나요?",
+        "answer": "수술 후에는 볼과 아래 눈꺼풀에 부기가 생기는 경우가 흔합니다. 부기를 줄이기 위해 다음과 같이 권합니다: • 처음 며칠 동안 머리를 높이고 주무세요 • 가벼운 얼음찜질을 하세요 • 수술 후 7일 동안 격한 운동이나 외부 활동을 피하세요 • 회복에 충분한 시간을 주세요."
+      },
+      "q3": {
+        "question": "몇 살부터 코성형술을 받을 수 있나요?",
+        "answer": "코성형술은 얼굴의 성장이 마무리된 후에 받을 수 있습니다. 보통 여성은 16~17세, 남성은 17~18세 무렵입니다. 다만 건강 상태가 양호하고 시술에 대한 기대가 현실적이라면 최대 연령 제한은 없습니다."
+      },
+      "q4": {
+        "question": "부기는 얼마나 오래 지속되나요?",
+        "answer": "부기의 대부분은 일주일에서 10일 사이에 가라앉지만, 약간의 부기는 수개월간 남을 수 있습니다. 이 잔여 부기는 다른 사람에게는 거의 보이지 않지만 환자 본인은 느낄 수 있습니다. 부기를 빠르게 가라앉히려면 수술 후 의료진의 안내를 주의 깊게 따라야 합니다."
+      },
+      "q5": {
+        "question": "코 수술은 어떻게 다른가요?",
+        "answer": "환자마다 상태가 다르며 코성형술의 종류에 따라 수술 방법도 달라집니다. 예를 들어 개방형(외부 절개) 또는 비개방형(내부 절개)으로 시행할 수 있습니다. 방법은 주로 환자별 코의 해부학적 특성과 미적 목표에 따라 결정됩니다."
+      },
+      "q6": {
+        "question": "어떤 결과를 기대할 수 있나요?",
+        "answer": "코성형술의 결과는 일반적으로 영구적이며 수술 후 약 12~18개월에 걸쳐 완성됩니다. 최종 결과가 큰 변화를 가져올 수 있지만, 목표는 얼굴과 조화를 이루는 자연스럽고 균형 잡힌 코를 만드는 것임을 고려해 현실적인 기대를 갖는 것이 중요합니다."
+      },
+      "q7": {
+        "question": "수술 후 권장 사항",
+        "answer": "• 수술 후 첫 며칠 동안 특히 머리를 높게 유지하세요. • 첫 주에는 격렬한 신체 활동을 피하세요. • 최상의 결과를 위해 모든 의료진의 안내를 철저히 따르세요. • 예약된 경과 관찰 진료에 빠짐없이 참석하세요."
+      },
+      "q8": {
+        "question": "기능 코성형술은 어떤 결과를 제공하나요?",
+        "answer": "Dr. Pérez는 대부분의 경우 기능 코성형술을 시행합니다. 코의 기능을 존중하는 시술이므로 얼굴의 미적 조화를 개선하면서 호흡 기능도 향상시키고 기도에 부정적인 영향을 주지 않습니다."
+      }
+    }
+  },
+  "otoplastia": {
+    "title": "귀성형술:",
+    "subtitle": "귀 미용 수술",
+    "description_p1": "귀성형술은 선천적 또는 후천적으로 나타난 귀의 모양, 크기, 위치 변화를 교정하는 수술입니다. 가장 흔한 형태는 ‘돌출 귀’로, 귓바퀴가 보통보다 바깥으로 돌출되어 얼굴과 균형이 맞지 않아 보일 수 있습니다.",
+    "description_p2": "귀성형술은 미용적인 개선뿐 아니라 특히 아동의 정서적 건강에도 중요한 역할을 해 자존감 저하나 학교에서의 놀림을 예방하는 데 도움이 됩니다. 귓바퀴의 성장이 거의 완료되는 8~10세에 수술을 권장합니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_intro": "Dr. Pérez는 자연스럽고 오래 지속되는 결과를 위해 정교하고 안전하며 효과적인 기법을 사용합니다. 귀 뒤쪽에 숨겨진 절개를 통해 수술하므로 흉터가 보이지 않습니다.",
+    "technique_step1": "귓바퀴 연골을 재형성해 과도한 돌출을 교정하고, 영구 봉합사로 귀를 두개골 쪽에 고정해 조화로운 위치로 되돌립니다.",
+    "technique_step2": "귀의 자연스러운 굴곡을 살려 최종 모습이 자연스럽고 아름답습니다.",
+    "technique_step3": "흡수성 봉합사로 봉합하므로 실밥을 제거할 필요가 없습니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "귀성형술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 귀성형술 | 귀 수술 | Dr. Andrés Pérez",
+    "meta_description": "귀성형술로 돌출 귀를 교정합니다. 아동과 성인 모두 안전하게 받을 수 있는 시술로 자신감과 얼굴의 조화를 되찾아 보세요.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "12세 미만 환자에게는 편안함과 안전을 위해 전신 마취를 권장합니다.<br />청소년과 성인은 국소 마취와 진정 요법으로 수술할 수 있습니다."
+      },
+      "q2": {
+        "question": "수술 후 관리 및 회복",
+        "answer": "수술 후 귀를 보호하고 부기를 조절할 수 있도록 머리 주위에 부드러운 붕대를 감습니다. 붕대는 수술 후 2~3일 사이에 제거합니다.<br /><strong>수술 후 권장 사항:</strong><br />• 부기가 잘 빠지도록 상체를 30° 정도 높인 반좌위로 주무세요.<br />• 첫 15일 동안 신체 접촉이 있는 활동을 피하세요.<br />• 최상의 회복을 위해 Dr. Pérez의 안내를 주의 깊게 따르세요."
+      },
+      "q3": {
+        "question": "언제부터 일상생활을 재개할 수 있나요?",
+        "answer": "대부분의 환자는 수술 후 사흘째나 나흘째부터 평소 생활로 돌아갈 수 있습니다."
+      }
+    }
+  },
+  "mentoplastia": {
+    "title": "턱끝성형술",
+    "description": "균형 잡힌 아래턱 윤곽은 남녀 모두에게 조화로운 얼굴을 만드는 데 중요합니다. 턱끝성형술은 턱끝의 돌출도와 윤곽을 개선하는 수술로 얼굴 옆모습뿐 아니라 목의 인상도 크게 개선할 수 있습니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_intro": "Dr. Pérez는 환자별 해부학적 구조에 맞게 특별히 고안된 실라스틱(Silastic) 보형물(부드러운 실리콘)을 삽입해 수술합니다. 자연스럽고 안전하며 오래 지속되는 결과를 목표로 합니다.",
+    "technique_step1": "<strong>눈에 띄지 않는 외부 절개:</strong> 턱 아래와 목이 만나는 자연스러운 피부 주름에 작은 절개를 내는 방법을 선호합니다. 흉터가 잘 아물고 합병증 위험을 줄일 수 있는 위치입니다.",
+    "technique_step2": "<strong>해부학적 구조에 맞춘 보형물:</strong> Dr. Pérez는 옆으로 길게 뻗은 보형물을 사용해 턱 윤곽에 잘 어울리도록 하며, 시간이 지나도 보형물이 보이거나 만져질 가능성을 줄입니다.",
+    "technique_step3": "<strong>구강 내 접근법을 피합니다.</strong> 침과 접촉해 감염 위험이 높아질 수 있기 때문입니다.",
+    "candidates_title": "턱끝성형술에 적합한 환자",
+    "candidates_desc": "턱끝이 작거나 뒤로 들어가 얼굴의 균형, 특히 코와의 관계에 영향을 주는 환자에게 적합합니다. 이러한 특성은 대개 유전적이며, 일반적으로 청소년기 말에 얼굴 성장이 끝난 후 교정할 수 있습니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "턱끝성형술 사례 더 보기",
+    "view_more_cases_short": "사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 턱끝성형술 | 턱 수술 | Dr. Andrés Pérez",
+    "meta_description": "턱끝 보형물로 얼굴 옆모습과 아래턱 윤곽을 개선해 보세요. 자연스럽고 조화로운 결과를 제공합니다. 상담을 예약하세요.",
+    "faqs": {
+      "q1": {
+        "question": "마취 및 병행 시술",
+        "answer": "• 단독으로 시행하는 경우 국소 마취와 진정 요법으로 진행할 수 있습니다. • 한 번의 수술로 얼굴 옆모습을 종합적으로 개선할 수 있어 코성형술과 함께 시행하는 경우가 많습니다."
+      },
+      "q2": {
+        "question": "턱끝 보형물은 얼마나 오래 유지되나요?",
+        "answer": "현재 사용되는 실라스틱 보형물은 생체 적합성이 높고 안정적이므로, 특별한 경우가 아니라면 시간이 지나도 교체할 필요가 없습니다."
+      },
+      "q3": {
+        "question": "다른 수술 방법도 있나요?",
+        "answer": "네. 턱이 매우 뒤로 들어간 환자에게는 이동 턱끝성형술(슬라이딩 지니오플라스티)이 필요할 수 있습니다. 이는 뼈를 계획적으로 절골한 뒤 앞으로 이동시키고 티타늄 미세 플레이트로 고정하는 수술입니다."
+      }
+    }
+  },
+  "bichectomia": {
+    "title": "협부 지방 제거술 <br /> 볼 지방 제거",
+    "subtitle": "더 또렷하고 조화로운 얼굴 윤곽",
+    "description_p1": "비샤 지방패드는 볼 안쪽에 위치한 지방 덩어리로, 크기에 따라 얼굴에 볼륨을 더합니다. 일부 환자는 이 부위의 볼륨 때문에 얼굴이 둥글거나 윤곽이 흐릿해 보일 수 있습니다.",
+    "description_p2": "협부 지방 제거술은 비샤 지방패드의 일부만 신중하게 제거해 얼굴을 더 갸름하고 세련되게 하며 광대 부위의 윤곽을 살리는 최소 침습 수술입니다.",
+    "technique_title": "Dr. Pérez의 맞춤형 수술 기법",
+    "technique_intro": "25년 이상의 경험을 바탕으로 Dr. Pérez는 장기적인 얼굴의 조화를 고려해 보수적이고 미적인 접근법으로 수술합니다. 주요 특징은 다음과 같습니다:",
+    "technique_step1": "입 안쪽에 작은 절개를 내는 구강 내 접근법으로 시행해 눈에 보이는 흉터가 남지 않습니다.",
+    "technique_step2": "비샤 지방패드를 일부만 계획적으로 제거해 과도한 제거로 인한 꺼짐이나 노화된 인상을 방지합니다.",
+    "technique_step3": "흡수성 봉합사를 사용해 회복을 돕고 실밥 제거가 필요하지 않도록 합니다.",
+    "candidates_title": "협부 지방 제거술에 적합한 환자",
+    "candidates_intro": "다음과 같은 경우 이 시술을 고려할 수 있습니다:",
+    "candidate_1": "얼굴이 둥글거나 볼이 도드라져 더 입체적인 인상을 원하는 환자",
+    "candidate_2": "광대 윤곽을 살리고 얼굴선을 또렷하게 만들고 싶은 분",
+    "candidate_3": "얼굴 뼈의 성장이 완료된 만 18세 이상",
+    "decision_title": "경험과 전문성에 기반한 결정",
+    "decision_desc": "Dr. Pérez는 협부 지방 제거술이 필요한지 판단하기 위해 사전 전문 평가가 중요하다고 강조합니다. 적합한 대상이 아닌데도 시술을 원하는 환자가 많으므로, 자연스럽고 조화로운 결과를 위해 솔직하고 세밀한 상담이 필수적입니다.",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 협부 지방 제거술 | 얼굴 윤곽 개선 | Dr. Andrés Pérez",
+    "meta_description": "협부 지방 제거술로 광대 윤곽을 살리고 얼굴선을 세련되게 가꿔 보세요. 눈에 띄는 흉터 없이 빠르고 안전하게 시술하며 자연스러운 결과를 제공합니다.",
+    "faqs": {
+      "q1": {
+        "question": "마취 및 시술 시간",
+        "answer": "일반적으로 국소 마취와 진정 요법으로 시행하며, 입원 없이 빠르게 회복할 수 있습니다. 시술 시간은 회당 약 30~45분입니다."
+      },
+      "q2": {
+        "question": "수술 후 관리 및 회복",
+        "answer": "처음 며칠 동안 볼에 중간 정도의 부기가 나타나는 것은 흔하며 점차 가라앉습니다.<br /><strong>원활한 회복을 위한 Dr. Pérez의 권장 사항:</strong><br />• 부기를 줄이기 위해 특히 휴식할 때 상체를 30도 정도 높이세요.<br />• 처음 48시간 동안 볼에 냉찜질을 하세요.<br />• 구강 위생을 유지하고 감염을 예방하기 위해 첫 5일 동안 소독액으로 입을 헹구세요."
+      }
+    }
+  },
+  "lifting_hamaca_mejilla_cuello": {
+    "title": "볼·목 해먹 거상술",
+    "subtitle": "안면 해먹: 볼과 목의 노화 이해하기",
+    "description_p1": "얼굴, 특히 볼과 목의 연부 조직 구조는 얼굴 한쪽에서 다른 쪽으로 이어지며 해부학적 고정점에 매달린 자연스러운 해먹에 비유할 수 있습니다. 의학적으로 ‘안면 해먹’은 표재성 근건막계(SMAS)를 뜻하며 지방, 얼굴 근육, 섬유막으로 구성되고 피부가 이를 덮고 있습니다.",
+    "description_p2": "시간이 지나면서 자연스러운 노화 과정의 일부로 얼굴을 지지하는 체계가 약해집니다. 피부 탄력이 떨어지고 지방층의 위치가 달라지며 인대가 느슨해집니다. 그 결과 해먹이 처지고 내려오면서 조직도 점차 늘어집니다.",
+    "description_p3": "이러한 변화는 외모뿐 아니라 얼굴의 미적 균형도 바꾸어 젊은 얼굴의 특징인 각도와 탄력을 흐리게 합니다.",
+    "description_p4": "이러한 해부학적 변화를 이해하는 것은 효과적인 회춘 솔루션을 제공하는 데 중요합니다. Dr. Andrés Pérez가 개발한 볼·목 해먹 안면거상술과 같은 첨단 수술은 심부 조직을 재배치하고 조여 얼굴의 탄력과 조화를 자연스럽고 오래 지속되게 회복하도록 설계되었습니다.",
+    "video_hammock_effect": "해먹 효과",
+    "technique_title": "볼·목 해먹 거상술 기법",
+    "technique_question": "볼·목 해먹 거상술은 언제 고려해야 하나요?",
+    "technique_intro": "얼굴 노화의 징후는 점차 나타나며 발현 시점이 나이만으로 결정되는 것은 아닙니다. 유전, 생활 습관, 햇빛 노출, 식단, 스트레스 및 흡연과 같은 습관은 얼굴이 노화되는 속도와 양상에 큰 영향을 미칩니다.",
+    "technique_desc": "Dr. Andrés Pérez가 개발한 볼·목 해먹 거상술은 심부 연부 조직의 처짐과 약화로 얼굴과 목의 윤곽이 눈에 띄게 달라진 환자에게 특히 적합합니다.",
+    "technique_signs": "다음과 같은 징후가 있으면 시술 대상일 수 있습니다:",
+    "sign_1": "볼 처짐과 얼굴 중간 부위 지지력 저하로 얼굴 윤곽이 흐려집니다. 팔자주름이 두드러지고 아래턱 윤곽이 무너져 흔히 ‘심술보’라고 부르는 부위가 생기면서 피곤한 인상을 줄 수 있습니다.",
+    "sign_2": "목의 피부가 늘어지고 활경근이 처져 목선이 뚜렷하지 않고 각도가 완만해질 수 있습니다. 이로 인해 옆모습이 덜 세련돼 보이고 눈에 띄는 밴드나 주름이 생깁니다.",
+    "versatile_technique_title": "해먹 리프트 - 다양한 적용이 가능한 기법",
+    "versatile_technique_p1": "Dr. Andrés Pérez가 개발한 미니 해먹 리프트와 확장형 해먹 리프트는 모두 안면 회춘 수술에서 가장 발전되고 효과적인 기법 중 하나로 꼽히는 딥 플레인 기법을 바탕으로 합니다.",
+    "versatile_technique_p2": "피부만 당기는 일반 안면거상술과 달리 딥 플레인 방식은 얼굴의 더 깊은 층에 작용합니다. 표면에 긴장을 주지 않으면서 아래쪽 근육과 조직을 재배치하고 움직임을 제한하는 인대를 풀어 주어, 더 오래 지속되고 자연스러운 결과를 얻을 수 있습니다.",
+    "variant_title": "어떤 방식이 적합할까요?",
+    "mini_lifting_title": "미니 해먹 리프트(딥 플레인)",
+    "mini_lifting_desc": "젊은 환자 또는 얼굴과 목의 처짐이 경도에서 중등도인 환자에게 적합합니다.",
+    "mini_lifting_list_1": "✓ 짧은 절개를 귀 앞쪽에 눈에 띄지 않게 시행합니다.",
+    "mini_lifting_list_2": "✓ 최소 침습으로 심부 조직을 재배치합니다.",
+    "mini_lifting_list_3": "✓ 회복이 빠르고 흉터가 거의 보이지 않습니다.",
+    "mini_lifting_list_4": "✓ 자연스러운 인상을 유지하면서 은은하지만 뚜렷한 개선을 원하는 분에게 적합합니다.",
+    "mini_lifting_footer": "급격한 변화 없이 진행된 노화를 예방하거나 얼굴의 생기를 되찾고 싶은 분에게 이상적인 시술입니다.",
+    "extended_lifting_title": "확장형 해먹 리프트(딥 플레인)",
+    "extended_lifting_desc": "노화와 처짐이 더 뚜렷한 환자를 위해 고안되었습니다.",
+    "extended_lifting_list_1": "✓ 귀 앞과 뒤쪽에 절개해 넓은 수술 시야를 확보합니다.",
+    "extended_lifting_list_2": "✓ 볼, 턱선, 목을 전체적으로 재배치할 수 있습니다.",
+    "extended_lifting_list_3": "✓ 국소 지방을 제거하고 근육 밴드를 교정하며 목의 각도를 다듬기 위해 턱 아래를 절개할 수 있습니다.",
+    "extended_lifting_list_4": "✓ 얼굴의 자연스러운 표정을 유지하면서 더 큰 변화를 이끌어 냅니다.",
+    "extended_lifting_footer": "얼굴의 구조를 깊고 조화롭게 되살리고 싶은 분에게 종합적이고 효과적인 해결책을 제공합니다.",
+    "why_deep_plane_title": "딥 플레인 기법을 선택해야 하는 이유",
+    "why_deep_plane_desc": "두 가지 방식 모두 기존 안면거상술에 비해 다음과 같은 장점이 있습니다:",
+    "benefit_1": "오래 지속되는 자연스러운 결과",
+    "benefit_2": "얼굴이 팽팽하거나 뻣뻣해 보이지 않습니다",
+    "benefit_3": "환자의 정체성과 표정을 유지합니다",
+    "benefit_4": "이목구비가 왜곡될 위험이 낮습니다",
+    "why_deep_plane_footer": "이 기법은 수준 높은 안면 회춘을 원하는 분을 위한 발전되고 안전한 맞춤형 대안이며, 눈에 띄면서도 자연스러운 결과를 제공합니다.",
+    "invisible_incisions_title": "눈에 띄지 않는 절개",
+    "invisible_incisions_desc": "Dr. Pérez는 해먹 리프트에 필요한 절개를 귀의 주름과 굴곡 안에 완전히 감춰 보이지 않도록 계획하고 시행합니다. 보통 수술 후 2개월이 지나면 절개 자국이 거의 눈에 띄지 않습니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_results": "볼·목 해먹 거상술 결과 더 보기",
+    "testimonials_title": "환자 후기",
+    "faq_title": "자주 묻는 질문",
+    "postop_recommendations_btn": "수술 후 관리 안내",
+    "meta_title": "볼·목 해먹 거상술 | Dr. Andrés Pérez",
+    "meta_description": "안면 회춘을 위한 첨단 딥 플레인 기법입니다. 자연스럽고 오래 지속되는 결과로 얼굴과 목의 윤곽을 되찾아 보세요.",
+    "faqs": {
+      "q1": {
+        "question": "해먹 리프트는 다른 안면 회춘 기법과 어떤 점이 다른가요?",
+        "answer": "해먹 리프트는 안면 수술에서 가장 발전된 기법 중 하나인 딥 플레인 기법을 바탕으로 합니다. 피부만 당기는 기존 거상술과 달리, 심부층에 작용해 아래쪽 근육과 조직을 재배치합니다. 이를 통해 표면을 당기거나 인위적인 인상을 만들지 않고 더 완전하고 자연스러우며 오래 지속되는 회춘 효과를 얻을 수 있습니다."
+      },
+      "q2": {
+        "question": "미니 리프트와 확장형 해먹 리프트 중 어떤 수술이 적합한지 어떻게 알 수 있나요?",
+        "answer": "수술 방법은 얼굴 노화의 정도와 개인별 얼굴 구조에 따라 달라집니다: • 미니 해먹 리프트는 젊은 환자 또는 처짐이 경도에서 중등도인 환자에게 적합합니다. • 확장형 해먹 리프트는 볼, 턱, 목의 처짐 등 노화 징후가 더 뚜렷한 환자에게 적합합니다. Dr. Pérez가 개인별로 평가해 가장 알맞은 기법을 안내합니다."
+      },
+      "q3": {
+        "question": "딥 플레인 기법은 다른 기법에 비해 어떤 장점이 있나요?",
+        "answer": "딥 플레인 기법은 기존 방법에 비해 여러 장점이 있습니다: • 심부층을 다루어 결과가 오래 지속됩니다. • 얼굴이 당겨 보이는 현상을 방지합니다. • 자연스러운 표정을 유지합니다. • 더 오래 지속되고 조화로운 결과를 제공합니다. • 이목구비가 왜곡될 위험을 줄입니다."
+      },
+      "q4": {
+        "question": "절개는 어디에 하며 흉터는 얼마나 눈에 띄나요?",
+        "answer": "절개 자국이 최대한 보이지 않도록 전략적으로 시행합니다: • 미니 리프트는 귀 앞쪽에 절개합니다. • 확장형 리프트는 귀 뒤쪽 절개를 추가하며, 경우에 따라 턱 아래에도 작은 절개를 합니다. • 피부의 자연스러운 주름이나 헤어라인을 따라 절개하므로 흉터는 매우 작고 시간이 지나면서 거의 보이지 않습니다."
+      },
+      "q5": {
+        "question": "해먹 리프트의 결과는 얼마나 지속되나요?",
+        "answer": "딥 플레인 기법의 깊이와 정밀성 덕분에 해먹 리프트 결과는 유전, 피부 유형과 상태, 생활 습관(식단, 관리, 햇빛 노출 등)에 따라 10~15년간 유지될 수 있습니다. 안면 미용 수술 중에서도 결과가 오래 지속되고 안정적인 기법입니다."
+      },
+      "q6": {
+        "question": "수술 후 어떤 과정을 예상할 수 있나요?",
+        "answer": "수술 후 첫 며칠 동안 다음과 같은 경미하거나 중간 정도의 불편감이 생기는 것은 정상입니다: • 시술 부위의 부기 • 특히 목과 절개 부위 주변에 나타나는 가벼운 멍 • 일시적인 당김 Dr. Pérez와 의료진이 안전하고 편안하며 효과적인 회복을 위해 명확하고 맞춤화된 수술 후 안내와 지속적인 경과 관리를 제공합니다."
+      }
+    }
+  },
+  "contact_page": {
+    "meta_title": "문의하기 | Dr. Andrés Pérez Nieto",
+    "meta_description": "상담 예약을 문의하세요. 콜롬비아 보고타에서 얼굴 및 신체 성형수술을 제공합니다.",
+    "hero_title": "언제든 도와드리겠습니다",
+    "hero_subtitle": "맞춤 상담을 예약하고 목표를 이루는 데 어떤 도움을 드릴 수 있는지 알아보세요",
+    "form_title": "문의 메시지 보내기",
+    "form_subtitle": "24시간 이내에 답변드리겠습니다",
+    "form_name": "성명",
+    "form_name_placeholder": "예: 홍길동",
+    "form_email": "이메일 주소",
+    "form_email_placeholder": "your@email.com",
+    "form_phone": "전화번호(선택 사항)",
+    "form_phone_placeholder": "+1 555 123 4567",
+    "form_subject": "문의 제목",
+    "form_subject_placeholder": "문의 사유를 선택하세요",
+    "form_message": "메시지",
+    "form_message_placeholder": "어떤 도움을 원하시는지 알려 주세요...",
+    "subject_consultation": "시술 상담",
+    "subject_appointment": "진료 예약",
+    "subject_followup": "수술 후 경과 상담",
+    "subject_international": "해외 환자 문의",
+    "subject_other": "기타",
+    "submit_button": "메시지 보내기",
+    "submitting": "전송 중...",
+    "success_title": "메시지가 전송되었습니다!",
+    "success_message": "문의해 주셔서 감사합니다. 곧 답변드리겠습니다.",
+    "error_title": "전송 오류",
+    "error_message": "다시 시도하거나 WhatsApp으로 문의해 주세요.",
+    "info_title": "연락처",
+    "office_hours": "진료 시간",
+    "hours_weekdays": "월요일~금요일: 오전 8:00 - 오후 6:00",
+    "hours_saturday": "토요일: 오전 9:00 - 오후 1:00",
+    "hours_sunday": "일요일: 휴진",
+    "phone_label": "전화번호",
+    "email_label": "이메일",
+    "address_label": "주소",
+    "whatsapp_label": "WhatsApp",
+    "social_title": "소셜 미디어",
+    "map_title": "찾아오시는 길",
+    "cta_title": "직접 상담하고 싶으신가요?",
+    "cta_subtitle": "지금 WhatsApp으로 문의하세요",
+    "cta_button": "WhatsApp 열기",
+    "validation_name_required": "이름을 입력해 주세요",
+    "validation_email_required": "이메일을 입력해 주세요",
+    "validation_email_invalid": "올바른 이메일 주소를 입력해 주세요",
+    "validation_message_required": "메시지를 입력해 주세요",
+    "validation_message_min": "메시지는 10자 이상 입력해 주세요"
+  },
+  "ui": {
+    "loading": "불러오는 중...",
+    "loading_procedures": "시술 정보를 불러오는 중...",
+    "loading_gallery": "갤러리를 불러오는 중...",
+    "loading_testimonials": "환자 후기를 불러오는 중...",
+    "loading_accreditations": "인증 정보를 불러오는 중...",
+    "loading_services": "서비스를 불러오는 중...",
+    "menu_title": "메뉴",
+    "logo_alt": "Dr. Andrés Pérez Nieto - 성형외과 전문의"
+  },
+  "metadata": {
+    "title": "Dr. Andrés Pérez Nieto | 콜롬비아 보고타 성형외과 전문의 | 딥 플레인 안면거상술",
+    "description": "콜롬비아 보고타의 전문의 인증을 받은 성형외과 전문의입니다. 해먹 안면거상술(딥 플레인), 코성형술 및 안면 회춘을 전문으로 진료하며, 30년 이상의 경험을 바탕으로 자연스러운 결과를 제공합니다. 진료를 예약하세요."
+  },
+  "lipofilling_celulas_madre": {
+    "title_part1": "줄기세포",
+    "title_part2": "지방이식",
+    "intro_p1": "얼굴 노화의 징후를 개선하고 얼굴의 볼륨과 생기를 되찾고 싶다면 Dr. Pérez가 제공하는 줄기세포 주입이 효과적이고 신뢰할 수 있는 대안입니다.",
+    "intro_p2": "줄기세포라고 하면 많은 분이 탯줄이나 골수에서 얻는 세포를 떠올립니다. 오늘날에는 자신의 신체 지방에서도 줄기세포를 얻을 수 있습니다.",
+    "intro_p3": "이에 Dr. Pérez는 안면 회춘 기법에 줄기세포 지방이식을 도입했습니다. 초정제 지방에서 추출한 줄기세포를 활용하는 시술입니다.",
+    "intro_p4": "Dr. Pérez는 처진 얼굴 연부 조직을 끌어올리고 고정하는 것뿐 아니라, 더 젊고 매력적인 인상을 위해 적절한 얼굴 볼륨을 회복하는 것도 중요하게 생각합니다.",
+    "video_title": "지방이식",
+    "video_subtitle": "Dr. Andrés Pérez",
+    "types_title_1": "사용되는 지방이식 기법",
+    "types_title_2": "Dr. Pérez의",
+    "types_intro": "첨단 기법의 발전으로 환자별 필요에 맞춰 시술을 조정할 수 있게 되면서 안면 지방이식도 크게 발전했습니다. Dr. Andrés Pérez는 안전하고 효과적이며 자연스러운 결과를 위해 초정제 과정을 거친 두 가지 전문 기법인 MicroFat과 NanoFat을 사용합니다.",
+    "microfat_title": "MicroFat",
+    "microfat_desc": "MicroFat 기법은 미세 캐뉼라를 사용해 정제한 지방을 주입하는 방식입니다.",
+    "microfat_point_1": "노화로 볼륨이 줄어든 광대, 볼, 턱 부위 등에 볼륨을 회복하는 데 특히 적합합니다.",
+    "microfat_point_2": "팔자주름이나 미간 주름과 같은 깊은 주름과 표정선을 채우는 데도 사용됩니다.",
+    "microfat_point_3": "부드럽고 자연스러운 모습으로 오래 지속되는 교정 효과를 제공합니다.",
+    "nanofat_title": "NanoFat",
+    "nanofat_desc": "NanoFat 기법은 줄기세포와 성장 인자가 풍부한 액상 지방 성분을 피부 안에 주입해 재생 효과를 얻는 방법입니다.",
+    "nanofat_point_1": "초미세 바늘을 사용해 민감하고 얕은 부위도 시술할 수 있습니다.",
+    "nanofat_point_2": "피부 상태를 개선하고 잔주름, 여드름 흉터, 노화 징후가 뚜렷한 부위를 치료하는 데 적합합니다.",
+    "nanofat_point_3": "피부에 생기와 탄력, 균일한 결을 더해 피부를 활성화하는 효과도 있습니다.",
+    "types_conclusion": "두 기법은 한 번의 시술에서 함께 사용할 수 있어 얼굴 볼륨과 피부 상태를 종합적으로 개선하고 자연스럽고 오래 지속되는 결과를 얻을 수 있습니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_intro": "안면 지방이식은 환자 본인의 지방을 사용해 볼륨을 회복하고 피부 상태를 개선하는 첨단 자연 회춘 기법입니다. Dr. Andrés Pérez는 안전하고 오래 지속되며 미적으로 조화로운 결과를 위해 세심하고 전문적인 절차를 따릅니다. 시술은 크게 세 단계로 진행됩니다:",
+    "step_1_title": "1. 지방 채취",
+    "step_1_desc": "복부나 허벅지 안쪽 등 지방이 자연스럽게 남아 있는 부위에서 조심스럽게 지방을 채취합니다. 조직에 불필요한 손상을 주지 않도록 가느다란 미세 캐뉼라를 사용해 부드럽고 정밀하게 진행합니다.",
+    "step_2_title": "2. 첨단 지방 정제",
+    "step_2_desc": "채취한 지방은 품질과 생존율을 높이기 위해 엄격한 정제 과정을 거칩니다. Dr. Pérez는 원심분리, 여과, 침전 기법으로 불순물과 과도한 체액, 기름 성분을 제거합니다. 시술 목적에 따라 볼륨 회복을 위한 MicroFat 또는 피부 결과 상태 개선에 적합한 NanoFat을 준비하고, 추가 유화 및 정제 과정을 적용할 수 있습니다.",
+    "step_3_title": "3. 얼굴에 정밀하게 주입",
+    "step_3_desc": "마지막으로 광대, 팔자주름, 다크서클, 턱 부위 등 사전에 평가한 얼굴 부위에 정제 지방을 주입합니다. 미세 캐뉼라나 초미세 바늘을 사용해 고르고 세밀하게 분포시켜 울퉁불퉁함 없이 자연스럽게 마무리합니다. 지방의 줄기세포가 가진 재생 특성으로 시간이 지나며 줄어든 볼륨을 회복하고 피부 상태도 개선합니다.",
+    "candidates_title": "줄기세포 지방이식에 적합한 환자",
+    "candidate_1": "얼굴 노화로 특정 부위의 볼륨이 줄어들어 나이 들어 보이거나 매력이 떨어져 보이는 환자",
+    "candidate_2": "유전적 이유로 눈물고랑 등 특정 부위의 볼륨이 부족한 20~40대 젊은 환자",
+    "candidate_3": "미용 목적으로 광대, 입술, 턱 등 얼굴 일부의 볼륨을 높이고 싶은 젊은 환자",
+    "candidate_4": "사고 또는 이전의 부적절한 수술로 변형이나 볼륨 감소가 생긴 환자에게도 훌륭한 선택입니다.",
+    "advantages_title": "지방이식의 장점",
+    "advantage_1": "환자 본인에게서 채취한 초정제 지방세포를 사용하므로 합성 필러에서 나타날 수 있는 거부 반응이나 알레르기 반응 가능성이 없습니다.",
+    "advantage_2": "환자 본인의 지방에서 얻기 때문에 사례별 필요에 따라 필요한 양의 지방세포를 사용할 수 있습니다.",
+    "advantage_3": "지방이식은 줄기세포를 충분히 포함하므로 합성 필러보다 결과가 안정적이고 오래 지속됩니다.",
+    "advantage_4": "지방세포와 줄기세포뿐 아니라 피부에서 콜라겐과 엘라스틴 생성을 촉진하는 물질인 성장 인자도 함께 전달합니다.",
+    "comparison_lipofilling_title": "줄기세포 지방이식",
+    "comparison_fillers_title": "합성 필러",
+    "comparison_vs": "VS",
+    "comparison_items": {
+      "item_1_lipo": "환자 본인의 지방(자연 유래)",
+      "item_1_criteria": "재료의 유래",
+      "item_1_filler": "합성 또는 흡수성 물질",
+      "item_2_lipo": "예, 재생 잠재력이 높습니다",
+      "item_2_criteria": "줄기세포 함유 여부",
+      "item_2_filler": "아니요, 볼륨 보충 효과만 있습니다",
+      "item_3_lipo": "오래 지속됨(수년 또는 일부 사례에서는 영구적)",
+      "item_3_criteria": "결과 지속 기간",
+      "item_3_filler": "일시적(평균 6~18개월)",
+      "item_4_lipo": "피부 결, 탄력, 광채 개선",
+      "item_4_criteria": "피부 상태에 미치는 효과",
+      "item_4_filler": "피부 재생 효과 없음",
+      "item_5_lipo": "얼굴 전체, 목, 손, 흉터 등",
+      "item_5_criteria": "시술 부위",
+      "item_5_filler": "주로 얼굴의 특정 부위",
+      "item_6_lipo": "매우 낮음(신체 본인의 조직 사용)",
+      "item_6_criteria": "거부 반응 위험",
+      "item_6_filler": "합성 성분으로 인한 염증 또는 반응 가능",
+      "item_7_lipo": "시술을 자주 받지 않아도 되어 장기적으로 비용 부담이 적습니다",
+      "item_7_criteria": "장기 비용",
+      "item_7_filler": "여러 차례 시술이 필요해 장기적으로 비용이 높습니다",
+      "item_8_lipo": "지방흡입 및 수술실 시술이 필요합니다",
+      "item_8_criteria": "수술 기법",
+      "item_8_filler": "진료실에서 시행하는 최소 침습 시술",
+      "item_9_lipo": "완전히 자연스럽고 조화로운 인상",
+      "item_9_criteria": "미적 결과",
+      "item_9_filler": "일부 사례에서는 부자연스러워 보일 수 있습니다"
+    },
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "줄기세포 지방이식 사례 더 보기",
+    "testimonials_title": "환자 후기",
+    "view_more_testimonials": "더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 안면 지방이식 | 줄기세포 | Dr. Andrés Pérez",
+    "meta_description": "자신의 지방으로 얼굴을 젊게 가꿔 보세요. 자연스러운 볼륨과 피부 개선을 위한 줄기세포 지방이식. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "일반적으로 국소 마취와 진정 요법을 병행합니다."
+      },
+      "q2": {
+        "question": "안면 지방이식 결과는 얼마나 지속되나요?",
+        "answer": "Dr. Andrés Pérez가 사용하는 첨단 채취 및 정제 기법 덕분에 지방이식 결과는 매우 오래 지속되며 영구적일 수도 있습니다. 줄기세포가 풍부한 이식 지방은 볼륨을 채울 뿐 아니라 조직에 자리 잡아 시간이 흐르면서 피부 상태를 개선합니다."
+      },
+      "q3": {
+        "question": "시술을 반복할 수 있나요?",
+        "answer": "네. 안전하게 반복할 수 있는 시술입니다. 새 시술을 받기 전에는 최소 12개월 기다리는 것이 좋습니다. 이 기간 동안 줄기세포가 새로운 미세혈관 형성을 도와 다음 시술에 적합한 환경을 만들고 전체적인 결과를 높입니다."
+      },
+      "q4": {
+        "question": "최종 결과는 언제 확인할 수 있나요?",
+        "answer": "지방이식 효과는 점진적으로 나타납니다. 처음 몇 주 동안 개선을 느낄 수 있지만, 줄기세포가 조직 재생을 촉진하고 피부 결을 개선하며 자연스러운 콜라겐 생성을 돕기 때문에 완전한 결과는 이후 수개월에 걸쳐 확인됩니다."
+      },
+      "q5": {
+        "question": "안면 지방이식으로 어떤 부위를 치료할 수 있나요?",
+        "answer": "광대, 팔자주름, 눈물고랑, 턱, 턱선, 입술 등 얼굴의 여러 부위에 지방을 이식할 수 있습니다. NanoFat은 잔주름, 여드름 흉터 및 전반적인 피부 상태 개선에 특히 적합합니다."
+      },
+      "q6": {
+        "question": "지방이식이 합성 필러를 대체할 수 있나요?",
+        "answer": "많은 경우 가능합니다. 지방이식은 환자 본인의 지방을 사용해 더 자연스럽고 오래 지속되는 결과를 제공하며, 합성 물질에서 발생할 수 있는 거부 반응의 위험이 없습니다. 줄기세포가 포함되어 있어 일반 필러가 제공하지 못하는 재생 효과도 기대할 수 있습니다."
+      }
+    }
+  },
+  "galeria_faciales": {
+    "title": "얼굴 시술",
+    "subtitle": "아름다움을 돋보이게 하는 자연스러운 변화",
+    "back_to_gallery": "갤러리로 돌아가기",
+    "available_cases": "사례",
+    "view_clinical_cases": "임상 사례 보기",
+    "blefaroplastia_title": "안검성형술",
+    "blefaroplastia_desc": "눈가 회춘",
+    "rinoplastia_title": "코성형술",
+    "rinoplastia_desc": "자연스러운 코 라인",
+    "lifting_hamaca_title": "해먹 리프트",
+    "lifting_hamaca_desc": "종합적인 안면 회춘",
+    "lipofilling_title": "줄기세포 지방이식",
+    "lipofilling_desc": "자연스러운 회춘",
+    "lip_lift_title": "윗입술 거상술",
+    "lip_lift_desc": "입술 라인 개선",
+    "elevacion_cejas_title": "눈썹 거상술",
+    "elevacion_cejas_desc": "눈썹 회춘",
+    "mentoplastia_title": "턱끝성형술",
+    "mentoplastia_desc": "턱끝 윤곽 개선",
+    "otoplastia_title": "귀성형술",
+    "otoplastia_desc": "돌출 귀 교정",
+    "meta_title": "얼굴 시술 갤러리 | Dr. Andrés Pérez",
+    "meta_description": "코성형술, 안검성형술, 안면거상술 등 얼굴 시술 결과를 확인해 보세요."
+  },
+  "galeria_corporales": {
+    "title": "신체 시술",
+    "subtitle": "탁월한 결과를 선사하는 체형 변화",
+    "back_to_gallery": "갤러리로 돌아가기",
+    "cases_label": "사례",
+    "results_label": "결과",
+    "view_clinical_cases": "임상 사례 보기",
+    "abdominoplastia_title": "복부성형술",
+    "abdominoplastia_desc": "고화질 복부 윤곽 성형",
+    "lipoescultura_title": "지방조각술",
+    "lipoescultura_desc": "종합적인 체형 개선",
+    "mamoplastia_aumento_title": "유방확대술",
+    "mamoplastia_aumento_desc": "보형물을 이용한 유방확대술",
+    "mamoplastia_reduccion_title": "유방축소술",
+    "mamoplastia_reduccion_desc": "편안함을 높이는 유방축소술",
+    "explantacion_mamaria_title": "유방 보형물 제거술",
+    "explantacion_mamaria_desc": "조직 재건 여부를 선택할 수 있는 유방 보형물 제거술",
+    "pexia_title": "유방거상술",
+    "pexia_desc": "보형물 없는 유방거상술",
+    "meta_title": "신체 시술 갤러리 | Dr. Andrés Pérez",
+    "meta_description": "지방조각술, 복부성형술, 유방 수술 등 체형 시술 결과를 확인해 보세요."
+  },
+  "lip_lift": {
+    "title": "윗입술 거상술",
+    "subtitle": "윗입술 거상술",
+    "description": "더 조화롭고 <br className=\"hidden sm:block\" /> 매력적인 입술로 표정을 젊게 가꿔 보세요",
+    "intro_text": "안면 회춘을 이야기할 때 입술, 눈꺼풀, 턱과 같은 부위는 종종 간과됩니다. 그러나 입술과 입 주위는 얼굴 미용에서 중요한 역할을 합니다. Dr. Pérez에게 입술은 웃고 말하고 키스하는 중요한 표정을 완성하는 요소입니다. 각 환자의 고유한 해부학적 특성을 이해하고 이에 맞는 방법과 기법으로 입술의 아름다움을 다듬어 조화와 자연스러움을 추구합니다.",
+    "why_changes_title": "시간이 지나면서 입술 모양이 달라지는 이유는 무엇일까요? <br />",
+    "why_changes_intro": "세월이 흐르면서 유전적 요인이나 자연스러운 노화로 입술에는 눈에 띄는 변화가 생깁니다:",
+    "change_1": "윗입술이 처지면서 코 밑부터 입술 경계까지의 거리가 길어져 나이 들어 보이고 얼굴 표정이 흐려질 수 있습니다.",
+    "change_2": "특히 윗입술의 돌출도와 볼륨이 줄어 입술이 얇고 선명하지 않게 보일 수 있습니다.",
+    "change_3": "아랫입술도 탄력과 돌출도가 감소해 입의 자연스러운 균형이 달라질 수 있습니다.",
+    "changes_conclusion": "이러한 변화는 미소의 조화뿐 아니라 얼굴 전체의 젊음과 생기에 대한 인상에도 영향을 줍니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_subtitle": "모든 시술에서 정밀함과 자연스러움, 조화를 추구합니다",
+    "technique_intro": "Dr. Pérez는 눈에 띄는 흔적 없이 자연스럽고 오래 지속되는 결과를 위해 정교하고 환자별 맞춤화된 윗입술 거상술을 시행합니다.",
+    "technique_point_1": "• 콧방울과 코 밑부분 사이의 자연스러운 주름에 절개를 정확히 위치시켜 흉터를 완전히 감출 수 있도록 합니다.",
+    "technique_point_2": "• 피부 절제선을 가늘고 길쭉한 ‘콧수염’ 모양으로 디자인하고 환자별 비율에 맞춰 세심하게 조정합니다.",
+    "technique_point_3": "• 입술을 대칭적이고 정밀하게 올려 얼굴 전체와 완벽한 미적 균형을 이루도록 합니다.",
+    "technique_point_4": "• 환자의 해부학적 특성에 맞춰 제거할 피부량을 정밀하게 계산해 조화롭고 젊으며 자연스러운 결과를 만듭니다.",
+    "lipofilling_title": "입술 줄기세포 지방이식",
+    "lipofilling_subtitle_bold": "몸의 자원을 활용해 볼륨과 젊음을 되찾습니다",
+    "lipofilling_subtitle": "윗입술 거상술을 보완하기 위해 Dr. Pérez는 줄기세포 지방이식을 함께 시행합니다. 입술에 자연스러운 볼륨을 더하고 노화 징후를 완화하는 첨단 기법입니다.",
+    "lipofilling_point_1": "환자 본인에게서 채취해 정제한 줄기세포 풍부 지방을 입술 조직에 주입하는 시술입니다.",
+    "lipofilling_point_2": "자가 조직을 사용하므로 거부 반응이나 부작용 위험이 없습니다.",
+    "lipofilling_point_3": "줄기세포는 볼륨 회복뿐 아니라 피부 상태와 입술의 자연스러운 보습 개선에도 도움이 됩니다.",
+    "lipofilling_point_4": "일반 필러에 비해 더 자연스럽고 오래 지속되는 결과를 제공합니다.",
+    "lipofilling_conclusion": "정교한 기법과 입 주위의 종합적인 회춘 접근은 얼굴 표정을 바꿀 수 있습니다. 윗입술 거상술과 입술 지방이식을 병행하면 자연스러움을 잃지 않으면서 더 젊고 생기 있으며 균형 잡힌 인상을 되찾을 수 있습니다",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "윗입술 거상술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 윗입술 거상술 | 입술 거상 | Dr. Andrés Pérez",
+    "meta_description": "윗입술 거상술로 미소를 젊게 가꿔 보세요. 윗입술을 짧게 하고 볼륨을 더하는 지속적인 시술로 자연스러운 결과를 제공합니다.",
+    "faqs": {
+      "q1": {
+        "question": "윗입술 거상술이란 무엇인가요?",
+        "answer": "윗입술 거상술은 입술 모양을 바꾸고 길이를 영구적으로 조정하는 수술입니다. 코 밑부분과 윗입술 경계 사이의 거리를 줄이고 잇몸이 더 보이게 해 한층 젊은 인상을 줍니다."
+      },
+      "q2": {
+        "question": "시술의 장점은 무엇인가요?",
+        "answer": "회복 기간이 짧아 대부분의 환자는 1~2주 후 일상적인 사회 활동을 재개할 수 있습니다. 적절한 수술을 받으면 결과는 영구적이고 매우 자연스럽습니다."
+      },
+      "q3": {
+        "question": "시술 중 통증이 있나요?",
+        "answer": "국소 마취로 시행합니다. 수술 후 불편감이 적고 기본적인 일상 활동에 지장을 주지 않습니다. 필요한 경우 일반 진통제로 쉽게 관리할 수 있습니다."
+      },
+      "q4": {
+        "question": "몇 살부터 윗입술 거상술을 받을 수 있나요?",
+        "answer": "만 18세부터 받을 수 있습니다. 나이와 관계없이 윗입술과 코 사이의 거리가 긴 젊은 환자는 적합한 대상입니다. 입술 볼륨이 줄어든 중년 환자도 윗입술 거상술의 도움을 받을 수 있습니다."
+      },
+      "q5": {
+        "question": "윗입술 거상술은 안면 필러와 어떻게 다른가요?",
+        "answer": "윗입술 거상술은 입술의 모양과 위치를 영구적으로 바꾸고 코와 윗입술 사이의 거리를 줄입니다. 필러는 일시적인 효과를 제공하며 볼륨을 더하는 역할만 합니다."
+      },
+      "q6": {
+        "question": "줄기세포 지방이식은 시판 필러에 비해 어떤 장점이 있나요?",
+        "answer": "환자 본인의 지방을 사용하므로 지방이식은 더 자연스럽고 오래 지속되는 결과를 제공합니다. 또한 지방의 줄기세포가 피부 상태를 개선하고 보습과 자연스러운 재생을 돕습니다."
+      },
+      "q7": {
+        "question": "윗입술 거상술과 지방이식 결과는 얼마나 지속되나요?",
+        "answer": "윗입술 거상술은 영구적인 변화를 줍니다. 지방이식의 변화도 영구적이지만 초기 몇 주간의 경과에 따라 소량을 추가로 이식해야 할 수 있습니다. 결과가 자리 잡는 동안에는 특히 앞쪽 평면의 변화를 확인하며 주의 깊게 관리하는 것이 좋습니다."
+      }
+    }
+  },
+  "abdominoplastia": {
+    "title": "고화질 복부성형술",
+    "subtitle": "복부 라인을 다듬고 자신감을 되찾으세요",
+    "description": "여러 요인으로 복부 모양과 외관에 큰 변화가 생기는 여성들이 많습니다. 주요 원인은 다음과 같습니다:",
+    "cause_1": "임신으로 인해 피부와 복부 근육에 생기는 변화",
+    "cause_2": "눈에 띄는 흉터를 남기거나 외관을 바꾸는 이전 복부 수술",
+    "cause_3": "피부 처짐과 탄력 저하를 유발하는 큰 폭의 체중 변화",
+    "intro_p2": "엄격한 식단과 운동을 꾸준히 하거나 비침습적 미용 시술을 받아도 확실한 수술적 치료 없이는 복부의 탄력과 윤곽을 되찾기 어려운 경우가 많습니다.",
+    "candidates_title": "복부성형술은 어떤 환자에게 적합한가요?",
+    "candidates_intro": "여러 요인으로 복부 모양과 외관에 큰 변화가 생기는 여성들이 많습니다. 주요 원인은 다음과 같습니다:",
+    "candidate_1_title": "복부 피부 과다",
+    "candidate_1_desc": "특히 아랫배에 피부가 늘어져 있으며 식단이나 운동으로 개선되지 않는 경우",
+    "candidate_2_title": "복부 근육 이완",
+    "candidate_2_desc": "복부 근육이 약해지거나 분리된 상태(복직근 이개)로 배가 돌출되거나 탄력이 떨어진 경우",
+    "candidate_3_title": "흉터 또는 미용상 변형",
+    "candidate_3_desc": "제왕절개, 이전 수술 또는 넓은 튼살로 인해 복부의 자연스러운 모양을 해치는 눈에 띄고 보기 싫은 흔적",
+    "technique_title": "Dr. Pérez의 HD 수술 기법",
+    "technique_subtitle": "정밀한 결과를 위한 복부성형술",
+    "technique_intro": "Dr. Pérez는 기존 복부 지방흡입술보다 훨씬 발전된 HD(고화질) 복부성형술 기법을 완성했습니다. 피부 외관을 개선할 뿐 아니라 복부와 허리선을 더 정교하게 정의하고 다듬습니다.",
+    "technique_advantages_title": "Dr. Pérez의 HD 기법이 제공하는 장점",
+    "advantage_1_title": "• 복부와 허리선을 정밀하게 다듬습니다",
+    "advantage_1_desc": "과도한 피부만 제거하는 기존 기법과 달리 HD 복부성형술은 복합 지방 조각술을 병행해 복부와 옆구리의 불필요한 지방을 제거합니다. 체형을 더 또렷하게 다듬어 훨씬 조화롭고 자연스러운 결과를 얻을 수 있습니다.",
+    "advantage_2_title": "• 비키니 라인 절개로 흉터를 작고 미적으로 남깁니다",
+    "advantage_2_desc": "지방 조각술로 피부 두께를 줄여 Dr. Pérez는 치골 바로 위 낮은 위치에 흉터를 남길 수 있습니다. 속옷이나 수영복으로 쉽게 가려지는 위치입니다.",
+    "advantage_3_title": "• 환자별 흉터 계획",
+    "advantage_3_desc": "수술 전 환자의 해부학적 비율을 고려해 각 절개를 세심하게 계획함으로써 대칭적인 흉터를 만들고 양옆에 피부가 남는 것을 방지합니다.",
+    "advantage_4_title": "• 눈에 띄는 흉터 없이 자연스러운 배꼽을 만듭니다",
+    "advantage_4_desc": "Dr. Pérez의 기법은 배꼽을 미적으로 재건한다는 큰 장점이 있습니다. 새로운 배꼽 모양을 설계해 흉터가 안쪽에 완전히 숨도록 하므로 인위적이거나 변형된 배꼽을 피할 수 있습니다.",
+    "advantage_5_title": "• ‘복부 코르셋’ 기법으로 복부 근육을 강화합니다",
+    "advantage_5_desc": "시술의 일부로 Dr. Pérez는 임신이나 체중 증가로 벌어진 복직근을 모아 복벽을 봉합하거나 재건합니다. 복부를 평평하게 할 뿐 아니라 허리선을 강조해 더 날씬하고 또렷한 실루엣을 만드는 데 도움이 됩니다.",
+    "other_techniques_title": "Dr. Pérez는 어떤 복부성형술 기법을 더 시행하나요?",
+    "other_techniques_intro": "모든 환자에게 같은 시술이 필요한 것은 아닙니다. Dr. Pérez는 세부적인 평가 후 가장 적합한 수술 기법을 선택하며, 언제나 안전과 환자별 미적 결과를 우선합니다.",
+    "mini_tummy_tuck_title": "미니 복부성형술(미니 터미 턱)",
+    "mini_tummy_tuck_desc": "아랫배에만 중간 정도의 피부 처짐과 이완이 있는 환자에게 적합합니다.",
+    "mini_tummy_tuck_point_1": "기존 기법보다 훨씬 짧은 절개가 필요합니다.",
+    "mini_tummy_tuck_point_2": "배꼽을 재배치하지 않아 회복 시간이 단축됩니다.",
+    "mini_tummy_tuck_point_3": "식단과 운동으로 없애기 어려운 아랫배의 작은 ‘군살’이 있는 마른 체형의 환자에게 적합합니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "복부성형술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 복부성형술 | 터미 턱 | Dr. Andrés Pérez",
+    "meta_description": "복부성형술로 평평하고 또렷한 복부를 만들어 보세요. 과도한 피부와 지방을 제거해 자연스럽고 안전한 결과를 제공합니다.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "전신 마취하에 시행하며 수술 시간은 약 3시간입니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "수술 후 첫 주 동안 중간 정도의 부기가 나타나는 것은 정상입니다. 이 기간에는 부기가 가라앉은 뒤보다 복부가 더 부어 보일 수 있습니다."
+      },
+      "q3": {
+        "question": "수술 후 권장 사항",
+        "answer": "• Dr. Pérez의 안내에 따라 첫 며칠 동안 위생을 관리해 부기가 잘 빠지도록 합니다.<br />• 처음 몇 주 동안 무거운 물건을 들지 마세요.<br />• 권장된 기간 동안 낮과 밤 모두 압박복을 착용하세요."
+      }
+    }
+  },
+  "elevacion_cola_cejas": {
+    "title": "눈썹꼬리 거상술",
+    "subtitle": "얼굴 위쪽의 틀에 자연스럽고 매력적인 형태를 되찾아 줍니다",
+    "description_p1": "얼굴의 다른 부위와 마찬가지로 눈썹도 자연스러운 노화 과정에서 점차 처집니다. 이러한 변화는 원래의 위치를 바꾸고 얼굴 표정에 큰 영향을 줍니다.",
+    "description_p2": "여성에게 가장 두드러지는 변화 중 하나는 얼굴에 여성스러움과 젊음을 더하던 길고 우아한 곡선이 사라지는 것입니다. 시간이 지나면서 눈썹이 점차 수평에 가까워지고, 심한 경우 아래로 기울어 피곤하거나 슬퍼 보일 수 있습니다.",
+    "vision_title": "Dr. Pérez의 미적 관점",
+    "vision_p1": "Dr. Pérez는 눈썹의 위치와 모양이 모든 안면 회춘 시술의 핵심 요소라고 생각합니다. 오랜 기간 눈썹을 아름답게 보이게 하는 특징과 변화를 세심하게 연구하고, 그 지식을 수술 기법에 반영해 정교하고 자연스러운 결과를 만들어 왔습니다.",
+    "vision_p2": "눈썹을 전반적으로 들어 올리는 기존 기법, 특히 이마 중앙에서 눈썹을 고정하는 방식과 달리 Dr. Pérez는 인위적인 표정이나 늘 놀란 듯한 인상을 만들 수 있는 접근법을 피합니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_subtitle": "더 조화롭고 젊어 보이는 눈매를 위한 섬세한 기법",
+    "technique_desc": "Dr. Pérez는 눈썹꼬리만 선택적으로 올리는 것이 얼굴 표정을 개선하는 가장 효과적이고 미적인 방법 중 하나라고 봅니다. 눈썹 전체를 들어 올리는 기법과 달리 바깥쪽만 재배치해 얼굴의 자연스러움을 지키고 인위적이거나 과장된 표정을 피합니다.",
+    "benefits_title": "눈썹꼬리 거상술의 장점:",
+    "benefit_1": "눈썹꼬리를 앞머리보다 약간 높게 위치시켜 자연스럽고 조화로운 모양을 되찾고 눈매를 부드럽고 또렷하게 합니다.",
+    "benefit_2": "윗눈꺼풀의 늘어진 피부를 줄여 더 편안하고 젊은 인상을 줍니다.",
+    "benefit_3": "흔히 ‘까마귀발 주름’이라 불리는 눈꼬리 표정 주름을 눈에 띄게 개선하고 효과를 오래 유지합니다.",
+    "custom_techniques_title": "환자마다 다른 수술 기법",
+    "custom_techniques_intro": "Dr. Pérez는 환자의 해부학적 특성과 기대에 따라 가장 적합한 눈썹꼬리 거상 기법을 선택합니다. 가장 자주 사용하는 방법 중 하나는 다음과 같습니다:",
+    "short_temporal_title": "단축 측두부 거상술<br />",
+    "short_temporal_desc": "관자 부위 두피 안쪽에 작은 절개를 내어 수술하므로 흉터를 완전히 숨길 수 있습니다. 이 절개를 통해 눈썹 주변 조직을 세심하게 분리한 뒤 정밀한 수술용 봉합사로 들어 올려 고정합니다.",
+    "short_temporal_point_1": "흉터가 모발 안쪽에 완전히 가려져 보이지 않습니다.",
+    "short_temporal_point_2": "회복이 빠르고 최소 침습적입니다.",
+    "short_temporal_point_3": "얼굴 표정을 바꾸지 않는 자연스럽고 조화로운 결과를 제공합니다.",
+    "extended_temporal_title": "확장 측두부 거상술<br />",
+    "extended_temporal_desc": "구레나룻 바로 위 헤어라인에 눈에 띄지 않게 절개합니다. 전략적인 위치이므로 흉터가 완전히 가려져 회복 후에도 눈에 띄지 않습니다.",
+    "extended_temporal_point_1": "눈 바깥쪽의 과도한 피부를 정밀하게 제거해 표정 주름과 까마귀발 주름을 눈에 띄게 개선합니다.",
+    "extended_temporal_point_2": "눈둘레근(눈꺼풀 주변 근육)과 눈썹을 자연스럽게 들어 올려 더 시원하고 조화로우며 젊은 눈매를 만듭니다.",
+    "extended_temporal_point_3": "얼굴 위쪽 윤곽도 함께 개선합니다.",
+    "extended_temporal_point_4": "안면거상술이나 안검성형술과 같은 다른 시술과 병행할 수 있습니다.",
+    "extended_temporal_point_5": "회복이 빠르며 얼굴 표정이 부자연스럽게 변하지 않습니다.",
+    "candidates_title": "눈썹꼬리 거상술에 적합한 환자",
+    "candidate_1": "눈썹이 처지고 정상적인 모양과 위치를 잃은 환자",
+    "candidate_2": "안검성형술 상담 중 Dr. Pérez가 윗눈꺼풀의 윤곽을 더 또렷하게 하기 위해 눈썹꼬리 거상술 병행을 권하는 환자",
+    "candidate_3": "까마귀발 주름 부위의 표정 주름이 뚜렷한 환자",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "눈썹 거상술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 눈썹꼬리 거상술 | 눈썹 거상술 | Dr. Andrés Pérez",
+    "meta_description": "눈썹꼬리 거상술로 눈가를 젊게 가꿔 보세요. 더 산뜻하고 젊은 인상을 위한 최소 침습 시술입니다.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "눈썹꼬리 거상술은 보통 안검성형술과 함께 시행하므로 국소 마취와 진정 요법을 사용합니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "관자 부위에 가벼운 부기가 나타나는 것은 정상입니다. 멍은 거의 생기지 않습니다. 다만 부기로 인해 눈 주변이 평소보다 약간 올라가 보일 수 있으며, 이는 며칠 내에 완전히 가라앉습니다."
+      },
+      "q3": {
+        "question": "수술 후 권장 사항",
+        "answer": "부기가 잘 빠지고 수술 부위가 아물도록 상체를 45도 높인 반좌위로 유지하는 것이 좋습니다. 딱지가 생겨 머리카락에 달라붙지 않도록 찜질도 해 주세요."
+      },
+      "q4": {
+        "question": "이전에 보톡스 시술을 받았어도 수술할 수 있나요?",
+        "answer": "네. 가능합니다. 보톡스를 미리 맞으면 근육이 더 이완되어 수술하기가 오히려 수월할 수 있습니다."
+      }
+    }
+  },
+  "galeria": {
+    "title": "갤러리 카테고리",
+    "subtitle": "수술 결과 살펴보기",
+    "facial_procedures": "얼굴 시술",
+    "body_procedures": "신체 시술",
+    "testimonials": "환자 후기",
+    "meta_title": "수술 결과 갤러리 | Dr. Andrés Pérez",
+    "meta_description": "시술 전후 결과를 확인해 보세요. 보고타에서 얼굴 및 신체 성형수술을 제공합니다."
+  },
+  "explantacion_mamaria": {
+    "title": "유방 보형물 제거술",
+    "subtitle": "조직 재건 여부를 선택할 수 있는 유방 보형물 제거술",
+    "intro_p1": "전 세계적으로 신체적·정서적·미적 건강을 되찾기 위해 유방 보형물 제거술을 고려하는 여성이 점점 늘고 있습니다. 개인적 또는 의학적 이유 때문일 수도 있고, 더 이상 보형물이 자신의 정체성과 맞지 않는다고 느끼기 때문일 수도 있습니다.",
+    "intro_p2": "Dr. Pérez는 유방 보형물 제거 수술 경험이 풍부하며 환자마다 안전과 미적 결과, 기대를 우선하는 맞춤형 접근법을 제공합니다.",
+    "when_to_consider_title": "유방 보형물 제거술은 언제 고려해야 하나요?",
+    "when_to_consider_intro": "환자가 유방 보형물 제거를 선택하는 이유는 다양합니다:",
+    "reason_1": "미적 선호도 또는 생활 방식의 변화",
+    "reason_2": "구형구축, 파열 또는 보형물 위치 이동과 같은 합병증",
+    "reason_3": "ASIA 증후군 관련 증상 또는 보형물로 인한 신체적 불편감",
+    "reason_4": "가슴의 불편감 또는 무거운 느낌",
+    "reason_5": "더 자연스러운 체형을 되찾고 싶은 마음",
+    "types_title": "Dr. Pérez가 시행하는 보형물 제거술의 종류",
+    "types_intro": "환자의 상태에 따라 Dr. Pérez는 여러 수술 기법 중 적합한 방법을 선택할 수 있습니다:",
+    "simple_explantation_title": "단순 보형물 제거술",
+    "simple_explantation_desc": "보형물을 삽입했던 절개 부위를 통해 제거합니다. 구형구축이나 주변 조직의 변화가 없는 경우에 적합합니다.",
+    "capsulectomy_title": "부분 또는 전체 피막 제거를 병행하는 보형물 제거술",
+    "capsulectomy_desc": "구형구축이나 다른 증상이 있는 환자는 보형물 제거와 함께 보형물 주변에 형성된 피막을 일부 또는 전부 제거합니다.",
+    "pexia_title": "유방거상술을 병행하는 보형물 제거술",
+    "pexia_desc": "유방 조직의 탄력이 떨어지거나 처짐이 심한 경우 유방을 들어 올리고 자연스럽고 조화롭게 다듬는 거상술을 함께 시행합니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_point_1": "• 흉곽의 해부학적 구조, 남아 있는 조직의 양, 환자의 목표를 고려해 상담 시 각 수술을 세심하게 계획합니다.",
+    "technique_point_2": "• 구형구축이 있거나 파열이 의심되는 경우 보형물과 피막을 한 덩어리로 제거하는 일괄 피막 절제술을 시행합니다.",
+    "technique_point_3": "• 필요한 경우 환자 본인의 유방 조직을 활용하는 자연스러운 재건 기법을 병행해 아름답고 균형 잡힌 형태를 만듭니다.",
+    "technique_point_4": "• 흉터는 미적인 기준에 따라 설계해 눈에 거의 띄지 않고 쉽게 가려지도록 합니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "유방 보형물 제거술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 유방 보형물 제거술 | 보형물 제거 | Dr. Andrés Pérez",
+    "meta_description": "유방 보형물 제거술로 안전하게 보형물을 제거하세요. Dr. Andrés Pérez와 함께 건강과 자연스러운 아름다움을 되찾아 보세요.",
+    "faqs": {
+      "q1": {
+        "question": "마취 및 수술 시간",
+        "answer": "유방 보형물 제거술은 전신 마취하에 시행합니다.<br />수술 시간은 시술 종류에 따라 1.5~3시간까지 걸릴 수 있습니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "• 부기와 민감함: 처음 며칠 동안 부기와 압박감이 느껴지는 것은 정상입니다.<br />• 휴식 및 수술 후 관리: 조직을 지지할 수 있도록 충분히 쉬고 수술 후 브래지어를 계속 착용하는 것이 좋습니다.<br />• 수술 배액관: 체액이 고이는 것을 막기 위해 일부 환자는 2~5일간 배액관을 유지합니다.<br />• 회복 기간: 대부분의 환자는 수술 후 나흘째 또는 닷새째부터 가벼운 활동을 재개할 수 있습니다.<br />• 최종 결과: 유방 모양은 점차 안정되며 수술 후 4~6주 사이에 최종 모습에 가까워집니다."
+      },
+      "q3": {
+        "question": "유방확대술 전의 모양으로 돌아가나요?",
+        "answer": "완전히 그렇지는 않습니다. 최종 모양은 원래의 유방 조직량, 피부 탄력, 보형물을 착용했던 기간에 따라 달라집니다. Dr. Pérez가 상담 중 예상 가능한 결과를 자세히 설명합니다."
+      },
+      "q4": {
+        "question": "항상 거상술이 필요한가요?",
+        "answer": "아니요. 피부 탄력이 좋고 볼륨이 적절하다면 거상술 없이 조직이 자연스럽게 자리를 잡기도 합니다. 그러나 처짐이 뚜렷한 경우에는 더 아름다운 결과를 위해 같은 수술에서 거상술을 병행하는 것이 좋습니다."
+      },
+      "q5": {
+        "question": "흉터는 어떻게 되나요?",
+        "answer": "흉터는 사용한 수술 기법에 따라 달라집니다. Dr. Pérez는 흉터가 최대한 눈에 띄지 않도록 봉합 방법과 위치를 신중하게 선택합니다. 잘 관리하면 시간이 지나면서 흉터가 옅어집니다."
+      },
+      "q6": {
+        "question": "나중에 새 보형물을 삽입할 수 있나요?",
+        "answer": "네. 환자가 원한다면 추후 보형물을 다시 삽입할 수 있으며, 새로 형성된 유방 조직 상태에 맞춰 수술 기법을 조정합니다."
+      }
+    }
+  },
+  "liposuccion": {
+    "title": "지방흡입술",
+    "subtitle": "체형 지방조각술",
+    "description": "체형 지방조각술은 여성과 남성 모두에게 전 세계적으로 가장 인기 있고 많이 찾는 수술 중 하나로 자리 잡았습니다. 살아가면서 다음과 같은 요인으로 신체 여러 부위에 지방이 쌓일 수 있습니다:",
+    "factor_1": "체중 변화",
+    "factor_2": "임신",
+    "factor_3": "노화",
+    "factor_4": "신체 활동 부족",
+    "intro_conclusion": "Dr. Pérez를 찾는 많은 환자는 식단, 운동 또는 미용 시술과 같은 비수술적 방법을 이미 시도했지만 체형이 눈에 띄게 개선되지 않았습니다. 이러한 경우 지방흡입술은 효과적이고 확실한 해결책이 될 수 있습니다.",
+    "types_title": "Dr. Pérez가 사용하는 지방흡입술의 종류",
+    "types_intro": "현재 지방을 효과적으로 제거하고 시술 결과를 높이는 여러 기술이 있습니다. 대표적인 방법은 다음과 같습니다:",
+    "type_1_title": "전통적 투메슨트 지방흡입술",
+    "type_1_desc": "가장 널리 사용되는 기법입니다. 국소 마취제와 아드레날린, 생리식염수가 포함된 용액을 시술 부위에 주입합니다. 조직을 부풀려 지방을 쉽게 제거하고 출혈을 줄일 수 있습니다.",
+    "video_1_title": "전통적 지방흡입술",
+    "type_2_title": "VASER 기법",
+    "type_2_desc": "초음파로 지방을 분해해 액화한 뒤 제거합니다. 과거 지방흡입술을 받아 조직에 섬유화가 진행된 환자에게 특히 유용합니다.",
+    "video_2_title": "Vaser 지방분해술",
+    "type_3_title": "레이저 기법",
+    "type_3_desc": "VASER 기법과 유사하지만 초음파 대신 레이저 에너지로 지방을 액화합니다. 일부 부위에서 피부 수축 효과가 더 좋을 수 있습니다.",
+    "technique_title": "Dr. Pérez의 맞춤형 수술 기법",
+    "technique_desc": "Dr. Andrés Pérez는 환자의 체형과 기대에 맞춰 수술을 계획하고 첨단 지방흡입 기법을 사용합니다. 주요 수술 목표는 다음과 같습니다:",
+    "technique_point_1": "• 3개 이상의 층에서 지방량을 정밀하게 조절해 체형을 더 정확하고 조화롭게 다듬습니다.",
+    "technique_point_2": "• 레이저 지방흡입과 초음파 지방흡입의 장점을 결합한 첨단 기술을 활용해 안전성을 높입니다.",
+    "technique_point_3": "• 피부 상태를 세심하게 고려하며, 안전 원칙에 따라 정밀하게 시술해 자연스럽고 기능적인 체형 윤곽을 효과적으로 개선합니다.",
+    "hd_title": "고화질 지방흡입술(HD)",
+    "hd_desc_1": "이 첨단 기법은 운동으로 단련된 듯한 효과를 더해 근육을 돋보이게 하고 신체 부위별 윤곽을 선명하게 합니다. 특히 복부 근육의 윤곽을 뚜렷하게 개선할 수 있습니다.",
+    "hd_desc_2": "• Dr. Pérez는 많은 환자에게 이 기법을 적용해 역동적이고 아름다우며 기능적인 결과를 제공합니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "지방조각술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 지방흡입술 | 지방조각술 | Dr. Andrés Pérez",
+    "meta_description": "지방흡입술로 체형을 다듬어 보세요. 국소 지방을 제거하고 실루엣을 살립니다. VASER 및 레이저 기법을 이용할 수 있습니다.",
+    "faqs": {
+      "q1": {
+        "question": "마취 및 수술 시간",
+        "answer": "지방흡입술은 전신 마취하에 시행할 수 있습니다. 시술 시간은 치료 부위 수와 복부성형술 또는 지방이식 등 다른 수술의 병행 여부에 따라 보통 2~3시간입니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "처음 몇 주 동안 건강한 신체 활동을 유지하고 격렬한 운동은 피하는 것이 중요합니다. 수술 후 첫날부터 부기를 줄이는 것이 더 나은 결과를 얻는 데 핵심입니다."
+      },
+      "q3": {
+        "question": "수술 후에는 어떤 관리가 필요한가요?",
+        "answer": "Dr. Pérez는 부기를 줄이기 위해 3~4가지 관리 방법을 병행하도록 권합니다:<br />환자별 상태에 맞춰 기기와 관리법을 조합하며, 필요한 방법과 사용 기간을 안내합니다.<br />최소 6주 동안 몸에 잘 맞는 압박복을 꾸준히 착용하면 부기를 조절하고 체형 회복을 앞당겨 결과를 높이는 데 도움이 됩니다."
+      },
+      "q4": {
+        "question": "결과를 오래 유지할 수 있나요?",
+        "answer": "네. 환자가 건강한 체중과 생활 습관을 유지하면 가능합니다. 지방흡입술 후에는 다음과 같은 생활 습관이 중요합니다:<br />• 균형 잡힌 식단<br />• 규칙적인 신체 활동<br />• 안정적인 체중<br />이러한 습관을 유지하지 않으면 시간이 지나면서 지방이 다시 쌓일 수 있습니다."
+      }
+    }
+  },
+  "mamoplastia_reduccion": {
+    "title": "유방축소술:",
+    "subtitle": "크고 처진 유방: 삶의 질에 영향을 주는 상태",
+    "description_p1": "많은 여성에게 크고 처진 유방(유방하수)은 미용상의 고민일 뿐 아니라 삶의 질에 큰 영향을 주는 문제입니다. 신체 활동이 어려워지고 특정 옷을 입기 힘들며 일상생활에서 불편함이 생길 수 있습니다.",
+    "description_p2": "기능적인 불편 외에도 유방의 무게가 과도하면 다음과 같은 건강 문제가 생길 수 있습니다:",
+    "problem_1": "• 만성적인 등, 목, 머리 통증",
+    "problem_2": "• 척추가 점차 휘어지는 증상",
+    "problem_3": "• 마찰과 지속적인 습기로 인한 유방 아래 피부 자극 및 감염",
+    "description_p3": "이러한 문제를 겪는 환자들은 편안함과 움직임, 건강을 되찾기 위해 의료적 또는 수술적 치료를 고려할 수 있습니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_intro": "유방축소술에는 다양한 수술 기법이 있으며, 환자마다 Dr. Pérez가 여러 개별 요소를 신중히 평가해 적절한 방법을 선택합니다. 유방의 크기와 모양, 피부 상태, 처짐 정도(유방하수), 환자의 미적 기대 등이 고려 대상입니다. 일반적으로 절개 방식에 따라 기법을 구분합니다.",
+    "technique_subtitle": "Dr. Pérez가 가장 자주 사용하는 수직 절개 기법",
+    "technique_desc": "미적·기능적으로 중요한 장점을 제공합니다:",
+    "vertical_tech_title": "작고 눈에 잘 띄지 않는 절개:",
+    "vertical_tech_desc": "유륜 아래쪽 가장자리에서 유방 밑 주름까지 수직으로 절개합니다. 가능한 한 짧게 절개하며 시간이 지나면서 대개 잘 아뭅니다. 유방이 매우 큰 경우에만 더 나은 결과를 위해 유방 밑 주름에 짧은 가로 절개를 추가할 수 있습니다.",
+    "aesthetic_results_title": "더 나은 미적 결과:",
+    "aesthetic_results_desc": "유방 조직을 재형성해 자연스럽고 조화로운 모양과 좋은 돌출도를 만듭니다. 결과가 납작하거나 윤곽이 흐릿해질 수 있는 다른 기법과 달리 수직 절개 기법은 탄력 있고 젊은 유방을 만드는 데 도움이 됩니다.",
+    "candidates_title": "유방축소술에 적합한 환자는 누구인가요?",
+    "candidates_intro_1": "유방이 지나치게 커 신체적 또는 미용상 불편을 겪는 여성에게 적합합니다. 유방의 외관을 개선하는 데 그치지 않고 관련 증상을 줄여 삶의 질을 높이는 것이 목적입니다.",
+    "candidates_intro_2": "다음 징후나 증상 중 하나 이상이 있는 환자는 수술 대상이 될 수 있습니다:",
+    "candidate_1": "• 신체 비율에 비해 지나치게 크고 처진 유방",
+    "candidate_2": "• 유방 무게로 인한 만성적인 목, 어깨 또는 등 통증",
+    "candidate_3": "• 유방 무게로 인한 근육 긴장과 관련된 잦은 두통",
+    "candidate_4": "• 불편감이나 통증으로 신체 활동 또는 운동에 제약이 있음",
+    "candidate_5": "• 유방 아래 피부 자극, 발진 또는 감염",
+    "candidate_6": "• 몸에 맞고 편안하게 지지해 주는 옷이나 브래지어를 찾기 어려움",
+    "video_title": "어떤 환자가 수술 대상인가요?",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "유방축소술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 유방축소술 | 유방 수술 | Dr. Andrés Pérez",
+    "meta_description": "유방축소술로 허리 통증을 줄이고 체형을 개선해 보세요. 안전하고 효과적인 수술을 제공합니다. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "유방축소술은 전신 마취하에 시행하며 수술 시간은 2~3시간입니다."
+      },
+      "q2": {
+        "question": "수술 후 어떤 과정을 예상할 수 있나요?",
+        "answer": "• 수술 후 첫 7일 동안 중간 정도의 부기가 생길 수 있습니다.<br />• 적절한 회복을 돕도록 지지력과 편안함을 제공하는 수술 후 브래지어를 계속 착용하는 것이 중요합니다.<br />• 개인별 의료진 안내에 따라 최소 처음 10일 동안 운동과 격렬한 신체 활동을 피하는 것이 좋습니다."
+      },
+      "q3": {
+        "question": "유방 크기가 다시 커질 수 있나요?",
+        "answer": "유방축소술 후 유방 크기는 대개 장기간 안정적으로 유지됩니다. 다만 체중이 크게 늘거나 이후 임신을 하면 가슴의 볼륨과 모양이 달라질 수 있습니다."
+      },
+      "q4": {
+        "question": "유두의 감각을 유지할 수 있나요?",
+        "answer": "Dr. Pérez가 사용하는 수술 기법은 유두 감각을 보존하도록 설계되었습니다. 수술 중 유방의 감각을 담당하는 신경을 최대한 보호하므로 영구적인 감각 저하 위험은 낮습니다."
+      },
+      "q5": {
+        "question": "유방축소술 후 모유 수유가 가능한가요?",
+        "answer": "네. 대부분의 경우 유선관(유선에서 유두로 젖을 운반하는 관)을 보존하는 기법을 사용하므로 모유 수유가 가능합니다. 다만 환자마다 다르며 상담 시 개별적으로 평가합니다."
+      }
+    }
+  },
+  "pexia": {
+    "title": "유방거상술:",
+    "subtitle": "유방을 들어 올리고 탄력을 되찾습니다",
+    "description_p1": "시간이 지나면서 임신, 수유, 체중 변화 및 중력의 영향으로 유방의 탄력이 줄고 처질 수 있습니다. 유방거상술은 이러한 처짐(유방하수)을 교정하고 유방 조직을 더 높고 아름다운 위치로 재배치하는 수술입니다.",
+    "description_p2": "유방의 높이와 모양을 개선하고 윤곽을 다듬어 더욱 젊고 탄력 있는 인상을 되찾을 수 있습니다.",
+    "when_to_consider_title": "유방거상술은 언제 고려해야 하나요?",
+    "when_to_consider_intro": "다음과 같은 경우 유방거상술을 고려할 수 있습니다:",
+    "candidate_1": "유방이 처지거나 늘어져 유두가 유방 밑 주름 아래에 위치한 경우",
+    "candidate_2": "볼륨과 탄력이 줄어 유방 윗부분이 ‘빈’ 듯 보이는 경우",
+    "candidate_3": "유방 조직의 무게로 피부가 늘어나고 유륜이 커진 경우",
+    "candidate_4": "한쪽 유방이 다른 쪽보다 아래에 있는 비대칭",
+    "types_title": "유방거상술의 종류",
+    "types_intro": "환자마다 필요한 시술에 따라 Dr. Pérez가 다음과 같은 거상술을 시행할 수 있습니다:",
+    "pexia_with_implants_title": "보형물을 이용한 유방거상술",
+    "pexia_with_implants_desc": "가슴을 들어 올리는 동시에 크기를 키우거나 줄어든 볼륨을 회복하고 싶은 환자에게 적합합니다.",
+    "pexia_without_implants_title": "보형물 없는 유방거상술",
+    "pexia_without_implants_desc": "유방 자체 조직을 이용해 모양을 다듬고 들어 올리므로 보형물 없이 자연스러운 결과를 얻을 수 있습니다.",
+    "technique_title": "Dr. Pérez의 수술 기법",
+    "technique_intro": "Dr. Pérez는 흉터를 최소화하고 오래 지속되는 결과를 위해 발전된 기법을 사용합니다. 처짐 정도에 따라 절개 위치를 세심하게 계획합니다:",
+    "technique_point_1": "• 유륜주위 절개: 가벼운 처짐에 적합하며 유륜 주변을 절개합니다.",
+    "technique_point_2": "• 수직 절개: 중간 정도의 처짐에 적합하며 유륜 주변과 아래쪽을 수직으로 절개합니다.",
+    "technique_point_3": "• 역 T자 절개: 처짐이 심하거나 피부를 많이 제거해야 할 때 시행합니다.",
+    "results_title": "탁월한 수술 결과",
+    "view_more_cases": "유방거상술 사례 더 보기",
+    "faq_title": "자주 묻는 질문",
+    "meta_title": "보고타 유방거상술 | 가슴 리프트 | Dr. Andrés Pérez",
+    "meta_description": "유방거상술로 가슴의 탄력과 위치를 되찾아 보세요. 보형물 삽입 여부를 선택할 수 있는 안전한 시술입니다. Dr. Andrés Pérez.",
+    "faqs": {
+      "q1": {
+        "question": "마취",
+        "answer": "유방거상술은 전신 마취하에 시행하며 수술 시간은 약 2~3시간입니다."
+      },
+      "q2": {
+        "question": "수술 후에는 어떤 과정을 겪게 되나요?",
+        "answer": "• 처음 며칠 동안 부기와 민감함이 나타나는 것은 정상입니다.<br />• 첫 한 달 동안 낮과 밤 모두 수술 후 브래지어를 착용해야 합니다.<br />• 대부분의 환자는 신체 활동을 제외한 일상생활을 5~7일 후 재개할 수 있습니다."
+      },
+      "q3": {
+        "question": "흉터가 눈에 띄나요?",
+        "answer": "수술 후 흉터는 불가피하지만 Dr. Pérez는 흉터가 최대한 가늘고 눈에 띄지 않도록 피부 안쪽 봉합 기법을 사용합니다. 시간이 지나면서 흉터는 상당히 옅어집니다."
+      },
+      "q4": {
+        "question": "향후 모유 수유에 영향을 주나요?",
+        "answer": "대부분의 경우 유선관을 보존하므로 모유 수유가 가능합니다. 다만 사용한 수술 기법에 따라 달라질 수 있습니다."
+      }
+    }
+  },
+  "acido_hialuronico": {
+    "title": "히알루론산",
+    "intro_p1": "히알루론산은 현대 미용의학에서 가장 널리 쓰이고 안전성이 높은 시술 재료 중 하나입니다. 피부에",
+    "intro_highlight": "수분을 공급하고 볼륨을 채우며 젊게 가꾸는 효과가",
+    "intro_p2": "있어 수술 없이 얼굴의 조화를 회복하는 데 매우 효과적입니다.",
+    "intro_p3": "히알루론산은 인체, 특히 피부에 자연적으로 존재하는 물질로 피부의 수분을 유지해 촉촉하고 탄력 있으며 볼륨감 있게 하는 역할을 합니다. 시간이 흐르면서 히알루론산 생성이 줄어 주름과 탄력 저하, 피부 처짐이 나타납니다.",
+    "what_is_title": "히알루론산이란 무엇이며 어떻게 작용하나요?",
+    "what_is_desc": "미용 시술에 사용되는 히알루론산은 조직에 자연스럽게 자리 잡도록 고안된 생체 적합성 흡수 물질로, 부작용을 일으키지 않습니다.",
+    "mechanism_title": "작용 방식:",
+    "mechanism_desc": "근육을 이완시키는 보톡스와 달리 히알루론산은 피부에 직접 주입하는 필러로 작용해 선과 주름, 깊은 골을 채웁니다. 줄어든 얼굴 볼륨을 회복하거나 입술과 광대 등 특정 부위를 돋보이게 하는 데도 사용됩니다.",
+    "types_title": "히알루론산의 종류와 용도",
+    "types_intro": "히알루론산은 밀도와 점도가 다른 여러 제형으로 제공됩니다. 이를 통해 Dr. Pérez는 시술 부위에 가장 적합한 종류를 선택할 수 있습니다.",
+    "type_low_title": "저밀도 히알루론산:",
+    "type_low_desc": "잔주름과 입술 윤곽 개선에 적합합니다.",
+    "type_medium_title": "중밀도 히알루론산:",
+    "type_medium_desc": "팔자주름, 마리오네트 주름, 다크서클에 사용합니다.",
+    "type_high_title": "고밀도 히알루론산:",
+    "type_high_desc": "볼, 광대, 턱 또는 턱선의 볼륨을 회복하는 데 사용합니다.",
+    "zones_title": "어떤 부위에 주입하나요?",
+    "zones_intro": "히알루론산은 주로 다음 부위에 주입합니다:",
+    "zone_nasolabial": "팔자주름",
+    "zone_nasolabial_desc": "(코와 입 사이의 주름)",
+    "zone_marionette": "마리오네트 주름",
+    "zone_marionette_desc": "(입꼬리에서 턱까지 이어지는 주름)",
+    "zone_lips": "입술",
+    "zone_lips_desc": "(볼륨 증가, 윤곽 개선, 보습)",
+    "zone_dark_circles": "다크서클",
+    "zone_dark_circles_desc": "(눈 밑 꺼짐과 색소 침착 개선)",
+    "zone_cheekbones": "광대와 볼",
+    "zone_cheekbones_desc": "(볼륨과 윤곽 개선)",
+    "zone_chin": "턱과 턱선",
+    "zone_chin_desc": "(얼굴 옆모습의 조화)",
+    "zone_rhinomodeling": "비수술 코성형",
+    "zone_rhinomodeling_desc": "(수술 없이 코 모양 개선)",
+    "zone_perioral": "입가 주름",
+    "zone_perioral_desc": "(세로 입술 주름)",
+    "technique_title": "Dr. Pérez의 시술 기법",
+    "technique_intro": "Dr. Pérez는 환자별 필요에 가장 알맞은 치료 계획을 정하기 위해 얼굴을 종합적으로 평가합니다. 자연스러운 표정을 유지하면서 섬세하고 조화로운 결과를 얻는 데 중점을 둡니다.",
+    "technique_features_title": "시술 기법의 주요 특징:",
+    "technique_feature_1": "품질이 우수하고 국제적으로 인정받은 제품을 사용합니다",
+    "technique_feature_2": "편안함을 높이기 위해 국소 도포 마취제를 사용합니다",
+    "technique_feature_3": "시술 부위에 따라 미세 캐뉼라 또는 가는 바늘을 사용합니다",
+    "technique_feature_4": "얼굴의 대칭성과 자연스러움을 고려해 각 시술을 개별적으로 계획합니다",
+    "duration_title": "효과는 얼마나 지속되나요?",
+    "duration_intro": "히알루론산의 효과는 일시적이지만 오래 지속되며, 다음 요인에 따라 8~18개월간 유지될 수 있습니다:",
+    "duration_factor_1": "사용한 제품의 종류",
+    "duration_factor_2": "시술 부위",
+    "duration_factor_3": "환자의 신진대사",
+    "duration_factor_4": "습관과 생활 방식(햇빛 노출, 흡연, 격렬한 운동)",
+    "duration_conclusion": "이후 제품은 체내에서 자연스럽게 흡수되며, 문제없이 재시술할 수 있습니다.",
+    "side_effects_title": "부작용이 있나요?",
+    "side_effects_intro": "다음과 같은 부작용은 경미하며 일시적입니다:",
+    "side_effect_1": "시술 부위의 가벼운 발적 또는 부기",
+    "side_effect_2": "며칠 내에 사라지는 압통 또는 작은 멍",
+    "side_effects_conclusion": "숙련된 의료진이 시술하면 히알루론산은 매우 안전하고 효과적인 치료입니다.",
+    "meta_title": "보고타 히알루론산 시술 | 안면 필러 | Dr. Andrés Pérez",
+    "meta_description": "히알루론산으로 비수술 안면 회춘을 경험해 보세요. 주름 개선, 입술 확대 및 비수술 코성형. 빠른 결과를 제공합니다."
+  },
+  "testimonios_page": {
+    "title": "환자 후기",
+    "description": "환자들의 생생한 경험을 확인하고 Dr. Pérez가 자연스럽고 탁월한 결과로 삶에 어떤 변화를 주었는지 알아보세요.",
+    "procedures_title": "시술",
+    "facial_procedures_title": "얼굴 시술",
+    "real_testimonials_subtitle": "Dr. Pérez의 환자들이 들려주는 생생한 후기",
+    "patient_verified": "인증된 환자",
+    "watch_on_youtube": "YouTube에서 보기",
+    "testimonio_label": "환자 후기",
+    "categories": {
+      "rinoplastia": "코성형술",
+      "lipofilling": "줄기세포 안면 지방이식",
+      "lifting": "해먹 안면거상술",
+      "blefaroplastia": "안검성형술"
+    }
+  },
+  "videoteca": {
+    "header_tag": "Dr. Andrés Pérez Nieto의 영상 자료실",
+    "title_main": "성형수술에 대해 알아보세요,",
+    "title_accent": " 1분 안에",
+    "subtitle": "Dr. Andrés가 Instagram에 게시한 영상을 시술별로 모았습니다. 카드를 누르면 페이지를 벗어나지 않고 동영상을 시청할 수 있습니다.",
+    "view_on_instagram": "Instagram에서 보기",
+    "load_video": "Instagram 동영상 불러오기",
+    "close_video": "동영상 닫기",
+    "placeholder_note": "(데모에서는 ID가 임시값입니다. 실제 릴스 ID를 사용하면 동영상이 여기에 재생됩니다)",
+    "transcription_note": "최종 버전에는 동영상 대본이 여기에 표시됩니다. Google과 AI 검색 엔진이 읽고 인용할 수 있는 실제 텍스트이며, 삽입된 동영상과는 다릅니다.",
+    "know_more_procedure": "더 알아보기: ",
+    "book_appointment": "Dr. Andrés와 상담 예약하기",
+    "categories": {
+      "all": "전체",
+      "lifting": "안면거상술",
+      "explantacion": "유방 보형물 제거술",
+      "parpados": "눈꺼풀 수술",
+      "rinoplastia": "코성형술",
+      "celulas": "줄기세포",
+      "consejos": "의사의 조언"
+    }
+  }
+}

@@ -13,7 +13,7 @@ interface BlogClientContentProps {
 export default function BlogClientContent({ locale }: BlogClientContentProps) {
   const t = useTranslations('blog');
   const posts = getPostsByLocale(locale);
-  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : locale === 'de' ? 'Alle' : locale === 'it' ? 'Tutte' : locale === 'zh-CN' ? '全部' : locale === 'ja' ? 'すべて' : locale === 'ar' ? 'الكل' : 'All';
+  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : locale === 'de' ? 'Alle' : locale === 'it' ? 'Tutte' : locale === 'zh-CN' ? '全部' : locale === 'ja' ? 'すべて' : locale === 'ar' ? 'الكل' : locale === 'ko' ? '전체' : 'All';
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState(allCategoriesLabel);
@@ -52,7 +52,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
   }, [posts, searchQuery, selectedCategory, sortOrder]);
 
   const formatDate = (dateString: string) => {
-    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : locale === 'it' ? 'it-IT' : locale === 'zh-CN' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'ar' ? 'ar' : 'en-US';
+    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : locale === 'it' ? 'it-IT' : locale === 'zh-CN' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'ar' ? 'ar' : locale === 'ko' ? 'ko-KR' : 'en-US';
     return new Date(dateString).toLocaleDateString(dateLocale, {
       year: 'numeric',
       month: 'long',
@@ -209,7 +209,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
                     {/* Metadata & Title */}
                     <div className="p-6 sm:p-8">
                       <p className="text-xs text-gray-400 mb-3">
-                        {formatDate(post.date)} • Por Dr. Andrés Pérez Nieto
+                        {formatDate(post.date)} • {locale === 'ko' ? '작성' : 'Por'} Dr. Andrés Pérez Nieto
                       </p>
                       <h2 className="font-prototype text-xl text-blue-950 mb-3 line-clamp-2 leading-snug">
                         {post.title}

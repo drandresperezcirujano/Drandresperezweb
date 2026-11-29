@@ -10,16 +10,31 @@ export interface HeadingItem {
 }
 
 interface BlogLayoutProps {
+  locale: string;
   post: BlogPostMetadata;
   headings: HeadingItem[];
   children: React.ReactNode;
 }
 
-export default function BlogLayout({ post, headings, children }: BlogLayoutProps) {
+export default function BlogLayout({ locale, post, headings, children }: BlogLayoutProps) {
   const [activeId, setActiveId] = useState<string>('');
   const [displayHeadings, setDisplayHeadings] = useState(headings);
-  const isPortuguese = post.locale === 'pt-BR';
-  const copy = isPortuguese
+  const isKorean = locale === 'ko';
+  const isPortuguese = locale === 'pt-BR' || post.locale === 'pt-BR';
+  const copy = isKorean
+    ? {
+        authorRole: '성형외과 전문의',
+        schemaJobTitle: '안면 및 재건 성형외과 전문의',
+        medicalReview: '의학적 검토',
+        reading: '읽는 시간',
+        contents: '목차',
+        ctaTitle: '자연스러운 결과를 원하시나요?',
+        ctaDescription: '보고타 대면 상담 또는 온라인 상담을 예약하세요.',
+        ctaButton: 'WhatsApp으로 예약하기',
+        closing: '기적 같은 결과는 없지만, 윤리적이고 안전하며 정성을 다한 진료는 가능합니다.',
+        faqTitle: '자주 묻는 질문',
+      }
+    : isPortuguese
     ? {
         authorRole: 'Cirurgião Plástico Reconstrutivo',
         schemaJobTitle: 'Cirurgião Plástico Facial e Reconstrutivo',
@@ -44,7 +59,14 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
         closing: 'Los resultados mágicos no existen, pero el trabajo ético, seguro y con mucho cariño sí.',
         faqTitle: 'Preguntas Frecuentes',
       };
-  const publishedDate = isPortuguese
+  const publishedDate = isKorean
+    ? new Date(`${post.date}T00:00:00.000Z`).toLocaleDateString('ko-KR', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        timeZone: 'UTC',
+      })
+    : isPortuguese
     ? new Date(`${post.date}T00:00:00.000Z`).toLocaleDateString('pt-BR', {
         year: 'numeric',
         month: 'long',

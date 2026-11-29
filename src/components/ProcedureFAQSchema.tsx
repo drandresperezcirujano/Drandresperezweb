@@ -39,7 +39,9 @@ export default async function ProcedureFAQSchema({
                   ? { home: 'ホーム', procedures: '施術一覧' }
                   : locale === 'ar'
                     ? { home: 'الرئيسية', procedures: 'الإجراءات' }
-                    : { home: 'Home', procedures: 'Procedures' };
+                    : locale === 'ko'
+                      ? { home: '홈', procedures: '시술' }
+                      : { home: 'Home', procedures: 'Procedures' };
 
   if (faqsMessages && typeof faqsMessages === 'object') {
     Object.keys(faqsMessages).forEach((key) => {

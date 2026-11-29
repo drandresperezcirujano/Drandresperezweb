@@ -1,4 +1,4 @@
-type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de' | 'it' | 'zh-CN' | 'ja' | 'ar';
+type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de' | 'it' | 'zh-CN' | 'ja' | 'ar' | 'ko';
 
 type ProcedureLabel =
   | 'naturalFacelift'
@@ -140,6 +140,20 @@ const LABELS: Record<Locale, Record<ProcedureLabel, string>> = {
     safeAnesthesiaProtocol: 'بروتوكول تخدير آمن',
     directBrowLift: 'رفع مباشر للحاجبين',
     blepharoplastyAndGaze: 'تجميل الجفون وتجديد منطقة العين',
+  },
+  ko: {
+    naturalFacelift: '자연스러운 안면거상술',
+    stemCellFacelift: '줄기세포 안면거상술',
+    transcribedTestimonials: '환자 실제 후기 기록',
+    transcribedTestimonialsDescription: '환자들의 실제 영상 후기를 바탕으로 정리한 경험과 의견입니다.',
+    lipofillingVsFacelift: '지방이식과 안면거상술 비교',
+    stemCellsElasticity: '줄기세포와 피부 탄력',
+    wideOpenGazeDirectBrowLift: '또렷한 눈매와 직접 눈썹거상술',
+    blepharoplastyNaturalRejuvenation: '눈꺼풀성형술: 자연스러운 젊음',
+    verifyYourSurgeon: '집도의의 자격을 어떻게 확인하나요?',
+    safeAnesthesiaProtocol: '안전한 마취 프로토콜',
+    directBrowLift: '직접 눈썹거상술',
+    blepharoplastyAndGaze: '눈꺼풀성형술과 눈가 젊음',
   },
 };
 

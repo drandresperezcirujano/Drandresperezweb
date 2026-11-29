@@ -29,7 +29,16 @@ interface VideoTestimonial {
 const TestimonialsSection = () => {
   const locale = useLocale();
   const t = useTranslations('testimonials_section');
-  const controlCopy = locale === 'ar'
+  const controlCopy = locale === 'ko'
+    ? {
+        fullscreen: '전체 화면',
+        close: '닫기',
+        restart: '다시 재생',
+        unmute: '음소거 해제',
+        mute: '음소거',
+        videoUnsupported: '브라우저가 동영상 요소를 지원하지 않습니다.',
+      }
+    : locale === 'ar'
     ? {
         fullscreen: 'ملء الشاشة',
         close: 'إغلاق',
@@ -139,7 +148,9 @@ const TestimonialsSection = () => {
     platform: 'Google'
   }));
 
-  const hammockProcedureLabel = locale === 'pt-BR'
+  const hammockProcedureLabel = locale === 'ko'
+    ? '해먹 안면거상술'
+    : locale === 'pt-BR'
     ? 'Lifting facial Hamaca'
     : locale === 'fr'
       ? 'Lifting facial Hamaca'

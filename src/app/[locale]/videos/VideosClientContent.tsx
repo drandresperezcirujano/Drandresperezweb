@@ -53,6 +53,15 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
 
   const catLabel = (id: string) => CATEGORIES.find((c) => c.id === id)?.label ?? id;
   const catHref = (id: string) => CATEGORIES.find((c) => c.id === id)?.href;
+  const videoCountLabel = locale === 'ko'
+    ? `${visible.length}개 동영상`
+    : `${visible.length} ${locale === 'pt-BR'
+      ? visible.length === 1 ? 'vídeo' : 'vídeos'
+      : locale === 'fr'
+        ? visible.length === 1 ? 'vidéo' : 'vidéos'
+        : locale === 'es'
+          ? visible.length === 1 ? 'video' : 'videos'
+          : visible.length === 1 ? 'video' : 'videos'}`;
 
   return (
     <div className="min-h-screen bg-[#f7f5f1] text-[#161d1a] py-24">
@@ -88,6 +97,8 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
               ? '施術項目で動画を絞り込む'
             : locale === 'ar'
               ? 'تصفية الفيديوهات حسب الإجراء'
+            : locale === 'ko'
+              ? '시술별 동영상 필터'
             : locale === 'fr'
               ? 'Filtrer les vidéos par intervention'
             : locale === 'es'
@@ -119,13 +130,7 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
       {/* Grid of video cards */}
       <main className="max-w-6xl mx-auto px-6 pb-20 font-sansation">
         <p className="text-xs uppercase tracking-widest text-[#8a8578] mb-6 font-bold">
-          {visible.length} {locale === 'pt-BR'
-            ? visible.length === 1 ? 'vídeo' : 'vídeos'
-            : locale === 'fr'
-              ? visible.length === 1 ? 'vidéo' : 'vidéos'
-            : locale === 'es'
-              ? visible.length === 1 ? 'video' : 'videos'
-              : visible.length === 1 ? 'video' : 'videos'}
+          {videoCountLabel}
           {active !== "todos" && <> · {catLabel(active)}</>}
         </p>
 
@@ -140,6 +145,8 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
                     ? `Assistir vídeo: ${v.title}`
                     : locale === 'es'
                       ? `Ver video: ${v.title}`
+                      : locale === 'ko'
+                        ? `동영상 보기: ${v.title}`
                       : `Watch video: ${v.title}`
                 }
               >
@@ -248,7 +255,7 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
               <div className="flex flex-col justify-between">
                 <div>
                   <h4 className="text-blue-950 font-bold mb-2">
-                    {locale === 'pt-BR' ? 'Resumo' : locale === 'fr' ? 'Résumé' : locale === 'es' ? 'Resumen' : 'Summary'}
+                    {locale === 'pt-BR' ? 'Resumo' : locale === 'fr' ? 'Résumé' : locale === 'es' ? 'Resumen' : locale === 'ko' ? '요약' : 'Summary'}
                   </h4>
                   <p className="text-[15px] leading-relaxed text-gray-700">{open.summary}</p>
                   
@@ -259,6 +266,8 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
                           ? 'Transcrição (indexável)'
                           : locale === 'es'
                             ? 'Transcripción (indexable)'
+                            : locale === 'ko'
+                              ? '대본'
                             : 'Transcript (indexable)'}
                       </h4>
                       <p className="text-[13px] leading-relaxed text-gray-600 bg-gray-50 p-4 rounded-xl italic">

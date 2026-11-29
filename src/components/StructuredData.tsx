@@ -13,7 +13,8 @@ export default function StructuredData({ locale }: StructuredDataProps) {
     const isItalian = locale === 'it'
     const isChinese = locale === 'zh-CN'
     const isJapanese = locale === 'ja'
-    const localeCode = isSpanish ? 'es-CO' : isPortuguese ? 'pt-BR' : isFrench ? 'fr-FR' : isGerman ? 'de-DE' : isItalian ? 'it-IT' : isChinese ? 'zh-CN' : isJapanese ? 'ja-JP' : locale === 'ar' ? 'ar' : 'en-US'
+    const isKorean = locale === 'ko'
+    const localeCode = isSpanish ? 'es-CO' : isPortuguese ? 'pt-BR' : isFrench ? 'fr-FR' : isGerman ? 'de-DE' : isItalian ? 'it-IT' : isChinese ? 'zh-CN' : isJapanese ? 'ja-JP' : locale === 'ar' ? 'ar' : isKorean ? 'ko-KR' : 'en-US'
     const baseUrl = `https://www.drandrespereznieto.com/${locale}`
 
     // Schema 1: Physician (enhanced with geo, credentials, aggregateRating)
@@ -150,7 +151,7 @@ export default function StructuredData({ locale }: StructuredDataProps) {
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": isSpanish ? "Inicio" : isPortuguese ? "Início" : isFrench ? "Accueil" : isGerman ? "Startseite" : isItalian ? "Home" : isChinese ? "首页" : isJapanese ? "ホーム" : locale === 'ar' ? "الرئيسية" : "Home",
+                "name": isSpanish ? "Inicio" : isPortuguese ? "Início" : isFrench ? "Accueil" : isGerman ? "Startseite" : isItalian ? "Home" : isChinese ? "首页" : isJapanese ? "ホーム" : locale === 'ar' ? "الرئيسية" : isKorean ? "홈" : "Home",
                 "item": baseUrl
             }
         ]

@@ -8,7 +8,7 @@ import { routing } from '@/routing';
 import { ptBRBlogComponentMap } from '@/components/blog/pt-BR/registry';
 
 function getLanguageTag(locale: string) {
-  return locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : locale === 'it' ? 'it-IT' : locale === 'zh-CN' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'ar' ? 'ar' : 'en-US';
+  return locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : locale === 'it' ? 'it-IT' : locale === 'zh-CN' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'ar' ? 'ar' : locale === 'ko' ? 'ko-KR' : 'en-US';
 }
 
 // es components
@@ -969,6 +969,13 @@ export async function generateStaticParams() {
       locale: post.locale,
       slug: post.slug
     });
+
+    if (post.locale === 'en' && !blogPosts.some(candidate => candidate.locale === 'ko' && candidate.slug === post.slug)) {
+      params.push({
+        locale: 'ko',
+        slug: post.slug
+      });
+    }
   });
   return params;
 }
@@ -1013,11 +1020,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
     notFound();
   }
 
-  const headings = locale === 'pt-BR' ? [] : headingsMap[post.slug] || [];
-  const langKey = getLanguageTag(locale);
+  const headings = locale === 'pt-BR' || locale === 'ko' ? [] : headingsMap[post.slug] || [];
+  const langKey = getLanguageTag(post.locale);
   const doctorJobTitle = locale === 'pt-BR'
     ? 'Cirurgião Plástico Estético e Reconstrutivo'
-    : 'Cirujano Plástico Estético y Reconstructivo';
+    : locale === 'ko'
+      ? '성형외과 및 재건외과 전문의'
+      : 'Cirujano Plástico Estético y Reconstructivo';
 
   // Generate structured schemas
   const schemas: any[] = [
@@ -1080,7 +1089,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdData) }}
       />
       <main className="flex-grow">
-        <BlogLayout post={post} headings={headings}>
+        <BlogLayout locale={locale} post={post} headings={headings}>
           <PostBodyComponent />
         </BlogLayout>
       </main>

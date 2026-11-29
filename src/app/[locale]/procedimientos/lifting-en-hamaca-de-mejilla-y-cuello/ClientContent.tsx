@@ -8,8 +8,8 @@ import { localizeProcedureLabel } from '@/lib/localize-procedure-label';
 import { faceliftFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
-  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' ? 'en' : 'es';
+  const { locale } = useParams<{ locale: string }>();
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' || locale === 'ko' ? 'en' : 'es';
   const t = useTranslations('lifting_hamaca_mejilla_cuello');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 

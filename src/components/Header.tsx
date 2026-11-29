@@ -16,8 +16,8 @@ const Header = () => {
   const t = useTranslations('header_nav');
   const t_home = useTranslations('home');
   const t_ui = useTranslations('ui');
-  const mobileMenuToggleLabel = locale === 'pt-BR' ? 'Abrir menu' : locale === 'fr' ? 'Ouvrir le menu' : locale === 'de' ? 'Menü öffnen' : locale === 'it' ? 'Apri menu' : locale === 'zh-CN' ? '打开菜单' : locale === 'ja' ? 'メニューを開く' : locale === 'ar' ? 'فتح القائمة' : locale === 'en' ? 'Open menu' : 'Abrir menú';
-  const mobileMenuCloseLabel = locale === 'pt-BR' ? 'Fechar menu' : locale === 'fr' ? 'Fermer le menu' : locale === 'de' ? 'Menü schließen' : locale === 'it' ? 'Chiudi menu' : locale === 'zh-CN' ? '关闭菜单' : locale === 'ja' ? 'メニューを閉じる' : locale === 'ar' ? 'إغلاق القائمة' : locale === 'en' ? 'Close menu' : 'Cerrar menú';
+  const mobileMenuToggleLabel = locale === 'pt-BR' ? 'Abrir menu' : locale === 'fr' ? 'Ouvrir le menu' : locale === 'de' ? 'Menü öffnen' : locale === 'it' ? 'Apri menu' : locale === 'zh-CN' ? '打开菜单' : locale === 'ja' ? 'メニューを開く' : locale === 'ar' ? 'فتح القائمة' : locale === 'ko' ? '메뉴 열기' : locale === 'en' ? 'Open menu' : 'Abrir menú';
+  const mobileMenuCloseLabel = locale === 'pt-BR' ? 'Fechar menu' : locale === 'fr' ? 'Fermer le menu' : locale === 'de' ? 'Menü schließen' : locale === 'it' ? 'Chiudi menu' : locale === 'zh-CN' ? '关闭菜单' : locale === 'ja' ? 'メニューを閉じる' : locale === 'ar' ? 'إغلاق القائمة' : locale === 'ko' ? '메뉴 닫기' : locale === 'en' ? 'Close menu' : 'Cerrar menú';
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);

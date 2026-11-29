@@ -182,10 +182,29 @@ const CHAT_COPY = {
     whatsappMessage: 'مرحبًا، أودّ حجز استشارة مع الدكتور Andrés Pérez.',
     responseLanguage: 'أجب دائمًا باللغة العربية الفصحى.',
   },
+  ko: {
+    greeting: '안녕하세요! Andrés Pérez Nieto 박사의 의료 상담 도우미입니다. 어떤 시술에 관심이 있으신가요? 현재 상황에 대해 궁금한 점이 있으신가요?',
+    connectionError: '죄송합니다. 연결에 문제가 생겼습니다. 다시 질문해 주시겠어요?',
+    systemError: '죄송합니다. 시스템 오류가 발생했습니다. 도움이 필요하시면 WhatsApp으로 직접 문의해 주세요.',
+    tooltip: '궁금한 점이 있으신가요? 물어보세요! 💬',
+    assistant: 'AI 가상 상담 도우미',
+    disclaimer: '이 AI는 교육 목적의 정보를 제공합니다. 진단이나 Andrés Pérez 박사와의 진료 상담을 대신하지 않습니다.',
+    whatsapp: 'WhatsApp으로 예약하기',
+    faqLift: '해먹 안면거상술이란 무엇인가요?',
+    faqAsia: 'ASIA 증후군 증상',
+    liftQuestion: '해먹 안면거상술은 어떤 방식으로 진행되나요?',
+    asiaQuestion: 'ASIA 증후군의 증상은 무엇인가요?',
+    placeholder: '질문을 입력해 주세요...',
+    summary: '요약',
+    send: '메시지 보내기',
+    close: '대화 닫기',
+    whatsappMessage: '안녕하세요. Andrés Pérez 박사와 상담 예약을 하고 싶습니다.',
+    responseLanguage: '항상 한국어로 답변해 주세요.',
+  },
 } as const;
 
 function getChatCopy(locale: string) {
-  if (locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar') {
+  if (locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de' || locale === 'it' || locale === 'zh-CN' || locale === 'ja' || locale === 'ar' || locale === 'ko') {
     return CHAT_COPY[locale];
   }
 
