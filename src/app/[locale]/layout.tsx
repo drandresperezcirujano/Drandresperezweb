@@ -8,12 +8,13 @@ import Script from 'next/script'
 import StructuredData from '@/components/StructuredData'
 import FloatingContactButton from '@/components/FloatingContactButton'
 import SignatureIntro from '@/components/SignatureIntro'
+import { routing } from '@/routing'
 import '../globals.css'
 
 const GA_MEASUREMENT_ID = 'G-C6CGECM6ED';
 const GOOGLE_ADS_ID = 'AW-18045573652';
 
-const locales = ['es', 'en']
+const locales = routing.locales
 const BASE_URL = 'https://www.drandrespereznieto.com';
 
 export function generateStaticParams() {
@@ -55,10 +56,11 @@ const sansation = localFont({
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
     const { locale } = await params;
+    if (!locales.some((supportedLocale) => supportedLocale === locale)) notFound();
     setRequestLocale(locale);
 
     const t = await getTranslations({ locale, namespace: 'metadata' });
-    const isSpanish = locale === 'es'
+    const openGraphLocale = locale === 'es' ? 'es_CO' : locale === 'pt-BR' ? 'pt_BR' : locale === 'fr' ? 'fr_FR' : locale === 'de' ? 'de_DE' : 'en_US'
     const canonicalUrl = `${BASE_URL}/${locale}/`;
 
     return {
@@ -70,12 +72,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             languages: {
                 'es-CO': `${BASE_URL}/es/`,
                 'en-US': `${BASE_URL}/en/`,
+                'pt-BR': `${BASE_URL}/pt-BR/`,
+                'fr-FR': `${BASE_URL}/fr/`,
+                'de-DE': `${BASE_URL}/de/`,
                 'x-default': `${BASE_URL}/es/`
             }
         },
         openGraph: {
             type: 'website',
-            locale: isSpanish ? 'es_CO' : 'en_US',
+            locale: openGraphLocale,
             url: canonicalUrl,
             siteName: 'Dr. Andrés Pérez Nieto - Cirugía Plástica en Bogotá',
             title: t('title'),
@@ -119,9 +124,8 @@ export default async function LocaleLayout({
     params: Promise<{ locale: string }>
 }) {
     const { locale } = await params;
+    if (!locales.some((supportedLocale) => supportedLocale === locale)) notFound();
     setRequestLocale(locale);
-
-    // if (!locales.includes(locale)) notFound()
 
     const messages = await getMessages()
 

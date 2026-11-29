@@ -1,4 +1,69 @@
 export function localizeGalleryText(text: string, locale: string): string {
+  if (locale === 'fr') {
+    return text
+      .replace(/Volver a Procedimientos Corporales/g, 'Retour aux interventions corporelles')
+      .replace(/Volver a Galería/g, 'Retour à la galerie')
+      .replace(/Todos los Pacientes de |Todas las Pacientes de /g, 'Tous les patients de ')
+      .replace(/Otras Vistas/g, 'Autres vues')
+      .replace(/Selecciona un paciente del slider inferior para ver sus vistas/g, 'Sélectionnez un patient dans le carrousel ci-dessous pour voir ses photos')
+      .replace(/Anterior/g, 'Précédent')
+      .replace(/Siguiente/g, 'Suivant')
+      .replace(/Imagen/g, 'Image')
+      .replace(/Paciente a quien se le realizaron los siguientes procedimientos:/g, 'Patient ayant bénéficié des interventions suivantes :')
+      .replace(/Los resultados individuales pueden variar\./g, 'Les résultats individuels peuvent varier.')
+      .replace(/Pacientes/g, 'Patients')
+      .replace(/Paciente/g, 'Patient')
+      .replace(/Antes/g, 'Avant')
+      .replace(/Después/g, 'Après')
+      .replace(/ANTES/g, 'AVANT')
+      .replace(/DESPUÉS/g, 'APRÈS')
+      .replace(/Resultado/g, 'Résultat')
+      .replace(/Frontal/g, 'Face')
+      .replace(/Perfil/g, 'Profil')
+      .replace(/Vistas/g, 'Vues')
+      .replace(/Vista/g, 'Vue')
+      .replace(/Abdominoplastia/g, 'Abdominoplastie')
+      .replace(/Pexia - Elevación de Senos/g, 'Lifting mammaire')
+      .replace(/Elevación de Senos/g, 'Lifting mammaire')
+      .replace(/Explantación Mamaria/g, 'Retrait des implants mammaires')
+      .replace(/Mamoplastia de Aumento/g, 'Augmentation mammaire')
+      .replace(/Mamoplastia de Reducción/g, 'Réduction mammaire')
+      .replace(/Otoplastia/g, 'Otoplastie')
+      .replace(/Mentoplastia/g, 'Génioplastie')
+      .replace(/Rinoplastia/g, 'Rhinoplastie')
+      .replace(/Blefaroplastia/g, 'Blépharoplastie')
+      .replace(/Elevación de Cejas/g, 'Lifting des sourcils')
+      .replace(/Lifting Facial en Hamaca/g, 'Lifting Hamaca')
+      .replace(/Lifting Hamaca/g, 'Lifting Hamaca');
+  }
+
+  if (locale === 'pt-BR') {
+    return text
+      .replace(/Volver a Procedimientos Corporales/g, 'Voltar aos procedimentos corporais')
+      .replace(/Volver a Galería/g, 'Voltar à galeria')
+      .replace(/Todos los Pacientes de |Todas las Pacientes de /g, 'Todos os pacientes de ')
+      .replace(/Otras Vistas/g, 'Outras vistas')
+      .replace(/Selecciona un paciente del slider inferior para ver sus vistas/g, 'Selecione um paciente no carrossel abaixo para ver as fotos')
+      .replace(/Siguiente/g, 'Próximo')
+      .replace(/Imagen/g, 'Imagem')
+      .replace(/Paciente a quien se le realizaron los siguientes procedimientos:/g, 'Paciente submetido aos seguintes procedimentos:')
+      .replace(/Los resultados individuales pueden variar\./g, 'Os resultados individuais podem variar.')
+      .replace(/Después/g, 'Depois')
+      .replace(/ANTES/g, 'ANTES')
+      .replace(/DESPUÉS/g, 'DEPOIS')
+      .replace(/Lateral|Lado/g, 'Lateral')
+      .replace(/Pexia - Elevación de Senos/g, 'Mastopexia')
+      .replace(/Elevación de Senos/g, 'Mastopexia')
+      .replace(/Explantación Mamaria/g, 'Explante mamário')
+      .replace(/Mamoplastia de Aumento/g, 'Mamoplastia de aumento')
+      .replace(/Mamoplastia de Reducción/g, 'Mamoplastia redutora')
+      .replace(/Elevación de Cola de Cejas/g, 'Lifting da cauda da sobrancelha')
+      .replace(/Elevación de Cejas/g, 'Lifting de sobrancelhas')
+      .replace(/Lifting Hamaca/g, 'Lifting facial Hamaca')
+      .replace(/Lifting Facial en Hamaca/g, 'Lifting facial Hamaca')
+      .replace(/Pexia/g, 'Mastopexia');
+  }
+
   if (locale !== 'en') {
     return text;
   }

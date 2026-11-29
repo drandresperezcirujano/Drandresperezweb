@@ -7,7 +7,11 @@ interface StructuredDataProps {
 export default function StructuredData({ locale }: StructuredDataProps) {
     const t = useTranslations('structured_data')
     const isSpanish = locale === 'es'
-    const baseUrl = `https://www.drandrespereznieto.com/${isSpanish ? 'es' : locale}`
+    const isPortuguese = locale === 'pt-BR'
+    const isFrench = locale === 'fr'
+    const isGerman = locale === 'de'
+    const localeCode = isSpanish ? 'es-CO' : isPortuguese ? 'pt-BR' : isFrench ? 'fr-FR' : isGerman ? 'de-DE' : 'en-US'
+    const baseUrl = `https://www.drandrespereznieto.com/${locale}`
 
     // Schema 1: Physician (enhanced with geo, credentials, aggregateRating)
     const physicianSchema = {
@@ -129,7 +133,7 @@ export default function StructuredData({ locale }: StructuredDataProps) {
         "@id": "https://www.drandrespereznieto.com/#website",
         "name": "Dr. Andrés Pérez Nieto - Cirugía Plástica",
         "url": "https://www.drandrespereznieto.com",
-        "inLanguage": [isSpanish ? "es-CO" : "en-US"],
+        "inLanguage": [localeCode],
         "publisher": {
             "@id": "https://www.drandrespereznieto.com/#business"
         }
@@ -143,7 +147,7 @@ export default function StructuredData({ locale }: StructuredDataProps) {
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": isSpanish ? "Inicio" : "Home",
+                "name": isSpanish ? "Inicio" : isPortuguese ? "Início" : isFrench ? "Accueil" : isGerman ? "Startseite" : "Home",
                 "item": baseUrl
             }
         ]

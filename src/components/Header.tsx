@@ -1,15 +1,19 @@
 "use client";
 import React, { useState, useRef, useEffect } from 'react';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import dynamic from 'next/dynamic';
 import { Link, useRouter } from '../navigation';
 
 const LanguageSwitcher = dynamic(() => import('./LanguageSwitcher'), { ssr: false });
 
 const Header = () => {
+  const locale = useLocale();
   const t = useTranslations('header_nav');
+  const t_home = useTranslations('home');
   const t_ui = useTranslations('ui');
+  const mobileMenuToggleLabel = locale === 'pt-BR' ? 'Abrir menu' : locale === 'fr' ? 'Ouvrir le menu' : locale === 'de' ? 'Menü öffnen' : locale === 'en' ? 'Open menu' : 'Abrir menú';
+  const mobileMenuCloseLabel = locale === 'pt-BR' ? 'Fechar menu' : locale === 'fr' ? 'Fermer le menu' : locale === 'de' ? 'Menü schließen' : locale === 'en' ? 'Close menu' : 'Cerrar menú';
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
@@ -147,7 +151,10 @@ const Header = () => {
       hasDropdown: true,
       subItems: [
         { label: t('foreigners'), href: '/paciente-extranjero' },
-        { label: t('virtual_consultation'), href: 'https://api.whatsapp.com/send/?phone=573164953755&text=Hola%21+Me+gustar%C3%ADa+solicitar+informaci%C3%B3n+sobre+los+procedimientos.&type=phone_number&app_absent=0' }
+        {
+          label: t('virtual_consultation'),
+          href: `https://api.whatsapp.com/send/?phone=573164953755&text=${encodeURIComponent(t_home('whatsapp_virtual_consultation_message'))}&type=phone_number&app_absent=0`
+        }
       ]
     },
     {
@@ -230,7 +237,7 @@ const Header = () => {
     <>
       <header className="text-white sticky top-0 z-50" style={{ backgroundColor: '#1d3c5d' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
-          <div className="flex items-center justify-between">
+          <div className="relative flex items-center justify-between">
 
             {/* Logo */}
             <div className="flex items-center">
@@ -390,7 +397,12 @@ const Header = () => {
             </nav>
 
             <div className="hidden lg:flex items-center ml-4">
-              <LanguageSwitcher />
+              <LanguageSwitcher variant="desktop" />
+            </div>
+
+            {/* Selector de idioma visible en la parte superior central en móvil */}
+            <div className="absolute left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 lg:hidden">
+              <LanguageSwitcher variant="header" />
             </div>
 
             {/* Botón Hamburguesa */}
@@ -398,7 +410,7 @@ const Header = () => {
               className="lg:hidden text-white focus:outline-none p-2 relative z-50 transition-all duration-300"
               onClick={toggleMobileMenu}
               type="button"
-              aria-label="Toggle mobile menu"
+              aria-label={mobileMenuToggleLabel}
             >
               <div className="w-6 h-6 relative">
                 <span className={`absolute left-0 top-0 w-6 h-0.5 bg-current transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 top-3' : 'top-1'}`}></span>
@@ -431,7 +443,7 @@ const Header = () => {
             <button
               onClick={closeMobileMenu}
               className="text-white p-2"
-              aria-label="Close menu"
+              aria-label={mobileMenuCloseLabel}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
@@ -547,7 +559,7 @@ const Header = () => {
               </Link>
 
               <div className="mt-6 flex justify-center">
-                <LanguageSwitcher />
+                <LanguageSwitcher variant="mobile" />
               </div>
 
               <div className="mt-4 text-center">

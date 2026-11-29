@@ -4,10 +4,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { faceliftFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('lifting_hamaca_mejilla_cuello');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -35,6 +36,14 @@ export default function ClientContent() {
       eeat_text: "Dr. Andres Perez Nieto is a reconstructive plastic surgeon with 30 years of experience, educated at Universidad del Rosario and Universidad Nacional, with advanced training at The University of Illinois and Manhattan Eye and Ear Hospital in New York. An active member of SCCP and ISAPS, he performs personalized signature surgeries under strict safety standards in Bogota's premier clinics, such as the Santa Ana Medical Center.",
       videos_title: "Instagram Reels and Clinical Cases",
       videos_subtitle: "Learn first-hand with video explanations and surgical highlights by Dr. Andres Perez.",
+    },
+    'pt-BR': {
+      problem_title: 'A flacidez do rosto e do pescoço não reflete sua energia e vitalidade?',
+      problem_text: 'Com o passar dos anos, a gravidade e a perda de colágeno fazem as bochechas cederem, reduzem a definição da mandíbula e acentuam os sulcos nasolabiais. O pescoço também perde firmeza, formando bandas e papada. Embora existam fios e preenchimentos não cirúrgicos, o estiramento superficial da pele não resolve a causa principal: a queda das estruturas musculares profundas.',
+      eeat_title: 'Cirurgia de autor realizada por especialista',
+      eeat_text: 'O Dr. Andrés Pérez Nieto é cirurgião plástico reconstrutivo com 30 anos de experiência. Formado pela Universidad del Rosario e pela Universidad Nacional, também fez treinamentos na University of Illinois e no Manhattan Eye and Ear Hospital, em Nova York. Membro ativo da SCCP e da ISAPS, realiza cirurgias personalizadas sob rigorosos padrões de segurança em clínicas de referência em Bogotá, como o Santa Ana Medical Center.',
+      videos_title: 'Reels do Instagram e casos clínicos',
+      videos_subtitle: 'Conheça explicações em vídeo e destaques cirúrgicos do Dr. Andrés Pérez para entender melhor o procedimento.',
     }
   };
 
@@ -195,7 +204,8 @@ export default function ClientContent() {
       "question": "What payment methods do you accept, and do you offer financing?",
       "answer": "We accept multiple secure payment methods for your convenience, including international credit cards (Visa, Mastercard, Amex), international bank wire transfers (Swift), local Colombian PSE transfers, and national debit/credit cards. Please note that we do not offer local financing options; all fees must be fully settled prior to the scheduled date of your procedure."
 }
-    ]
+    ],
+    'pt-BR': faceliftFaqsPtBr
   };
 
   const copy = LOCAL_EXPLANATION[activeLocale];
@@ -225,7 +235,7 @@ export default function ClientContent() {
           <div className="grid lg:grid-cols-2 gap-16 items-center w-full">
             <div className="space-y-6">
               <h1 className="font-prototype font-normal text-5xl lg:text-6xl mb-8" style={{ color: '#1d3c5d' }}>
-                {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
               </h1>
               <div className="w-72 h-1 mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
 
@@ -237,11 +247,11 @@ export default function ClientContent() {
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
             </div>
@@ -318,7 +328,7 @@ export default function ClientContent() {
                         </svg>
                       </div>
                       <p className="font-sansation font-bold text-lg">{t('video_hammock_effect')}</p>
-                      <p className="font-sansation font-normal text-sm opacity-90">Hammock effect</p>
+                      <p className="font-sansation font-normal text-sm opacity-90">{locale === 'pt-BR' ? 'Efeito Hammock' : 'Hammock effect'}</p>
                     </div>
                   </div>
                 </video>
@@ -329,10 +339,10 @@ export default function ClientContent() {
           {/* Galería de resultados con 4 imágenes */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img1.webp", label: "Antes", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img2.webp", label: "Después", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img3.webp", label: "Antes", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img4.webp", label: "Después", procedure: "Lifting en hamaca" }
+              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img1.webp", label: "Antes", procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img2.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img3.webp", label: "Antes", procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/videos/hamaca cuello/img4.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' }
             ].map((item, index) => (
               <div key={index} className="relative group">
                 <div className="aspect-[4/6] bg-gray-200 rounded-lg overflow-hidden">
@@ -453,7 +463,7 @@ export default function ClientContent() {
                             </svg>
                           </div>
                           <p className="font-sansation font-bold text-sm">Mini Lifting</p>
-                          <p className="font-sansation font-normal text-xs opacity-90">en Hamaca</p>
+                          <p className="font-sansation font-normal text-xs opacity-90">{locale === 'pt-BR' ? 'em rede' : 'en Hamaca'}</p>
                         </div>
                       </div>
                     </video>
@@ -504,7 +514,7 @@ export default function ClientContent() {
                             </svg>
                           </div>
                           <p className="font-sansation font-bold text-sm">Lifting</p>
-                          <p className="font-sansation font-normal text-xs opacity-90">Extendido</p>
+                          <p className="font-sansation font-normal text-xs opacity-90">{locale === 'pt-BR' ? 'Prolongado' : 'Extendido'}</p>
                         </div>
                       </div>
                     </video>
@@ -636,7 +646,7 @@ export default function ClientContent() {
                           </svg>
                         </div>
                         <p className="font-sansation font-bold text-lg">LIFTING FACIAL</p>
-                        <p className="font-sansation font-normal text-sm opacity-90">EN HAMACA</p>
+                        <p className="font-sansation font-normal text-sm opacity-90">{locale === 'pt-BR' ? 'EM REDE' : 'EN HAMACA'}</p>
                       </div>
                     </div>
                   </video>
@@ -657,10 +667,10 @@ export default function ClientContent() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
             {[
-              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img5.webp", label: "Antes", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img6.webp", label: "Después", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img7.webp", label: "Antes", procedure: "Lifting en hamaca" },
-              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img8.webp", label: "Después", procedure: "Lifting en hamaca" }
+              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img5.webp", label: "Antes", procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img6.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img7.webp", label: "Antes", procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' },
+              { src: "https://media.drandrespereznieto.com/images/lifting-hamaca/img8.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', procedure: locale === 'pt-BR' ? 'Lifting em rede' : 'Lifting en hamaca' }
             ].map((item, index) => (
               <div key={index} className="relative group">
                 <div className="aspect-[4/6] bg-gray-200 rounded-lg overflow-hidden">
@@ -738,7 +748,7 @@ export default function ClientContent() {
               >
                 <source src="https://media.drandrespereznieto.com/images/videos/hamaca cuello/TESTIMONIAL María Helena.mp4" type="video/mp4" />
                 <source src="https://media.drandrespereznieto.com/images/videos/hamaca cuello/testimonio-Maria-Helena.webm" type="video/webm" />
-                Tu navegador no soporta el elemento video.
+                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
               </video>
 
               <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -748,7 +758,7 @@ export default function ClientContent() {
                       <path d="M8 5v14l11-7z" />
                     </svg>
                   </div>
-                  <div className="font-sansation font-normal text-white text-sm">Testimonio Paciente</div>
+                  <div className="font-sansation font-normal text-white text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
                 </div>
               </div>
             </div>
@@ -804,7 +814,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Lifting Facial Natural' : 'Natural Facelift'}
+                  {activeLocale === 'es' ? 'Lifting Facial Natural' : activeLocale === 'pt-BR' ? 'Lifting facial natural' : 'Natural Facelift'}
                 </h4>
               </div>
             </div>
@@ -821,7 +831,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Lifting con Células Madre' : 'Stem Cell Facelift'}
+                  {activeLocale === 'es' ? 'Lifting con Células Madre' : activeLocale === 'pt-BR' ? 'Lifting facial com células-tronco' : 'Stem Cell Facelift'}
                 </h4>
               </div>
             </div>
@@ -835,12 +845,14 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : 'Transcribed Patient Testimonials'}
+              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
               {activeLocale === 'es' 
                 ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : 'Real patient experiences transcribed directly from their video testimonials.'}
+                : activeLocale === 'pt-BR'
+                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
+                  : 'Real patient experiences transcribed directly from their video testimonials.'}
             </p>
           </div>
 
@@ -848,7 +860,7 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Definitivamente me siento fantástica, mucho más bonita. Me quité por lo menos 10 años de encima, me veo más fresca y menos cansada. Al cuarto y quinto día sentí mucha inflamación y me asusté, pero hoy que han pasado cinco semanas digo que vuelvo a amar el resultado. Quedé preciosa y no sufrí ningún cambio en mi fisionomía original." : "I feel fantastic, much more beautiful. I look at least 10 years younger, fresher, and less tired. On the 4th and 5th day after surgery I was very swollen and got scared, but now that 5 weeks have passed, I love the result. I look beautiful and my facial structure remains natural."}
+                {activeLocale === 'es' ? "Definitivamente me siento fantástica, mucho más bonita. Me quité por lo menos 10 años de encima, me veo más fresca y menos cansada. Al cuarto y quinto día sentí mucha inflamación y me asusté, pero hoy que han pasado cinco semanas digo que vuelvo a amar el resultado. Quedé preciosa y no sufrí ningún cambio en mi fisionomía original." : activeLocale === 'pt-BR' ? 'Estou me sentindo maravilhosa, muito mais bonita. Parece que rejuvenesci pelo menos 10 anos; estou com uma aparência mais fresca e menos cansada. No quarto e no quinto dia, fiquei bastante inchada e me assustei, mas agora, depois de cinco semanas, voltei a amar o resultado. Fiquei linda e minhas feições originais não mudaram.' : "I feel fantastic, much more beautiful. I look at least 10 years younger, fresher, and less tired. On the 4th and 5th day after surgery I was very swollen and got scared, but now that 5 weeks have passed, I love the result. I look beautiful and my facial structure remains natural."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
@@ -856,7 +868,7 @@ export default function ClientContent() {
                 </div>
                 <div>
                   <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Carolina" : "Carolina"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Miami, FL" : "Patient from Miami, FL"}</p>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Miami, FL" : activeLocale === 'pt-BR' ? 'Paciente de Miami, FL' : "Patient from Miami, FL"}</p>
                 </div>
               </div>
             </div>
@@ -864,15 +876,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Averigüé y me dieron muchas recomendaciones a nivel nacional e internacional, lo que me permite tener total confiabilidad. Mi hija confiesa: 'Al principio estaba nerviosa, pero empezamos a ver los videos del doctor, nos llegaron muy buenas referencias y conocerlo me dio absoluta tranquilidad. Sé que mi mamá está con un cirujano profesional y certificado'." : "I researched and received many recommendations nationally and internationally, which gave me total confidence. My daughter confesses: 'At first I was nervous, but we started watching the doctor's videos and got great references. Meeting him gave me absolute peace of mind. I knew my mother was in the hands of a certified, professional surgeon'."}
+                {activeLocale === 'es' ? "Averigüé y me dieron muchas recomendaciones a nivel nacional e internacional, lo que me permite tener total confiabilidad. Mi hija confiesa: 'Al principio estaba nerviosa, pero empezamos a ver los videos del doctor, nos llegaron muy buenas referencias y conocerlo me dio absoluta tranquilidad. Sé que mi mamá está con un cirujano profesional y certificado'." : activeLocale === 'pt-BR' ? 'Pesquisei e recebi muitas recomendações, nacionais e internacionais, o que me trouxe muita confiança. Minha filha conta: “No começo eu estava nervosa, mas começamos a assistir aos vídeos do médico e recebemos ótimas referências. Conhecê-lo me deixou completamente tranquila. Sei que minha mãe está com um cirurgião profissional e certificado”.' : "I researched and received many recommendations nationally and internationally, which gave me total confidence. My daughter confesses: 'At first I was nervous, but we started watching the doctor's videos and got great references. Meeting him gave me absolute peace of mind. I knew my mother was in the hands of a certified, professional surgeon'."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "L" : "L"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Lucy & Hija" : "Lucy & Daughter"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Chicago, IL" : "Patient from Chicago, IL"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Lucy & Hija" : activeLocale === 'pt-BR' ? 'Lucy e filha' : "Lucy & Daughter"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Chicago, IL" : activeLocale === 'pt-BR' ? 'Paciente de Chicago, IL' : "Patient from Chicago, IL"}</p>
                 </div>
               </div>
             </div>

@@ -3,7 +3,8 @@
 import React, { useState, useMemo } from 'react';
 import { Play, X, ArrowUpRight, Instagram } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import rawVideos from '@/data/videos.json';
+import spanishVideos from '@/data/videos.json';
+import portugueseVideos from '@/data/videos.pt-BR.json';
 
 interface VideoItem {
   igId: string;
@@ -12,7 +13,7 @@ interface VideoItem {
   summary: string;
   dur: string;
   thumbnail?: string;
-  transcription?: string;
+  transcripcion?: string;
 }
 
 interface VideosClientContentProps {
@@ -32,7 +33,9 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
     { id: "consejos", label: t('categories.consejos'), href: "" },
   ];
 
-  const VIDEOS: VideoItem[] = rawVideos as VideoItem[];
+  const VIDEOS: VideoItem[] = (
+    locale === 'pt-BR' ? portugueseVideos : spanishVideos
+  ) as VideoItem[];
 
   const [active, setActive] = useState("todos");
   const [open, setOpen] = useState<VideoItem | null>(null);
@@ -72,7 +75,15 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
 
       {/* Categories filter navigation */}
       <nav
-        aria-label="Filtrar videos por procedimiento"
+        aria-label={
+          locale === 'pt-BR'
+            ? 'Filtrar vídeos por procedimento'
+            : locale === 'fr'
+              ? 'Filtrer les vidéos par intervention'
+            : locale === 'es'
+              ? 'Filtrar videos por procedimiento'
+              : 'Filter videos by procedure'
+        }
         className="max-w-6xl mx-auto px-6 flex flex-wrap gap-2 pb-8 font-sansation"
       >
         {CATEGORIES.map((c) => {
@@ -98,7 +109,13 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
       {/* Grid of video cards */}
       <main className="max-w-6xl mx-auto px-6 pb-20 font-sansation">
         <p className="text-xs uppercase tracking-widest text-[#8a8578] mb-6 font-bold">
-          {visible.length} video{visible.length !== 1 && "s"}
+          {visible.length} {locale === 'pt-BR'
+            ? visible.length === 1 ? 'vídeo' : 'vídeos'
+            : locale === 'fr'
+              ? visible.length === 1 ? 'vidéo' : 'vidéos'
+            : locale === 'es'
+              ? visible.length === 1 ? 'video' : 'videos'
+              : visible.length === 1 ? 'video' : 'videos'}
           {active !== "todos" && <> · {catLabel(active)}</>}
         </p>
 
@@ -108,7 +125,13 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
               <button
                 onClick={() => openVideo(v)}
                 className="relative w-full aspect-[9/13] rounded-2xl overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8a7a55]"
-                aria-label={`Ver video: ${v.title}`}
+                aria-label={
+                  locale === 'pt-BR'
+                    ? `Assistir vídeo: ${v.title}`
+                    : locale === 'es'
+                      ? `Ver video: ${v.title}`
+                      : `Watch video: ${v.title}`
+                }
               >
                 {/* Thumbnail Image */}
                 {v.thumbnail && (
@@ -214,14 +237,22 @@ export default function VideosClientContent({ locale }: VideosClientContentProps
               {/* Text info and call-to-actions */}
               <div className="flex flex-col justify-between">
                 <div>
-                  <h4 className="text-blue-950 font-bold mb-2">Resumen</h4>
+                  <h4 className="text-blue-950 font-bold mb-2">
+                    {locale === 'pt-BR' ? 'Resumo' : locale === 'fr' ? 'Résumé' : locale === 'es' ? 'Resumen' : 'Summary'}
+                  </h4>
                   <p className="text-[15px] leading-relaxed text-gray-700">{open.summary}</p>
                   
-                  {open.transcription && (
+                  {open.transcripcion && (
                     <div className="mt-4 pt-4 border-t border-gray-200">
-                      <h4 className="text-blue-950 font-bold mb-2">Transcripción (Indexable)</h4>
+                      <h4 className="text-blue-950 font-bold mb-2">
+                        {locale === 'pt-BR'
+                          ? 'Transcrição (indexável)'
+                          : locale === 'es'
+                            ? 'Transcripción (indexable)'
+                            : 'Transcript (indexable)'}
+                      </h4>
                       <p className="text-[13px] leading-relaxed text-gray-600 bg-gray-50 p-4 rounded-xl italic">
-                        &quot;{open.transcription}&quot;
+                        &quot;{open.transcripcion}&quot;
                       </p>
                     </div>
                   )}

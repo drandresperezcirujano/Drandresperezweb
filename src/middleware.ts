@@ -7,6 +7,13 @@ const spanishSpeakingCountries = new Set([
   'AR', 'BO', 'CL', 'CO', 'CR', 'CU', 'DO', 'EC', 'ES', 'GQ',
   'GT', 'HN', 'MX', 'NI', 'PA', 'PE', 'PR', 'PY', 'SV', 'UY', 'VE'
 ]);
+const frenchSpeakingCountries = new Set([
+  'BE', 'BJ', 'BF', 'BI', 'CD', 'CG', 'CH', 'CI', 'CM', 'DZ', 'FR',
+  'GA', 'GN', 'HT', 'LU', 'MA', 'MC', 'ML', 'NE', 'RW', 'SC', 'SN', 'TD', 'TG'
+]);
+const germanSpeakingCountries = new Set([
+  'DE', 'AT', 'LI'
+]);
 const localeCookieName = 'NEXT_LOCALE';
 
 function getCountry(request: NextRequest) {
@@ -20,7 +27,11 @@ function getCountry(request: NextRequest) {
 function browserPrefersSupportedLocale(acceptLanguage: string | null) {
   return acceptLanguage?.split(',').some((language) => {
     const tag = language.trim().split(';')[0].toLowerCase();
-    return tag === 'es' || tag.startsWith('es-') || tag === 'en' || tag.startsWith('en-');
+    return tag === 'es' || tag.startsWith('es-') ||
+      tag === 'en' || tag.startsWith('en-') ||
+    tag === 'fr' || tag.startsWith('fr-') ||
+    tag === 'de' || tag.startsWith('de-') ||
+      tag === 'pt' || tag === 'pt-br' || tag.startsWith('pt-br-');
   }) ?? false;
 }
 
@@ -33,7 +44,13 @@ export default function middleware(request: NextRequest) {
   const country = getCountry(request);
 
   if (isRootPath && !hasSavedLocale && !hasSupportedLanguage && country) {
-    const locale = spanishSpeakingCountries.has(country) ? 'es' : 'en';
+    const locale = country === 'BR'
+      ? 'pt-BR'
+      : spanishSpeakingCountries.has(country)
+        ? 'es'
+        : frenchSpeakingCountries.has(country)
+          ? 'fr'
+          : germanSpeakingCountries.has(country) ? 'de' : 'en';
     const destination = request.nextUrl.clone();
     destination.pathname = `/${locale}/`;
 
@@ -47,5 +64,5 @@ export default function middleware(request: NextRequest) {
 
 export const config = {
   // Match only internationalized pathnames
-  matcher: ['/', '/(es|en)/:path*']
+  matcher: ['/', '/(es|en|pt-BR|fr|de)/:path*']
 };

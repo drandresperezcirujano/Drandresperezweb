@@ -61,6 +61,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
                 languages: {
                     es: `${BASE_URL}/es${urlSuffix}`,
                     en: `${BASE_URL}/en${urlSuffix}`,
+                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                    fr: `${BASE_URL}/fr${urlSuffix}`,
+                    de: `${BASE_URL}/de${urlSuffix}`,
                 }
             }
         })
@@ -75,6 +78,40 @@ export default function sitemap(): MetadataRoute.Sitemap {
                 languages: {
                     es: `${BASE_URL}/es${urlSuffix}`,
                     en: `${BASE_URL}/en${urlSuffix}`,
+                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                    fr: `${BASE_URL}/fr${urlSuffix}`,
+                }
+            }
+        })
+
+        // Brazilian Portuguese
+        sitemapEntries.push({
+            url: `${BASE_URL}/pt-BR${urlSuffix}`,
+            lastModified: new Date(),
+            changeFrequency: isProcedure ? 'monthly' : 'weekly',
+            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
+            alternates: {
+                languages: {
+                    es: `${BASE_URL}/es${urlSuffix}`,
+                    en: `${BASE_URL}/en${urlSuffix}`,
+                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                    fr: `${BASE_URL}/fr${urlSuffix}`,
+                }
+            }
+        })
+
+        // French
+        sitemapEntries.push({
+            url: `${BASE_URL}/fr${urlSuffix}`,
+            lastModified: new Date(),
+            changeFrequency: isProcedure ? 'monthly' : 'weekly',
+            priority: isHome ? 0.8 : isProcedure ? 0.7 : 0.5,
+            alternates: {
+                languages: {
+                    es: `${BASE_URL}/es${urlSuffix}`,
+                    en: `${BASE_URL}/en${urlSuffix}`,
+                    'pt-BR': `${BASE_URL}/pt-BR${urlSuffix}`,
+                    fr: `${BASE_URL}/fr${urlSuffix}`,
                 }
             }
         })
@@ -82,6 +119,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     blogPosts.forEach((post) => {
         const fullUrl = `${BASE_URL}/${post.locale}/blog/${post.slug}/`
+        const languageAlternates = Object.fromEntries(
+            blogPosts
+                .filter((translatedPost) => translatedPost.slug === post.slug)
+                .map((translatedPost) => [
+                    translatedPost.locale,
+                    `${BASE_URL}/${translatedPost.locale}/blog/${translatedPost.slug}/`,
+                ])
+        )
+
         sitemapEntries.push({
             url: fullUrl,
             lastModified: new Date(post.date),
@@ -89,7 +135,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.8,
             alternates: {
                 languages: {
-                    [post.locale]: fullUrl,
+                    ...languageAlternates,
                 }
             }
         })

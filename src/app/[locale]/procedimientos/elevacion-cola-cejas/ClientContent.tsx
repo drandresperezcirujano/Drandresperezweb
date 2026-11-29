@@ -4,10 +4,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('elevacion_cola_cejas');
   const t_testimonials = useTranslations('results_gallery');
   const [openQuestion, setOpenQuestion] = useState<number | null>(null);
@@ -30,6 +31,14 @@ export default function ClientContent() {
       eeat_text: "Elevating the eyebrow tail requires a deep understanding of facial anatomy to avoid a constant 'surprised' expression. Dr. Andres Perez Nieto has 30 years of international experience. Trained at The University of Illinois and Manhattan Eye and Ear Hospital, he artistically designs each brow lift to open up the eyes naturally and safely at the Santa Ana Medical Center.",
       videos_title: "Real Cases and Explanations by Dr. Andres Perez",
       videos_subtitle: "See how combining a brow lift with blepharoplasty completely rejuvenates the eyes.",
+    },
+    'pt-BR': {
+      problem_title: 'É a pálpebra ou a sobrancelha? A origem do olhar cansado',
+      problem_text: 'Muitas pessoas procuram uma blefaroplastia porque sentem peso nas pálpebras superiores, sem perceber que a causa pode ser a queda (ptose) das sobrancelhas. Quando a cauda da sobrancelha fica abaixo da borda óssea da órbita, empurra a pele da pálpebra para baixo e cria um olhar triste, cansado ou envelhecido que não se corrige apenas com a cirurgia das pálpebras.',
+      eeat_title: 'Cirurgia de autor realizada por especialista',
+      eeat_text: 'A elevação da cauda da sobrancelha exige profundo conhecimento da anatomia facial para evitar uma expressão de surpresa constante. O Dr. Andrés Pérez Nieto tem 30 anos de experiência internacional e formação na University of Illinois e no Manhattan Eye and Ear Hospital. Ele planeja cada elevação de forma cuidadosa para abrir o olhar naturalmente e com segurança no Santa Ana Medical Center.',
+      videos_title: 'Casos reais e explicações do Dr. Andrés Pérez',
+      videos_subtitle: 'Veja como a elevação das sobrancelhas combinada à blefaroplastia rejuvenesce o olhar por completo.',
     }
   };
 
@@ -85,6 +94,21 @@ export default function ClientContent() {
       "question": "What payment methods do you accept, and do you offer financing?",
       "answer": "We accept multiple secure payment methods for your convenience, including international credit cards (Visa, Mastercard, Amex), international bank wire transfers (Swift), local Colombian PSE transfers, and national debit/credit cards. Please note that we do not offer local financing options; all fees must be fully settled prior to the scheduled date of your procedure."
 }
+    ],
+    'pt-BR': [
+      {
+        question: 'Qual é a diferença entre a elevação direta da sobrancelha e o lifting temporal?',
+        answer: 'A elevação direta da sobrancelha, feita com a remoção de uma faixa de pele logo acima dos pelos, é uma técnica precisa para corrigir a queda da parte lateral da sobrancelha. Ela permite ao Dr. Andrés Pérez Nieto ajustar cuidadosamente a altura e o arco desejados. Já o lifting temporal é feito por incisões nas têmporas, dentro do couro cabeludo, e proporciona uma tração mais difusa, com a cicatriz escondida no cabelo.'
+      },
+      {
+        question: 'Como é a recuperação e quando os pontos são retirados?',
+        answer: 'A recuperação é rápida e exige pouco tempo de afastamento. Inchaço e hematomas leves ao redor da parte externa dos olhos são normais nos primeiros 5 a 7 dias. Os pontos são retirados cuidadosamente no 7º dia. A maioria dos pacientes retoma as atividades sociais e profissionais em cerca de uma semana; a maquiagem pode disfarçar qualquer vermelhidão temporária.'
+      },
+      {
+        question: 'As cicatrizes da elevação direta da sobrancelha ficam visíveis?',
+        answer: 'A cicatriz da elevação direta é planejada para ficar muito discreta. A incisão é posicionada precisamente ao longo da borda superior dos pelos da sobrancelha, acompanhando a transição natural entre a pele e os pelos. Em 2 a 3 meses, tende a se tornar uma linha fina e plana, facilmente disfarçada pela maquiagem ou pelos próprios fios da sobrancelha.'
+      },
+      ...internationalPatientFaqsPtBr
     ]
   };
 
@@ -125,7 +149,7 @@ export default function ClientContent() {
             <div className="space-y-4 sm:space-y-6 md:space-y-8">
               <div className="mb-6 sm:mb-10 md:mb-14 lg:mb-12 mt-6 sm:mt-10 md:mt-14 lg:mt-12">
                 <h1 className="font-prototype text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-normal mb-3 sm:mb-4 md:mb-5 lg:mb-4 leading-tight" style={{ color: '#1d3c5d' }}>
-                  {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
                 </h1>
                 <div className="w-16 sm:w-24 md:w-40 lg:w-48 xl:w-73 h-1 mb-4 sm:mb-6 md:mb-7 lg:mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
                 <h2 className="font-sansation text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl mb-4 sm:mb-6 md:mb-7 lg:mb-8 font-medium leading-tight max-w-4xl" style={{ color: '#1d3c5d' }}>
@@ -136,11 +160,11 @@ export default function ClientContent() {
                 <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl mb-6 md:mb-8">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                   </span>
                 </div>
                 <div className="font-sansation space-y-3 sm:space-y-4 md:space-y-5 lg:space-y-6 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl" style={{ color: '#1d3c5d' }}>
@@ -175,7 +199,7 @@ export default function ClientContent() {
                     poster="/images/cejas/img-video.webp"
                   >
                     <source src="https://media.drandrespereznieto.com/images/videos/Elevación-Cola-Cejas.webm" type="video/webm" />
-                    Tu navegador no soporta el elemento de video.
+                    {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento de video.'}
                   </video>
                 </div>
               </div>
@@ -285,7 +309,7 @@ export default function ClientContent() {
                 <div className="mb-4 sm:mb-6 flex justify-center flex-shrink-0">
                   <img
                     src="/images/elevacion-temporal.webp"
-                    alt="Elevación Temporal Corta"
+                    alt={locale === 'pt-BR' ? 'Elevação temporal curta' : 'Elevación Temporal Corta'}
                     className="w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 object-cover rounded-lg shadow-md"
                     onError={(e) => {
                       e.currentTarget.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Crect width='320' height='320' fill='%23e5e7eb'/%3E%3Ctext x='160' y='160' text-anchor='middle' font-family='Arial' font-size='14' fill='%236b7280'%3ETécnica Temporal%3C/text%3E%3C/svg%3E"
@@ -318,7 +342,7 @@ export default function ClientContent() {
                 <div className="mb-4 sm:mb-6 flex justify-center flex-shrink-0">
                   <img
                     src="/images/elevacion-temporal-extendida.webp"
-                    alt="Elevación Temporal Extendida"
+                    alt={locale === 'pt-BR' ? 'Elevação temporal estendida' : 'Elevación Temporal Extendida'}
                     className="w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 object-cover rounded-lg shadow-md"
                     onError={(e) => {
                       e.currentTarget.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Crect width='320' height='320' fill='%23e5e7eb'/%3E%3Ctext x='160' y='160' text-anchor='middle' font-family='Arial' font-size='14' fill='%236b7280'%3ETécnica Extendida%3C/text%3E%3C/svg%3E"
@@ -495,7 +519,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Elevación Directa de Cejas' : 'Direct Brow Lift'}
+                  {activeLocale === 'es' ? 'Elevación Directa de Cejas' : activeLocale === 'pt-BR' ? 'Elevação direta das sobrancelhas' : 'Direct Brow Lift'}
                 </h4>
               </div>
             </div>
@@ -512,7 +536,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Blefaroplastia & Mirada' : 'Blepharoplasty & Gaze'}
+                  {activeLocale === 'es' ? 'Blefaroplastia & Mirada' : activeLocale === 'pt-BR' ? 'Blefaroplastia e rejuvenescimento do olhar' : 'Blepharoplasty & Gaze'}
                 </h4>
               </div>
             </div>
@@ -526,12 +550,14 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : 'Transcribed Patient Testimonials'}
+              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
               {activeLocale === 'es' 
                 ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : 'Real patient experiences transcribed directly from their video testimonials.'}
+                : activeLocale === 'pt-BR'
+                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
+                  : 'Real patient experiences transcribed directly from their video testimonials.'}
             </p>
           </div>
 
@@ -539,15 +565,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Sorprendido, el doctor hizo algo súper natural. Las cejas quedaron perfectas, en una mejor ubicación, despejando la mirada y haciéndola ver más luminosa sin ningún rasgo artificial." : "Amazed, the doctor did something super natural. The eyebrows look perfect, in a better position, opening up the eyes and making them look brighter without any artificial look."}
+                {activeLocale === 'es' ? "Sorprendido, el doctor hizo algo súper natural. Las cejas quedaron perfectas, en una mejor ubicación, despejando la mirada y haciéndola ver más luminosa sin ningún rasgo artificial." : activeLocale === 'pt-BR' ? 'Fiquei impressionado: o médico fez algo muito natural. As sobrancelhas ficaram perfeitas, em uma posição melhor, abrindo o olhar e deixando-o mais luminoso, sem nenhum aspecto artificial.' : "Amazed, the doctor did something super natural. The eyebrows look perfect, in a better position, opening up the eyes and making them look brighter without any artificial look."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "V" : "V"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Víctor" : "Victor"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Estilista - Bogotá" : "Hair Stylist - Bogota"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Víctor" : activeLocale === 'pt-BR' ? 'Víctor' : "Victor"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Estilista - Bogotá" : activeLocale === 'pt-BR' ? 'Cabeleireiro - Bogotá' : "Hair Stylist - Bogota"}</p>
                 </div>
               </div>
             </div>
@@ -555,15 +581,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Optamos por realizar elevación de cejas y blefaroplastia. El cambio en la mirada es inmediato: los párpados lucen despejados, el arco de las cejas está ubicado de forma muy precisa y la cicatriz quedó completamente camuflada en el borde del pelo, siendo invisible." : "We opted for a brow lift and blepharoplasty. The change in the eyes is immediate: the eyelids look open, the brow arch is precisely located, and the scar is completely camouflaged at the hairline, making it invisible."}
+                {activeLocale === 'es' ? "Optamos por realizar elevación de cejas y blefaroplastia. El cambio en la mirada es inmediato: los párpados lucen despejados, el arco de las cejas está ubicado de forma muy precisa y la cicatriz quedó completamente camuflada en el borde del pelo, siendo invisible." : activeLocale === 'pt-BR' ? 'Optamos por fazer a elevação das sobrancelhas e a blefaroplastia. A mudança no olhar é imediata: as pálpebras ficam mais abertas, o arco das sobrancelhas fica em uma posição muito precisa e a cicatriz fica completamente escondida na linha do cabelo, tornando-se imperceptível.' : "We opted for a brow lift and blepharoplasty. The change in the eyes is immediate: the eyelids look open, the brow arch is precisely located, and the scar is completely camouflaged at the hairline, making it invisible."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "T" : "C"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Testimonio Clínico" : "Clinical Testimony"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Bogotá" : "Patient from Bogota"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Testimonio Clínico" : activeLocale === 'pt-BR' ? 'Depoimento clínico' : "Clinical Testimony"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Bogotá" : activeLocale === 'pt-BR' ? 'Paciente de Bogotá' : "Patient from Bogota"}</p>
                 </div>
               </div>
             </div>

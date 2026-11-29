@@ -17,11 +17,59 @@ interface BlogLayoutProps {
 
 export default function BlogLayout({ post, headings, children }: BlogLayoutProps) {
   const [activeId, setActiveId] = useState<string>('');
+  const [displayHeadings, setDisplayHeadings] = useState(headings);
+  const isPortuguese = post.locale === 'pt-BR';
+  const copy = isPortuguese
+    ? {
+        authorRole: 'Cirurgião Plástico Reconstrutivo',
+        schemaJobTitle: 'Cirurgião Plástico Facial e Reconstrutivo',
+        medicalReview: 'Revisão médica',
+        reading: 'Leitura',
+        contents: 'Conteúdo',
+        ctaTitle: 'Busca resultados naturais?',
+        ctaDescription: 'Agende uma avaliação presencial em Bogotá ou uma teleconsulta.',
+        ctaButton: 'Agendar pelo WhatsApp',
+        closing: 'Resultados mágicos não existem, mas trabalho ético, seguro e feito com carinho, sim.',
+        faqTitle: 'Perguntas frequentes',
+      }
+    : {
+        authorRole: 'Cirujano Plástico Reconstructivo',
+        schemaJobTitle: 'Cirujano Plástico Facial y Reconstructivo',
+        medicalReview: 'Revisión Médica',
+        reading: 'Lectura',
+        contents: 'Contenido',
+        ctaTitle: '¿Buscas resultados naturales?',
+        ctaDescription: 'Agenda una valoración presencial en Bogotá o teleconsulta.',
+        ctaButton: 'Contactar por WhatsApp',
+        closing: 'Los resultados mágicos no existen, pero el trabajo ético, seguro y con mucho cariño sí.',
+        faqTitle: 'Preguntas Frecuentes',
+      };
+  const publishedDate = isPortuguese
+    ? new Date(`${post.date}T00:00:00.000Z`).toLocaleDateString('pt-BR', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        timeZone: 'UTC',
+      })
+    : post.date;
+
+  useEffect(() => {
+    setDisplayHeadings(headings);
+    if (!isPortuguese || headings.length > 0) return;
+
+    const body = document.querySelector('.blog-content-body');
+    if (!body) return;
+
+    const localizedHeadings = Array.from(body.querySelectorAll<HTMLElement>('h2[id], h3[id]'))
+      .map((heading) => ({ id: heading.id, text: heading.textContent?.trim() ?? '' }))
+      .filter((heading) => heading.id && heading.text);
+    setDisplayHeadings(localizedHeadings);
+  }, [headings, isPortuguese, post.slug]);
 
   useEffect(() => {
     const handleScroll = () => {
       let currentActive = '';
-      for (const heading of headings) {
+      for (const heading of displayHeadings) {
         const element = document.getElementById(heading.id);
         if (element) {
           const rect = element.getBoundingClientRect();
@@ -30,13 +78,13 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
           }
         }
       }
-      setActiveId(currentActive || (headings[0]?.id || ''));
+      setActiveId(currentActive || (displayHeadings[0]?.id || ''));
     };
 
     window.addEventListener('scroll', handleScroll);
     handleScroll(); // Trigger initially
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [headings]);
+  }, [displayHeadings]);
 
   // Schema LD+JSON injection
   const articleSchema = {
@@ -62,7 +110,7 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
         "author": {
           "@type": "Person",
           "name": "Dr. Andrés Pérez Nieto",
-          "jobTitle": "Cirujano Plástico Facial y Reconstructivo"
+          "jobTitle": copy.schemaJobTitle
         },
         "datePublished": post.date,
         "publisher": {
@@ -125,21 +173,21 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
               </div>
               <div className="text-left">
                 <p className="font-bold text-blue-950 text-sm">Dr. Andrés Pérez Nieto</p>
-                <p className="text-xs text-gray-500">Cirujano Plástico Reconstructivo</p>
+                <p className="text-xs text-gray-500">{copy.authorRole}</p>
               </div>
             </div>
             <div className="w-px h-8 bg-gray-200 hidden md:block"></div>
             <div className="flex items-center gap-2 text-xs text-gray-500">
               <svg className="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-              Revisión Médica
+              {copy.medicalReview}
             </div>
             <div className="flex items-center gap-2 text-xs text-gray-500">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-              Lectura: {post.readingTime}
+              {copy.reading}: {post.readingTime}
             </div>
             <div className="flex items-center gap-2 text-xs text-gray-500">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-              {post.date}
+              {publishedDate}
             </div>
           </div>
         </div>
@@ -152,37 +200,41 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
           {/* Table of Contents sidebar */}
           <aside className="w-full lg:w-1/4 sticky top-28 hidden lg:block font-sansation">
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
-              <h4 className="font-prototype text-xs text-blue-900 mb-4 uppercase tracking-wider">
-                Contenido
-              </h4>
-              <nav className="flex flex-col space-y-3 text-sm">
-                {headings.map(heading => (
-                  <a
-                    key={heading.id}
-                    href={`#${heading.id}`}
-                    className={`pl-3 border-l-2 transition-all duration-200 ${
-                      activeId === heading.id
-                        ? 'border-blue-500 text-blue-600 font-bold'
-                        : 'border-transparent text-gray-500 hover:text-blue-500'
-                    }`}
-                  >
-                    {heading.text}
-                  </a>
-                ))}
-              </nav>
+              {displayHeadings.length > 0 && (
+                <>
+                  <h4 className="font-prototype text-xs text-blue-900 mb-4 uppercase tracking-wider">
+                    {copy.contents}
+                  </h4>
+                  <nav className="flex flex-col space-y-3 text-sm">
+                    {displayHeadings.map(heading => (
+                      <a
+                        key={heading.id}
+                        href={`#${heading.id}`}
+                        className={`pl-3 border-l-2 transition-all duration-200 ${
+                          activeId === heading.id
+                            ? 'border-blue-500 text-blue-600 font-bold'
+                            : 'border-transparent text-gray-500 hover:text-blue-500'
+                        }`}
+                      >
+                        {heading.text}
+                      </a>
+                    ))}
+                  </nav>
+                </>
+              )}
             </div>
 
             {/* CTA Box */}
             <div className="mt-6 bg-gradient-to-br from-blue-900 to-blue-950 rounded-2xl p-6 text-white text-center shadow-lg relative overflow-hidden">
-              <h5 className="font-prototype text-base mb-2">¿Buscas resultados naturales?</h5>
-              <p className="text-xs text-blue-200 mb-6">Agenda una valoración presencial en Bogotá o teleconsulta.</p>
+              <h5 className="font-prototype text-base mb-2">{copy.ctaTitle}</h5>
+              <p className="text-xs text-blue-200 mb-6">{copy.ctaDescription}</p>
               <a
                 href="https://wa.me/573164953755"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full bg-white text-blue-900 font-bold py-3 rounded-full hover:bg-gray-100 transition shadow-md text-xs uppercase tracking-wider"
               >
-                Contactar por WhatsApp
+                {copy.ctaButton}
               </a>
             </div>
           </aside>
@@ -207,7 +259,7 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
               <hr className="my-12 border-gray-100" />
               <div className="text-center">
                 <p className="italic text-gray-500 mb-8">
-                  &quot;Los resultados mágicos no existen, pero el trabajo ético, seguro y con mucho cariño sí.&quot;
+                  &quot;{copy.closing}&quot;
                 </p>
                 <a
                   href="https://wa.me/573164953755"
@@ -218,14 +270,14 @@ export default function BlogLayout({ post, headings, children }: BlogLayoutProps
                   <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.506-.669-.514-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.015-1.04 2.479 0 1.462 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.084 1.758-.705 2.006-1.401.248-.695.248-1.29.173-1.414z" />
                   </svg>
-                  Agendar valoración por WhatsApp
+                  {copy.ctaButton}
                 </a>
               </div>
             </article>
 
             {/* Mini FAQ Section */}
             <div id="faq" className="mt-12 bg-white p-6 sm:p-10 rounded-3xl border border-gray-100 shadow-sm font-sansation">
-              <h3 className="font-prototype text-xl text-blue-900 mb-8 text-center">Preguntas Frecuentes</h3>
+              <h3 className="font-prototype text-xl text-blue-900 mb-8 text-center">{copy.faqTitle}</h3>
               <div className="space-y-4">
                 {post.faqs.map((faq, index) => (
                   <details

@@ -4,10 +4,11 @@ import Link from 'next/link'
 import FaqSection from './FaqSection'
 import { useTranslations } from 'next-intl'
 import { useParams } from 'next/navigation'
+import { internationalPatientFaqsPtBr } from '../pt-BR-copy'
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('blefaroplastia');
 
   const galleryItems = [
@@ -40,6 +41,14 @@ export default function ClientContent() {
       eeat_text: "Eyelid surgery is a procedure of millimetric precision. Dr. Andres Perez Nieto has 30 years of experience as a facial and body plastic surgeon, trained in top-tier institutions in Colombia and the United States (Manhattan Eye and Ear Hospital, NY). As a certified member of SCCP and ISAPS, he performs blepharoplasty using advanced techniques like Fat Sliding, preserving natural volume and operating in Bogota's premier clinics, such as the Santa Ana Medical Center.",
       videos_title: "Real Cases and Video Explanations",
       videos_subtitle: "Discover testimonials and explanations by Dr. Andres Perez Nieto on how to revitalize your gaze naturally.",
+    },
+    'pt-BR': {
+      problem_title: 'Seus olhos parecem constantemente cansados, mesmo depois de uma boa noite de sono?',
+      problem_text: 'Com o passar dos anos, a pele delicada das pálpebras superiores perde elasticidade e começa a cair, às vezes dificultando a visão ou formando uma dobra incômoda. Nas pálpebras inferiores, as bolsas naturais de gordura ao redor dos olhos podem se deslocar para a frente, formando as temidas bolsas e acentuando o sulco das olheiras. Isso cria uma aparência de cansaço crônico ou tristeza que não melhora com cremes ou tratamentos não invasivos.',
+      eeat_title: 'Cirurgia de autor realizada por especialista',
+      eeat_text: 'A cirurgia das pálpebras exige precisão milimétrica. O Dr. Andrés Pérez Nieto tem 30 anos de experiência como cirurgião plástico facial e corporal e formação em instituições de referência na Colômbia e nos Estados Unidos, incluindo o Manhattan Eye and Ear Hospital, em Nova York. Membro da SCCP e da ISAPS, realiza blefaroplastias com técnicas avançadas, como Fat Sliding, preservando o volume natural e operando em clínicas de referência em Bogotá, incluindo o Santa Ana Medical Center.',
+      videos_title: 'Casos reais e explicações em vídeo',
+      videos_subtitle: 'Conheça depoimentos e explicações do Dr. Andrés Pérez Nieto sobre como revitalizar o olhar de forma natural.',
     }
   };
 
@@ -63,7 +72,7 @@ export default function ClientContent() {
             <div className="space-y-8">
               <div>
                 <h1 className="font-prototype text-4xl lg:text-5xl font-normal mb-4" style={{ color: '#1d3c5d' }}>
-                  {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
                 </h1>
                 <div className="w-72 h-1 mb-6" style={{ backgroundColor: '#1d3c5d' }}></div>
                 <h2 className="font-sansation text-xl lg:text-2xl mb-8 font-bold" style={{ color: '#1d3c5d' }}>
@@ -75,11 +84,11 @@ export default function ClientContent() {
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
 
@@ -249,21 +258,27 @@ export default function ClientContent() {
                 <p className="font-sansation font-normal leading-relaxed text-center font-bold" style={{ color: '#1d3c5d' }}>
                   {activeLocale === 'es' 
                     ? '✓ No hunde la cuenca del ojo, preservando el volumen y la juventud de tu mirada.' 
-                    : '✓ Does not hollow the eye socket, preserving youthful volume and expression.'}
+                    : activeLocale === 'pt-BR'
+                      ? '✓ Não aprofunda a órbita dos olhos, preservando o volume e a jovialidade do olhar.'
+                      : '✓ Does not hollow the eye socket, preserving youthful volume and expression.'}
                 </p>
               </div>
               <div className="p-8 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#babdb3', minHeight: '350px', maxWidth: '280px', margin: '0 auto' }}>
                 <p className="font-sansation font-normal leading-relaxed text-center font-bold" style={{ color: '#1d3c5d' }}>
                   {activeLocale === 'es' 
                     ? '✓ Camufla el color oscuro y pigmentado de la ojera al rellenar el surco de la lágrima.' 
-                    : '✓ Camouflages the dark, pigmented circle color by anatomically filling the tear trough.'}
+                    : activeLocale === 'pt-BR'
+                      ? '✓ Disfarça a pigmentação escura das olheiras ao preencher anatomicamente o sulco lacrimal.'
+                      : '✓ Camouflages the dark, pigmented circle color by anatomically filling the tear trough.'}
                 </p>
               </div>
               <div className="p-8 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#babdb3', minHeight: '350px', maxWidth: '280px', margin: '0 auto' }}>
                 <p className="font-sansation font-normal leading-relaxed text-center font-bold" style={{ color: '#1d3c5d' }}>
                   {activeLocale === 'es' 
                     ? '✓ Resultados naturales, estables y sumamente duraderos a largo plazo.' 
-                    : '✓ Guarantees natural, stable, and highly long-lasting results in the long run.'}
+                    : activeLocale === 'pt-BR'
+                      ? '✓ Proporciona resultados naturais, estáveis e muito duradouros.'
+                      : '✓ Guarantees natural, stable, and highly long-lasting results in the long run.'}
                 </p>
               </div>
             </div>
@@ -321,7 +336,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Mirada Amplia y Elevación Directa' : 'Wide Open Gaze & Direct Brow Lift'}
+                  {activeLocale === 'es' ? 'Mirada Amplia y Elevación Directa' : activeLocale === 'pt-BR' ? 'Olhar aberto e elevação direta das sobrancelhas' : 'Wide Open Gaze & Direct Brow Lift'}
                 </h4>
               </div>
             </div>
@@ -338,7 +353,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Blefaroplastia: Rejuvenece con Naturalidad' : 'Blepharoplasty: Natural Rejuvenation'}
+                  {activeLocale === 'es' ? 'Blefaroplastia: Rejuvenece con Naturalidad' : activeLocale === 'pt-BR' ? 'Blefaroplastia: rejuvenescimento natural' : 'Blepharoplasty: Natural Rejuvenation'}
                 </h4>
               </div>
             </div>
@@ -439,12 +454,14 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : 'Transcribed Patient Testimonials'}
+              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
               {activeLocale === 'es' 
                 ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : 'Real patient experiences transcribed directly from their video testimonials.'}
+                : activeLocale === 'pt-BR'
+                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
+                  : 'Real patient experiences transcribed directly from their video testimonials.'}
             </p>
           </div>
 
@@ -452,14 +469,14 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Vengo desde la Florida súper emocionada al ver al doctor Andrés, el arte que tiene con esas manos es espectacular... Me realicé la cirugía que consta de blefaroplastia superior, inferior, y aplicación de células madre. Estoy muy contenta, me ha dado bastante elasticidad, color y brillo a la piel. Lo recomiendo, es lo mejor." : "I came from Florida super excited to see Dr. Andres. The art he does with his hands is spectacular... I underwent upper and lower blepharoplasty combined with stem cells. I am extremely happy, my skin has gained so much elasticity, color, and brightness. I highly recommend him."}
+                {activeLocale === 'es' ? "Vengo desde la Florida súper emocionada al ver al doctor Andrés, el arte que tiene con esas manos es espectacular... Me realicé la cirugía que consta de blefaroplastia superior, inferior, y aplicación de células madre. Estoy muy contenta, me ha dado bastante elasticidad, color y brillo a la piel. Lo recomiendo, es lo mejor." : activeLocale === 'pt-BR' ? 'Vim da Flórida muito animada para conhecer o Dr. Andrés. O talento que ele tem nas mãos é espetacular... Fiz blefaroplastia superior e inferior, além da aplicação de células-tronco. Estou muito feliz; minha pele ganhou bastante elasticidade, cor e brilho. Recomendo, é excelente.' : "I came from Florida super excited to see Dr. Andres. The art he does with his hands is spectacular... I underwent upper and lower blepharoplasty combined with stem cells. I am extremely happy, my skin has gained so much elasticity, color, and brightness. I highly recommend him."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "P" : "P"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Florida" : "Patient from Florida"}</h4>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Florida" : activeLocale === 'pt-BR' ? 'Paciente da Flórida' : "Patient from Florida"}</h4>
                   <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Orlando, FL" : "Orlando, FL"}</p>
                 </div>
               </div>
@@ -468,15 +485,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Como estilista de toda la vida, al principio era el detractor número uno y no quería que se operara. Pero quedé sorprendido: el doctor hizo algo súper natural, el mentón perfecto, las cicatrices son un hilo fino, los ojos no quedaron deformes, el parpadeo quedó idéntico y las cejas perfectas. Una recuperación excelente." : "As a long-time hair stylist, I was initially the number one skeptic. But I was amazed: the doctor did something super natural, the chin is perfect, the scars are like a fine thread, the eyes are not distorted, blink movement is natural, and brows are perfect. Excellent recovery."}
+                {activeLocale === 'es' ? "Como estilista de toda la vida, al principio era el detractor número uno y no quería que se operara. Pero quedé sorprendido: el doctor hizo algo súper natural, el mentón perfecto, las cicatrices son un hilo fino, los ojos no quedaron deformes, el parpadeo quedó idéntico y las cejas perfectas. Una recuperación excelente." : activeLocale === 'pt-BR' ? 'Como cabeleireiro há muitos anos, no começo fui o maior cético e não queria que ela fizesse a cirurgia. Mas fiquei impressionado: o resultado ficou muito natural, o queixo perfeito, as cicatrizes são finas como um fio, os olhos não ficaram deformados, o piscar continuou igual e as sobrancelhas ficaram perfeitas. Uma recuperação excelente.' : "As a long-time hair stylist, I was initially the number one skeptic. But I was amazed: the doctor did something super natural, the chin is perfect, the scars are like a fine thread, the eyes are not distorted, blink movement is natural, and brows are perfect. Excellent recovery."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "V" : "V"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Víctor" : "Victor"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Estilista Profesional - Bogotá" : "Professional Hair Stylist - Bogota"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Víctor" : activeLocale === 'pt-BR' ? 'Víctor' : "Victor"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Estilista Profesional - Bogotá" : activeLocale === 'pt-BR' ? 'Cabeleireiro profissional - Bogotá' : "Professional Hair Stylist - Bogota"}</p>
                 </div>
               </div>
             </div>

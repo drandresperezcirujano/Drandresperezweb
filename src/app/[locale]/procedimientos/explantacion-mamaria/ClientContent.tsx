@@ -4,10 +4,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('explantacion_mamaria');
   const t_testimonials = useTranslations('results_gallery');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -36,6 +37,15 @@ export default function ClientContent() {
       videos_title: "Educational Videos by Dr. Andres Perez Nieto",
       videos_subtitle: "Learn directly from the doctor about safety protocols, anesthesia choices, and what you must verify before surgery.",
       faq_extra_title: "Key Questions on Duration and Recovery",
+    },
+    'pt-BR': {
+      problem_title: 'Por que cada vez mais mulheres decidem retirar os implantes?',
+      problem_text: 'A decisão de retirar os implantes mamários vai além de uma questão estética. Muitas mulheres apresentam um conjunto de sintomas inflamatórios e autoimunes conhecido como Doença do Implante Mamário (BII, na sigla em inglês) ou Síndrome ASIA. Dores musculares constantes, fadiga crônica sem explicação, névoa mental e queda de cabelo são sinais de que o organismo pode estar reagindo negativamente a um corpo estranho.',
+      eeat_title: 'Cirurgia de autor realizada por especialista',
+      eeat_text: 'O Dr. Andrés Pérez Nieto é cirurgião plástico reconstrutivo com 30 anos de experiência. Membro titular da Sociedade Colombiana de Cirurgia Plástica (SCCP) e da ISAPS, aperfeiçoou a técnica En Bloc para remover integralmente a cápsula inflamatória, reduzindo riscos e favorecendo a recuperação do organismo. As cirurgias são realizadas em salas cirúrgicas certificadas e de alta complexidade no Santa Ana Medical Center, em Bogotá.',
+      videos_title: 'Vídeos explicativos do Dr. Andrés Pérez Nieto',
+      videos_subtitle: 'Saiba diretamente com o médico sobre segurança, protocolos de anestesia e o que verificar antes da cirurgia.',
+      faq_extra_title: 'Perguntas importantes sobre duração e recuperação',
     }
   };
 
@@ -91,6 +101,21 @@ export default function ClientContent() {
       "question": "What payment methods do you accept, and do you offer financing?",
       "answer": "We accept multiple secure payment methods for your convenience, including international credit cards (Visa, Mastercard, Amex), international bank wire transfers (Swift), local Colombian PSE transfers, and national debit/credit cards. Please note that we do not offer local financing options; all fees must be fully settled prior to the scheduled date of your procedure."
 }
+    ],
+    'pt-BR': [
+      {
+        question: 'Quais sintomas a cirurgia de explante mamário pode aliviar?',
+        answer: 'O explante mamário com capsulectomia em bloco está associado à melhora significativa ou ao desaparecimento de sintomas sistêmicos relacionados à Síndrome ASIA ou à Doença do Implante Mamário (BII). Pacientes relatam alívio da fadiga crônica, dores articulares, névoa mental, problemas dermatológicos e enxaquecas.'
+      },
+      {
+        question: 'Como ficam as mamas esteticamente após a retirada dos implantes?',
+        answer: 'A aparência final depende do volume anterior, da qualidade da pele e da realização simultânea de uma mastopexia. O Dr. Andrés Pérez Nieto faz uma reconstrução anatômica detalhada com os próprios tecidos adiposos e glandulares da paciente para restaurar um contorno mamário harmonioso, arredondado e natural, evitando a aparência de mamas vazias.'
+      },
+      {
+        question: 'Que tipo de anestesia e medidas de segurança são utilizados?',
+        answer: 'Para sua tranquilidade, a cirurgia é realizada sob anestesia geral controlada, com monitoramento anestésico contínuo em clínicas certificadas, como o Santa Ana Medical Center. Isso permite controle cirúrgico e segurança máxima para a paciente durante o procedimento.'
+      },
+      ...internationalPatientFaqsPtBr
     ]
   };
 
@@ -119,7 +144,7 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl">
             <h1 className="font-prototype font-normal text-4xl lg:text-5xl mb-6" style={{ color: '#1d3c5d' }}>
-              {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+              {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
             </h1>
             <h2 className="font-sansation font-bold text-xl lg:text-2xl mb-6" style={{ color: '#1d3c5d' }}>
               {t('subtitle')}
@@ -129,11 +154,11 @@ export default function ClientContent() {
             <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl">
               <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
               </span>
               <span className="text-gray-300">|</span>
               <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
               </span>
             </div>
           </div>
@@ -309,7 +334,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? '¿Cómo verificar a tu cirujano?' : 'How to verify your surgeon?'}
+                  {activeLocale === 'es' ? '¿Cómo verificar a tu cirujano?' : activeLocale === 'pt-BR' ? 'Como verificar as credenciais do seu cirurgião?' : 'How to verify your surgeon?'}
                 </h4>
               </div>
             </div>
@@ -326,7 +351,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Protocolo de Anestesia Seguro' : 'Safe Anesthesia Protocol'}
+                  {activeLocale === 'es' ? 'Protocolo de Anestesia Seguro' : activeLocale === 'pt-BR' ? 'Protocolo seguro de anestesia' : 'Safe Anesthesia Protocol'}
                 </h4>
               </div>
             </div>
@@ -409,12 +434,14 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : 'Transcribed Patient Testimonials'}
+              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
               {activeLocale === 'es' 
                 ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : 'Real patient experiences transcribed directly from their video testimonials.'}
+                : activeLocale === 'pt-BR'
+                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
+                  : 'Real patient experiences transcribed directly from their video testimonials.'}
             </p>
           </div>
 
@@ -422,14 +449,14 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Decidir explantarme con el Dr. Andrés Pérez Nieto fue la mejor decisión para mi salud. Desde la primera consulta me explicó detalladamente la técnica de Capsulectomía En Bloc y la reconstrucción. Hoy me siento libre de los síntomas de BII, con una recuperación maravillosa y un pecho con forma muy bonita y natural." : "Choosing Dr. Andres Perez Nieto for my explant surgery was the best decision for my health. From the first consultation, he explained the En Bloc Capsulectomy and reconstruction. Today I am free of BII symptoms, had a wonderful recovery, and my breasts look very natural and beautiful."}
+                {activeLocale === 'es' ? "Decidir explantarme con el Dr. Andrés Pérez Nieto fue la mejor decisión para mi salud. Desde la primera consulta me explicó detalladamente la técnica de Capsulectomía En Bloc y la reconstrucción. Hoy me siento libre de los síntomas de BII, con una recuperación maravillosa y un pecho con forma muy bonita y natural." : activeLocale === 'pt-BR' ? 'Escolher o Dr. Andrés Pérez Nieto para retirar meus implantes foi a melhor decisão para a minha saúde. Desde a primeira consulta, ele me explicou detalhadamente a técnica de capsulectomia En Bloc e a reconstrução. Hoje estou livre dos sintomas da BII, tive uma recuperação maravilhosa e minhas mamas estão com um formato muito bonito e natural.' : "Choosing Dr. Andres Perez Nieto for my explant surgery was the best decision for my health. From the first consultation, he explained the En Bloc Capsulectomy and reconstruction. Today I am free of BII symptoms, had a wonderful recovery, and my breasts look very natural and beautiful."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "P" : "P"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Chicago" : "Patient from Chicago"}</h4>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Chicago" : activeLocale === 'pt-BR' ? 'Paciente de Chicago' : "Patient from Chicago"}</h4>
                   <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Chicago, IL" : "Chicago, IL"}</p>
                 </div>
               </div>
@@ -438,15 +465,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "El doctor estuvo absolutamente pendiente después del procedimiento. La asesoría que brinda es de un profesional íntegro: tiene la capacidad de decirte qué te queda bien y qué no de manera honesta. El acompañamiento y el cuidado de cada detalle postquirúrgico es excepcional." : "The doctor was absolutely attentive after the procedure. The advice he provides is highly professional: he has the integrity to tell you what looks good on you and what doesn't. The follow-up care and attention to post-op details are exceptional."}
+                {activeLocale === 'es' ? "El doctor estuvo absolutamente pendiente después del procedimiento. La asesoría que brinda es de un profesional íntegro: tiene la capacidad de decirte qué te queda bien y qué no de manera honesta. El acompañamiento y el cuidado de cada detalle postquirúrgico es excepcional." : activeLocale === 'pt-BR' ? 'O médico acompanhou tudo com muita atenção após o procedimento. A orientação que oferece é a de um profissional íntegro: ele sabe dizer com honestidade o que combina ou não com você. O acompanhamento e o cuidado com cada detalhe do pós-operatório são excepcionais.' : "The doctor was absolutely attentive after the procedure. The advice he provides is highly professional: he has the integrity to tell you what looks good on you and what doesn't. The follow-up care and attention to post-op details are exceptional."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "P" : "A"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente Anónima" : "Anonymous Patient"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Bogotá" : "Patient from Bogota"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente Anónima" : activeLocale === 'pt-BR' ? 'Paciente anônima' : "Anonymous Patient"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Bogotá" : activeLocale === 'pt-BR' ? 'Paciente de Bogotá' : "Patient from Bogota"}</p>
                 </div>
               </div>
             </div>

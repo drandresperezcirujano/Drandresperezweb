@@ -4,6 +4,12 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import BlogLayout, { HeadingItem } from '@/components/blog/BlogLayout';
 import { getPostBySlug, blogPosts } from '@/data/blog-posts';
+import { routing } from '@/routing';
+import { ptBRBlogComponentMap } from '@/components/blog/pt-BR/registry';
+
+function getLanguageTag(locale: string) {
+  return locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : 'en-US';
+}
 
 // es components
 import ExplantacionMamariaPost from '@/components/blog/es/ExplantacionMamariaPost';
@@ -92,6 +98,7 @@ import BreastExplantColEnPost from '@/components/blog/en/BreastExplantColEnPost'
 import IsSurgerySafeColEnPost from '@/components/blog/en/IsSurgerySafeColEnPost';
 
 const componentMap: Record<string, React.ComponentType> = {
+  ...ptBRBlogComponentMap,
   ExplantacionMamariaPost,
   LiftingFacialPost,
   RejuvenecimientoCelulasMadrePost,
@@ -955,7 +962,9 @@ const headingsMap: Record<string, HeadingItem[]> = {
 
 export async function generateStaticParams() {
   const params: { locale: string; slug: string }[] = [];
-  blogPosts.forEach(post => {
+  const supportedLocales = new Set<string>(routing.locales);
+
+  blogPosts.filter(post => supportedLocales.has(post.locale)).forEach(post => {
     params.push({
       locale: post.locale,
       slug: post.slug
@@ -969,7 +978,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const post = getPostBySlug(slug, locale);
   if (!post) return {};
 
-  const langKey = locale === 'es' ? 'es-CO' : 'en-US';
+  const translations = blogPosts.filter((candidate) => candidate.slug === slug);
+  const languages = Object.fromEntries(
+    translations.map((translation) => [
+      getLanguageTag(translation.locale),
+      `https://www.drandrespereznieto.com/${translation.locale}/blog/${translation.slug}/`,
+    ])
+  );
+  const defaultPost = translations.find((translation) => translation.locale === 'es') ?? post;
 
   return {
     title: `${post.title} | Dr. Andrés Pérez Nieto`,
@@ -977,8 +993,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: {
       canonical: `https://www.drandrespereznieto.com/${locale}/blog/${slug}/`,
       languages: {
-        [langKey]: `https://www.drandrespereznieto.com/${locale}/blog/${slug}/`,
-        'x-default': `https://www.drandrespereznieto.com/es/blog/${slug}/`
+        ...languages,
+        'x-default': `https://www.drandrespereznieto.com/${defaultPost.locale}/blog/${defaultPost.slug}/`,
       }
     }
   };
@@ -997,7 +1013,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
     notFound();
   }
 
-  const headings = headingsMap[post.slug] || [];
+  const headings = locale === 'pt-BR' ? [] : headingsMap[post.slug] || [];
+  const langKey = getLanguageTag(locale);
+  const doctorJobTitle = locale === 'pt-BR'
+    ? 'Cirurgião Plástico Estético e Reconstrutivo'
+    : 'Cirujano Plástico Estético y Reconstructivo';
 
   // Generate structured schemas
   const schemas: any[] = [
@@ -1009,11 +1029,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
       'headline': post.title,
       'description': post.metaDescription,
       'datePublished': post.date,
-      'inLanguage': locale === 'es' ? 'es-CO' : 'en-US',
+      'inLanguage': langKey,
       'author': {
         '@type': 'Person',
         'name': 'Dr. Andrés Pérez Nieto',
-        'jobTitle': 'Cirujano Plástico Estético y Reconstructivo',
+        'jobTitle': doctorJobTitle,
         'url': `https://www.drandrespereznieto.com/${locale}/conoce-doctor/`,
         'memberOf': {
           '@type': 'MedicalOrganization',

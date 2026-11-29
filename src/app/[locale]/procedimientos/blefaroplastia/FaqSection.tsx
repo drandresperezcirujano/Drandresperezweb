@@ -3,10 +3,11 @@
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function FaqSection() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('blefaroplastia');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -68,6 +69,21 @@ export default function FaqSection() {
       "question": "What payment methods do you accept, and do you offer financing?",
       "answer": "We accept multiple secure payment methods for your convenience, including international credit cards (Visa, Mastercard, Amex), international bank wire transfers (Swift), local Colombian PSE transfers, and national debit/credit cards. Please note that we do not offer local financing options; all fees must be fully settled prior to the scheduled date of your procedure."
 }
+    ],
+    'pt-BR': [
+      {
+        question: 'Quanto tempo duram os resultados da blefaroplastia?',
+        answer: 'Os resultados da blefaroplastia costumam ser duradouros. Nas pálpebras inferiores, depois que as bolsas de gordura são removidas ou reposicionadas com a técnica Fat Sliding, raramente voltam a aparecer. Nas pálpebras superiores, o procedimento pode rejuvenescer a aparência em 10 a 15 anos. Embora a pele continue envelhecendo naturalmente, os olhos tendem a parecer mais jovens e descansados do que pareceriam sem a cirurgia.'
+      },
+      {
+        question: 'Como são os cuidados pós-operatórios e a recuperação?',
+        answer: 'A recuperação da blefaroplastia costuma ser rápida e pouco dolorosa. Recomenda-se aplicar compressas frias nas primeiras 48 horas para reduzir o inchaço. Durma com a cabeça elevada e evite esforço físico intenso nas primeiras 2 semanas. Os pontos da blefaroplastia superior são retirados entre o 5º e o 7º dia. O uso de protetor solar e óculos escuros é indispensável nos primeiros 2 meses para proteger as incisões.'
+      },
+      {
+        question: 'As cicatrizes da cirurgia das pálpebras ficam visíveis?',
+        answer: 'As cicatrizes são praticamente imperceptíveis. Na blefaroplastia superior, a incisão acompanha a dobra natural da pálpebra e fica escondida quando os olhos estão abertos. Na blefaroplastia inferior, quando é usada a abordagem transconjuntival, por dentro da pálpebra, não há cicatriz externa. Se for necessário remover o excesso de pele inferior, a incisão fica logo abaixo dos cílios e tende a se camuflar muito bem com o tempo.'
+      },
+      ...internationalPatientFaqsPtBr
     ]
   };
 

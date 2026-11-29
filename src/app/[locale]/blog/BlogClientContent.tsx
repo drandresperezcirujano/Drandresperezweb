@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
@@ -13,15 +13,20 @@ interface BlogClientContentProps {
 export default function BlogClientContent({ locale }: BlogClientContentProps) {
   const t = useTranslations('blog');
   const posts = getPostsByLocale(locale);
+  const allCategoriesLabel = locale === 'es' ? 'Todos' : locale === 'pt-BR' ? 'Todas as categorias' : locale === 'fr' ? 'Tout' : 'All';
 
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState(locale === 'es' ? 'Todos' : 'All');
+  const [selectedCategory, setSelectedCategory] = useState(allCategoriesLabel);
   const [sortOrder, setSortOrder] = useState<'recent' | 'oldest'>('recent');
+
+  useEffect(() => {
+    setSelectedCategory(allCategoriesLabel);
+  }, [allCategoriesLabel]);
 
   // Extract unique categories dynamically
   const categories = useMemo(() => {
     const uniqueCats = Array.from(new Set(posts.map(post => post.category)));
-    return [locale === 'es' ? 'Todos' : 'All', ...uniqueCats];
+    return [allCategoriesLabel, ...uniqueCats];
   }, [posts, locale]);
 
   // Filter and sort posts based on search, category selections, and date
@@ -33,8 +38,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
         post.category.toLowerCase().includes(searchQuery.toLowerCase());
       
       const matchesCategory = 
-        selectedCategory === 'Todos' || 
-        selectedCategory === 'All' || 
+        selectedCategory === allCategoriesLabel ||
         post.category === selectedCategory;
       
       return matchesSearch && matchesCategory;
@@ -48,7 +52,8 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
   }, [posts, searchQuery, selectedCategory, sortOrder]);
 
   const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString(locale === 'es' ? 'es-ES' : 'en-US', {
+    const dateLocale = locale === 'es' ? 'es-CO' : locale === 'pt-BR' ? 'pt-BR' : locale === 'fr' ? 'fr-FR' : 'en-US';
+    return new Date(dateString).toLocaleDateString(dateLocale, {
       year: 'numeric',
       month: 'long',
       day: 'numeric'
@@ -57,7 +62,7 @@ export default function BlogClientContent({ locale }: BlogClientContentProps) {
 
   const handleClearFilters = () => {
     setSearchQuery('');
-    setSelectedCategory(locale === 'es' ? 'Todos' : 'All');
+    setSelectedCategory(allCategoriesLabel);
     setSortOrder('recent');
   };
 

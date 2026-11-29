@@ -44,18 +44,18 @@ export default function ClientContent() {
               <div className="max-w-none pr-4">
                 {/* Título principal - RESPONSIVE */}
                 <h1 className="font-prototype font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-8xl mb-2 leading-tight" style={{ color: '#1d3c5d' }}>
-                  {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                  {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
                 </h1>
 
               {/* EEAT & FOMO Badge */}
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl my-6">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
 
@@ -97,7 +97,7 @@ export default function ClientContent() {
             <div className="max-w-2xl w-full">
               <img
                 src="/images/lip lift/img1.webp"
-                alt="Cambios en los labios con el tiempo"
+                alt={locale === 'pt-BR' ? 'Mudanças nos lábios ao longo do tempo' : 'Cambios en los labios con el tiempo'}
                 className="w-full rounded-lg shadow-lg object-cover"
                 style={{ height: '400px' }}
                 onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
@@ -235,7 +235,7 @@ export default function ClientContent() {
                       <div className="bg-white px-6 py-2 rounded-full inline-block" style={{ color: '#1d3c5d' }}>
                         <span className="font-sansation font-bold text-lg">Lip Lift</span>
                       </div>
-                      <div className="mt-4 text-lg font-sansation font-normal">Elevación del Labio Superior</div>
+                      <div className="mt-4 text-lg font-sansation font-normal">{locale === 'pt-BR' ? 'Elevação do lábio superior' : 'Elevación del Labio Superior'}</div>
                     </div>
                   </div>
                 </video>
@@ -334,9 +334,9 @@ export default function ClientContent() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
             {[
               { src: "/images/lip lift/Helena-antes.webp", label: "Antes", type: "LipLift" },
-              { src: "/images/lip lift/Helena-despues.webp", label: "Después", type: "LipLift" },
+              { src: "/images/lip lift/Helena-despues.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', type: "LipLift" },
               { src: "/images/lip lift/paciente-antes.webp", label: "Antes", type: "LipLift" },
-              { src: "/images/lip lift/paciente-despues.webp", label: "Después", type: "LipLift" }
+              { src: "/images/lip lift/paciente-despues.webp", label: locale === 'pt-BR' ? 'Depois' : 'Después', type: "LipLift" }
             ].map((item, index) => (
               <div key={index} className="relative group">
                 <div className="relative aspect-[4/5] rounded-lg overflow-hidden">

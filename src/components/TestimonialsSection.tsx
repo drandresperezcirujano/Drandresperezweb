@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Play, Star, Volume2, VolumeX, Maximize2, RotateCcw } from 'lucide-react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '../navigation';
 
 interface Testimonial {
@@ -27,7 +27,43 @@ interface VideoTestimonial {
 }
 
 const TestimonialsSection = () => {
+  const locale = useLocale();
   const t = useTranslations('testimonials_section');
+  const controlCopy = locale === 'fr'
+    ? {
+        fullscreen: 'Plein écran',
+        close: 'Fermer',
+        restart: 'Recommencer',
+        unmute: 'Activer le son',
+        mute: 'Couper le son',
+        videoUnsupported: 'Votre navigateur ne prend pas en charge la vidéo.',
+      }
+    : locale === 'pt-BR'
+    ? {
+        fullscreen: 'Tela cheia',
+        close: 'Fechar',
+        restart: 'Reiniciar',
+        unmute: 'Ativar som',
+        mute: 'Silenciar',
+        videoUnsupported: 'Seu navegador não oferece suporte ao elemento de vídeo.',
+      }
+    : locale === 'en'
+      ? {
+          fullscreen: 'Fullscreen',
+          close: 'Close',
+          restart: 'Restart',
+          unmute: 'Unmute',
+          mute: 'Mute',
+          videoUnsupported: 'Your browser does not support the video element.',
+        }
+      : {
+          fullscreen: 'Pantalla completa',
+          close: 'Cerrar',
+          restart: 'Reiniciar',
+          unmute: 'Activar sonido',
+          mute: 'Silenciar',
+          videoUnsupported: 'Tu navegador no soporta el elemento video.',
+        };
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
   const [selectedVideo, setSelectedVideo] = useState<VideoTestimonial | null>(null);
@@ -58,6 +94,13 @@ const TestimonialsSection = () => {
     platform: 'Google'
   }));
 
+  const hammockProcedureLabel = locale === 'pt-BR'
+    ? 'Lifting facial Hamaca'
+    : locale === 'fr'
+      ? 'Lifting facial Hamaca'
+    : locale === 'en'
+      ? 'Hammock Facelift'
+      : 'Lifting Facial en Hamaca';
 
   // Video testimonios mejorados con más datos
   const videoTestimonials: VideoTestimonial[] = [
@@ -68,7 +111,7 @@ const TestimonialsSection = () => {
       thumbnail: '/images/testimono1home.webp',
       videoUrl: 'https://media.drandrespereznieto.com/images/videos/testimonio1.webm',
       duration: '3:42',
-      procedure: 'Lifting Facial en Hamaca',
+      procedure: hammockProcedureLabel,
       featured: true
     },
     {
@@ -78,7 +121,7 @@ const TestimonialsSection = () => {
       thumbnail: '/images/testimono2home.webp',
       videoUrl: 'https://media.drandrespereznieto.com/images/videos/MiriamFilmVideo.webm',
       duration: '2:18',
-      procedure: 'Lifting Facial en Hamaca',
+      procedure: hammockProcedureLabel,
       featured: false
     },
     {
@@ -88,7 +131,7 @@ const TestimonialsSection = () => {
       thumbnail: '/images/testimono3home.webp',
       videoUrl: 'https://media.drandrespereznieto.com/images/videos/VideoMarlenyCatherineEE.webm',
       duration: '4:15',
-      procedure: 'Lifting Facial en Hamaca',
+      procedure: hammockProcedureLabel,
       featured: true
     }
   ];
@@ -394,7 +437,7 @@ const TestimonialsSection = () => {
                     }}
                   >
                     <source src={video.videoUrl} type="video/mp4" />
-                    Tu navegador no soporta el elemento video.
+                    {controlCopy.videoUnsupported}
                   </video>
                 </div>
 
@@ -460,14 +503,14 @@ const TestimonialsSection = () => {
                     <button
                       onClick={toggleFullscreen}
                       className="w-10 h-10 bg-black/50 hover:bg-black/70 rounded-full flex items-center justify-center transition-colors"
-                      title="Pantalla completa"
+                      title={controlCopy.fullscreen}
                     >
                       <Maximize2 size={20} className="text-white" />
                     </button>
                     <button
                       onClick={() => setSelectedVideo(null)}
                       className="w-10 h-10 bg-black/50 hover:bg-black/70 rounded-full flex items-center justify-center transition-colors"
-                      title="Cerrar"
+                      title={controlCopy.close}
                     >
                       <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -489,7 +532,7 @@ const TestimonialsSection = () => {
                 }}
               >
                 <source src={selectedVideo.videoUrl} type="video/mp4" />
-                Tu navegador no soporta el elemento video.
+                {controlCopy.videoUnsupported}
               </video>
 
               {/* Controles personalizados */}
@@ -525,7 +568,7 @@ const TestimonialsSection = () => {
                     <button
                       onClick={restartVideo}
                       className="w-10 h-10 bg-black/50 hover:bg-black/70 rounded-full flex items-center justify-center transition-colors"
-                      title="Reiniciar"
+                      title={controlCopy.restart}
                     >
                       <RotateCcw size={16} className="text-white" />
                     </button>
@@ -533,7 +576,7 @@ const TestimonialsSection = () => {
                     <button
                       onClick={toggleMute}
                       className="w-10 h-10 bg-black/50 hover:bg-black/70 rounded-full flex items-center justify-center transition-colors"
-                      title={isMuted ? "Activar sonido" : "Silenciar"}
+                      title={isMuted ? controlCopy.unmute : controlCopy.mute}
                     >
                       {isMuted ? (
                         <VolumeX size={16} className="text-white" />

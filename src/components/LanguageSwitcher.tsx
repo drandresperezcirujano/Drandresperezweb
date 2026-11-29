@@ -3,94 +3,158 @@
 import { useLocale } from 'next-intl';
 import { usePathname } from 'next/navigation';
 
-// SVG Flag Components
+type Locale = 'es' | 'en' | 'pt-BR' | 'fr' | 'de';
+
+type Language = {
+    locale: Locale;
+    name: string;
+    href: string;
+};
+
+const languageLabels: Record<Locale, string> = {
+    es: 'Selecciona tu idioma',
+    en: 'Select your language',
+    'pt-BR': 'Selecione seu idioma',
+    fr: 'Choisissez votre langue',
+    de: 'Wählen Sie Ihre Sprache',
+};
+
 const SpainFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
-    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <rect width="900" height="600" fill="#c60b1e" />
         <rect width="900" height="300" y="150" fill="#ffc400" />
     </svg>
 );
 
 const USAFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
-    <svg className={className} viewBox="0 0 7410 3900" xmlns="http://www.w3.org/2000/svg">
+    <svg className={className} viewBox="0 0 7410 3900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <rect width="7410" height="3900" fill="#b22234" />
-        <path d="M0,450H7410m0,600H0m0,600H7410m0,600H0m0,600H7410m0,600H0" stroke="#fff" strokeWidth="300" />
+        <path d="M0 300h7410m0 600H0m0 600h7410m0 600H0m0 600h7410m0 600H0" stroke="#fff" strokeWidth="300" />
         <rect width="2964" height="2100" fill="#3c3b6e" />
         <g fill="#fff">
-            <g id="s18">
-                <g id="s9">
-                    <g id="s5">
-                        <g id="s4">
-                            <path id="s" d="M247,90 317.534230,307.082039 132.873218,172.917961H361.126782L176.465770,307.082039z" />
-                            <use xlinkHref="#s" y="420" />
-                            <use xlinkHref="#s" y="840" />
-                            <use xlinkHref="#s" y="1260" />
-                        </g>
-                        <use xlinkHref="#s" y="1680" />
-                    </g>
-                    <use xlinkHref="#s4" x="247" y="210" />
-                </g>
-                <use xlinkHref="#s9" x="494" />
-            </g>
-            <use xlinkHref="#s18" x="988" />
-            <use xlinkHref="#s9" x="1976" />
-            <use xlinkHref="#s5" x="2470" />
+            {Array.from({ length: 9 }, (_, row) =>
+                Array.from({ length: row % 2 === 0 ? 6 : 5 }, (_, column) => {
+                    const x = (row % 2 === 0 ? 247 : 494) + column * 494;
+                    const y = 210 + row * 210;
+
+                    return (
+                        <path
+                            key={`${row}-${column}`}
+                            d="M0-100 22-31 95-31 36 12 59 81 0 38-59 81-36 12-95-31-22-31z"
+                            transform={`translate(${x} ${y})`}
+                        />
+                    );
+                })
+            )}
         </g>
     </svg>
 );
 
-export default function LanguageSwitcher() {
-    const locale = useLocale();
+const BrazilFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="900" height="600" fill="#009b3a" />
+        <path d="M450 65 840 300 450 535 60 300Z" fill="#ffdf00" />
+        <circle cx="450" cy="300" r="132" fill="#002776" />
+        <path d="M326 280c79-29 169-27 248 4v26c-79-31-169-33-248-4z" fill="#fff" />
+    </svg>
+);
+
+const FranceFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="300" height="600" fill="#002395" />
+        <rect x="300" width="300" height="600" fill="#fff" />
+        <rect x="600" width="300" height="600" fill="#ed2939" />
+    </svg>
+);
+
+const GermanyFlag = ({ className = "w-6 h-6" }: { className?: string }) => (
+    <svg className={className} viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="900" height="200" fill="#000" />
+        <rect y="200" width="900" height="200" fill="#dd0000" />
+        <rect y="400" width="900" height="200" fill="#ffce00" />
+    </svg>
+);
+
+function isLocale(locale: string): locale is Locale {
+    return locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de';
+}
+
+function LanguageFlag({ locale }: { locale: Locale }) {
+    if (locale === 'es') return <SpainFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'en') return <USAFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'fr') return <FranceFlag className="h-5 w-7 rounded-sm object-cover" />;
+    if (locale === 'de') return <GermanyFlag className="h-5 w-7 rounded-sm object-cover" />;
+    return <BrazilFlag className="h-5 w-7 rounded-sm object-cover" />;
+}
+
+export default function LanguageSwitcher({ variant = 'desktop' }: { variant?: 'desktop' | 'mobile' | 'header' }) {
+    const activeLocale = useLocale();
     const pathname = usePathname();
 
-    // This function reconstructs the path for the other language
-    function getLocalizedPath(targetLocale: string) {
-        if (!pathname) return `/${targetLocale}`;
-
-        const segments = pathname.split('/').filter(Boolean);
-
-        // Check if the first path segment is the current locale
-        if (segments[0] === locale) {
-            // If it is, remove it
-            segments.splice(0, 1);
-        }
-
-        // Join the segments back together
-        const pathWithoutLocale = segments.join('/');
-
-        // Always prepend the target locale (matching localePrefix: 'always' in middleware)
-        if (pathWithoutLocale) {
-            return `/${targetLocale}/${pathWithoutLocale}`;
-        } else {
-            return `/${targetLocale}`;
-        }
+    if (!isLocale(activeLocale)) {
+        throw new Error(`Unsupported locale in language selector: ${activeLocale}`);
     }
 
-    const esHref = getLocalizedPath('es');
-    const enHref = getLocalizedPath('en');
+    const locale = activeLocale;
+    const label = languageLabels[locale];
+
+    function getLocalizedPath(targetLocale: Locale) {
+        const segments = pathname?.split('/').filter(Boolean) ?? [];
+
+        if (segments[0] === locale) {
+            segments.shift();
+        }
+
+        const pathWithoutLocale = segments.join('/');
+        return pathWithoutLocale ? `/${targetLocale}/${pathWithoutLocale}` : `/${targetLocale}`;
+    }
+
+    const languages: Language[] = [
+        { locale: 'es', name: 'Español', href: getLocalizedPath('es') },
+        { locale: 'en', name: 'English', href: getLocalizedPath('en') },
+        { locale: 'pt-BR', name: 'Português (Brasil)', href: getLocalizedPath('pt-BR') },
+        { locale: 'fr', name: 'Français', href: getLocalizedPath('fr') },
+        { locale: 'de', name: 'Deutsch', href: getLocalizedPath('de') },
+    ];
+
+    const textColor = variant === 'desktop' || variant === 'header' ? 'text-white' : 'text-[#1d3c5d]';
+    const hoverBackground = variant === 'desktop' || variant === 'header' ? 'hover:bg-white/10' : 'hover:bg-[#1d3c5d]/10';
 
     return (
-        <div className="flex items-center gap-2">
-            <a
-                href={esHref}
-                className={`p-1 rounded transition-all duration-200 hover:scale-110 ${locale === 'es'
-                    ? 'ring-2 ring-white ring-opacity-50 cursor-default'
-                    : 'opacity-60 hover:opacity-100'
-                    }`}
-                title="Español"
+        <details className="group relative">
+            <summary
+                className={`flex cursor-pointer list-none items-center gap-2 rounded-md px-2 py-2 text-sm font-medium transition-colors ${hoverBackground} focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${textColor}`}
+                aria-label={label}
             >
-                <SpainFlag className="w-7 h-5 rounded" />
-            </a>
-            <a
-                href={enHref}
-                className={`p-1 rounded transition-all duration-200 hover:scale-110 ${locale === 'en'
-                    ? 'ring-2 ring-white ring-opacity-50 cursor-default'
-                    : 'opacity-60 hover:opacity-100'
-                    }`}
-                title="English"
-            >
-                <USAFlag className="w-7 h-5 rounded" />
-            </a>
-        </div>
+                <LanguageFlag locale={locale} />
+                {variant !== 'header' && <span>{label}</span>}
+                <svg
+                    className="h-4 w-4 transition-transform group-open:rotate-180"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    aria-hidden="true"
+                >
+                    <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.09 1.03l-4.25 4.3a.75.75 0 01-1.08 0l-4.25-4.3a.75.75 0 01.02-1.05z" clipRule="evenodd" />
+                </svg>
+            </summary>
+            <div className="absolute right-0 z-[100] mt-2 w-56 rounded-lg border border-gray-200 bg-white p-2 text-gray-800 shadow-xl">
+                <p className="px-3 py-2 text-xs font-semibold uppercase tracking-wide text-gray-500">
+                    {label}
+                </p>
+                {languages.map((language) => (
+                    <a
+                        key={language.locale}
+                        href={language.href}
+                        aria-current={locale === language.locale ? 'page' : undefined}
+                        className={`flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100 ${
+                            locale === language.locale ? 'font-semibold text-[#1d3c5d]' : 'text-gray-700'
+                        }`}
+                    >
+                        <LanguageFlag locale={language.locale} />
+                        <span>{language.name}</span>
+                    </a>
+                ))}
+            </div>
+        </details>
     );
 }

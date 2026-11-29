@@ -23,6 +23,15 @@ export default async function ProcedureFAQSchema({
   const faqsMessages = namespaceMessages?.faqs;
 
   const faqs: { question: string; answer: string }[] = [];
+  const breadcrumbLabels = locale === 'es'
+    ? { home: 'Inicio', procedures: 'Procedimientos' }
+    : locale === 'pt-BR'
+      ? { home: 'Início', procedures: 'Procedimentos' }
+      : locale === 'fr'
+        ? { home: 'Accueil', procedures: 'Interventions' }
+        : locale === 'de'
+          ? { home: 'Startseite', procedures: 'Behandlungen' }
+          : { home: 'Home', procedures: 'Procedures' };
 
   if (faqsMessages && typeof faqsMessages === 'object') {
     Object.keys(faqsMessages).forEach((key) => {
@@ -90,13 +99,13 @@ export default async function ProcedureFAQSchema({
       {
         "@type": "ListItem",
         "position": 1,
-        "name": locale === 'es' ? "Inicio" : "Home",
+        "name": breadcrumbLabels.home,
         "item": `https://www.drandrespereznieto.com/${locale}`
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": locale === 'es' ? "Procedimientos" : "Procedures",
+        "name": breadcrumbLabels.procedures,
         "item": `https://www.drandrespereznieto.com/${locale}/procedimientos`
       },
       {

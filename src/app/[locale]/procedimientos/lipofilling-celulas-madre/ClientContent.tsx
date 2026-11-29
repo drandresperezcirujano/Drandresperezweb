@@ -5,10 +5,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
+import { internationalPatientFaqsPtBr } from '../pt-BR-copy';
 
 export default function ClientContent() {
-  const { locale } = useParams() as { locale: 'es' | 'en' };
-  const activeLocale = locale === 'en' ? 'en' : 'es';
+  const { locale } = useParams() as { locale: 'es' | 'en' | 'pt-BR' | 'fr' };
+  const activeLocale = locale === 'pt-BR' ? 'pt-BR' : locale === 'en' || locale === 'fr' ? 'en' : 'es';
   const t = useTranslations('lipofilling_celulas_madre');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -35,6 +36,14 @@ export default function ClientContent() {
       eeat_text: "Dr. Andres Perez Nieto is a pioneer in the application of adipose-derived stem cells (ADSCs) with ultra-purification techniques in Colombia. With 30 years of international experience and active membership in SCCP and ISAPS, Dr. Perez Nieto performs custom cellular transfers in first-class medical facilities (Santa Ana Medical Center), guaranteeing maximum cell viability and a long-lasting rejuvenation from within.",
       videos_title: "Instagram Reels and Clinical Cases",
       videos_subtitle: "Watch how we apply purified stem cells in the operating room and understand the technical differences explained by Dr. Perez Nieto.",
+    },
+    'pt-BR': {
+      problem_title: 'Por que o rosto perde volume, definição e luminosidade com o tempo?',
+      problem_text: 'A partir dos 30 anos, o rosto começa a perder naturalmente seus compartimentos estruturais de gordura. Isso pode achatar as maçãs do rosto, aprofundar as bochechas e formar sulcos sob os olhos. Além disso, a renovação celular da pele fica mais lenta, deixando-a opaca e desidratada. Preenchimentos sintéticos tradicionais muitas vezes apenas aumentam o volume temporariamente, sem regenerar de fato o tecido celular.',
+      eeat_title: 'Biocirurgia regenerativa avançada em Bogotá',
+      eeat_text: 'O Dr. Andrés Pérez Nieto é pioneiro na aplicação de células-tronco derivadas do tecido adiposo (ADSCs) com técnicas de ultrapurificação na Colômbia. Com 30 anos de experiência internacional e membro ativo da SCCP e da ISAPS, realiza transferências celulares personalizadas em instalações médicas de referência, como o Santa Ana Medical Center, buscando preservar a viabilidade celular e proporcionar um rejuvenescimento duradouro de dentro para fora.',
+      videos_title: 'Reels do Instagram e casos clínicos',
+      videos_subtitle: 'Veja como aplicamos células-tronco purificadas no centro cirúrgico e conheça as diferenças entre as técnicas explicadas pelo Dr. Pérez Nieto.',
     }
   };
 
@@ -90,6 +99,21 @@ export default function ClientContent() {
       "question": "What payment methods do you accept, and do you offer financing?",
       "answer": "We accept multiple secure payment methods for your convenience, including international credit cards (Visa, Mastercard, Amex), international bank wire transfers (Swift), local Colombian PSE transfers, and national debit/credit cards. Please note that we do not offer local financing options; all fees must be fully settled prior to the scheduled date of your procedure."
 }
+    ],
+    'pt-BR': [
+      {
+        question: 'O lipofilling facial com células-tronco oferece resultados permanentes?',
+        answer: 'Sim. Diferentemente dos preenchimentos de ácido hialurônico, que o organismo reabsorve em 12 a 18 meses, a gordura transferida que sobrevive à fase inicial de integração — geralmente entre 60% e 70% — permanece de forma definitiva no novo local. Essa gordura se comporta como o restante do tecido adiposo do corpo, envelhecendo naturalmente e respondendo às mudanças de peso.'
+      },
+      {
+        question: 'Qual é a diferença entre MicroFat e NanoFat?',
+        answer: 'O MicroFat é composto por microenxertos de gordura que preservam sua estrutura celular e são usados principalmente para restaurar volume nas maçãs do rosto, bochechas, têmporas ou mandíbula. O NanoFat é uma emulsão líquida ultrafiltrada, sem células de gordura grandes — portanto, não acrescenta volume —, mas concentra células-tronco e fatores de crescimento, sendo indicado para regenerar a pele, suavizar olheiras e atenuar linhas finas.'
+      },
+      {
+        question: 'Como é a recuperação após a transferência de gordura facial?',
+        answer: 'A recuperação pós-operatória costuma ser tranquila. Pode haver inchaço leve no rosto e nas áreas doadoras, geralmente abdômen ou coxas, durante os primeiros 5 a 7 dias. Evite esfregar ou massagear o rosto para manter as células transferidas no lugar, não durma de bruços e use proteção solar rigorosa. A maioria dos pacientes retoma atividades diárias sem esforço físico em uma semana.'
+      },
+      ...internationalPatientFaqsPtBr
     ]
   };
 
@@ -133,7 +157,7 @@ export default function ClientContent() {
                   {t('title_part1')}
                 </h1>
                 <h2 className="font-prototype font-normal text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6" style={{ color: '#1d3c5d' }}>
-                  {t('title_part2')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                  {t('title_part2')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
                 </h2>
                 <div className="w-48 md:w-60 h-1 mb-6 md:mb-8" style={{ backgroundColor: '#1d3c5d' }}></div>
 
@@ -141,11 +165,11 @@ export default function ClientContent() {
                 <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl mb-6 md:mb-8">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                    {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                    {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                   </span>
                 </div>
               </div>
@@ -189,7 +213,7 @@ export default function ClientContent() {
                 >
                   <source src="https://media.drandrespereznieto.com/images/videos/Lipofilling Subtitulado en inglés - Detalles de la técnica LIPOFILLING DE CÉLULAS MADRE.mp4" type="video/mp4" />
                   <source src="https://media.drandrespereznieto.com/images/videos/lipofillingdetallestecnicacelulasmadre.webm" type="video/webm" />
-                  Tu navegador no soporta el elemento video.
+                  {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
                 </video>
 
                 <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -654,7 +678,7 @@ export default function ClientContent() {
               >
                 <source src="https://media.drandrespereznieto.com/images/videos/Lipofilling facial con células madre.mp4" type="video/mp4" />
                 <source src="https://media.drandrespereznieto.com/images/videos/video-lipofilling-facial-celulas-madre.webm" type="video/webm" />
-                Tu navegador no soporta el elemento video.
+                {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
               </video>
 
               <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -664,7 +688,7 @@ export default function ClientContent() {
                       <path d="M8 5v14l11-7z" />
                     </svg>
                   </div>
-                  <div className="font-sansation font-normal text-white text-xs md:text-sm">Testimonio Paciente</div>
+                  <div className="font-sansation font-normal text-white text-xs md:text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente' : locale === 'fr' ? 'Témoignage de patient' : locale === 'en' ? 'Patient testimonial' : 'Testimonio Paciente'}</div>
                 </div>
               </div>
             </div>
@@ -711,7 +735,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Lipofilling vs. Lifting' : 'Lipofilling vs. Facelift'}
+                  {activeLocale === 'es' ? 'Lipofilling vs. Lifting' : activeLocale === 'pt-BR' ? 'Lipofilling vs. lifting facial' : 'Lipofilling vs. Facelift'}
                 </h4>
               </div>
             </div>
@@ -728,7 +752,7 @@ export default function ClientContent() {
               </div>
               <div className="mt-4 text-center">
                 <h4 className="font-sansation font-bold text-[#1d3c5d]">
-                  {activeLocale === 'es' ? 'Células Madre y Elasticidad' : 'Stem Cells & Elasticity'}
+                  {activeLocale === 'es' ? 'Células Madre y Elasticidad' : activeLocale === 'pt-BR' ? 'Células-tronco e elasticidade' : 'Stem Cells & Elasticity'}
                 </h4>
               </div>
             </div>
@@ -742,12 +766,14 @@ export default function ClientContent() {
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-prototype text-3xl lg:text-4xl mb-4" style={{ color: '#1d3c5d' }}>
-              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : 'Transcribed Patient Testimonials'}
+              {activeLocale === 'es' ? 'Testimonios Reales Transcritos' : activeLocale === 'pt-BR' ? 'Depoimentos reais transcritos' : 'Transcribed Patient Testimonials'}
             </h2>
             <p className="font-sansation text-sm text-gray-500 max-w-xl mx-auto">
               {activeLocale === 'es' 
                 ? 'Opiniones y vivencias de pacientes reales tomadas directamente de sus testimonios en video.' 
-                : 'Real patient experiences transcribed directly from their video testimonials.'}
+                : activeLocale === 'pt-BR'
+                  ? 'Relatos e experiências de pacientes reais transcritos diretamente de seus depoimentos em vídeo.'
+                  : 'Real patient experiences transcribed directly from their video testimonials.'}
             </p>
           </div>
 
@@ -755,15 +781,15 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "La mejor decisión que he tomado con mi cara fue haber venido con el doctor Face. Las células madre de verdad es algo que tienen que probar, cuando sientan que el rostro se ve cansado o le falta vitalidad. Le da un aspecto natural y no es un relleno sintético, la piel lo agradece." : "The best decision I made for my face was coming to Dr. Face. Stem cells are truly something you have to try when your face starts looking tired or lacking vitality. It gives a natural look, not a synthetic filler, and the skin is grateful."}
+                {activeLocale === 'es' ? "La mejor decisión que he tomado con mi cara fue haber venido con el doctor Face. Las células madre de verdad es algo que tienen que probar, cuando sientan que el rostro se ve cansado o le falta vitalidad. Le da un aspecto natural y no es un relleno sintético, la piel lo agradece." : activeLocale === 'pt-BR' ? 'A melhor decisão que tomei pelo meu rosto foi procurar o Dr. Face. As células-tronco são algo que vale a pena experimentar quando o rosto parece cansado ou sem vitalidade. O resultado é natural, não é um preenchimento sintético, e a pele agradece.' : "The best decision I made for my face was coming to Dr. Face. Stem cells are truly something you have to try when your face starts looking tired or lacking vitality. It gives a natural look, not a synthetic filler, and the skin is grateful."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "P" : "P"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Orlando" : "Patient from Orlando"}</h4>
-                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Florida" : "Patient from Florida"}</p>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Orlando" : activeLocale === 'pt-BR' ? 'Paciente de Orlando' : "Patient from Orlando"}</h4>
+                  <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Paciente de Florida" : activeLocale === 'pt-BR' ? 'Paciente da Flórida' : "Patient from Florida"}</p>
                 </div>
               </div>
             </div>
@@ -771,14 +797,14 @@ export default function ClientContent() {
             <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative text-[#1d3c5d]">
               <span className="text-6xl text-[#1d3c5d] opacity-10 absolute top-4 left-4 font-serif">“</span>
               <p className="font-sansation text-gray-700 text-base italic mb-6 leading-relaxed relative z-10">
-                {activeLocale === 'es' ? "Me apliqué células madre de la cual me ha dado bastante elasticidad, color, y brillo a la piel. Muy contenta, recomendar al doctor es lo mejor. Se ve el rostro más brillante, irradiante y con un contorno natural." : "I had stem cells injected, which gave my skin incredible elasticity, color, and shine. I am very happy, recommending the doctor is the best. My face looks brighter, radiant, and with a natural contour."}
+                {activeLocale === 'es' ? "Me apliqué células madre de la cual me ha dado bastante elasticidad, color, y brillo a la piel. Muy contenta, recomendar al doctor es lo mejor. Se ve el rostro más brillante, irradiante y con un contorno natural." : activeLocale === 'pt-BR' ? 'Fiz a aplicação de células-tronco, que deu muito mais elasticidade, cor e brilho à minha pele. Estou muito feliz; recomendo muito o médico. Meu rosto está mais luminoso, radiante e com um contorno natural.' : "I had stem cells injected, which gave my skin incredible elasticity, color, and shine. I am very happy, recommending the doctor is the best. My face looks brighter, radiant, and with a natural contour."}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#1d3c5d] flex items-center justify-center text-white font-bold text-sm">
                   {activeLocale === 'es' ? "P" : "P"}
                 </div>
                 <div>
-                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Miami" : "Patient from Miami"}</h4>
+                  <h4 className="font-sansation font-bold text-[#1d3c5d] text-sm">{activeLocale === 'es' ? "Paciente de Miami" : activeLocale === 'pt-BR' ? 'Paciente de Miami' : "Patient from Miami"}</h4>
                   <p className="font-sansation text-xs text-gray-400">{activeLocale === 'es' ? "Miami, FL" : "Miami, FL"}</p>
                 </div>
               </div>

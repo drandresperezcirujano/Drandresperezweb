@@ -38,18 +38,18 @@ export default function ClientContent() {
           <div className="grid lg:grid-cols-2 gap-16 items-center w-full">
             <div className="space-y-8">
               <h1 className="font-prototype font-normal text-5xl lg:text-6xl mb-8" style={{ color: '#1d3c5d' }}>
-                {t('title')} {locale === 'es' ? 'en Bogotá' : 'in Colombia'}
+                {t('title')} {locale === 'es' ? 'en Bogotá' : locale === 'pt-BR' ? 'em Bogotá' : locale === 'fr' ? 'à Bogotá' : 'in Colombia'}
               </h1>
 
               {/* EEAT & FOMO Badge */}
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-gray-200/80 shadow-sm max-w-xl my-6">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d3c5d]">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
+                  {locale === 'es' ? '30+ Años de Experiencia | Miembro SCCP & ISAPS' : locale === 'pt-BR' ? 'Mais de 30 anos de experiência | Membro da SCCP e da ISAPS' : locale === 'fr' ? 'Plus de 30 ans d’expérience | Membre SCCP et ISAPS' : '30+ Years of Experience | SCCP & ISAPS Member'}
                 </span>
                 <span className="text-gray-300">|</span>
                 <span className="text-xs font-semibold text-amber-700 animate-pulse">
-                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : '⚠️ Limited Surgical Slots'}
+                  {locale === 'es' ? '⚠️ Cupos Quirúrgicos Limitados' : locale === 'pt-BR' ? '⚠️ Vagas cirúrgicas limitadas' : locale === 'fr' ? '⚠️ Places chirurgicales limitées' : '⚠️ Limited Surgical Slots'}
                 </span>
               </div>
 
@@ -267,7 +267,7 @@ export default function ClientContent() {
               <div className="w-16 h-16 flex items-center justify-center mx-auto mb-6">
                 <img
                   src="/images/iconos/cheque.png"
-                  alt="Icono candidato 1"
+                  alt={locale === 'pt-BR' ? 'Ícone de candidato 1' : 'Icono candidato 1'}
                   className="w-12 h-12 object-contain"
                   onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                     e.currentTarget.src = '/images/fallback-icon.png';
@@ -283,7 +283,7 @@ export default function ClientContent() {
               <div className="w-16 h-16 flex items-center justify-center mx-auto mb-6">
                 <img
                   src="/images/iconos/cheque.png"
-                  alt="Icono candidato 2"
+                  alt={locale === 'pt-BR' ? 'Ícone de candidato 2' : 'Icono candidato 2'}
                   className="w-12 h-12 object-contain"
                   onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                     e.currentTarget.src = '/images/fallback-icon.png';
@@ -299,7 +299,7 @@ export default function ClientContent() {
               <div className="w-16 h-16 flex items-center justify-center mx-auto mb-6">
                 <img
                   src="/images/iconos/cheque.png"
-                  alt="Icono candidato 3"
+                  alt={locale === 'pt-BR' ? 'Ícone de candidato 3' : 'Icono candidato 3'}
                   className="w-12 h-12 object-contain"
                   onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                     e.currentTarget.src = '/images/fallback-icon.png';
@@ -404,7 +404,7 @@ export default function ClientContent() {
                 >
                   <source src="https://media.drandrespereznieto.com/images/videos/historia-resultado-Rinoplastia.mp4" type="video/mp4" />
                   <source src="https://media.drandrespereznieto.com/images/videos/historia-resultado-Rinoplastia.webm" type="video/webm" />
-                  Tu navegador no soporta el elemento video.
+                  {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
                 </video>
 
                 <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -414,7 +414,7 @@ export default function ClientContent() {
                         <path d="M8 5v14l11-7z" />
                       </svg>
                     </div>
-                    <div className="font-sansation font-normal text-white text-sm">Testimonio Paciente 1</div>
+                    <div className="font-sansation font-normal text-white text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente 1' : 'Testimonio Paciente 1'}</div>
                   </div>
                 </div>
               </div>
@@ -433,7 +433,7 @@ export default function ClientContent() {
                 >
                   <source src="https://media.drandrespereznieto.com/images/videos/TESTIMONIAL RINOPLASTIA2.mp4" type="video/mp4" />
                   <source src="https://media.drandrespereznieto.com/images/videos/testimonial-rinoplastia2.webm" type="video/webm" />
-                  Tu navegador no soporta el elemento video.
+                  {locale === 'pt-BR' ? 'Seu navegador não suporta o elemento de vídeo.' : locale === 'fr' ? 'Votre navigateur ne prend pas en charge la vidéo.' : locale === 'en' ? 'Your browser does not support video.' : 'Tu navegador no soporta el elemento video.'}
                 </video>
 
                 <div className="absolute inset-0 flex items-center justify-center" style={{ display: 'none', backgroundColor: '#1d3c5d' }}>
@@ -443,7 +443,7 @@ export default function ClientContent() {
                         <path d="M8 5v14l11-7z" />
                       </svg>
                     </div>
-                    <div className="font-sansation font-normal text-white text-sm">Testimonio Paciente 2</div>
+                    <div className="font-sansation font-normal text-white text-sm">{locale === 'pt-BR' ? 'Depoimento de paciente 2' : 'Testimonio Paciente 2'}</div>
                   </div>
                 </div>
               </div>

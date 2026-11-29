@@ -1,9 +1,10 @@
 import React from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { routing } from '@/routing';
 import VideosClientContent from './VideosClientContent';
 
-const locales = ['es', 'en'];
+const locales = routing.locales;
 
 export function generateStaticParams() {
   return locales.map(locale => ({ locale }));
@@ -11,19 +12,32 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  
+  const isSpanish = locale === 'es';
+  const isPortuguese = locale === 'pt-BR';
+  const isFrench = locale === 'fr';
+
   return {
-    title: locale === 'es' 
+    title: isSpanish
       ? 'Videoteca de Cirugía Plástica en Bogotá | Dr. Andrés Pérez'
-      : 'Plastic Surgery Video Library in Bogota | Dr. Andres Perez',
-    description: locale === 'es'
+      : isPortuguese
+        ? 'Vídeos de Cirurgia Plástica em Bogotá | Dr. Andrés Pérez'
+        : isFrench
+          ? 'Vidéos de chirurgie plastique à Bogotá | Dr Andrés Pérez'
+        : 'Plastic Surgery Video Library in Bogota | Dr. Andres Perez',
+    description: isSpanish
       ? 'Aprende sobre lifting facial, explantación mamaria y cirugía plástica en videos cortos explicados por el Dr. Andrés Pérez Nieto.'
-      : 'Learn about facelifts, breast explants, and plastic surgery in short videos explained by Dr. Andres Perez.',
+      : isPortuguese
+        ? 'Aprenda sobre lifting facial, explante mamário e cirurgia plástica em vídeos curtos explicados pelo Dr. Andrés Pérez Nieto.'
+        : isFrench
+          ? 'Découvrez le lifting facial, le retrait d’implants mammaires et la chirurgie plastique dans de courtes vidéos expliquées par le Dr Andrés Pérez Nieto.'
+        : 'Learn about facelifts, breast explants, and plastic surgery in short videos explained by Dr. Andres Perez.',
     alternates: {
       canonical: `https://www.drandrespereznieto.com/${locale}/videos/`,
       languages: {
         'es-CO': `https://www.drandrespereznieto.com/es/videos/`,
         'en-US': `https://www.drandrespereznieto.com/en/videos/`,
+        'pt-BR': `https://www.drandrespereznieto.com/pt-BR/videos/`,
+        'fr-FR': `https://www.drandrespereznieto.com/fr/videos/`,
         'x-default': `https://www.drandrespereznieto.com/es/videos/`
       }
     }

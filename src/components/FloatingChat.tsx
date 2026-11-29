@@ -3,10 +3,117 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { MessageCircle, X, Send, Sparkles, User, ShieldAlert } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
+import { useLocale } from 'next-intl';
 
 interface Message {
   role: 'user' | 'model';
   text: string;
+}
+
+const CHAT_COPY = {
+  es: {
+    greeting: '¡Hola! Soy la asistente médica del Dr. Andrés Pérez Nieto. Cuéntame, ¿qué procedimiento te interesa consultar o qué dudas tienes sobre tu caso?',
+    connectionError: 'Lo siento, he tenido un problema de conexión. ¿Podrías volver a preguntarme?',
+    systemError: 'Disculpa, ocurrió un error en mi sistema. Puedes contactarnos directamente por WhatsApp para asistirte mejor.',
+    tooltip: '¿Tienes dudas? ¡Pregúntame! 💬',
+    assistant: 'Asistente Virtual IA',
+    disclaimer: 'Esta IA brinda asesoría educativa. No reemplaza un diagnóstico ni una consulta con el Dr. Andrés Pérez.',
+    whatsapp: 'Agendar en WhatsApp',
+    faqLift: '¿Qué es el Lifting Hamaca?',
+    faqAsia: 'Síntomas del ASIA',
+    liftQuestion: '¿Cuál es la técnica del lifting en hamaca?',
+    asiaQuestion: '¿Cuáles son los síntomas del Síndrome de ASIA?',
+    placeholder: 'Escribe tu pregunta aquí...',
+    summary: 'Resumen',
+    send: 'Enviar mensaje',
+    close: 'Cerrar conversación',
+    whatsappMessage: 'Hola, me gustaría agendar una valoración con el Dr. Andrés Pérez.',
+    responseLanguage: 'Responde siempre en español.',
+  },
+  en: {
+    greeting: 'Hello! I am Dr. Andrés Pérez Nieto’s medical assistant. Tell me: which procedure would you like to learn about, or what questions do you have about your case?',
+    connectionError: 'Sorry, I had a connection problem. Could you ask me again?',
+    systemError: 'Sorry, a system error occurred. Contact us directly on WhatsApp so we can assist you.',
+    tooltip: 'Have questions? Ask me! 💬',
+    assistant: 'AI Virtual Assistant',
+    disclaimer: 'This AI provides educational information. It does not replace a diagnosis or a consultation with Dr. Andrés Pérez.',
+    whatsapp: 'Book on WhatsApp',
+    faqLift: 'What is the Hammock Facelift?',
+    faqAsia: 'ASIA syndrome symptoms',
+    liftQuestion: 'What is the Hammock Facelift technique?',
+    asiaQuestion: 'What are the symptoms of ASIA syndrome?',
+    placeholder: 'Type your question here...',
+    summary: 'Summary',
+    send: 'Send message',
+    close: 'Close chat',
+    whatsappMessage: 'Hello, I would like to schedule a consultation with Dr. Andrés Pérez.',
+    responseLanguage: 'Always reply in English.',
+  },
+  'pt-BR': {
+    greeting: 'Olá! Sou a assistente médica do Dr. Andrés Pérez Nieto. Conte-me: qual procedimento você gostaria de conhecer ou que dúvidas tem sobre o seu caso?',
+    connectionError: 'Desculpe, tive um problema de conexão. Você poderia perguntar novamente?',
+    systemError: 'Desculpe, ocorreu um erro no sistema. Fale conosco pelo WhatsApp para receber ajuda.',
+    tooltip: 'Tem dúvidas? Fale comigo! 💬',
+    assistant: 'Assistente virtual com IA',
+    disclaimer: 'Esta IA oferece informações educativas. Ela não substitui um diagnóstico nem uma consulta com o Dr. Andrés Pérez.',
+    whatsapp: 'Agendar pelo WhatsApp',
+    faqLift: 'O que é o lifting Hamaca?',
+    faqAsia: 'Sintomas da síndrome ASIA',
+    liftQuestion: 'Qual é a técnica do lifting facial Hamaca?',
+    asiaQuestion: 'Quais são os sintomas da síndrome ASIA?',
+    placeholder: 'Escreva sua pergunta aqui...',
+    summary: 'Resumo',
+    send: 'Enviar mensagem',
+    close: 'Fechar conversa',
+    whatsappMessage: 'Olá, gostaria de agendar uma avaliação com o Dr. Andrés Pérez.',
+    responseLanguage: 'Responda sempre em português brasileiro.',
+  },
+  fr: {
+    greeting: 'Bonjour ! Je suis l’assistante médicale du Dr Andrés Pérez Nieto. Parlez-moi de l’intervention qui vous intéresse ou des questions que vous vous posez sur votre situation.',
+    connectionError: 'Désolée, un problème de connexion est survenu. Pourriez-vous me reposer votre question ?',
+    systemError: 'Désolée, une erreur système est survenue. Vous pouvez nous contacter directement sur WhatsApp pour obtenir de l’aide.',
+    tooltip: 'Une question ? Demandez-moi ! 💬',
+    assistant: 'Assistante virtuelle IA',
+    disclaimer: 'Cette IA fournit des informations éducatives. Elle ne remplace ni un diagnostic ni une consultation avec le Dr Andrés Pérez.',
+    whatsapp: 'Prendre rendez-vous sur WhatsApp',
+    faqLift: 'Qu’est-ce que le lifting Hamaca ?',
+    faqAsia: 'Symptômes du syndrome ASIA',
+    liftQuestion: 'Quelle est la technique du lifting Hamaca ?',
+    asiaQuestion: 'Quels sont les symptômes du syndrome ASIA ?',
+    placeholder: 'Écrivez votre question ici...',
+    summary: 'Résumé',
+    send: 'Envoyer le message',
+    close: 'Fermer la conversation',
+    whatsappMessage: 'Bonjour, je souhaiterais prendre rendez-vous avec le Dr Andrés Pérez.',
+    responseLanguage: 'Répondez toujours en français.',
+  },
+  de: {
+    greeting: 'Hallo! Ich bin die medizinische Assistentin von Dr. Andrés Pérez Nieto. Sagen Sie mir: Welchen Eingriff möchten Sie besprechen oder welche Fragen haben Sie zu Ihrem Fall?',
+    connectionError: 'Entschuldigung, es gab ein Verbindungsproblem. Könnten Sie mich noch einmal fragen?',
+    systemError: 'Entschuldigung, ein Systemfehler ist aufgetreten. Kontaktieren Sie uns direkt über WhatsApp, damit wir Ihnen helfen können.',
+    tooltip: 'Haben Sie Fragen? Fragen Sie mich! 💬',
+    assistant: 'KI-Virtualassistentin',
+    disclaimer: 'Diese KI bietet medizinische Bildungsinformationen. Sie ersetzt weder eine Diagnose noch eine Beratung durch Dr. Andrés Pérez.',
+    whatsapp: 'Termin über WhatsApp buchen',
+    faqLift: 'Was ist das Hamaca-Facelifting?',
+    faqAsia: 'Symptome des ASIA-Syndroms',
+    liftQuestion: 'Wie funktioniert die Technik des Hamaca-Facelifts?',
+    asiaQuestion: 'Welche Symptome hat das ASIA-Syndrom?',
+    placeholder: 'Schreiben Sie hier Ihre Frage...',
+    summary: 'Zusammenfassung',
+    send: 'Nachricht senden',
+    close: 'Gespräch schließen',
+    whatsappMessage: 'Hallo, ich möchte gern einen Beratungstermin bei Dr. Andrés Pérez vereinbaren.',
+    responseLanguage: 'Antworten Sie immer auf Deutsch.',
+  },
+} as const;
+
+function getChatCopy(locale: string) {
+  if (locale === 'es' || locale === 'en' || locale === 'pt-BR' || locale === 'fr' || locale === 'de') {
+    return CHAT_COPY[locale];
+  }
+
+  throw new Error(`Unsupported locale in chat: ${locale}`);
 }
 
 function parseMarkdown(text: string) {
@@ -73,6 +180,7 @@ function parseMarkdown(text: string) {
 }
 
 export default function FloatingChat() {
+  const locale = useLocale();
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputValue, setInputValue] = useState('');
@@ -80,6 +188,7 @@ export default function FloatingChat() {
   const sessionIdRef = useRef<string>('');
   
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const copy = getChatCopy(locale);
 
   // Initialize unique session ID
   useEffect(() => {
@@ -103,10 +212,10 @@ export default function FloatingChat() {
     setMessages([
       {
         role: 'model',
-        text: '¡Hola! Soy la asistente médica del Dr. Andrés Pérez Nieto. Cuéntame, ¿qué procedimiento te interesa consultar o qué dudas tienes sobre tu caso?'
+        text: copy.greeting
       }
     ]);
-  }, []);
+  }, [copy.greeting]);
 
   useEffect(() => {
     if (messagesEndRef.current) {
@@ -158,8 +267,10 @@ export default function FloatingChat() {
              * Lip Lift: Aprox. $4.000.000 a $6.000.000 COP ($1.000 - $1.500 USD).
              * Explantación Mamaria: Aprox. $14.000.000 a $24.000.000 COP ($3.500 - $6.000 USD).
         3. INVITACIÓN PRECISA A LA VALORACIÓN:
-           - Siempre invita a un paso concreto: *"Para definir tu plan quirúrgico exacto y resolver todas tus dudas, te invito a agendar una valoración personalizada con el Dr. Andrés (presencial en Santa Ana Medical Center o virtual si estás fuera de Bogotá/Colombia) a través de WhatsApp (+57 316 495 3755)."*
-        4. UNA SOLA PREGUNTA DE CIERRE: Termina con una sola pregunta breve y cercana (ej: "¿Te encuentras en Bogotá o nos escribes desde otra ciudad o país?").
+           - Invita a agendar una valoración personalizada con el Dr. Andrés, presencial en Santa Ana Medical Center o virtual para pacientes fuera de Bogotá/Colombia, mediante WhatsApp (+57 316 495 3755). Redacta la invitación en el idioma indicado abajo.
+        4. UNA SOLA PREGUNTA DE CIERRE: Termina con una sola pregunta breve y cercana, redactada en el idioma indicado abajo.
+
+        ${copy.responseLanguage}
       `;
 
       const response = await fetch(
@@ -184,19 +295,19 @@ export default function FloatingChat() {
               sessionId: sessionIdRef.current,
               pageUrl: typeof window !== 'undefined' ? window.location.pathname : '/',
               userMessage: userText,
-              locale: 'es',
+              locale,
             }
           }),
         }
       );
 
       const data = await response.json();
-      const modelText = data.candidates?.[0]?.content?.parts?.[0]?.text || 'Lo siento, he tenido un problema de conexión. ¿Podrías volver a preguntarme?';
+      const modelText = data.candidates?.[0]?.content?.parts?.[0]?.text || copy.connectionError;
       
       setMessages(prev => [...prev, { role: 'model', text: modelText }]);
     } catch (error) {
       console.error('Error fetching from Gemini API:', error);
-      setMessages(prev => [...prev, { role: 'model', text: 'Disculpa, ocurrió un error en mi sistema. Puedes contactarnos directamente por WhatsApp para asistirte mejor.' }]);
+      setMessages(prev => [...prev, { role: 'model', text: copy.systemError }]);
     } finally {
       setIsLoading(false);
     }
@@ -216,7 +327,7 @@ export default function FloatingChat() {
             <span className="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
           </span>
           <div className="absolute left-16 bg-white text-blue-950 px-4 py-2 rounded-2xl shadow-xl text-sm font-semibold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-gray-100 pointer-events-none">
-            ¿Tienes dudas? ¡Pregúntame! 💬
+            {copy.tooltip}
           </div>
         </button>
       )}
@@ -235,12 +346,13 @@ export default function FloatingChat() {
                 <h3 className="font-prototype text-base font-normal leading-none mb-1">Dr. Andrés Pérez</h3>
                 <span className="text-[10px] text-blue-200 tracking-wider flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-                  Asistente Virtual IA
+                  {copy.assistant}
                 </span>
               </div>
             </div>
             <button 
               onClick={handleCloseChat}
+              aria-label={copy.close}
               className="text-white/80 hover:text-white hover:bg-white/10 p-1.5 rounded-full transition-colors"
             >
               <X className="w-5 h-5" />
@@ -251,7 +363,7 @@ export default function FloatingChat() {
           <div className="bg-amber-50 border-b border-amber-100 p-2.5 text-[11px] text-amber-800 flex gap-2 items-start">
             <ShieldAlert className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
             <p className="leading-tight">
-              Esta IA brinda asesoría educativa. No reemplaza un diagnóstico ni una consulta con el Dr. Andrés Pérez.
+              {copy.disclaimer}
             </p>
           </div>
 
@@ -296,13 +408,13 @@ export default function FloatingChat() {
           {/* Quick CTAs */}
           <div className="px-4 py-2 bg-white border-t border-gray-100 flex gap-2 overflow-x-auto scrollbar-none whitespace-nowrap">
             <a 
-              href="https://wa.me/573164953755?text=Hola,%20me%20gustaria%20agendar%20una%20cita%20de%20valoracion%20con%20el%20Dr.%20Andres%20Perez"
+              href={`https://wa.me/573164953755?text=${encodeURIComponent(copy.whatsappMessage)}`}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => {
                 trackEvent('chat_whatsapp_click', {
                   source: 'chat_bottom_cta_button',
-                  label: 'Agendar en WhatsApp',
+                  label: copy.whatsapp,
                 });
                 // Log WhatsApp conversion to backend for Google Sheets
                 fetch('/api/chat/log', {
@@ -311,35 +423,35 @@ export default function FloatingChat() {
                   body: JSON.stringify({
                     sessionId: sessionIdRef.current,
                     pageUrl: typeof window !== 'undefined' ? window.location.pathname : '/',
-                    userMessage: '🟢 [CONVERSIÓN]: Clic en botón de WhatsApp del Chat',
+                    userMessage: `🟢 [CONVERSIÓN]: ${copy.whatsapp}`,
                     botReply: 'Transferido al WhatsApp del Dr. Andrés (+57 316 495 3755)',
-                    locale: 'es',
+                    locale,
                   }),
                 }).catch(() => {});
               }}
               className="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs px-3 py-1.5 rounded-full font-bold border border-emerald-200 transition-colors flex items-center gap-1.5"
             >
-              🟢 Agendar en WhatsApp
+              🟢 {copy.whatsapp}
             </a>
             <button
               onClick={() => {
-                const q = '¿Cuál es la técnica del lifting en hamaca?';
+                const q = copy.liftQuestion;
                 trackEvent('chat_quick_faq_click', { question: q });
                 setInputValue(q);
               }}
               className="bg-blue-50 hover:bg-blue-100 text-blue-900 text-xs px-3 py-1.5 rounded-full border border-blue-100 transition-colors"
             >
-              ¿Qué es el Lifting Hamaca?
+              {copy.faqLift}
             </button>
             <button
               onClick={() => {
-                const q = '¿Cuáles son los síntomas del Síndrome de ASIA?';
+                const q = copy.asiaQuestion;
                 trackEvent('chat_quick_faq_click', { question: q });
                 setInputValue(q);
               }}
               className="bg-blue-50 hover:bg-blue-100 text-blue-900 text-xs px-3 py-1.5 rounded-full border border-blue-100 transition-colors"
             >
-              Síntomas del ASIA
+              {copy.faqAsia}
             </button>
           </div>
 
@@ -349,12 +461,13 @@ export default function FloatingChat() {
               type="text"
               value={inputValue}
               onChange={(e) => setInputValue(e.target.value)}
-              placeholder="Escribe tu pregunta aquí..."
+              placeholder={copy.placeholder}
               className="flex-grow bg-slate-100 border border-transparent rounded-full px-4 py-2.5 text-sm focus:outline-none focus:border-blue-900 focus:bg-white transition-all text-gray-800"
             />
             <button
               type="submit"
               disabled={isLoading || !inputValue.trim()}
+              aria-label={copy.send}
               className="bg-blue-900 text-white p-2.5 rounded-full hover:bg-blue-950 transition-colors disabled:opacity-50"
             >
               <Send className="w-4 h-4" />

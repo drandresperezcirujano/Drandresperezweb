@@ -364,7 +364,6 @@ export default function HeroSlider() {
                       <iframe
                         src={currentSlideData.videoEmbedUrl}
                         className="w-full h-full border-none"
-                        allowTransparency={true}
                         allow="autoplay; encrypted-media"
                         scrolling="no"
                         frameBorder="0"
