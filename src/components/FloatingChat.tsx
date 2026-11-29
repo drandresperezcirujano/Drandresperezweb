@@ -274,7 +274,7 @@ export default function FloatingChat() {
       `;
 
       const response = await fetch(
-        '/api/chat',
+        '/api/chat/',
         {
           method: 'POST',
           headers: {
@@ -417,7 +417,7 @@ export default function FloatingChat() {
                   label: copy.whatsapp,
                 });
                 // Log WhatsApp conversion to backend for Google Sheets
-                fetch('/api/chat/log', {
+                fetch('/api/chat/log/', {
                   method: 'POST',
                   headers: { 'Content-Type': 'application/json' },
                   body: JSON.stringify({
