@@ -7,6 +7,7 @@ import localFont from 'next/font/local'
 import Script from 'next/script'
 import StructuredData from '@/components/StructuredData'
 import FloatingContactButton from '@/components/FloatingContactButton'
+import ScrollReveal from '@/components/ScrollReveal'
 import SignatureIntro from '@/components/SignatureIntro'
 import { routing } from '@/routing'
 import '../globals.css'
@@ -157,6 +158,7 @@ export default async function LocaleLayout({
                 suppressHydrationWarning
             >
                 <NextIntlClientProvider locale={locale} messages={messages}>
+                    <ScrollReveal />
                     <StructuredData locale={locale} />
                     <SignatureIntro />
                     {children}
