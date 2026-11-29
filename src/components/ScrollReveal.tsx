@@ -8,8 +8,14 @@ const REVEAL_SELECTOR = [
   'article',
   '.grid > *',
   'li',
+  'h1, h2, h3, h4, h5, h6',
+  'p',
   '[data-scroll-reveal]',
 ].join(', ');
+
+const HEADING_SELECTOR = 'h1, h2, h3, h4, h5, h6';
+const GRID_EFFECTS = ['piece-left', 'piece-right', 'piece-up', 'piece-down'] as const;
+const BLOCK_EFFECTS = ['rise', 'slide-left', 'slide-right', 'scale'] as const;
 
 const IGNORED_SELECTOR = [
   'header',
@@ -25,28 +31,56 @@ export default function ScrollReveal() {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') return;
 
+    let blockEffectIndex = 0;
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
 
-          const element = entry.target as HTMLElement;
-          observer.unobserve(element);
-          element.dataset.scrollReveal = 'visible';
+          if (!(entry.target instanceof HTMLElement)) return;
 
-          if (element.matches(':focus-within')) return;
+          const element = entry.target;
+          observer.unobserve(element);
+
+          if (element.matches(':focus-within')) {
+            element.dataset.scrollReveal = 'visible';
+            return;
+          }
+
+          const perspectiveParent = element.parentElement;
+          if (
+            perspectiveParent &&
+            window.getComputedStyle(perspectiveParent).perspective === 'none'
+          ) {
+            perspectiveParent.dataset.scrollRevealPerspective = 'true';
+          }
 
           element.classList.add('scroll-reveal-entering');
+          // Commit the starting transforms before switching to the visible state.
+          void element.offsetWidth;
+
           const handleTransitionEnd = (event: TransitionEvent) => {
             if (event.target !== element || event.propertyName !== 'opacity') return;
             element.classList.remove('scroll-reveal-entering');
             element.removeEventListener('transitionend', handleTransitionEnd);
+
+            if (
+              perspectiveParent?.dataset.scrollRevealPerspective === 'true' &&
+              !Array.from(perspectiveParent.children).some(
+                (sibling) =>
+                  sibling instanceof HTMLElement &&
+                  sibling.classList.contains('scroll-reveal-entering'),
+              )
+            ) {
+              delete perspectiveParent.dataset.scrollRevealPerspective;
+            }
           };
 
           element.addEventListener('transitionend', handleTransitionEnd);
+          element.dataset.scrollReveal = 'visible';
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -48px 0px' },
+      { threshold: 0.08, rootMargin: '0px 0px -96px 0px' },
     );
 
     const registerTarget = (element: HTMLElement) => {
@@ -60,17 +94,36 @@ export default function ScrollReveal() {
 
       if (window.getComputedStyle(element).opacity !== '1') return;
 
-      const bounds = element.getBoundingClientRect();
-      if (bounds.top < window.innerHeight && bounds.bottom > 0) {
-        element.dataset.scrollReveal = 'visible';
-        return;
+      const parent = element.parentElement;
+      const siblingIndex = parent ? Array.from(parent.children).indexOf(element) : 0;
+      const isGridItem = parent?.classList.contains('grid') ?? false;
+      const isListItem = element.tagName === 'LI';
+
+      if (!element.dataset.scrollRevealEffect) {
+        if (element.matches(HEADING_SELECTOR)) {
+          element.dataset.scrollRevealEffect = 'text';
+        } else if (element.tagName === 'P') {
+          element.dataset.scrollRevealEffect = 'copy';
+        } else if (isGridItem) {
+          element.dataset.scrollRevealEffect =
+            GRID_EFFECTS[siblingIndex % GRID_EFFECTS.length];
+        } else if (isListItem) {
+          element.dataset.scrollRevealEffect = siblingIndex % 2 === 0 ? 'slide-left' : 'slide-right';
+        } else {
+          element.dataset.scrollRevealEffect =
+            BLOCK_EFFECTS[blockEffectIndex % BLOCK_EFFECTS.length];
+          blockEffectIndex += 1;
+        }
       }
 
-      const parent = element.parentElement;
-      if (parent?.classList.contains('grid')) {
-        const itemIndex = Array.from(parent.children).indexOf(element);
-        element.style.setProperty('--scroll-reveal-delay', `${Math.min(itemIndex, 4) * 70}ms`);
-      }
+      const parentReveal = parent?.closest('[data-scroll-reveal]');
+      const parentDelay =
+        parentReveal instanceof HTMLElement
+          ? Number.parseInt(parentReveal.style.getPropertyValue('--scroll-reveal-delay') || '0', 10)
+          : 0;
+      const staggerStep = isGridItem ? 110 : isListItem ? 85 : 75;
+      const delay = Math.min(parentDelay + (parentReveal ? 80 : 0) + siblingIndex * staggerStep, 420);
+      element.style.setProperty('--scroll-reveal-delay', `${delay}ms`);
 
       element.dataset.scrollReveal = 'pending';
       observer.observe(element);
@@ -96,6 +149,9 @@ export default function ScrollReveal() {
     return () => {
       mutations.disconnect();
       observer.disconnect();
+      document
+        .querySelectorAll<HTMLElement>('[data-scroll-reveal-perspective="true"]')
+        .forEach((element) => delete element.dataset.scrollRevealPerspective);
       delete document.body.dataset.scrollRevealReady;
     };
   }, []);
