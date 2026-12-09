@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { X } from 'lucide-react';
 import { Link } from '../navigation';
 
@@ -15,6 +15,7 @@ interface Patient {
 }
 
 const ResultsGallerySection = () => {
+  const locale = useLocale();
   const t = useTranslations('results_gallery');
   const [selectedPatient, setSelectedPatient] = useState<Patient | null>(null);
 
@@ -64,9 +65,10 @@ const ResultsGallerySection = () => {
         <div className="max-w-7xl mx-auto">
           {/* Título principal */}
           <div className="mb-12 sm:mb-16">
-            <h2 className="font-prototype text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight" style={{ color: '#1d3c5d' }}
-                dangerouslySetInnerHTML={{ __html: t.rich('main_title_p1', { br: () => '<br />' }) + t('main_title_p2') }}
-            >
+            <h2 className="font-prototype text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight" style={{ color: '#1d3c5d' }}>
+              {t.rich('main_title_p1', { br: () => <br /> })}
+              {!['ja', 'ko', 'zh-CN'].includes(locale) && ' '}
+              {t('main_title_p2')}
             </h2>
           </div>
 

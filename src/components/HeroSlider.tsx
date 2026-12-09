@@ -125,13 +125,18 @@ export default function HeroSlider() {
         <div className={`absolute inset-0 transition-all duration-500 ${currentSlideData.type === 'video' ? 'bg-black/55 backdrop-blur-[2px]' : 'bg-black/25'}`}></div>
       </div>
 
-      <div className="relative z-10 h-full flex items-center py-16">
+      <div className={`relative z-10 h-full flex ${currentSlideData.type === 'normal' ? 'items-end md:items-center' : 'items-center'} py-16`}>
         <div className="container mx-auto px-6">
-          <div className={`${currentSlideData.type === 'video' ? 'max-w-xs sm:max-w-md md:max-w-5xl mx-auto' : 'max-w-xs mx-auto md:max-w-2xl md:mx-0'} text-center md:text-left`}>
+          <div className={`${currentSlideData.type === 'video'
+            ? 'max-w-xs sm:max-w-md md:max-w-5xl mx-auto'
+            : currentSlideData.type === 'normal'
+              ? 'max-w-xs mx-auto md:max-w-xl md:mx-0'
+              : 'max-w-xs mx-auto md:max-w-2xl md:mx-0'
+            } text-center md:text-left`}>
 
             {currentSlideData.type === 'normal' && (
               <>
-                <h1 className="font-prototype text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-normal text-white leading-tight mb-3 md:mb-4">
+                <h1 className="font-prototype text-3xl md:text-4xl lg:text-5xl xl:text-5xl font-normal text-white leading-tight mb-3 md:mb-4">
                   {currentSlideData.title}
                 </h1>
 
@@ -153,7 +158,7 @@ export default function HeroSlider() {
                   >
                     <img
                       src="/images/iconos/doctor.png"
-                      alt="Doctor Icon"
+                      alt={t_home('doctor_icon_alt')}
                       className="w-6 h-6 md:w-9 md:h-9 lg:w-10 lg:h-10 object-contain mb-1"
                       onError={(e) => {
                         e.currentTarget.style.display = 'none';
@@ -182,7 +187,7 @@ export default function HeroSlider() {
                     >
                       <img
                         src="/images/iconos/video-llamada.png"
-                        alt="Consulta Virtual Icon"
+                        alt={t_home('virtual_consultation_icon_alt')}
                         className="w-6 h-6 md:w-9 md:h-9 lg:w-10 lg:h-10 object-contain mb-1"
                         onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                           e.currentTarget.style.display = 'none';
@@ -249,7 +254,7 @@ export default function HeroSlider() {
                   >
                     <img
                       src="/images/iconos/calendario.png"
-                      alt="Agenda Cita Icon"
+                      alt={t_home('schedule_appointment_icon_alt')}
                       className="w-6 h-6 md:w-9 md:h-9 lg:w-10 lg:h-10 object-contain mb-1"
                       onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                         e.currentTarget.style.display = 'none';
@@ -277,7 +282,7 @@ export default function HeroSlider() {
                   >
                     <img
                       src="/images/iconos/imagen.png"
-                      alt="Galeria Icon"
+                      alt={t_home('gallery_icon_alt')}
                       className="w-6 h-6 md:w-9 md:h-9 lg:w-10 lg:h-10 object-contain mb-1"
                       onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
                         e.currentTarget.style.display = 'none';

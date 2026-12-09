@@ -149,7 +149,7 @@ const TestimonialsSection = () => {
   }));
 
   const hammockProcedureLabel = locale === 'ko'
-    ? '해먹 안면거상술'
+    ? '해먹 방식 안면거상술'
     : locale === 'pt-BR'
     ? 'Lifting facial Hamaca'
     : locale === 'fr'

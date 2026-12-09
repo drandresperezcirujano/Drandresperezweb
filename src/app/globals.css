@@ -57,21 +57,6 @@ body {
   object-fit: contain;
 }
 
-.loading-fallback__icon {
-  display: grid;
-  width: 7rem;
-  height: 7rem;
-  place-items: center;
-  overflow: hidden;
-  border-radius: 50%;
-  background: #17242c;
-}
-
-.loading-fallback__illustration {
-  width: 6.5rem;
-  height: 6.5rem;
-}
-
 .loading-silhouette__reference {
   clip-path: inset(0 100% 0 0);
   animation: signature-reveal 850ms cubic-bezier(.22, .7, .2, 1) both;
