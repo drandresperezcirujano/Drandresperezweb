@@ -24,15 +24,6 @@ const HeroSlider = dynamic(() => import('@/components/HeroSlider'), {
   )
 });
 
-const SurgicalProceduresSection = dynamic(() => import('@/components/SurgicalProceduresSection'), {
-  ssr: false,
-  loading: () => (
-    <SectionPlaceholder
-      className="min-h-screen bg-gradient-to-br from-amber-100 to-amber-200"
-    />
-  )
-});
-
 const ResultsGallerySection = dynamic(() => import('@/components/ResultsGallerySection'), {
   ssr: false,
   loading: () => (
@@ -66,7 +57,6 @@ export default function Home() {
     <main className="min-h-screen overflow-x-clip">
       <Header />
       <HeroSlider />
-      <SurgicalProceduresSection />
       <AccreditationsSection />
       <WelcomeSection />
       <FourCardsSection />
