@@ -39,32 +39,12 @@ function getCountry(request: NextRequest) {
   )?.toUpperCase();
 }
 
-function browserPrefersSupportedLocale(acceptLanguage: string | null) {
-  return acceptLanguage?.split(',').some((language) => {
-    const tag = language.trim().split(';')[0].toLowerCase();
-    return tag === 'es' || tag.startsWith('es-') ||
-      tag === 'en' || tag.startsWith('en-') ||
-    tag === 'fr' || tag.startsWith('fr-') ||
-    tag === 'de' || tag.startsWith('de-') ||
-    tag === 'it' || tag.startsWith('it-') ||
-    tag === 'zh' || tag === 'zh-cn' || tag.startsWith('zh-cn') ||
-    tag === 'zh-sg' || tag.startsWith('zh-sg') ||
-    tag === 'ja' || tag.startsWith('ja-') ||
-    tag === 'ko' || tag.startsWith('ko-') ||
-    tag === 'ar' || tag.startsWith('ar-') ||
-      tag === 'pt' || tag === 'pt-br' || tag.startsWith('pt-br-');
-  }) ?? false;
-}
-
 export default function middleware(request: NextRequest) {
   const isRootPath = request.nextUrl.pathname === '/';
   const hasSavedLocale = request.cookies.has(localeCookieName);
-  const hasSupportedLanguage = browserPrefersSupportedLocale(
-    request.headers.get('accept-language')
-  );
   const country = getCountry(request);
 
-  if (isRootPath && !hasSavedLocale && !hasSupportedLanguage && country) {
+  if (isRootPath && !hasSavedLocale && country) {
     const locale = country === 'BR'
       ? 'pt-BR'
       : spanishSpeakingCountries.has(country)

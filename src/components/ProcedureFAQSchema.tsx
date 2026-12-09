@@ -89,15 +89,7 @@ export default async function ProcedureFAQSchema({
     },
     "availableIn": {
       "@type": "MedicalClinic",
-      "name": "Dr. Andrés Pérez Nieto - Cirugía Plástica",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Edificio Santa Ana Medical Center, Cl. 119 #7-14, Consultorio 814",
-        "addressLocality": "Bogotá",
-        "addressRegion": "Cundinamarca",
-        "addressCountry": "CO",
-        "postalCode": "110121"
-      }
+      "@id": "https://www.drandrespereznieto.com/#clinic"
     }
   };
 

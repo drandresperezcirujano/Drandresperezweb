@@ -469,16 +469,16 @@
     "physician_telephone": "+573164953755",
     "street_address": "Edificio Santa Ana Medical Center, Cl. 119 #7-14, Consultorio 814",
     "address_locality": "Bogotá",
-    "address_region": "Cundinamarca",
+    "address_region": "Bogotá D.C.",
     "address_country": "CO",
-    "postal_code": "110121",
+    "postal_code": "110111",
     "neighborhood": "Usaquén",
-    "geo_latitude": "4.6946",
-    "geo_longitude": "-74.0324",
+    "geo_latitude": "4.6963528",
+    "geo_longitude": "-74.032194",
     "medical_specialty_plastic": "Cirugía Plástica",
     "medical_specialty_cosmetic": "Cirugía Estética",
     "organization_name": "Dr. Andrés Pérez Nieto - Cirugía Plástica en Bogotá",
-    "organization_description": "Clínica de cirugía plástica y estética en Bogotá, Colombia. Especialistas en lifting facial Deep Plane, rinoplastia, blefaroplastia y procedimientos corporales. Más de 30 años de experiencia.",
+    "organization_description": "Consultorio del Dr. Andrés Pérez Nieto en Bogotá, enfocado en cirugía plástica facial, lifting facial Deep Plane, rinoplastia y blefaroplastia. Más de 30 años de experiencia.",
     "facebook_url": "https://www.facebook.com/drandresperezcirujano",
     "instagram_url": "https://www.instagram.com/drandresperezcirujano/",
     "youtube_url": "https://www.youtube.com/@DrAndresPerezNieto/shorts"
@@ -2057,8 +2057,8 @@
     "logo_alt": "Dr. Andrés Pérez Nieto - Logo"
   },
   "metadata": {
-    "title": "Dr. Andrés Pérez Nieto | Cirujano Plástico en Bogotá, Colombia | Lifting Facial Deep Plane",
-    "description": "Cirujano plástico certificado en Bogotá, Colombia. Especialista en lifting facial en hamaca (Deep Plane), rinoplastia y rejuvenecimiento facial. +30 años de experiencia. Resultados naturales. Agenda tu cita."
+    "title": "Dr. Andrés Pérez Nieto | Cirujano Plástico en Bogotá",
+    "description": "Cirujano plástico en Bogotá con enfoque en cirugía facial: lifting facial Deep Plane, blefaroplastia, rinoplastia y rejuvenecimiento facial. Más de 30 años de experiencia."
   },
   "testimonios_page": {
     "title": "Testimonios",

@@ -4,181 +4,131 @@ interface StructuredDataProps {
     locale: string
 }
 
+const SITE_URL = 'https://www.drandrespereznieto.com'
+const PHYSICIAN_ID = `${SITE_URL}/#physician`
+const CLINIC_ID = `${SITE_URL}/#clinic`
+const WEBSITE_ID = `${SITE_URL}/#website`
+
+const localeCodes: Record<string, string> = {
+    es: 'es-CO',
+    'pt-BR': 'pt-BR',
+    fr: 'fr-FR',
+    de: 'de-DE',
+    it: 'it-IT',
+    'zh-CN': 'zh-CN',
+    ja: 'ja-JP',
+    ar: 'ar',
+    ko: 'ko-KR',
+    en: 'en-US',
+}
+
 export default function StructuredData({ locale }: StructuredDataProps) {
     const t = useTranslations('structured_data')
-    const isSpanish = locale === 'es'
-    const isPortuguese = locale === 'pt-BR'
-    const isFrench = locale === 'fr'
-    const isGerman = locale === 'de'
-    const isItalian = locale === 'it'
-    const isChinese = locale === 'zh-CN'
-    const isJapanese = locale === 'ja'
-    const isKorean = locale === 'ko'
-    const localeCode = isSpanish ? 'es-CO' : isPortuguese ? 'pt-BR' : isFrench ? 'fr-FR' : isGerman ? 'de-DE' : isItalian ? 'it-IT' : isChinese ? 'zh-CN' : isJapanese ? 'ja-JP' : locale === 'ar' ? 'ar' : isKorean ? 'ko-KR' : 'en-US'
-    const baseUrl = `https://www.drandrespereznieto.com/${locale}`
-
-    // Schema 1: Physician (enhanced with geo, credentials, aggregateRating)
-    const physicianSchema = {
-        "@context": "https://schema.org",
-        "@type": "Physician",
-        "@id": `https://www.drandrespereznieto.com/#physician`,
-        "name": t('physician_name'),
-        "image": t('physician_image'),
-        "url": "https://www.drandrespereznieto.com",
-        "telephone": t('physician_telephone'),
-        "description": t('organization_description'),
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": t('street_address'),
-            "addressLocality": t('address_locality'),
-            "addressRegion": t('address_region'),
-            "addressCountry": t('address_country'),
-            "postalCode": t('postal_code')
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": t('geo_latitude'),
-            "longitude": t('geo_longitude')
-        },
-        "medicalSpecialty": [t('medical_specialty_plastic'), t('medical_specialty_cosmetic')],
-        "hasCredential": [
-            {
-                "@type": "EducationalOccupationalCredential",
-                "credentialCategory": "Board Certification",
-                "recognizedBy": {
-                    "@type": "Organization",
-                    "name": "SCCP - Sociedad Colombiana de Cirugía Plástica"
-                }
-            },
-            {
-                "@type": "EducationalOccupationalCredential",
-                "credentialCategory": "International Membership",
-                "recognizedBy": {
-                    "@type": "Organization",
-                    "name": "ISAPS - International Society of Aesthetic Plastic Surgery"
-                }
-            },
-            {
-                "@type": "EducationalOccupationalCredential",
-                "credentialCategory": "International Membership",
-                "recognizedBy": {
-                    "@type": "Organization",
-                    "name": "ASPS - American Society of Plastic Surgeons"
-                }
-            }
-        ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5.0",
-            "bestRating": "5",
-            "worstRating": "1",
-            "ratingCount": "45",
-            "reviewCount": "45"
-        },
-        "sameAs": [
-            t('facebook_url'),
-            t('instagram_url'),
-            t('youtube_url')
-        ]
+    const procedures = useTranslations('surgical_procedures')
+    const metadata = useTranslations('metadata')
+    const localeCode = localeCodes[locale] ?? 'en-US'
+    const socialProfiles = [
+        t('facebook_url'),
+        t('instagram_url'),
+        t('youtube_url'),
+    ]
+    const address = {
+        "@type": "PostalAddress",
+        "streetAddress": t('street_address'),
+        "addressLocality": t('address_locality'),
+        "addressRegion": t('address_region'),
+        "addressCountry": t('address_country'),
+        "postalCode": t('postal_code')
+    }
+    const geo = {
+        "@type": "GeoCoordinates",
+        "latitude": Number(t('geo_latitude')),
+        "longitude": Number(t('geo_longitude'))
     }
 
-    // Schema 2: MedicalBusiness (LocalBusiness with opening hours and full address)
-    const medicalBusinessSchema = {
-        "@context": "https://schema.org",
-        "@type": "MedicalBusiness",
-        "@id": `https://www.drandrespereznieto.com/#business`,
+    const physicianSchema = {
+        "@type": "Physician",
+        "@id": PHYSICIAN_ID,
+        "name": t('physician_name'),
+        "image": t('physician_image'),
+        "url": SITE_URL,
+        "telephone": t('physician_telephone'),
+        "description": metadata('description'),
+        "address": address,
+        "geo": geo,
+        "medicalSpecialty": "https://schema.org/PlasticSurgery",
+        "knowsAbout": [
+            t('medical_specialty_plastic'),
+            t('medical_specialty_cosmetic'),
+            procedures('facelift_title'),
+            procedures('blepharoplasty_title'),
+            procedures('rhinoplasty_title'),
+            procedures('lipofilling_title')
+        ],
+        "areaServed": [
+            {
+                "@type": "City",
+                "name": t('address_locality')
+            },
+            {
+                "@type": "Country",
+                "name": "Colombia"
+            }
+        ],
+        "memberOf": [
+            {
+                "@type": "Organization",
+                "name": "Sociedad Colombiana de Cirugía Plástica Estética y Reconstructiva",
+                "alternateName": "SCCP",
+                "url": "https://www.cirugiaplastica.org.co/"
+            },
+            {
+                "@type": "Organization",
+                "name": "International Society of Aesthetic Plastic Surgery",
+                "alternateName": "ISAPS",
+                "url": "https://www.isaps.org/"
+            }
+        ],
+        "sameAs": socialProfiles
+    }
+
+    const clinicSchema = {
+        "@type": "MedicalClinic",
+        "@id": CLINIC_ID,
         "name": t('organization_name'),
         "description": t('organization_description'),
-        "url": "https://www.drandrespereznieto.com",
+        "url": SITE_URL,
         "telephone": t('physician_telephone'),
         "email": "info@drandrespereznieto.com",
         "image": t('physician_image'),
-        "priceRange": "$$$",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": t('street_address'),
-            "addressLocality": t('address_locality'),
-            "addressRegion": t('address_region'),
-            "addressCountry": t('address_country'),
-            "postalCode": t('postal_code')
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": t('geo_latitude'),
-            "longitude": t('geo_longitude')
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
-                "opens": "14:00",
-                "closes": "18:00"
-            }
-        ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5.0",
-            "bestRating": "5",
-            "worstRating": "1",
-            "ratingCount": "45",
-            "reviewCount": "45"
-        },
-        "sameAs": [
-            t('facebook_url'),
-            t('instagram_url'),
-            t('youtube_url')
-        ]
+        "address": address,
+        "geo": geo
     }
 
-    // Schema 3: WebSite with SearchAction (for sitelinks)
     const webSiteSchema = {
-        "@context": "https://schema.org",
         "@type": "WebSite",
-        "@id": "https://www.drandrespereznieto.com/#website",
-        "name": "Dr. Andrés Pérez Nieto - Cirugía Plástica",
-        "url": "https://www.drandrespereznieto.com",
+        "@id": WEBSITE_ID,
+        "name": t('organization_name'),
+        "url": SITE_URL,
         "inLanguage": [localeCode],
         "publisher": {
-            "@id": "https://www.drandrespereznieto.com/#business"
+            "@id": CLINIC_ID
+        },
+        "about": {
+            "@id": PHYSICIAN_ID
         }
     }
 
-    // Schema 4: BreadcrumbList for homepage
-    const breadcrumbSchema = {
+    const jsonLd = {
         "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": isSpanish ? "Inicio" : isPortuguese ? "Início" : isFrench ? "Accueil" : isGerman ? "Startseite" : isItalian ? "Home" : isChinese ? "首页" : isJapanese ? "ホーム" : locale === 'ar' ? "الرئيسية" : isKorean ? "홈" : "Home",
-                "item": baseUrl
-            }
-        ]
+        "@graph": [physicianSchema, clinicSchema, webSiteSchema]
     }
 
     return (
-        <>
-            <script
-                id="physician-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema) }}
-            />
-            <script
-                id="medical-business-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalBusinessSchema) }}
-            />
-            <script
-                id="website-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
-            />
-            <script
-                id="breadcrumb-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-            />
-        </>
+        <script
+            id="physician-schema"
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+        />
     )
 }
