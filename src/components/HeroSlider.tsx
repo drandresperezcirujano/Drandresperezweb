@@ -14,6 +14,8 @@ export default function HeroSlider() {
   const slides = [
     {
       id: 1,
+      image: '/images/foto1.webp',
+      imageMobile: '/images/slider1movil.webp',
       title: t_home('dr_perez_nieto'),
       subtitle: t_home('international_plastic_surgeon'),
       description: t_home('experience_makes_difference'),
@@ -21,6 +23,8 @@ export default function HeroSlider() {
     },
     {
       id: 2,
+      image: '/images/slider2.webp',
+      imageMobile: '/images/slider2movil.webp',
       title: t_home('dr_face_title'),
       subtitle: t_home('dr_face_subtitle'),
       description: '',
@@ -28,6 +32,8 @@ export default function HeroSlider() {
     },
     {
       id: 3,
+      image: '/images/foto1.webp',
+      imageMobile: '/images/slider1movil.webp',
       title: t_home('slide3_title'),
       subtitle: t_home('slide3_subtitle'),
       description: t_home('slide3_description'),
@@ -37,6 +43,8 @@ export default function HeroSlider() {
     },
     {
       id: 4,
+      image: '/images/slider2.webp',
+      imageMobile: '/images/slider2movil.webp',
       title: t_home('slide4_title'),
       subtitle: t_home('slide4_subtitle'),
       description: t_home('slide4_description'),
@@ -46,6 +54,8 @@ export default function HeroSlider() {
     },
     {
       id: 5,
+      image: '/images/foto1.webp',
+      imageMobile: '/images/slider1movil.webp',
       title: t_home('slide5_title'),
       subtitle: t_home('slide5_subtitle'),
       description: t_home('slide5_description'),
@@ -240,37 +250,29 @@ export default function HeroSlider() {
   );
 
   return (
-    <div className="relative grid w-full grid-cols-2 overflow-hidden lg:min-h-[calc(100vh-3rem)]">
-      <div className="absolute inset-0 hidden lg:block">
-        <img
-          src="/images/foto1.webp"
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full object-cover object-[75%_center]"
-        />
-        <div className={`absolute inset-0 transition-all duration-500 ${currentSlideData.type === 'video' ? 'bg-black/55 backdrop-blur-[2px]' : 'bg-gradient-to-r from-black/65 via-black/30 to-black/5'}`} />
-      </div>
-
-      <div className="relative col-span-2 row-start-2 flex h-[42svh] w-full items-center justify-center overflow-visible bg-[#d3c0ae] lg:col-start-1 lg:col-span-1 lg:row-start-1 lg:block lg:h-[calc(100vh-3rem)]">
-        <div className="aspect-[401/507] h-full w-auto max-w-full lg:aspect-auto lg:h-full lg:w-full">
-          <InteractiveProcedureFace />
-        </div>
-      </div>
-
-      <div className="relative z-20 col-span-2 row-start-1 w-full overflow-hidden bg-gray-900 lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 lg:bg-transparent">
-        <div className="absolute inset-0 lg:hidden" aria-hidden="true">
+    <div className="relative w-full">
+      <section className="relative w-full min-h-[calc(100svh_-_3rem_-_42svh)] overflow-hidden lg:min-h-[calc(100vh-3rem)]">
+        <div className="absolute inset-0">
           <img
-            src="/images/slider1movil.webp"
+            src={currentSlideData.imageMobile}
             alt=""
-            className="h-full w-full object-cover object-[center_15%]"
+            aria-hidden="true"
+            className="h-full w-full object-cover object-[center_15%] lg:hidden"
+          />
+          <img
+            src={currentSlideData.image}
+            alt=""
+            aria-hidden="true"
+            className="hidden h-full w-full object-cover object-right lg:block"
           />
           <div className={`absolute inset-0 ${currentSlideData.type === 'video'
             ? 'bg-black/55 backdrop-blur-[2px]'
-            : 'bg-gradient-to-b from-black/15 via-black/35 to-black/90'
+            : 'bg-gradient-to-b from-black/15 via-black/35 to-black/90 lg:bg-gradient-to-r lg:from-black/65 lg:via-black/30 lg:to-black/5'
             }`} />
         </div>
 
-        <div className={`relative z-10 flex min-h-[calc(100svh_-_3rem_-_42svh)] lg:h-full lg:min-h-0 ${currentSlideData.type === 'normal' ? 'items-end lg:items-center' : 'items-center'} py-3 sm:py-4 lg:py-16`}>
+        <div className={`relative z-20 w-full`}>
+          <div className={`relative z-10 flex min-h-[calc(100svh_-_3rem_-_42svh)] lg:min-h-[calc(100vh-3rem)] ${currentSlideData.type === 'normal' ? 'items-end lg:items-center' : 'items-center'} py-3 sm:py-4 lg:py-16`}>
         <div className="container mx-auto px-6">
           <div className={`${currentSlideData.type === 'video'
             ? 'max-w-xs sm:max-w-md md:max-w-5xl mx-auto'
@@ -392,6 +394,18 @@ export default function HeroSlider() {
           ))}
         </div>
       </div>
+      </section>
+
+      <section className="relative isolate w-full overflow-hidden bg-gradient-to-r from-[#1d3c5d] via-[#2a5a8a] to-[#babdb3] px-4 py-10 sm:px-6 lg:px-12 lg:py-8">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full border border-[#d3c0ae]/25 bg-[#d3c0ae]/10 blur-2xl" />
+          <div className="absolute -bottom-32 -right-20 h-96 w-96 rounded-full border border-white/20 bg-[#babdb3]/15 blur-3xl" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1d3c5d]/10 via-transparent to-[#d3c0ae]/15" />
+        </div>
+        <div className="relative mx-auto aspect-[401/507] w-full max-w-[420px] overflow-hidden rounded-[2rem] border border-white/40 bg-[#d3c0ae] shadow-[0_24px_70px_rgba(4,17,31,0.42)] sm:max-w-[500px] lg:aspect-[16/10] lg:max-w-[800px] xl:max-w-[1000px] 2xl:max-w-[1200px]">
+          <InteractiveProcedureFace />
+        </div>
+      </section>
     </div>
   );
 }

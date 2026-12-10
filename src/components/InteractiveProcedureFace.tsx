@@ -388,15 +388,15 @@ export default function InteractiveProcedureFace() {
       <img
         src="/images/chica-puntos.webp"
         alt={t('image_alt')}
-        className="hidden h-full w-full object-cover object-[70%_center] lg:block"
+        className="hidden h-full w-full object-cover object-[50%_35%] lg:block"
       />
 
       <div className="absolute inset-0 z-10" role="group" aria-label={`${t('title_part1')} ${t('title_part2')}`}>
         {procedures.map(renderPoint)}
       </div>
 
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-4 pb-5 pt-14 text-white sm:px-6 lg:pb-12 lg:text-center">
-        <h2 className="font-prototype text-lg leading-tight sm:text-xl lg:text-3xl">
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-4 pb-5 pt-14 text-white sm:px-6 lg:inset-x-auto lg:right-6 lg:bottom-6 lg:top-auto lg:max-w-[240px] lg:rounded-2xl lg:border lg:border-white/15 lg:bg-gradient-to-br lg:from-[#1d3c5d]/95 lg:via-[#2a5a8a]/85 lg:to-[#1d3c5d]/75 lg:px-5 lg:pb-4 lg:pt-4 lg:text-left lg:shadow-xl lg:backdrop-blur-sm">
+        <h2 className="font-prototype text-lg leading-tight sm:text-xl lg:text-xl">
           {t('title_part1')} {t('title_part2')}
         </h2>
         <p className="mt-1 max-w-[95%] font-sansation text-[10px] leading-tight text-white/85 sm:text-xs lg:hidden">

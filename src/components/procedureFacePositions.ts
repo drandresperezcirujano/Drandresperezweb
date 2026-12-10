@@ -1,38 +1,38 @@
 export const PROCEDURE_FACE_POSITIONS = {
   blepharoplasty: {
-    desktop: { top: '33%', left: '42%' },
+    desktop: { top: '32%', left: '47%' },
     mobile: { top: '44%', left: '42%' },
   },
   'eyebrow-lift': {
-    desktop: { top: '31%', left: '34%' },
+    desktop: { top: '28%', left: '40%' },
     mobile: { top: '40%', left: '35%' },
   },
   otoplasty: {
-    desktop: { top: '39%', left: '15%' },
+    desktop: { top: '42%', left: '24%' },
     mobile: { top: '49%', left: '15%' },
   },
   rhinoplasty: {
-    desktop: { top: '45%', left: '53%' },
+    desktop: { top: '52%', left: '56%' },
     mobile: { top: '53%', left: '55%' },
   },
   bichectomy: {
-    desktop: { top: '45%', left: '29%' },
+    desktop: { top: '52%', left: '36%' },
     mobile: { top: '54%', left: '29%' },
   },
   'lip-lift': {
-    desktop: { top: '54%', left: '48%' },
+    desktop: { top: '67%', left: '52%' },
     mobile: { top: '61%', left: '50%' },
   },
   facelift: {
-    desktop: { top: '59%', left: '27%' },
+    desktop: { top: '75%', left: '34%' },
     mobile: { top: '67%', left: '29%' },
   },
   lipofilling: {
-    desktop: { top: '64%', left: '35%' },
+    desktop: { top: '84%', left: '41%' },
     mobile: { top: '61%', left: '30%' },
   },
   mentoplasty: {
-    desktop: { top: '65%', left: '52%' },
+    desktop: { top: '85%', left: '55%' },
     mobile: { top: '70%', left: '52%' },
   },
 } as const;
